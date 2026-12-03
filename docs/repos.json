@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 22:01:44",
+  "updated_at": "2026-12-03 22:07:09",
   "repos": {
     "h4ckf0r0day/obscura": {
       "name": "h4ckf0r0day/obscura",
@@ -51,8 +51,8 @@
       "name": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "stars": 1960,
-      "daily_stars": 103,
+      "stars": 1967,
+      "daily_stars": 146,
       "forks": 178,
       "language": "Go",
       "topics": [
@@ -71,6 +71,144 @@
           "date": "2026-12-03",
           "daily_stars": 103,
           "stars": 1960
+        }
+      ]
+    },
+    "maboloshi/github-chinese": {
+      "name": "maboloshi/github-chinese",
+      "url": "https://github.com/maboloshi/github-chinese",
+      "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
+      "stars": 39876,
+      "daily_stars": 146,
+      "forks": 2199,
+      "language": "JavaScript",
+      "topics": [
+        "github",
+        "greasyfork",
+        "macaque",
+        "tampermonkey",
+        "userscript"
+      ],
+      "chinese_source": "description",
+      "readme_checked": true,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "daily_history": [
+        {
+          "date": "2026-12-03",
+          "daily_stars": 146,
+          "stars": 39876
+        }
+      ]
+    },
+    "pengchujin/aerial-tv": {
+      "name": "pengchujin/aerial-tv",
+      "url": "https://github.com/pengchujin/aerial-tv",
+      "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
+      "stars": 13933,
+      "daily_stars": 150,
+      "forks": 1209,
+      "language": "Kotlin",
+      "topics": [],
+      "chinese_source": "description",
+      "readme_checked": true,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "daily_history": [
+        {
+          "date": "2026-12-03",
+          "daily_stars": 150,
+          "stars": 13933
+        }
+      ]
+    },
+    "CYQawa/YunX": {
+      "name": "CYQawa/YunX",
+      "url": "https://github.com/CYQawa/YunX",
+      "description": "YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨",
+      "stars": 9955,
+      "daily_stars": 167,
+      "forks": 500,
+      "language": "Kotlin",
+      "topics": [],
+      "chinese_source": "description",
+      "readme_checked": true,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "daily_history": [
+        {
+          "date": "2026-12-03",
+          "daily_stars": 167,
+          "stars": 9955
+        }
+      ]
+    },
+    "tidain/YunX-Desktop": {
+      "name": "tidain/YunX-Desktop",
+      "url": "https://github.com/tidain/YunX-Desktop",
+      "description": "YunX（云析）的官方 windows 桌面端",
+      "stars": 8803,
+      "daily_stars": 209,
+      "forks": 681,
+      "language": "Kotlin",
+      "topics": [],
+      "chinese_source": "description",
+      "readme_checked": true,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "daily_history": [
+        {
+          "date": "2026-12-03",
+          "daily_stars": 209,
+          "stars": 8803
+        }
+      ]
+    },
+    "ZiChuanLan/freebie-radar": {
+      "name": "ZiChuanLan/freebie-radar",
+      "url": "https://github.com/ZiChuanLan/freebie-radar",
+      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "stars": 3499,
+      "daily_stars": 117,
+      "forks": 566,
+      "language": "TypeScript",
+      "topics": [],
+      "chinese_source": "description",
+      "readme_checked": true,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "daily_history": [
+        {
+          "date": "2026-12-03",
+          "daily_stars": 117,
+          "stars": 3499
+        }
+      ]
+    },
+    "CzzzzzzJ/mdldm-maitian": {
+      "name": "CzzzzzzJ/mdldm-maitian",
+      "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
+      "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
+      "stars": 2647,
+      "daily_stars": 102,
+      "forks": 643,
+      "language": "JavaScript",
+      "topics": [
+        "automation",
+        "chrome-extension",
+        "creator-tools",
+        "dashboard",
+        "feishu"
+      ],
+      "chinese_source": "description",
+      "readme_checked": true,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "daily_history": [
+        {
+          "date": "2026-12-03",
+          "daily_stars": 102,
+          "stars": 2647
         }
       ]
     }
