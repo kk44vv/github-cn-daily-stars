@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 中文万星项目看板</title>
+<style>
+  :root {
+    --bg: #f5f7fa;
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --primary: #2563eb;
+    --primary-soft: #eff6ff;
+    --star: #f59e0b;
+    --green: #10b981;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.6;
+  }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px 60px; }
+
+  header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #fff; padding: 36px 0 30px; margin-bottom: 24px;
+  }
+  header .wrap { padding-bottom: 0; }
+  h1 { font-size: 28px; font-weight: 700; letter-spacing: .5px; }
+  .subtitle { opacity: .85; font-size: 14px; margin-top: 6px; }
+  .subtitle b { color: #fde68a; }
+
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 22px; }
+  .stat {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 18px 20px; box-shadow: 0 1px 3px rgba(0,0,0,.04);
+  }
+  .stat .label { font-size: 13px; color: var(--muted); }
+  .stat .value { font-size: 27px; font-weight: 700; margin-top: 2px; }
+  .stat .value.star { color: var(--star); }
+
+  .toolbar {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 16px 20px; margin-bottom: 20px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+  }
+  .toolbar label { font-size: 13px; color: var(--muted); margin-right: 4px; }
+  select, input[type=text] {
+    border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px;
+    font-size: 14px; background: #fff; color: var(--text); outline: none;
+  }
+  select:focus, input[type=text]:focus { border-color: var(--primary); }
+  input[type=text] { flex: 1; min-width: 200px; }
+  .seed { margin-left: auto; font-size: 12px; color: var(--muted); }
+
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 18px 20px; box-shadow: 0 1px 3px rgba(0,0,0,.04);
+    transition: box-shadow .15s, transform .15s;
+  }
+  .card:hover { box-shadow: 0 6px 18px rgba(0,0,0,.08); transform: translateY(-1px); }
+  .card-head { display: flex; align-items: baseline; gap: 10px; }
+  .rank {
+    font-size: 12px; font-weight: 700; color: var(--primary);
+    background: var(--primary-soft); border-radius: 6px; padding: 2px 8px; flex-shrink: 0;
+  }
+  .card h3 { font-size: 16px; font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .card h3 a { color: var(--text); text-decoration: none; }
+  .card h3 a:hover { color: var(--primary); }
+  .desc {
+    font-size: 13px; color: var(--muted); margin: 10px 0 14px;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 42px;
+  }
+  .meta { display: flex; gap: 14px; align-items: center; font-size: 13px; flex-wrap: wrap; }
+  .meta .stars { color: var(--star); font-weight: 700; }
+  .tag {
+    font-size: 11px; padding: 2px 8px; border-radius: 999px;
+    background: #f3f4f6; color: var(--muted);
+  }
+  .tag.cn { background: #ecfdf5; color: var(--green); }
+  .tag.new { background: #fef3c7; color: #b45309; }
+  .empty { text-align: center; padding: 60px 20px; color: var(--muted); grid-column: 1 / -1; }
+
+  @media (max-width: 860px) {
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>GitHub 中文「每日涨星」项目看板</h1>
+    <div class="subtitle">每天自动抓取 · 当日新增 star ≥ <b id="threshold">100</b> · README 或描述含中文 · 历史记录永久保留</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><div class="label">累计收录项目</div><div class="value" id="s-total">-</div></div>
+    <div class="stat"><div class="label">今日达标项目</div><div class="value" id="s-today">-</div></div>
+    <div class="stat"><div class="label">今日最高涨星</div><div class="value star" id="s-top">-</div></div>
+    <div class="stat"><div class="label">已抓取天数</div><div class="value" id="s-days">-</div></div>
+  </div>
+
+  <div class="toolbar">
+    <label>日期</label><select id="f-date"></select>
+    <label>语言</label><select id="f-lang"><option value="">全部</option></select>
+    <input type="text" id="f-search" placeholder="搜索项目名、描述或话题…">
+    <span class="seed" id="updated"></span>
+  </div>
+
+  <div class="grid" id="grid"><div class="empty">正在加载数据…</div></div>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  const D = window.GH_CN_DATA;
+  const grid = document.getElementById('grid');
+  if (!D || !D.repos) {
+    grid.innerHTML = '<div class="empty">未找到数据文件。请先运行抓取脚本：python fetch.py</div>';
+    return;
+  }
+
+  const fmtStars = n => n >= 10000 ? (n / 10000).toFixed(1) + ' 万' : String(n);
+  const esc = s => String(s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const latest = D.daily.length ? D.daily[D.daily.length - 1].date : '';
+  const todaySet = new Set((D.daily[D.daily.length - 1] || {}).repos?.map(r => r.name) || []);
+
+  // 统计卡片
+  document.getElementById('threshold').textContent = D.threshold ?? 100;
+  document.getElementById('s-total').textContent = D.repos.length;
+  document.getElementById('s-today').textContent = D.daily.length ? D.daily[D.daily.length - 1].count : 0;
+  document.getElementById('s-top').textContent = D.repos.length ? '+' + fmtStars(D.repos[0].daily_stars || 0) : '-';
+  document.getElementById('s-days').textContent = D.daily.length;
+  document.getElementById('updated').textContent = '数据更新：' + (D.generated_at || '-');
+
+  // 日期下拉
+  const fDate = document.getElementById('f-date');
+  fDate.innerHTML = '<option value="__all">全部日期（去重汇总）</option>' +
+    D.daily.slice().reverse().map(d => `<option value="${d.date}">${d.date}（${d.count} 个）</option>`).join('');
+  fDate.value = latest || '__all';
+
+  // 语言下拉
+  const langs = [...new Set(D.repos.map(r => r.language).filter(Boolean))].sort();
+  document.getElementById('f-lang').innerHTML += langs.map(l => `<option value="${esc(l)}">${esc(l)}</option>`).join('');
+
+  function render() {
+    const dateVal = fDate.value;
+    const lang = document.getElementById('f-lang').value;
+    const kw = document.getElementById('f-search').value.trim().toLowerCase();
+
+    let list = dateVal === '__all'
+      ? D.repos.slice()
+      : (D.daily.find(d => d.date === dateVal) || {}).repos?.slice() || [];
+    if (lang) list = list.filter(r => r.language === lang);
+    if (kw) list = list.filter(r =>
+      (r.name + ' ' + (r.description || '') + ' ' + (r.topics || []).join(' ')).toLowerCase().includes(kw)
+    );
+    list.sort((a, b) => (b.daily_stars || 0) - (a.daily_stars || 0));
+
+    if (!list.length) {
+      grid.innerHTML = '<div class="empty">没有符合条件的项目，换个筛选条件试试</div>';
+      return;
+    }
+
+    grid.innerHTML = list.map((r, i) => {
+      const isNew = r.name && !D.daily.slice(0, -1).some(d => (d.repos || []).some(x => x.name === r.name));
+      return `<div class="card">
+        <div class="card-head">
+          <span class="rank">#${i + 1}</span>
+          <h3><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a></h3>
+        </div>
+        <div class="desc">${esc(r.description) || '<i>暂无描述</i>'}</div>
+        <div class="meta">
+          <span class="stars">↑ +${fmtStars(r.daily_stars || 0)} 今日</span>
+          <span>★ ${fmtStars(r.stars)}</span>
+          <span>🍴 ${fmtStars(r.forks || 0)}</span>
+          ${r.language ? `<span class="tag">${esc(r.language)}</span>` : ''}
+          <span class="tag cn">${r.chinese_source === 'readme' ? 'README 中文' : '描述中文'}</span>
+          ${isNew ? '<span class="tag new">新</span>' : ''}
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  fDate.addEventListener('change', render);
+  document.getElementById('f-lang').addEventListener('change', render);
+  document.getElementById('f-search').addEventListener('input', render);
+  render();
+})();
+</script>
+</body>
+</html>
