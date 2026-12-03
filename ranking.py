@@ -1,0 +1,288 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+GitHub 中文项目「总收藏量」排名（Top 100），每周更新一次。
+
+策略：
+  1. 按 13 种主流语言各抓前 100 个高星项目，再补充通用高星榜，合并去重
+  2. 中文判定复用 fetch.py 的逻辑（描述 >= 3 个汉字 / README >= 8 个汉字）
+  3. 复用 data/repos.json 的中文判定缓存，避免重复拉 README
+  4. 按总 star 降序取前 100，产出 data/ranking.js
+
+产出：
+  data/ranking.json   完整排名快照（含抓取时间）
+  data/ranking.js     看板数据 window.GH_RANKING
+
+仅用 Python 标准库。Token 读取方式与 fetch.py 一致。
+"""
+
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = Path(os.environ.get("OUTPUT_DIR", str(BASE_DIR / "data")))
+REPOS_FILE = DATA_DIR / "repos.json"
+RANK_JSON = DATA_DIR / "ranking.json"
+RANK_JS = DATA_DIR / "ranking.js"
+SEARCH_API = "https://api.github.com/search/repositories"
+TOP_N = int(os.environ.get("RANKING_TOP_N", "100"))
+CST = timezone(timedelta(hours=8))
+
+# 与 fetch.py 保持一致的语言批次和中文判定
+LANGUAGES = ["python", "javascript", "typescript", "java", "go", "rust",
+             "c++", "c#", "php", "shell", "kotlin", "ruby", "scala"]
+CJK_RE = __import__("re").compile(r"[\u4e00-\u9fff\u3400-\u4dbf]")
+
+TOKEN = (os.environ.get("GH_PAT") or os.environ.get("GITHUB_TOKEN") or "").strip()
+if not TOKEN:
+    for _name in ("github_token.txt", "token.txt"):
+        _p = BASE_DIR / _name
+        if _p.exists():
+            try:
+                TOKEN = _p.read_text(encoding="utf-8").strip()
+                if TOKEN:
+                    break
+            except PermissionError:
+                continue
+
+
+def log(msg):
+    print(f"[rank {datetime.now(CST).strftime('%H:%M:%S')}] {msg}", file=sys.stderr, flush=True)
+
+
+def text_has_chinese(text, min_count=3):
+    return len(CJK_RE.findall(text or "")) >= min_count
+
+
+def api_get(url, accept="application/vnd.github+json", retries=2):
+    headers = {
+        "User-Agent": "github-cn-ranking/1.0",
+        "Accept": accept,
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    if TOKEN:
+        headers["Authorization"] = f"Bearer {TOKEN}"
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                return json.loads(resp.read()), dict(resp.headers)
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 429):
+                reset = e.headers.get("X-RateLimit-Reset")
+                if reset:
+                    try:
+                        wait = max(0, int(reset) - int(time.time()))
+                        if 0 < wait < 120:
+                            log(f"API 限流，等待 {wait} 秒")
+                            time.sleep(wait + 2)
+                            continue
+                    except ValueError:
+                        pass
+            log(f"API HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:120]}")
+            return None, dict(e.headers)
+        except Exception as e:
+            if attempt < retries:
+                time.sleep(2)
+                continue
+            log(f"API 失败: {e}")
+            return None, {}
+    return None, {}
+
+
+def gh_search(query, page=1, per_page=100):
+    params = urllib.parse.urlencode({
+        "q": query, "sort": "stars", "order": "desc",
+        "per_page": per_page, "page": page,
+    })
+    data, _ = api_get(f"{SEARCH_API}?{params}")
+    return data.get("items", []) if isinstance(data, dict) else []
+
+
+def collect_candidates():
+    """按语言抓高星项目 + 通用榜，合并去重。"""
+    queries = [f"stars:>=2000 language:{lang}" for lang in LANGUAGES]
+    queries += ["stars:>=10000", "stars:>=3000 pushed:>=2026-06-01"]
+
+    seen = set()
+    results = []
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        futures = {pool.submit(gh_search, q): q for q in queries}
+        for future in as_completed(futures):
+            q = futures[future]
+            try:
+                items = future.result()
+            except Exception as e:
+                log(f"批次失败 {q}: {e}")
+                items = []
+            log(f"批次完成 {q}: {len(items)} 条")
+            for item in items:
+                name = item.get("full_name")
+                if name and name not in seen:
+                    seen.add(name)
+                    results.append(item)
+    return results
+
+
+def readme_has_chinese(full_name):
+    text, _ = api_get(
+        f"https://api.github.com/repos/{full_name}/readme",
+        accept="application/vnd.github.raw",
+    )
+    if not isinstance(text, str):
+        return (full_name, False)
+    return (full_name, text_has_chinese(text[:12000], min_count=8))
+
+
+def load_json(path, default):
+    if path.exists():
+        try:
+            return json.loads(path.read_text(encoding="utf-8"))
+        except Exception as e:
+            log(f"读取 {path.name} 失败: {e}")
+    return default
+
+
+def simplify(item, source):
+    return {
+        "name": item.get("full_name", ""),
+        "url": item.get("html_url", ""),
+        "description": item.get("description") or "",
+        "stars": item.get("stargazers_count", 0),
+        "forks": item.get("forks_count", 0),
+        "language": item.get("language") or "",
+        "topics": item.get("topics", [])[:5],
+        "chinese_source": source,
+        "owner": (item.get("owner") or {}).get("login", ""),
+        "created_at": item.get("created_at", ""),
+    }
+
+
+def main():
+    if not TOKEN:
+        log("错误：未找到 GitHub Token")
+        sys.exit(1)
+
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    now_str = datetime.now(CST).strftime("%Y-%m-%d %H:%M:%S")
+    log(f"开始抓取中文项目总收藏榜（Top {TOP_N}）")
+
+    candidates = collect_candidates()
+    if not candidates:
+        log("未获取到候选项目")
+        sys.exit(1)
+    log(f"候选池 {len(candidates)} 个（去重后）")
+
+    # 复用 fetch.py 的中文判定缓存
+    state = load_json(REPOS_FILE, {"updated_at": "", "repos": {}})
+    cache = state.setdefault("repos", {})
+
+    found = []
+    need_readme = []
+    for item in candidates:
+        name = item.get("full_name")
+        if not name:
+            continue
+        desc = item.get("description") or ""
+        cached = cache.get(name)
+        if text_has_chinese(desc):
+            found.append((item, "description"))
+        elif cached and cached.get("chinese_source"):
+            found.append((item, cached["chinese_source"]))
+        elif cached and cached.get("readme_checked"):
+            continue  # 已查过且非中文
+        else:
+            need_readme.append(item)
+
+    log(f"description 命中 {len(found)} 个；待查 README {len(need_readme)} 个")
+
+    # README 检测：只查高星项目、限量、低并发，避免触发代理限流
+    # description 通常已命中大部分高星中文项目，这里只做少量补充
+    need_readme.sort(key=lambda r: r.get("stargazers_count", 0), reverse=True)
+    to_check = need_readme[:60]
+    checked = set()
+    if to_check:
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            futures = [pool.submit(readme_has_chinese, i["full_name"]) for i in to_check]
+            for future in as_completed(futures):
+                try:
+                    name, is_cn = future.result()
+                except Exception:
+                    continue
+                checked.add(name)
+                if is_cn:
+                    item = next((i for i in to_check if i.get("full_name") == name), None)
+                    if item:
+                        found.append((item, "readme"))
+        log(f"README 检测完成：{len(checked)}/{len(to_check)} 成功")
+
+    # 更新缓存（把查过但非中文的也记下来，下周不重复查）
+    for item in to_check:
+        name = item.get("full_name")
+        if name in checked and not any(f[0].get("full_name") == name for f in found):
+            rec = cache.setdefault(name, {})
+            rec.setdefault("name", name)
+            rec["readme_checked"] = True
+
+    # 按总 star 降序取前 N
+    ranked = []
+    seen_names = set()
+    for item, source in found:
+        name = item.get("full_name")
+        if not name or name in seen_names:
+            continue
+        seen_names.add(name)
+        rec = simplify(item, source)
+        cached = cache.setdefault(name, {})
+        cached.update(rec)
+        cached["readme_checked"] = True
+        ranked.append(rec)
+
+    ranked.sort(key=lambda r: r.get("stars", 0), reverse=True)
+    top = ranked[:TOP_N]
+    for i, r in enumerate(top, 1):
+        r["rank"] = i
+
+    # 上周排名对比（用于「新上榜」标记）
+    prev = load_json(RANK_JSON, {})
+    prev_names = {r.get("name") for r in prev.get("repos", [])}
+    for r in top:
+        r["is_new"] = bool(prev_names) and r["name"] not in prev_names
+
+    payload = {
+        "updated_at": now_str,
+        "top_n": TOP_N,
+        "candidates": len(candidates),
+        "chinese_found": len(ranked),
+        "repos": top,
+    }
+    RANK_JSON.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    RANK_JS.write_text(
+        "window.GH_RANKING = " + json.dumps(payload, ensure_ascii=False) + ";\n",
+        encoding="utf-8",
+    )
+
+    # 同步更新累积库的中文判定缓存
+    state["updated_at"] = now_str
+    REPOS_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    log(f"完成：候选 {len(candidates)} → 中文 {len(ranked)} → 取前 {len(top)}")
+    print(json.dumps({
+        "updated_at": now_str,
+        "candidates": len(candidates),
+        "chinese_found": len(ranked),
+        "top_count": len(top),
+        "top5": [f"#{r['rank']} {r['name']} ({r['stars']:,})" for r in top[:5]],
+    }, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
