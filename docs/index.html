@@ -93,15 +93,15 @@
 <header>
   <div class="wrap">
     <h1>GitHub 中文「每日涨星」项目看板</h1>
-    <div class="subtitle">每天自动抓取 · 当日新增 star ≥ <b id="threshold">100</b> · README 或描述含中文 · 历史记录永久保留</div>
+    <div class="subtitle">每天 00:30 自动抓取 · 过去 24 小时新增 star ≥ <b id="threshold">100</b> · README 或描述含中文 · 历史记录永久保留</div>
   </div>
 </header>
 
 <div class="wrap">
   <div class="stats">
     <div class="stat"><div class="label">累计收录项目</div><div class="value" id="s-total">-</div></div>
-    <div class="stat"><div class="label">今日达标项目</div><div class="value" id="s-today">-</div></div>
-    <div class="stat"><div class="label">今日最高涨星</div><div class="value star" id="s-top">-</div></div>
+    <div class="stat"><div class="label">本次达标项目</div><div class="value" id="s-today">-</div></div>
+    <div class="stat"><div class="label">本次最高涨星</div><div class="value star" id="s-top">-</div></div>
     <div class="stat"><div class="label">已抓取天数</div><div class="value" id="s-days">-</div></div>
   </div>
 
@@ -176,7 +176,7 @@
         </div>
         <div class="desc">${esc(r.description) || '<i>暂无描述</i>'}</div>
         <div class="meta">
-          <span class="stars">↑ +${fmtStars(r.daily_stars || 0)} 今日</span>
+          <span class="stars">↑ +${fmtStars(r.daily_stars || 0)} / 24h</span>
           <span>★ ${fmtStars(r.stars)}</span>
           <span>🍴 ${fmtStars(r.forks || 0)}</span>
           ${r.language ? `<span class="tag">${esc(r.language)}</span>` : ''}
