@@ -3,10 +3,12 @@
 """
 GitHub 中文「每日新增 star」项目抓取器
 
-判定标准：当日新增 star >= DAILY_THRESHOLD（默认 100），且 README 或描述含中文。
-日增数据来源：
-  1. 优先用相邻两天的 star 总数快照做差（准确、省 API）
-  2. 首次运行没有昨日快照时，用 GitHub events 接口的 WatchEvent 统计当天新增
+判定标准：过去 24 小时新增 star >= DAILY_THRESHOLD（默认 100），且 README 或描述含中文。
+日增数据来源（无 300 条截断，覆盖全部候选）：
+  1. 主力：相邻两天 star 总数快照做差，覆盖全部候选项目，无分页上限
+  2. 补漏：昨日快照里不存在的新项目，用 stargazers 接口按 starred_at 精确统计
+     （该接口上限 400 页 × 100 = 4 万条，远超单日增量）
+  3. 不再使用 events 接口（其 300 条上限会截断热门项目）
 产出：
   data/snapshots/YYYY-MM-DD.json  当天所有候选项目的 star 快照（供次日算差值）
   data/daily/YYYY-MM-DD.json      当天达标的中文项目
@@ -57,7 +59,13 @@ CJK_RE = re.compile(r"[\u4e00-\u9fff\u3400-\u4dbf]")
 CST = timezone(timedelta(hours=8))
 
 # 搜索批次：覆盖活跃项目、新项目、主流语言
-LANGUAGES = ["python", "javascript", "typescript", "java", "go", "rust"]
+LANGUAGES = ["python", "javascript", "typescript", "java", "go", "rust",
+             "c++", "c#", "php", "shell", "kotlin", "ruby", "scala"]
+# 每批取前 N 条（GitHub 单查询上限 1000，这里控制 API 用量与覆盖率）
+SEARCH_PER_PAGE = 100
+# stargazers 补算的并发数与单次项目上限（云端可放宽，本地受限时会自动跳过）
+STAR_FETCH_WORKERS = 6
+STAR_FETCH_LIMIT = 150
 
 
 def log(msg: str) -> None:
@@ -104,7 +112,7 @@ def api_get(url: str, accept: str = "application/vnd.github+json",
     return None, {}
 
 
-def gh_search(query: str, per_page: int = 100) -> list:
+def gh_search(query: str, per_page: int = SEARCH_PER_PAGE) -> list:
     params = urllib.parse.urlencode({
         "q": query, "sort": "stars", "order": "desc", "per_page": per_page,
     })
@@ -126,31 +134,50 @@ def readme_has_chinese(full_name: str) -> tuple:
     return (full_name, text_has_chinese(text[:12000], min_count=8))
 
 
-def count_today_stars(full_name: str, since_utc: datetime) -> tuple:
+def count_stars_since(full_name: str, since_utc: datetime) -> tuple:
     """
-    用 events 接口的 WatchEvent 统计当天新增 star。返回 (项目名, 新增数)。
-    GitHub 的 stargazers 端点在部分网络环境下不可访问，改用 events 端点；
-    events 按时间倒序返回，每页 100 条、最多 3 页，遇到早于今日的事件即停止。
+    用 stargazers 接口统计指定时间点之后新增的 star，返回 (项目名, 新增数, 是否完整)。
+    接口按 starred_at 升序返回，分页上限 400 页（4 万条），从最后一页往前数，
+    遇到早于截止时间的记录即停止——通常只需 1-2 次请求。
+    完整性标记：False 表示接口不可达或触及分页上限，结果不可信，调用方应跳过。
     """
     cut = since_utc.isoformat().replace("+00:00", "Z")
+    base = f"https://api.github.com/repos/{full_name}/stargazers?per_page=100"
+
+    first, headers = api_get(base + "&page=1", accept="application/vnd.github.star+json")
+    if not isinstance(first, list):
+        return (full_name, 0, False)
+
+    # 从 Link header 解析最后一页
+    last_page = 1
+    for part in headers.get("Link", "").split(","):
+        if 'rel="last"' in part:
+            m = re.search(r"[?&]page=(\d+)", part)
+            if m:
+                last_page = int(m.group(1))
+    if last_page > 400:
+        return (full_name, 0, False)  # 超出接口上限，不给出误导性数字
+
     count = 0
-    for page in range(1, 4):
-        items, _ = api_get(
-            f"https://api.github.com/repos/{full_name}/events?per_page=100&page={page}"
-        )
+    complete = True
+    for page in range(last_page, 0, -1):
+        items, _ = api_get(base + f"&page={page}", accept="application/vnd.github.star+json")
         if not isinstance(items, list) or not items:
+            complete = False
             break
         reached_older = False
-        for event in items:
-            ts = event.get("created_at", "")
-            if ts < cut:
+        for item in items:
+            ts = item.get("starred_at")
+            if not ts:
+                continue
+            if ts >= cut:
+                count += 1
+            else:
                 reached_older = True
                 break
-            if event.get("type") == "WatchEvent":
-                count += 1
         if reached_older:
             break
-    return (full_name, count)
+    return (full_name, count, complete)
 
 
 def collect_candidates() -> list:
@@ -232,44 +259,62 @@ def main() -> None:
         i["full_name"]: i.get("stargazers_count", 0)
         for i in candidates if i.get("full_name")
     }
+    captured_at = datetime.now(CST).strftime("%Y-%m-%d %H:%M:%S")
     (SNAPSHOT_DIR / f"{today}.json").write_text(
-        json.dumps({"date": today, "stars": today_snap}, ensure_ascii=False), encoding="utf-8"
+        json.dumps({"date": today, "captured_at": captured_at, "stars": today_snap},
+                   ensure_ascii=False), encoding="utf-8"
     )
 
-    # 日增计算
+    # 日增计算主路径：快照差值，覆盖全部候选项目，无分页截断
     daily_map = {}
     prev_snap = load_json(SNAPSHOT_DIR / f"{yesterday}.json", {})
     prev_stars = prev_snap.get("stars", {}) if isinstance(prev_snap, dict) else {}
-    method = "快照差值"
     if prev_stars:
         for name, stars in today_snap.items():
             if name in prev_stars:
                 daily_map[name] = max(0, stars - prev_stars[name])
-        log(f"用昨日快照差值算日增，覆盖 {len(daily_map)} 个项目")
+        log(f"快照差值算日增，覆盖 {len(daily_map)} 个项目（无分页上限）")
+        method = "快照差值 + stargazers 补漏"
     else:
-        # 首次运行：优先检测中文项目的日增（description 含中文），再按星标补充
-        since_utc = datetime.now(CST).replace(hour=0, minute=0, second=0, microsecond=0).astimezone(timezone.utc)
-        cn_candidates = [i for i in candidates
-                         if text_has_chinese(i.get("description") or "")
-                         and i.get("stargazers_count", 0) <= 40000]
-        cn_candidates.sort(key=lambda r: r.get("stargazers_count", 0), reverse=True)
-        to_check = cn_candidates[:60]
-        checked_names = {i.get("full_name") for i in to_check}
-        others = [i for i in candidates
-                  if i.get("full_name") not in checked_names
-                  and i.get("stargazers_count", 0) <= 40000]
-        others.sort(key=lambda r: r.get("stargazers_count", 0), reverse=True)
-        to_check += others[:30]
-        log(f"首次运行，用 events 接口估算 {len(to_check)} 个项目的日增（中文优先 {len(cn_candidates)} 个）")
-        with ThreadPoolExecutor(max_workers=6) as pool:
-            futures = [pool.submit(count_today_stars, i["full_name"], since_utc) for i in to_check]
+        method = "stargazers 全量统计（首次运行）"
+        log("无昨日快照，改用 stargazers 接口统计（上限 4 万条，无 300 条截断）")
+
+    # 补漏路径：昨日快照里不存在的项目（新上榜项目），用 stargazers 精确统计
+    # 截止时间取昨日快照的实际抓取时刻，保证窗口 = 两次抓取的真实间隔
+    if prev_snap.get("captured_at"):
+        try:
+            since_utc = datetime.strptime(prev_snap["captured_at"], "%Y-%m-%d %H:%M:%S") \
+                .replace(tzinfo=CST).astimezone(timezone.utc)
+        except ValueError:
+            since_utc = None
+    else:
+        since_utc = None
+    if since_utc is None:
+        since_utc = (datetime.now(CST) - timedelta(days=1)) \
+            .replace(hour=0, minute=30, second=0, microsecond=0).astimezone(timezone.utc)
+
+    missing = [i for i in candidates
+               if i.get("full_name") and i["full_name"] not in daily_map
+               and i.get("stargazers_count", 0) <= 50000]
+    missing.sort(key=lambda r: (
+        0 if text_has_chinese(r.get("description") or "") else 1,
+        -r.get("stargazers_count", 0),
+    ))
+    to_fetch = missing[:STAR_FETCH_LIMIT]
+    if to_fetch:
+        log(f"stargazers 补漏 {len(to_fetch)} 个新项目（接口上限 4 万条）")
+        fetched = 0
+        with ThreadPoolExecutor(max_workers=STAR_FETCH_WORKERS) as pool:
+            futures = [pool.submit(count_stars_since, i["full_name"], since_utc) for i in to_fetch]
             for future in as_completed(futures):
                 try:
-                    name, delta = future.result()
-                    daily_map[name] = delta
+                    name, delta, complete = future.result()
+                    if complete:
+                        fetched += 1
+                        daily_map[name] = max(0, delta)
                 except Exception:
                     continue
-        method = "events 估算（首次运行）"
+        log(f"stargazers 补漏成功 {fetched}/{len(to_fetch)}，失败的项目不写入以免误导")
 
     qualified = {name: delta for name, delta in daily_map.items() if delta >= DAILY_THRESHOLD}
     log(f"日增 >= {DAILY_THRESHOLD} 的项目 {len(qualified)} 个")
