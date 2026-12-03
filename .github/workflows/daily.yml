@@ -2,8 +2,8 @@ name: 每日抓取中文涨星项目
 
 on:
   schedule:
-    # UTC 时间每天 00:00 = 北京时间 08:00
-    - cron: '0 0 * * *'
+    # UTC 时间每天 16:30 = 北京时间次日 00:30
+    - cron: '30 16 * * *'
   workflow_dispatch:
 
 permissions:
