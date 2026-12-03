@@ -4,7 +4,8 @@
 GitHub 中文项目「总收藏量」排名（Top 100），每周更新一次。
 
 策略：
-  1. 按 13 种主流语言各抓前 100 个高星项目，再补充通用高星榜，合并去重
+  1. 按星数区间分片完整覆盖 >= 10000 星的项目（GitHub 搜索单次上限 1000 条，
+     因此每片控制在 1000 以内并翻页取全）；另外按 13 种语言各抓前 100 作补充
   2. 中文判定复用 fetch.py 的逻辑（描述 >= 3 个汉字 / README >= 8 个汉字）
   3. 复用 data/repos.json 的中文判定缓存，避免重复拉 README
   4. 按总 star 降序取前 100，产出 data/ranking.js
@@ -39,6 +40,14 @@ CST = timezone(timedelta(hours=8))
 # 与 fetch.py 保持一致的语言批次和中文判定
 LANGUAGES = ["python", "javascript", "typescript", "java", "go", "rust",
              "c++", "c#", "php", "shell", "kotlin", "ruby", "scala"]
+# 星数分片：每片总量 < 1000（GitHub Search API 单片最多返回 1000 条），
+# 覆盖全部 >= 10000 星项目，避免「每查询只取前 100」漏掉中段高星项目。
+STAR_SHARDS = [
+    "stars:>=100000", "stars:50000..100000", "stars:40000..50000",
+    "stars:30000..40000", "stars:25000..30000", "stars:20000..25000",
+    "stars:17500..20000", "stars:15000..17500", "stars:12500..15000",
+    "stars:11250..12500", "stars:10000..11250",
+]
 CJK_RE = __import__("re").compile(r"[\u4e00-\u9fff\u3400-\u4dbf]")
 
 TOKEN = (os.environ.get("GH_PAT") or os.environ.get("GITHUB_TOKEN") or "").strip()
@@ -108,27 +117,49 @@ def gh_search(query, page=1, per_page=100):
 
 
 def collect_candidates():
-    """按语言抓高星项目 + 通用榜，合并去重。"""
-    queries = [f"stars:>=2000 language:{lang}" for lang in LANGUAGES]
-    queries += ["stars:>=10000", "stars:>=3000 pushed:>=2026-06-01"]
-
+    """星数分片全量覆盖 + 语言榜补充，合并去重。"""
     seen = set()
     results = []
+
+    def merge(items, label):
+        added = 0
+        for item in items or []:
+            name = item.get("full_name")
+            if name and name not in seen:
+                seen.add(name)
+                results.append(item)
+                added += 1
+        log(f"批次完成 {label}: 返回 {len(items or [])} 条，新增 {added}")
+
+    def fetch_shard(query):
+        """每个分片翻页取全，最多 10 页（1000 条），不足 100 条即结束。"""
+        out = []
+        for page in range(1, 11):
+            items = gh_search(query, page=page)
+            if not items:
+                break
+            out.extend(items)
+            if len(items) < 100:
+                break
+        return out
+
+    single_queries = [f"stars:>=2000 language:{lang}" for lang in LANGUAGES]
+    single_queries += ["stars:>=3000 pushed:>=2026-06-01"]
+
     with ThreadPoolExecutor(max_workers=4) as pool:
-        futures = {pool.submit(gh_search, q): q for q in queries}
+        futures = {}
+        for q in single_queries:
+            futures[pool.submit(gh_search, q)] = ("single", q)
+        for q in STAR_SHARDS:
+            futures[pool.submit(fetch_shard, q)] = ("shard", q)
         for future in as_completed(futures):
-            q = futures[future]
+            kind, q = futures[future]
             try:
                 items = future.result()
             except Exception as e:
                 log(f"批次失败 {q}: {e}")
                 items = []
-            log(f"批次完成 {q}: {len(items)} 条")
-            for item in items:
-                name = item.get("full_name")
-                if name and name not in seen:
-                    seen.add(name)
-                    results.append(item)
+            merge(items, q)
     return results
 
 
