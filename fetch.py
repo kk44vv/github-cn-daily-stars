@@ -249,30 +249,24 @@ def main() -> None:
     daily_map = {}
     prev_snap = load_json(SNAPSHOT_DIR / f"{yesterday}.json", {})
     prev_stars = prev_snap.get("stars", {}) if isinstance(prev_snap, dict) else {}
+
+    # 固定用「昨天 00:30 北京时间」为统计起点，与每天 00:30 的定时对齐。
+    # 不能沿用快照的 captured_at：改时间后的过渡期快照可能是晚上抓的，
+    # 会导致窗口只有几小时、差值几乎全为 0。
+    since_utc = (datetime.now(CST) - timedelta(days=1)) \
+        .replace(hour=0, minute=30, second=0, microsecond=0).astimezone(timezone.utc)
+
     if prev_stars:
         for name, stars in today_snap.items():
             if name in prev_stars:
                 daily_map[name] = max(0, stars - prev_stars[name])
-        log(f"快照差值算日增，覆盖 {len(daily_map)} 个项目（无分页上限）")
-        method = "快照差值 + events 补漏"
+        log(f"快照差值算日增（起点 00:30），覆盖 {len(daily_map)} 个项目（无分页上限）")
+        method = "24h 快照差值 + events 补漏"
     else:
         method = "events 补漏（首次运行）"
         log("无昨日快照，改用 events 统计（截断项目会被丢弃，次日快照补上）")
 
-    # 补漏路径：昨日快照里不存在的项目（新上榜项目），用 stargazers 精确统计
-    # 截止时间取昨日快照的实际抓取时刻，保证窗口 = 两次抓取的真实间隔
-    if prev_snap.get("captured_at"):
-        try:
-            since_utc = datetime.strptime(prev_snap["captured_at"], "%Y-%m-%d %H:%M:%S") \
-                .replace(tzinfo=CST).astimezone(timezone.utc)
-        except ValueError:
-            since_utc = None
-    else:
-        since_utc = None
-    if since_utc is None:
-        since_utc = (datetime.now(CST) - timedelta(days=1)) \
-            .replace(hour=0, minute=30, second=0, microsecond=0).astimezone(timezone.utc)
-
+    # 补漏路径：昨日快照里不存在的项目（新上榜项目），用 events 统计
     missing = [i for i in candidates
                if i.get("full_name") and i["full_name"] not in daily_map
                and i.get("stargazers_count", 0) <= 50000]
