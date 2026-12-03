@@ -1,9 +1,9 @@
 {
   "date": "2026-12-03",
-  "captured_at": "2026-12-03 21:45:01",
-  "candidates": 823,
-  "qualified": 4,
-  "method": "events 估算（首次运行）",
+  "captured_at": "2026-12-03 22:01:44",
+  "candidates": 1513,
+  "qualified": 3,
+  "method": "stargazers 全量统计（首次运行）",
   "threshold": 100,
   "repos": [
     {
