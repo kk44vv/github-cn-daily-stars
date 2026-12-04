@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 17:00:32",
+  "updated_at": "2026-12-05 07:28:11",
   "repos": {
     "h4ckf0r0day/obscura": {
       "name": "h4ckf0r0day/obscura",
@@ -9,15 +9,15 @@
       "name": "Eynnzerr/TelemetryCleaner",
       "url": "https://github.com/Eynnzerr/TelemetryCleaner",
       "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-      "stars": 5524,
-      "daily_stars": 293,
-      "forks": 355,
+      "stars": 5679,
+      "daily_stars": 155,
+      "forks": 367,
       "language": "Kotlin",
       "topics": [],
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "daily_history": [
         {
           "date": "2026-12-03",
@@ -28,6 +28,11 @@
           "date": "2026-12-04",
           "daily_stars": 293,
           "stars": 5524
+        },
+        {
+          "date": "2026-12-05",
+          "daily_stars": 155,
+          "stars": 5679
         }
       ]
     },
@@ -61,9 +66,9 @@
       "name": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "stars": 2161,
-      "daily_stars": 194,
-      "forks": 191,
+      "stars": 2292,
+      "daily_stars": 131,
+      "forks": 200,
       "language": "Go",
       "topics": [
         "golang",
@@ -75,7 +80,7 @@
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "daily_history": [
         {
           "date": "2026-12-03",
@@ -86,6 +91,11 @@
           "date": "2026-12-04",
           "daily_stars": 194,
           "stars": 2161
+        },
+        {
+          "date": "2026-12-05",
+          "daily_stars": 131,
+          "stars": 2292
         }
       ]
     },
@@ -517,8 +527,8 @@
       "name": "Ebony-Vinyl/dsh-our-free-model",
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "stars": 93932,
-      "forks": 2673,
+      "stars": 94197,
+      "forks": 2682,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -531,14 +541,19 @@
       "owner": "Ebony-Vinyl",
       "created_at": "2026-09-24T16:17:19Z",
       "readme_checked": true,
-      "daily_stars": 489,
+      "daily_stars": 265,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "daily_history": [
         {
           "date": "2026-12-04",
           "daily_stars": 489,
           "stars": 93932
+        },
+        {
+          "date": "2026-12-05",
+          "daily_stars": 265,
+          "stars": 94197
         }
       ]
     },
@@ -1432,8 +1447,8 @@
       "name": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "stars": 75476,
-      "forks": 10010,
+      "stars": 75578,
+      "forks": 10048,
       "language": "Python",
       "topics": [
         "artificial-intelligence",
@@ -1443,14 +1458,19 @@
       "owner": "jingyaogong",
       "created_at": "2024-07-27T04:34:12Z",
       "readme_checked": true,
-      "daily_stars": 320,
+      "daily_stars": 102,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "daily_history": [
         {
           "date": "2026-12-04",
           "daily_stars": 320,
           "stars": 75476
+        },
+        {
+          "date": "2026-12-05",
+          "daily_stars": 102,
+          "stars": 75578
         }
       ]
     },
@@ -11897,9 +11917,9 @@
       "name": "WhiteBr1ck/agy-powertools",
       "url": "https://github.com/WhiteBr1ck/agy-powertools",
       "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
-      "stars": 4517,
-      "daily_stars": 258,
-      "forks": 217,
+      "stars": 4646,
+      "daily_stars": 129,
+      "forks": 226,
       "language": "JavaScript",
       "topics": [
         "antigravity",
@@ -11911,14 +11931,51 @@
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "daily_history": [
         {
           "date": "2026-12-04",
           "daily_stars": 258,
           "stars": 4517
+        },
+        {
+          "date": "2026-12-05",
+          "daily_stars": 129,
+          "stars": 4646
         }
       ]
+    },
+    "bitcoin/bitcoin": {
+      "name": "bitcoin/bitcoin",
+      "readme_checked": true
+    },
+    "unslothai/unsloth": {
+      "name": "unslothai/unsloth",
+      "readme_checked": true
+    },
+    "LadybirdBrowser/ladybird": {
+      "name": "LadybirdBrowser/ladybird",
+      "readme_checked": true
+    },
+    "nvdriver/nvdriver": {
+      "name": "nvdriver/nvdriver",
+      "readme_checked": true
+    },
+    "microsoft/FreeHand": {
+      "name": "microsoft/FreeHand",
+      "readme_checked": true
+    },
+    "isaac-btw/AmericasLauncher": {
+      "name": "isaac-btw/AmericasLauncher",
+      "readme_checked": true
+    },
+    "laravel/go": {
+      "name": "laravel/go",
+      "readme_checked": true
+    },
+    "luka0x12/Lyra": {
+      "name": "luka0x12/Lyra",
+      "readme_checked": true
     }
   },
   "threshold": 100
