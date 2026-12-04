@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 23:07:39",
+  "updated_at": "2026-12-04 17:00:32",
   "repos": {
     "h4ckf0r0day/obscura": {
       "name": "h4ckf0r0day/obscura",
@@ -9,20 +9,25 @@
       "name": "Eynnzerr/TelemetryCleaner",
       "url": "https://github.com/Eynnzerr/TelemetryCleaner",
       "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-      "stars": 5226,
-      "daily_stars": 173,
-      "forks": 324,
+      "stars": 5524,
+      "daily_stars": 293,
+      "forks": 355,
       "language": "Kotlin",
       "topics": [],
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "daily_history": [
         {
           "date": "2026-12-03",
           "daily_stars": 173,
           "stars": 5226
+        },
+        {
+          "date": "2026-12-04",
+          "daily_stars": 293,
+          "stars": 5524
         }
       ]
     },
@@ -30,20 +35,25 @@
       "name": "Hut-hzf/ung220z-tool",
       "url": "https://github.com/Hut-hzf/ung220z-tool",
       "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
-      "stars": 7015,
-      "daily_stars": 248,
-      "forks": 1515,
+      "stars": 7214,
+      "daily_stars": 190,
+      "forks": 1561,
       "language": "Python",
       "topics": [],
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "daily_history": [
         {
           "date": "2026-12-03",
           "daily_stars": 248,
           "stars": 7015
+        },
+        {
+          "date": "2026-12-04",
+          "daily_stars": 190,
+          "stars": 7214
         }
       ]
     },
@@ -51,9 +61,9 @@
       "name": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "stars": 1967,
-      "daily_stars": 146,
-      "forks": 178,
+      "stars": 2161,
+      "daily_stars": 194,
+      "forks": 191,
       "language": "Go",
       "topics": [
         "golang",
@@ -65,12 +75,17 @@
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "daily_history": [
         {
           "date": "2026-12-03",
           "daily_stars": 103,
           "stars": 1960
+        },
+        {
+          "date": "2026-12-04",
+          "daily_stars": 194,
+          "stars": 2161
         }
       ]
     },
@@ -502,8 +517,8 @@
       "name": "Ebony-Vinyl/dsh-our-free-model",
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "stars": 93478,
-      "forks": 2663,
+      "stars": 93932,
+      "forks": 2673,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -515,7 +530,17 @@
       "chinese_source": "description",
       "owner": "Ebony-Vinyl",
       "created_at": "2026-09-24T16:17:19Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 489,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "daily_history": [
+        {
+          "date": "2026-12-04",
+          "daily_stars": 489,
+          "stars": 93932
+        }
+      ]
     },
     "byoungd/up": {
       "name": "byoungd/up",
@@ -1243,8 +1268,8 @@
       "name": "521xueweihan/HelloGitHub",
       "url": "https://github.com/521xueweihan/HelloGitHub",
       "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-      "stars": 192740,
-      "forks": 13457,
+      "stars": 192861,
+      "forks": 13461,
       "language": "Python",
       "topics": [
         "awesome",
@@ -1255,14 +1280,24 @@
       "chinese_source": "description",
       "owner": "521xueweihan",
       "created_at": "2016-05-04T06:24:11Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 135,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "daily_history": [
+        {
+          "date": "2026-12-04",
+          "daily_stars": 135,
+          "stars": 192861
+        }
+      ]
     },
     "harry0703/MoneyPrinterTurbo": {
       "name": "harry0703/MoneyPrinterTurbo",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stars": 147407,
-      "forks": 23798,
+      "stars": 147514,
+      "forks": 23812,
       "language": "Python",
       "topics": [
         "ai-video-generator",
@@ -1274,7 +1309,17 @@
       "chinese_source": "description",
       "owner": "harry0703",
       "created_at": "2024-03-11T02:57:34Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 117,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "daily_history": [
+        {
+          "date": "2026-12-04",
+          "daily_stars": 117,
+          "stars": 147514
+        }
+      ]
     },
     "krahets/hello-algo": {
       "name": "krahets/hello-algo",
@@ -1387,8 +1432,8 @@
       "name": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "stars": 75185,
-      "forks": 9961,
+      "stars": 75476,
+      "forks": 10010,
       "language": "Python",
       "topics": [
         "artificial-intelligence",
@@ -1397,7 +1442,17 @@
       "chinese_source": "description",
       "owner": "jingyaogong",
       "created_at": "2024-07-27T04:34:12Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 320,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "daily_history": [
+        {
+          "date": "2026-12-04",
+          "daily_stars": 320,
+          "stars": 75476
+        }
+      ]
     },
     "NanmiCoder/MediaCrawler": {
       "name": "NanmiCoder/MediaCrawler",
@@ -11585,6 +11640,285 @@
       "owner": "agefanscom",
       "created_at": "2023-06-29T13:16:14Z",
       "readme_checked": true
+    },
+    "D4Vinci/Scrapling": {
+      "name": "D4Vinci/Scrapling",
+      "readme_checked": true
+    },
+    "tt-a1i/archify": {
+      "name": "tt-a1i/archify",
+      "readme_checked": true
+    },
+    "heygen-com/hyperframes": {
+      "name": "heygen-com/hyperframes",
+      "readme_checked": true
+    },
+    "Egonex-AI/Understand-Anything": {
+      "name": "Egonex-AI/Understand-Anything",
+      "readme_checked": true
+    },
+    "cheaper-inference/OmniRoute": {
+      "name": "cheaper-inference/OmniRoute",
+      "readme_checked": true
+    },
+    "pingdotgg/t3code": {
+      "name": "pingdotgg/t3code",
+      "readme_checked": true
+    },
+    "career-ops-hq/career-ops": {
+      "name": "career-ops-hq/career-ops",
+      "readme_checked": true
+    },
+    "OpenMontageInc/OpenMontage": {
+      "name": "OpenMontageInc/OpenMontage",
+      "readme_checked": true
+    },
+    "storytold/photocraft": {
+      "name": "storytold/photocraft",
+      "readme_checked": true
+    },
+    "hugohe3/ppt-master": {
+      "name": "hugohe3/ppt-master",
+      "readme_checked": true
+    },
+    "toeverything/AFFiNE": {
+      "name": "toeverything/AFFiNE",
+      "readme_checked": true
+    },
+    "cloudflare/security-audit-skill": {
+      "name": "cloudflare/security-audit-skill",
+      "readme_checked": true
+    },
+    "mvanhorn/last30days-skill": {
+      "name": "mvanhorn/last30days-skill",
+      "readme_checked": true
+    },
+    "usestrix/strix": {
+      "name": "usestrix/strix",
+      "readme_checked": true
+    },
+    "remotion-dev/remotion": {
+      "name": "remotion-dev/remotion",
+      "readme_checked": true
+    },
+    "blader/humanizer": {
+      "name": "blader/humanizer",
+      "readme_checked": true
+    },
+    "Alishahryar1/free-claude-code": {
+      "name": "Alishahryar1/free-claude-code",
+      "readme_checked": true
+    },
+    "HKUDS/CLI-Anything": {
+      "name": "HKUDS/CLI-Anything",
+      "readme_checked": true
+    },
+    "HKUDS/DeepTutor": {
+      "name": "HKUDS/DeepTutor",
+      "readme_checked": true
+    },
+    "hindsightai/hindsight": {
+      "name": "hindsightai/hindsight",
+      "readme_checked": true
+    },
+    "coreyhaines31/marketingskills": {
+      "name": "coreyhaines31/marketingskills",
+      "readme_checked": true
+    },
+    "ayghri/i-have-adhd": {
+      "name": "ayghri/i-have-adhd",
+      "readme_checked": true
+    },
+    "Gathin23/cleanyourtv": {
+      "name": "Gathin23/cleanyourtv",
+      "readme_checked": true
+    },
+    "tashfeenahmed/freellmapi": {
+      "name": "tashfeenahmed/freellmapi",
+      "readme_checked": true
+    },
+    "ChromeDevTools/chrome-devtools-mcp": {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "readme_checked": true
+    },
+    "multica-ai/multica": {
+      "name": "multica-ai/multica",
+      "readme_checked": true
+    },
+    "alibaba/open-code-review": {
+      "name": "alibaba/open-code-review",
+      "readme_checked": true
+    },
+    "obsidianmd/obsidian-skills": {
+      "name": "obsidianmd/obsidian-skills",
+      "readme_checked": true
+    },
+    "vercel-labs/agent-browser": {
+      "name": "vercel-labs/agent-browser",
+      "readme_checked": true
+    },
+    "herdrdev/herdr": {
+      "name": "herdrdev/herdr",
+      "readme_checked": true
+    },
+    "Niko1221/Strata": {
+      "name": "Niko1221/Strata",
+      "readme_checked": true
+    },
+    "storytold/craft-anything": {
+      "name": "storytold/craft-anything",
+      "readme_checked": true
+    },
+    "yetone/magpie": {
+      "name": "yetone/magpie",
+      "readme_checked": true
+    },
+    "trycua/cua": {
+      "name": "trycua/cua",
+      "readme_checked": true
+    },
+    "KnifeLemon/Filee": {
+      "name": "KnifeLemon/Filee",
+      "readme_checked": true
+    },
+    "BaaRai/ARTEX": {
+      "name": "BaaRai/ARTEX",
+      "readme_checked": true
+    },
+    "we-promise/sure": {
+      "name": "we-promise/sure",
+      "readme_checked": true
+    },
+    "erkamyaman/rust-anything": {
+      "name": "erkamyaman/rust-anything",
+      "readme_checked": true
+    },
+    "ersinkoc/phonebox": {
+      "name": "ersinkoc/phonebox",
+      "readme_checked": true
+    },
+    "4lwayz/portwatch-vi": {
+      "name": "4lwayz/portwatch-vi",
+      "readme_checked": true
+    },
+    "wrong-nebula/forma": {
+      "name": "wrong-nebula/forma",
+      "readme_checked": true
+    },
+    "pithings/unkernel": {
+      "name": "pithings/unkernel",
+      "readme_checked": true
+    },
+    "EL4CTEO/fast-anything": {
+      "name": "EL4CTEO/fast-anything",
+      "readme_checked": true
+    },
+    "alesha-pro/llm.asm": {
+      "name": "alesha-pro/llm.asm",
+      "readme_checked": true
+    },
+    "AFK-surf/xnulinux": {
+      "name": "AFK-surf/xnulinux",
+      "readme_checked": true
+    },
+    "nexu-io/opengame": {
+      "name": "nexu-io/opengame",
+      "readme_checked": true
+    },
+    "gary23w/f-ck_data_brokers": {
+      "name": "gary23w/f-ck_data_brokers",
+      "readme_checked": true
+    },
+    "RMvdesi/obsidian-prism": {
+      "name": "RMvdesi/obsidian-prism",
+      "readme_checked": true
+    },
+    "DeadInternetStudios/100x-engineer-skill": {
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "readme_checked": true
+    },
+    "INK-Q/agy-fast": {
+      "name": "INK-Q/agy-fast",
+      "readme_checked": true
+    },
+    "Koimsurai/Arke": {
+      "name": "Koimsurai/Arke",
+      "readme_checked": true
+    },
+    "gelenmedya/rustyfiles": {
+      "name": "gelenmedya/rustyfiles",
+      "readme_checked": true
+    },
+    "xikhar/papercraft": {
+      "name": "xikhar/papercraft",
+      "readme_checked": true
+    },
+    "erkamyaman/unslop-anything": {
+      "name": "erkamyaman/unslop-anything",
+      "readme_checked": true
+    },
+    "baidu/Unlimited-SVG": {
+      "name": "baidu/Unlimited-SVG",
+      "readme_checked": true
+    },
+    "mxhm11cr/WSM": {
+      "name": "mxhm11cr/WSM",
+      "readme_checked": true
+    },
+    "voyager-so/vork": {
+      "name": "voyager-so/vork",
+      "readme_checked": true
+    },
+    "DEEIX-AI/Winc": {
+      "name": "DEEIX-AI/Winc",
+      "readme_checked": true
+    },
+    "igawa6/peanuts-native": {
+      "name": "igawa6/peanuts-native",
+      "readme_checked": true
+    },
+    "lobomfz/VIctory-xmem": {
+      "name": "lobomfz/VIctory-xmem",
+      "readme_checked": true
+    },
+    "nihui/h3-ncnn-vulkan": {
+      "name": "nihui/h3-ncnn-vulkan",
+      "readme_checked": true
+    },
+    "Moh4696/cinematic-skill": {
+      "name": "Moh4696/cinematic-skill",
+      "readme_checked": true
+    },
+    "lumtekvn/lumreels": {
+      "name": "lumtekvn/lumreels",
+      "readme_checked": true
+    },
+    "WhiteBr1ck/agy-powertools": {
+      "name": "WhiteBr1ck/agy-powertools",
+      "url": "https://github.com/WhiteBr1ck/agy-powertools",
+      "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+      "stars": 4517,
+      "daily_stars": 258,
+      "forks": 217,
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "antigravity-plugin",
+        "codex",
+        "telemetry",
+        "ui-enhancement"
+      ],
+      "chinese_source": "description",
+      "readme_checked": true,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "daily_history": [
+        {
+          "date": "2026-12-04",
+          "daily_stars": 258,
+          "stars": 4517
+        }
+      ]
     }
   },
   "threshold": 100
