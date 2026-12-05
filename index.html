@@ -62,26 +62,27 @@
   input[type=text] { flex: 1; min-width: 200px; }
   .seed { margin-left: auto; font-size: 12px; color: var(--muted); }
 
-  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-  .grid.rank-grid { grid-template-columns: repeat(3, 1fr); }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .grid.rank-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .card {
     background: var(--card); border: 1px solid var(--border); border-radius: 12px;
     padding: 18px 20px; box-shadow: 0 1px 3px rgba(0,0,0,.04);
-    transition: box-shadow .15s, transform .15s;
+    transition: box-shadow .15s, transform .15s; min-width: 0;
   }
   .card:hover { box-shadow: 0 6px 18px rgba(0,0,0,.08); transform: translateY(-1px); }
-  .card-head { display: flex; align-items: baseline; gap: 10px; }
+  .card-head { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
   .rank {
     font-size: 12px; font-weight: 700; color: var(--primary);
     background: var(--primary-soft); border-radius: 6px; padding: 2px 8px; flex-shrink: 0;
   }
   .rank.top { background: #fef3c7; color: #b45309; }
-  .card h3 { font-size: 16px; font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .card h3 { font-size: 16px; font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
   .card h3 a { color: var(--text); text-decoration: none; }
   .card h3 a:hover { color: var(--primary); }
   .desc {
     font-size: 13px; color: var(--muted); margin: 10px 0 14px;
     display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 42px;
+    overflow-wrap: anywhere; word-break: break-word;
   }
   .meta { display: flex; gap: 14px; align-items: center; font-size: 13px; flex-wrap: wrap; }
   .meta .stars { color: var(--star); font-weight: 700; }
@@ -93,6 +94,13 @@
   .tag.cn { background: #ecfdf5; color: var(--green); }
   .tag.new { background: #fef3c7; color: #b45309; }
   .empty { text-align: center; padding: 60px 20px; color: var(--muted); grid-column: 1 / -1; }
+  .more-wrap { text-align: center; margin: 24px 0 8px; }
+  .more-wrap button {
+    border: 1px solid var(--border); border-radius: 8px; padding: 10px 24px;
+    font-size: 14px; background: var(--card); color: var(--text); cursor: pointer; font-family: inherit;
+  }
+  .more-wrap button:hover { border-color: var(--primary); color: var(--primary); }
+  .hint { font-size: 12px; color: var(--muted); margin-left: 8px; }
 
   @media (max-width: 960px) {
     .grid.rank-grid { grid-template-columns: repeat(2, 1fr); }
@@ -118,7 +126,7 @@
 
 <div class="wrap" id="daily-view">
   <div class="stats">
-    <div class="stat"><div class="label">累计收录项目</div><div class="value" id="s-total">-</div></div>
+    <div class="stat"><div class="label">累计达标项目</div><div class="value" id="s-total">-</div></div>
     <div class="stat"><div class="label">本次达标项目</div><div class="value" id="s-today">-</div></div>
     <div class="stat"><div class="label">本次最高涨星</div><div class="value star" id="s-top">-</div></div>
     <div class="stat"><div class="label">已抓取天数</div><div class="value" id="s-days">-</div></div>
@@ -130,6 +138,9 @@
     <span class="seed" id="updated"></span>
   </div>
   <div class="grid" id="grid"><div class="empty">正在加载数据…</div></div>
+  <div class="more-wrap" id="more-wrap" style="display:none">
+    <button id="btn-more">显示更多</button><span class="hint" id="more-hint"></span>
+  </div>
 </div>
 
 <div class="wrap" id="ranking-view" style="display:none">
@@ -163,7 +174,28 @@
     grid.innerHTML = '<div class="empty">未找到 daily 数据文件。请先运行 python fetch.py</div>';
   } else {
     const latest = D.daily.length ? D.daily[D.daily.length - 1].date : '';
-    document.getElementById('s-total').textContent = D.repos.length;
+
+    // 「全部日期」= 各天达标项目的去重汇总；不能用 D.repos（那是包含所有候选的累积库）
+    const allMap = new Map();
+    (D.daily || []).forEach(day => {
+      (day.repos || []).forEach(r => {
+        if (!r || !r.name) return;
+        const prev = allMap.get(r.name);
+        if (!prev) {
+          allMap.set(r.name, Object.assign({}, r, { days: 1 }));
+        } else {
+          prev.days = (prev.days || 1) + 1;
+          if ((r.daily_stars || 0) > (prev.daily_stars || 0)) {
+            Object.assign(prev, r, { days: prev.days });
+          }
+        }
+      });
+    });
+    const allDaily = [...allMap.values()];
+    const PAGE_SIZE = 40;
+    let visibleCount = PAGE_SIZE;
+
+    document.getElementById('s-total').textContent = allDaily.length;
     document.getElementById('s-today').textContent = D.daily.length ? D.daily[D.daily.length - 1].count : 0;
     document.getElementById('s-top').textContent = D.repos.length ? '+' + fmtStars(D.repos[0].daily_stars || 0) : '-';
     document.getElementById('s-days').textContent = D.daily.length;
@@ -176,12 +208,13 @@
     const langs = [...new Set(D.repos.map(r => r.language).filter(Boolean))].sort();
     document.getElementById('f-lang').innerHTML += langs.map(l => `<option value="${esc(l)}">${esc(l)}</option>`).join('');
 
-    function renderDaily() {
+    function renderDaily(resetPage) {
+      if (resetPage !== false) visibleCount = PAGE_SIZE;
       const dateVal = fDate.value;
       const lang = document.getElementById('f-lang').value;
       const kw = document.getElementById('f-search').value.trim().toLowerCase();
       let list = dateVal === '__all'
-        ? D.repos.slice()
+        ? allDaily.slice()
         : (D.daily.find(d => d.date === dateVal) || {}).repos?.slice() || [];
       if (lang) list = list.filter(r => r.language === lang);
       if (kw) list = list.filter(r =>
@@ -192,7 +225,8 @@
         grid.innerHTML = '<div class="empty">没有符合条件的项目，换个筛选条件试试</div>';
         return;
       }
-      grid.innerHTML = list.map((r, i) => {
+      const shown = list.slice(0, visibleCount);
+      grid.innerHTML = shown.map((r, i) => {
         const isNew = r.name && !D.daily.slice(0, -1).some(d => (d.repos || []).some(x => x.name === r.name));
         return `<div class="card">
           <div class="card-head">
@@ -205,14 +239,26 @@
             <span class="stars">★ ${fmtStars(r.stars)}</span>
             ${r.language ? `<span class="tag">${esc(r.language)}</span>` : ''}
             <span class="tag cn">${r.chinese_source === 'readme' ? 'README 中文' : '描述中文'}</span>
+            ${r.days > 1 ? `<span class="tag">上榜 ${r.days} 天</span>` : ''}
             ${isNew ? '<span class="tag new">新</span>' : ''}
           </div>
         </div>`;
       }).join('');
+      const moreWrap = document.getElementById('more-wrap');
+      if (list.length > visibleCount) {
+        moreWrap.style.display = '';
+        document.getElementById('more-hint').textContent = `已显示 ${visibleCount} / ${list.length} 个`;
+      } else {
+        moreWrap.style.display = 'none';
+      }
     }
     fDate.addEventListener('change', renderDaily);
     document.getElementById('f-lang').addEventListener('change', renderDaily);
     document.getElementById('f-search').addEventListener('input', renderDaily);
+    document.getElementById('btn-more').addEventListener('click', () => {
+      visibleCount += PAGE_SIZE;
+      renderDaily(false);
+    });
     renderDaily();
   }
 
