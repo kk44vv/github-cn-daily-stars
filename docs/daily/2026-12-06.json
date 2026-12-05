@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-06",
+  "captured_at": "2026-12-06 06:46:51",
+  "candidates": 1514,
+  "qualified": 137,
+  "method": "24h 快照差值 + events 补漏",
+  "threshold": 100,
+  "repos": [
+    {
+      "name": "ZiChuanLan/freebie-radar",
+      "url": "https://github.com/ZiChuanLan/freebie-radar",
+      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "stars": 4181,
+      "daily_stars": 605,
+      "forks": 591,
+      "language": "TypeScript",
+      "topics": [],
+      "chinese_source": "description"
+    },
+    {
+      "name": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "stars": 94785,
+      "daily_stars": 588,
+      "forks": 2701,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh"
+      ],
+      "chinese_source": "description"
+    },
+    {
+      "name": "margbug01/MyDouyin",
+      "url": "https://github.com/margbug01/MyDouyin",
+      "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+      "stars": 1904,
+      "daily_stars": 454,
+      "forks": 175,
+      "language": "Go",
+      "topics": [
+        "apple-silicon",
+        "avfoundation",
+        "cross-platform",
+        "danmaku",
+        "desktop-app"
+      ],
+      "chinese_source": "description"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "stars": 2533,
+      "daily_stars": 241,
+      "forks": 214,
+      "language": "Go",
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos",
+        "qemu",
+        "reims-vgpu"
+      ],
+      "chinese_source": "description"
+    },
+    {
+      "name": "521xueweihan/HelloGitHub",
+      "url": "https://github.com/521xueweihan/HelloGitHub",
+      "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
+      "stars": 193190,
+      "daily_stars": 231,
+      "forks": 13476,
+      "language": "Python",
+      "topics": [
+        "awesome",
+        "github",
+        "hellogithub",
+        "python"
+      ],
+      "chinese_source": "description"
+    },
+    {
+      "name": "Wow-CaiCai/Coda",
+      "url": "https://github.com/Wow-CaiCai/Coda",
+      "description": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
+      "stars": 1364,
+      "daily_stars": 186,
+      "forks": 99,
+      "language": "Swift",
+      "topics": [],
+      "chinese_source": "description"
+    },
+    {
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "stars": 76155,
+      "daily_stars": 183,
+      "forks": 59523,
+      "language": "Python",
+      "topics": [
+        "a-stock",
+        "ai-agent",
+        "aigc",
+        "llm",
+        "quant"
+      ],
+      "chinese_source": "description"
+    },
+    {
+      "name": "harry0703/MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+      "stars": 147719,
+      "daily_stars": 157,
+      "forks": 23867,
+      "language": "Python",
+      "topics": [
+        "ai-video-generator",
+        "content-creation",
+        "ffmpeg",
+        "instagram-reels",
+        "llm"
+      ],
+      "chinese_source": "description"
+    },
+    {
+      "name": "WhiteBr1ck/agy-powertools",
+      "url": "https://github.com/WhiteBr1ck/agy-powertools",
+      "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+      "stars": 4797,
+      "daily_stars": 151,
+      "forks": 234,
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "antigravity-plugin",
+        "codex",
+        "telemetry",
+        "ui-enhancement"
+      ],
+      "chinese_source": "description"
+    },
+    {
+      "name": "qianyiai/KuroCat",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "description": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
+      "stars": 2844,
+      "daily_stars": 148,
+      "forks": 380,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "ai-companion",
+        "android",
+        "bongo-cat",
+        "bongocat"
+      ],
+      "chinese_source": "description"
+    },
+    {
+      "name": "Eynnzerr/TelemetryCleaner",
+      "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+      "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+      "stars": 5814,
+      "daily_stars": 135,
+      "forks": 371,
+      "language": "Kotlin",
+      "topics": [],
+      "chinese_source": "description"
+    },
+    {
+      "name": "hmjz100/LinkSwift",
+      "url": "https://github.com/hmjz100/LinkSwift",
+      "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
+      "stars": 42514,
+      "daily_stars": 114,
+      "forks": 3044,
+      "language": "JavaScript",
+      "topics": [
+        "123pan",
+        "aliyun-drive",
+        "aliyunpan",
+        "aria2",
+        "baidu"
+      ],
+      "chinese_source": "description"
+    },
+    {
+      "name": "linjiejim/ohmwork",
+      "url": "https://github.com/linjiejim/ohmwork",
+      "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+      "stars": 1426,
+      "daily_stars": 108,
+      "forks": 136,
+      "language": "TypeScript",
+      "topics": [
+        "education",
+        "electronics",
+        "learning",
+        "mdx",
+        "react"
+      ],
+      "chinese_source": "description"
+    },
+    {
+      "name": "Hut-hzf/ung220z-tool",
+      "url": "https://github.com/Hut-hzf/ung220z-tool",
+      "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+      "stars": 7368,
+      "daily_stars": 103,
+      "forks": 1585,
+      "language": "Python",
+      "topics": [],
+      "chinese_source": "description"
+    }
+  ]
+}

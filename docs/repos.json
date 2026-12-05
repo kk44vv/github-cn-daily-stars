@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 07:28:11",
+  "updated_at": "2026-12-06 06:46:51",
   "repos": {
     "h4ckf0r0day/obscura": {
       "name": "h4ckf0r0day/obscura",
@@ -9,15 +9,15 @@
       "name": "Eynnzerr/TelemetryCleaner",
       "url": "https://github.com/Eynnzerr/TelemetryCleaner",
       "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-      "stars": 5679,
-      "daily_stars": 155,
-      "forks": 367,
+      "stars": 5814,
+      "daily_stars": 135,
+      "forks": 371,
       "language": "Kotlin",
       "topics": [],
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "daily_history": [
         {
           "date": "2026-12-03",
@@ -33,6 +33,11 @@
           "date": "2026-12-05",
           "daily_stars": 155,
           "stars": 5679
+        },
+        {
+          "date": "2026-12-06",
+          "daily_stars": 135,
+          "stars": 5814
         }
       ]
     },
@@ -40,15 +45,15 @@
       "name": "Hut-hzf/ung220z-tool",
       "url": "https://github.com/Hut-hzf/ung220z-tool",
       "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
-      "stars": 7214,
-      "daily_stars": 190,
-      "forks": 1561,
+      "stars": 7368,
+      "daily_stars": 103,
+      "forks": 1585,
       "language": "Python",
       "topics": [],
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-06",
       "daily_history": [
         {
           "date": "2026-12-03",
@@ -59,6 +64,11 @@
           "date": "2026-12-04",
           "daily_stars": 190,
           "stars": 7214
+        },
+        {
+          "date": "2026-12-06",
+          "daily_stars": 103,
+          "stars": 7368
         }
       ]
     },
@@ -66,9 +76,9 @@
       "name": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "stars": 2292,
-      "daily_stars": 131,
-      "forks": 200,
+      "stars": 2533,
+      "daily_stars": 241,
+      "forks": 214,
       "language": "Go",
       "topics": [
         "golang",
@@ -80,7 +90,7 @@
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "daily_history": [
         {
           "date": "2026-12-03",
@@ -96,6 +106,11 @@
           "date": "2026-12-05",
           "daily_stars": 131,
           "stars": 2292
+        },
+        {
+          "date": "2026-12-06",
+          "daily_stars": 241,
+          "stars": 2533
         }
       ]
     },
@@ -201,20 +216,25 @@
       "name": "ZiChuanLan/freebie-radar",
       "url": "https://github.com/ZiChuanLan/freebie-radar",
       "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
-      "stars": 3499,
-      "daily_stars": 117,
-      "forks": 566,
+      "stars": 4181,
+      "daily_stars": 605,
+      "forks": 591,
       "language": "TypeScript",
       "topics": [],
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "daily_history": [
         {
           "date": "2026-12-03",
           "daily_stars": 117,
           "stars": 3499
+        },
+        {
+          "date": "2026-12-06",
+          "daily_stars": 605,
+          "stars": 4181
         }
       ]
     },
@@ -527,8 +547,8 @@
       "name": "Ebony-Vinyl/dsh-our-free-model",
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "stars": 94197,
-      "forks": 2682,
+      "stars": 94785,
+      "forks": 2701,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -541,9 +561,9 @@
       "owner": "Ebony-Vinyl",
       "created_at": "2026-09-24T16:17:19Z",
       "readme_checked": true,
-      "daily_stars": 265,
+      "daily_stars": 588,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "daily_history": [
         {
           "date": "2026-12-04",
@@ -554,6 +574,11 @@
           "date": "2026-12-05",
           "daily_stars": 265,
           "stars": 94197
+        },
+        {
+          "date": "2026-12-06",
+          "daily_stars": 588,
+          "stars": 94785
         }
       ]
     },
@@ -650,8 +675,8 @@
       "name": "hmjz100/LinkSwift",
       "url": "https://github.com/hmjz100/LinkSwift",
       "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
-      "stars": 42302,
-      "forks": 3033,
+      "stars": 42514,
+      "forks": 3044,
       "language": "JavaScript",
       "topics": [
         "123pan",
@@ -663,7 +688,17 @@
       "chinese_source": "description",
       "owner": "hmjz100",
       "created_at": "2022-08-10T11:59:44Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 114,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "daily_history": [
+        {
+          "date": "2026-12-06",
+          "daily_stars": 114,
+          "stars": 42514
+        }
+      ]
     },
     "songquanpeng/one-api": {
       "name": "songquanpeng/one-api",
@@ -1283,8 +1318,8 @@
       "name": "521xueweihan/HelloGitHub",
       "url": "https://github.com/521xueweihan/HelloGitHub",
       "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-      "stars": 192861,
-      "forks": 13461,
+      "stars": 193190,
+      "forks": 13476,
       "language": "Python",
       "topics": [
         "awesome",
@@ -1296,14 +1331,19 @@
       "owner": "521xueweihan",
       "created_at": "2016-05-04T06:24:11Z",
       "readme_checked": true,
-      "daily_stars": 135,
+      "daily_stars": 231,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-06",
       "daily_history": [
         {
           "date": "2026-12-04",
           "daily_stars": 135,
           "stars": 192861
+        },
+        {
+          "date": "2026-12-06",
+          "daily_stars": 231,
+          "stars": 193190
         }
       ]
     },
@@ -1311,8 +1351,8 @@
       "name": "harry0703/MoneyPrinterTurbo",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stars": 147514,
-      "forks": 23812,
+      "stars": 147719,
+      "forks": 23867,
       "language": "Python",
       "topics": [
         "ai-video-generator",
@@ -1325,14 +1365,19 @@
       "owner": "harry0703",
       "created_at": "2024-03-11T02:57:34Z",
       "readme_checked": true,
-      "daily_stars": 117,
+      "daily_stars": 157,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-06",
       "daily_history": [
         {
           "date": "2026-12-04",
           "daily_stars": 117,
           "stars": 147514
+        },
+        {
+          "date": "2026-12-06",
+          "daily_stars": 157,
+          "stars": 147719
         }
       ]
     },
@@ -1428,8 +1473,8 @@
       "name": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "stars": 75820,
-      "forks": 59388,
+      "stars": 76155,
+      "forks": 59523,
       "language": "Python",
       "topics": [
         "a-stock",
@@ -1441,7 +1486,17 @@
       "chinese_source": "description",
       "owner": "ZhuLinsen",
       "created_at": "2026-01-10T06:43:20Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 183,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "daily_history": [
+        {
+          "date": "2026-12-06",
+          "daily_stars": 183,
+          "stars": 76155
+        }
+      ]
     },
     "jingyaogong/minimind": {
       "name": "jingyaogong/minimind",
@@ -11917,9 +11972,9 @@
       "name": "WhiteBr1ck/agy-powertools",
       "url": "https://github.com/WhiteBr1ck/agy-powertools",
       "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
-      "stars": 4646,
-      "daily_stars": 129,
-      "forks": 226,
+      "stars": 4797,
+      "daily_stars": 151,
+      "forks": 234,
       "language": "JavaScript",
       "topics": [
         "antigravity",
@@ -11931,7 +11986,7 @@
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "daily_history": [
         {
           "date": "2026-12-04",
@@ -11942,6 +11997,11 @@
           "date": "2026-12-05",
           "daily_stars": 129,
           "stars": 4646
+        },
+        {
+          "date": "2026-12-06",
+          "daily_stars": 151,
+          "stars": 4797
         }
       ]
     },
@@ -11976,6 +12036,184 @@
     "luka0x12/Lyra": {
       "name": "luka0x12/Lyra",
       "readme_checked": true
+    },
+    "ruvnet/RuView": {
+      "name": "ruvnet/RuView",
+      "readme_checked": true
+    },
+    "karpathy/autoresearch": {
+      "name": "karpathy/autoresearch",
+      "readme_checked": true
+    },
+    "rohitg00/ai-engineering-from-scratch": {
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "readme_checked": true
+    },
+    "tw93/Mole": {
+      "name": "tw93/Mole",
+      "readme_checked": true
+    },
+    "ai-job-search-dev/ai-job-search": {
+      "name": "ai-job-search-dev/ai-job-search",
+      "readme_checked": true
+    },
+    "bilawalsidhu/gods-eye-view": {
+      "name": "bilawalsidhu/gods-eye-view",
+      "readme_checked": true
+    },
+    "coollabsio/coolify": {
+      "name": "coollabsio/coolify",
+      "readme_checked": true
+    },
+    "Donchitos/Claude-Code-Game-Studios": {
+      "name": "Donchitos/Claude-Code-Game-Studios",
+      "readme_checked": true
+    },
+    "cjpais/Handy": {
+      "name": "cjpais/Handy",
+      "readme_checked": true
+    },
+    "Anil-matcha/Open-Generative-AI": {
+      "name": "Anil-matcha/Open-Generative-AI",
+      "readme_checked": true
+    },
+    "Droid-Deck/DroidDeck": {
+      "name": "Droid-Deck/DroidDeck",
+      "readme_checked": true
+    },
+    "komi-store/komi-store": {
+      "name": "komi-store/komi-store",
+      "readme_checked": true
+    },
+    "pierridotite/mobile-agent-testers": {
+      "name": "pierridotite/mobile-agent-testers",
+      "readme_checked": true
+    },
+    "mmdoctor/google-pro-helper": {
+      "name": "mmdoctor/google-pro-helper",
+      "readme_checked": true
+    },
+    "Lemxy/WinRust": {
+      "name": "Lemxy/WinRust",
+      "readme_checked": true
+    },
+    "beautifulrem/tdl-next": {
+      "name": "beautifulrem/tdl-next",
+      "readme_checked": true
+    },
+    "sol1560/Captae": {
+      "name": "sol1560/Captae",
+      "readme_checked": true
+    },
+    "tyr0nsur/Darner": {
+      "name": "tyr0nsur/Darner",
+      "readme_checked": true
+    },
+    "ferloom/Wireless-Device-Battery-Monitor": {
+      "name": "ferloom/Wireless-Device-Battery-Monitor",
+      "readme_checked": true
+    },
+    "qianyiai/KuroCat": {
+      "name": "qianyiai/KuroCat",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "description": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
+      "stars": 2844,
+      "daily_stars": 148,
+      "forks": 380,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "ai-companion",
+        "android",
+        "bongo-cat",
+        "bongocat"
+      ],
+      "chinese_source": "description",
+      "readme_checked": true,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "daily_history": [
+        {
+          "date": "2026-12-06",
+          "daily_stars": 148,
+          "stars": 2844
+        }
+      ]
+    },
+    "margbug01/MyDouyin": {
+      "name": "margbug01/MyDouyin",
+      "url": "https://github.com/margbug01/MyDouyin",
+      "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+      "stars": 1904,
+      "daily_stars": 454,
+      "forks": 175,
+      "language": "Go",
+      "topics": [
+        "apple-silicon",
+        "avfoundation",
+        "cross-platform",
+        "danmaku",
+        "desktop-app"
+      ],
+      "chinese_source": "description",
+      "readme_checked": true,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "daily_history": [
+        {
+          "date": "2026-12-06",
+          "daily_stars": 454,
+          "stars": 1904
+        }
+      ]
+    },
+    "linjiejim/ohmwork": {
+      "name": "linjiejim/ohmwork",
+      "url": "https://github.com/linjiejim/ohmwork",
+      "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+      "stars": 1426,
+      "daily_stars": 108,
+      "forks": 136,
+      "language": "TypeScript",
+      "topics": [
+        "education",
+        "electronics",
+        "learning",
+        "mdx",
+        "react"
+      ],
+      "chinese_source": "description",
+      "readme_checked": true,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "daily_history": [
+        {
+          "date": "2026-12-06",
+          "daily_stars": 108,
+          "stars": 1426
+        }
+      ]
+    },
+    "Wow-CaiCai/Coda": {
+      "name": "Wow-CaiCai/Coda",
+      "url": "https://github.com/Wow-CaiCai/Coda",
+      "description": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
+      "stars": 1364,
+      "daily_stars": 186,
+      "forks": 99,
+      "language": "Swift",
+      "topics": [],
+      "chinese_source": "description",
+      "readme_checked": true,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "daily_history": [
+        {
+          "date": "2026-12-06",
+          "daily_stars": 186,
+          "stars": 1364
+        }
+      ]
     }
   },
   "threshold": 100
