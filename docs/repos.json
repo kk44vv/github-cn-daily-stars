@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 06:52:54",
+  "updated_at": "2026-12-08 13:19:50",
   "repos": {
     "h4ckf0r0day/obscura": {
       "name": "h4ckf0r0day/obscura",
@@ -9,15 +9,15 @@
       "name": "Eynnzerr/TelemetryCleaner",
       "url": "https://github.com/Eynnzerr/TelemetryCleaner",
       "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-      "stars": 5993,
-      "daily_stars": 179,
-      "forks": 379,
+      "stars": 6202,
+      "daily_stars": 209,
+      "forks": 393,
       "language": "Kotlin",
       "topics": [],
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-03",
@@ -43,6 +43,11 @@
           "date": "2026-12-07",
           "daily_stars": 179,
           "stars": 5993
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 209,
+          "stars": 6202
         }
       ]
     },
@@ -86,9 +91,9 @@
       "name": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "stars": 2720,
-      "daily_stars": 187,
-      "forks": 230,
+      "stars": 3035,
+      "daily_stars": 315,
+      "forks": 258,
       "language": "Go",
       "topics": [
         "golang",
@@ -100,7 +105,7 @@
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-03",
@@ -126,6 +131,11 @@
           "date": "2026-12-07",
           "daily_stars": 187,
           "stars": 2720
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 315,
+          "stars": 3035
         }
       ]
     },
@@ -162,20 +172,25 @@
       "name": "pengchujin/aerial-tv",
       "url": "https://github.com/pengchujin/aerial-tv",
       "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
-      "stars": 13934,
-      "daily_stars": 150,
-      "forks": 1209,
+      "stars": 14277,
+      "daily_stars": 117,
+      "forks": 1243,
       "language": "Kotlin",
       "topics": [],
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-03",
           "daily_stars": 150,
           "stars": 13933
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 117,
+          "stars": 14277
         }
       ],
       "owner": "pengchujin",
@@ -208,20 +223,25 @@
       "name": "tidain/YunX-Desktop",
       "url": "https://github.com/tidain/YunX-Desktop",
       "description": "YunX（云析）的官方 windows 桌面端",
-      "stars": 8807,
-      "daily_stars": 209,
-      "forks": 681,
+      "stars": 9184,
+      "daily_stars": 113,
+      "forks": 701,
       "language": "Kotlin",
       "topics": [],
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-03",
           "daily_stars": 209,
           "stars": 8803
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 113,
+          "stars": 9184
         }
       ],
       "owner": "tidain",
@@ -231,15 +251,15 @@
       "name": "ZiChuanLan/freebie-radar",
       "url": "https://github.com/ZiChuanLan/freebie-radar",
       "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
-      "stars": 4824,
-      "daily_stars": 643,
-      "forks": 619,
+      "stars": 5116,
+      "daily_stars": 292,
+      "forks": 641,
       "language": "TypeScript",
       "topics": [],
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-03",
@@ -255,6 +275,11 @@
           "date": "2026-12-07",
           "daily_stars": 643,
           "stars": 4824
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 292,
+          "stars": 5116
         }
       ]
     },
@@ -567,8 +592,8 @@
       "name": "Ebony-Vinyl/dsh-our-free-model",
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "stars": 95251,
-      "forks": 2721,
+      "stars": 95744,
+      "forks": 2742,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -581,9 +606,9 @@
       "owner": "Ebony-Vinyl",
       "created_at": "2026-09-24T16:17:19Z",
       "readme_checked": true,
-      "daily_stars": 466,
+      "daily_stars": 493,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-04",
@@ -604,6 +629,11 @@
           "date": "2026-12-07",
           "daily_stars": 466,
           "stars": 95251
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 493,
+          "stars": 95744
         }
       ]
     },
@@ -700,8 +730,8 @@
       "name": "hmjz100/LinkSwift",
       "url": "https://github.com/hmjz100/LinkSwift",
       "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
-      "stars": 42655,
-      "forks": 3053,
+      "stars": 42764,
+      "forks": 3061,
       "language": "JavaScript",
       "topics": [
         "123pan",
@@ -714,9 +744,9 @@
       "owner": "hmjz100",
       "created_at": "2022-08-10T11:59:44Z",
       "readme_checked": true,
-      "daily_stars": 141,
+      "daily_stars": 109,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-06",
@@ -727,6 +757,11 @@
           "date": "2026-12-07",
           "daily_stars": 141,
           "stars": 42655
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 109,
+          "stars": 42764
         }
       ]
     },
@@ -1348,8 +1383,8 @@
       "name": "521xueweihan/HelloGitHub",
       "url": "https://github.com/521xueweihan/HelloGitHub",
       "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-      "stars": 193414,
-      "forks": 13480,
+      "stars": 193716,
+      "forks": 13487,
       "language": "Python",
       "topics": [
         "awesome",
@@ -1361,9 +1396,9 @@
       "owner": "521xueweihan",
       "created_at": "2016-05-04T06:24:11Z",
       "readme_checked": true,
-      "daily_stars": 224,
+      "daily_stars": 302,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-04",
@@ -1379,6 +1414,11 @@
           "date": "2026-12-07",
           "daily_stars": 224,
           "stars": 193414
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 302,
+          "stars": 193716
         }
       ]
     },
@@ -1386,8 +1426,8 @@
       "name": "harry0703/MoneyPrinterTurbo",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stars": 148000,
-      "forks": 23904,
+      "stars": 148287,
+      "forks": 23964,
       "language": "Python",
       "topics": [
         "ai-video-generator",
@@ -1400,9 +1440,9 @@
       "owner": "harry0703",
       "created_at": "2024-03-11T02:57:34Z",
       "readme_checked": true,
-      "daily_stars": 281,
+      "daily_stars": 287,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-04",
@@ -1418,6 +1458,11 @@
           "date": "2026-12-07",
           "daily_stars": 281,
           "stars": 148000
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 287,
+          "stars": 148287
         }
       ]
     },
@@ -1444,8 +1489,8 @@
       "name": "datawhalechina/hello-agents",
       "url": "https://github.com/datawhalechina/hello-agents",
       "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
-      "stars": 88954,
-      "forks": 11124,
+      "stars": 89289,
+      "forks": 11161,
       "language": "Python",
       "topics": [
         "agent",
@@ -1457,14 +1502,19 @@
       "owner": "datawhalechina",
       "created_at": "2025-09-07T09:50:24Z",
       "readme_checked": true,
-      "daily_stars": 179,
+      "daily_stars": 335,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-07",
           "daily_stars": 179,
           "stars": 88954
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 335,
+          "stars": 89289
         }
       ]
     },
@@ -1523,8 +1573,8 @@
       "name": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "stars": 76404,
-      "forks": 59624,
+      "stars": 76695,
+      "forks": 59727,
       "language": "Python",
       "topics": [
         "a-stock",
@@ -1537,9 +1587,9 @@
       "owner": "ZhuLinsen",
       "created_at": "2026-01-10T06:43:20Z",
       "readme_checked": true,
-      "daily_stars": 249,
+      "daily_stars": 291,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-06",
@@ -1550,6 +1600,11 @@
           "date": "2026-12-07",
           "daily_stars": 249,
           "stars": 76404
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 291,
+          "stars": 76695
         }
       ]
     },
@@ -1557,8 +1612,8 @@
       "name": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "stars": 75792,
-      "forks": 10072,
+      "stars": 75993,
+      "forks": 9976,
       "language": "Python",
       "topics": [
         "artificial-intelligence",
@@ -1568,9 +1623,9 @@
       "owner": "jingyaogong",
       "created_at": "2024-07-27T04:34:12Z",
       "readme_checked": true,
-      "daily_stars": 130,
+      "daily_stars": 201,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-04",
@@ -1586,6 +1641,11 @@
           "date": "2026-12-07",
           "daily_stars": 130,
           "stars": 75792
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 201,
+          "stars": 75993
         }
       ]
     },
@@ -1794,8 +1854,8 @@
       "name": "lbjlaq/Antigravity-Manager",
       "url": "https://github.com/lbjlaq/Antigravity-Manager",
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
-      "stars": 34846,
-      "forks": 3653,
+      "stars": 35125,
+      "forks": 3675,
       "language": "Rust",
       "topics": [
         "account-manager",
@@ -1804,7 +1864,17 @@
       "chinese_source": "description",
       "owner": "lbjlaq",
       "created_at": "2025-11-26T10:47:13Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 101,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "daily_history": [
+        {
+          "date": "2026-12-08",
+          "daily_stars": 101,
+          "stars": 35125
+        }
+      ]
     },
     "BigPizzaV3/CodexPlusPlus": {
       "name": "BigPizzaV3/CodexPlusPlus",
@@ -1823,8 +1893,8 @@
       "name": "t8y2/dbx",
       "url": "https://github.com/t8y2/dbx",
       "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
-      "stars": 32322,
-      "forks": 2963,
+      "stars": 32653,
+      "forks": 2998,
       "language": "Rust",
       "topics": [
         "ai",
@@ -1836,7 +1906,17 @@
       "chinese_source": "description",
       "owner": "t8y2",
       "created_at": "2026-04-29T03:00:36Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 124,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "daily_history": [
+        {
+          "date": "2026-12-08",
+          "daily_stars": 124,
+          "stars": 32653
+        }
+      ]
     },
     "sunface/rust-course": {
       "name": "sunface/rust-course",
@@ -12032,9 +12112,9 @@
       "name": "WhiteBr1ck/agy-powertools",
       "url": "https://github.com/WhiteBr1ck/agy-powertools",
       "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
-      "stars": 4940,
-      "daily_stars": 143,
-      "forks": 244,
+      "stars": 5263,
+      "daily_stars": 323,
+      "forks": 273,
       "language": "JavaScript",
       "topics": [
         "antigravity",
@@ -12046,7 +12126,7 @@
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-04",
@@ -12067,6 +12147,11 @@
           "date": "2026-12-07",
           "daily_stars": 143,
           "stars": 4940
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 323,
+          "stars": 5263
         }
       ]
     },
@@ -12182,9 +12267,9 @@
       "name": "qianyiai/KuroCat",
       "url": "https://github.com/qianyiai/KuroCat",
       "description": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
-      "stars": 2993,
-      "daily_stars": 149,
-      "forks": 384,
+      "stars": 3104,
+      "daily_stars": 111,
+      "forks": 396,
       "language": "TypeScript",
       "topics": [
         "3d",
@@ -12196,7 +12281,7 @@
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-06",
@@ -12207,6 +12292,11 @@
           "date": "2026-12-07",
           "daily_stars": 149,
           "stars": 2993
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 111,
+          "stars": 3104
         }
       ]
     },
@@ -12214,9 +12304,9 @@
       "name": "margbug01/MyDouyin",
       "url": "https://github.com/margbug01/MyDouyin",
       "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-      "stars": 2307,
-      "daily_stars": 403,
-      "forks": 217,
+      "stars": 2763,
+      "daily_stars": 456,
+      "forks": 261,
       "language": "Go",
       "topics": [
         "apple-silicon",
@@ -12228,7 +12318,7 @@
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-06",
@@ -12239,6 +12329,11 @@
           "date": "2026-12-07",
           "daily_stars": 403,
           "stars": 2307
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 456,
+          "stars": 2763
         }
       ]
     },
@@ -12330,9 +12425,9 @@
       "name": "jhaizhou-ops/S2Arm",
       "url": "https://github.com/jhaizhou-ops/S2Arm",
       "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
-      "stars": 4572,
-      "daily_stars": 143,
-      "forks": 724,
+      "stars": 4694,
+      "daily_stars": 122,
+      "forks": 726,
       "language": "C#",
       "topics": [
         "android",
@@ -12344,12 +12439,147 @@
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "daily_history": [
         {
           "date": "2026-12-07",
           "daily_stars": 143,
           "stars": 4572
+        },
+        {
+          "date": "2026-12-08",
+          "daily_stars": 122,
+          "stars": 4694
+        }
+      ]
+    },
+    "NationalSecurityAgency/ghidra": {
+      "name": "NationalSecurityAgency/ghidra",
+      "readme_checked": true
+    },
+    "vllm-project/vllm": {
+      "name": "vllm-project/vllm",
+      "readme_checked": true
+    },
+    "Stirling-Tools/Stirling-PDF": {
+      "name": "Stirling-Tools/Stirling-PDF",
+      "readme_checked": true
+    },
+    "rtk-ai/rtk": {
+      "name": "rtk-ai/rtk",
+      "readme_checked": true
+    },
+    "ruvnet/ruflo": {
+      "name": "ruvnet/ruflo",
+      "readme_checked": true
+    },
+    "colbymchenry/codegraph": {
+      "name": "colbymchenry/codegraph",
+      "readme_checked": true
+    },
+    "Fission-AI/OpenSpec": {
+      "name": "Fission-AI/OpenSpec",
+      "readme_checked": true
+    },
+    "DavidHDev/react-bits": {
+      "name": "DavidHDev/react-bits",
+      "readme_checked": true
+    },
+    "Tencent/WeKnora": {
+      "name": "Tencent/WeKnora",
+      "readme_checked": true
+    },
+    "FreeCAD/FreeCAD": {
+      "name": "FreeCAD/FreeCAD",
+      "readme_checked": true
+    },
+    "RikkaApps/Shizuku": {
+      "name": "RikkaApps/Shizuku",
+      "readme_checked": true
+    },
+    "vercel-labs/agent-desktop": {
+      "name": "vercel-labs/agent-desktop",
+      "readme_checked": true
+    },
+    "JiaFeiMiao-K-Cat/DiscImageStudio": {
+      "name": "JiaFeiMiao-K-Cat/DiscImageStudio",
+      "readme_checked": true
+    },
+    "Avaneesh-Inamdar/Stream-Tube-Desktop": {
+      "name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "readme_checked": true
+    },
+    "robbietilton/Editroom": {
+      "name": "robbietilton/Editroom",
+      "readme_checked": true
+    },
+    "fengyiqicoder/awesome-fable-5.2": {
+      "name": "fengyiqicoder/awesome-fable-5.2",
+      "readme_checked": true
+    },
+    "danielwh2/sprite-stacking": {
+      "name": "danielwh2/sprite-stacking",
+      "readme_checked": true
+    },
+    "wesmar/wsa-next": {
+      "name": "wesmar/wsa-next",
+      "readme_checked": true
+    },
+    "DEEIX-AI/cpui": {
+      "name": "DEEIX-AI/cpui",
+      "readme_checked": true
+    },
+    "zheznanohana/nekodrop": {
+      "name": "zheznanohana/nekodrop",
+      "url": "https://github.com/zheznanohana/nekodrop",
+      "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
+      "stars": 2660,
+      "daily_stars": 686,
+      "forks": 176,
+      "language": "C#",
+      "topics": [
+        "airdrop",
+        "awdl",
+        "cpp20",
+        "csharp",
+        "iwlwifi"
+      ],
+      "chinese_source": "description",
+      "readme_checked": true,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "daily_history": [
+        {
+          "date": "2026-12-08",
+          "daily_stars": 686,
+          "stars": 2660
+        }
+      ]
+    },
+    "Futureppo/fuck_baidunetdisk": {
+      "name": "Futureppo/fuck_baidunetdisk",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "stars": 1412,
+      "daily_stars": 102,
+      "forks": 352,
+      "language": "Go",
+      "topics": [
+        "baidu",
+        "baidu-api",
+        "baidu-netdisk",
+        "baidu-pan",
+        "baidunetdisk"
+      ],
+      "chinese_source": "description",
+      "readme_checked": true,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "daily_history": [
+        {
+          "date": "2026-12-08",
+          "daily_stars": 102,
+          "stars": 1412
         }
       ]
     }
