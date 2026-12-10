@@ -1,0 +1,527 @@
+# Python 资源大全中文版
+
+[awesome-python](https://github.com/vinta/awesome-python) 是 vinta 发起维护的 Python 资源列表，内容包括：Web 框架、网络爬虫、网络内容提取、模板引擎、数据库、数据可视化、图片处理、文本处理、自然语言处理、机器学习、日志、代码分析等。由「开源前哨」和「Python开发者」微信公号团队维护更新。
+
+### 本项目的参与者
+
+- 维护者：[「开源前哨」和「Python开发者」微信公号团队](https://github-1255921244.cos.ap-nanjing.myqcloud.com/awesome-python-cn.png)。「开源前哨」会定期在知乎专栏分享最新、有趣和热门的开源项目，每个项目都有详细的介绍和示例。传送门：
+
+- 贡献者：[唐尤华](https://github.com/orgs/jobbole/people/tangyouhua)、[qtvspa](https://github.com/qtvspa)、[艾凌风](https://github.com/hanxiaomax)、Namco、[Daetalus](https://github.com/Daetalus)、黄利民、atupal、rainbow、[木头lbj](https://github.com/mutoulbj)、beyondwu、[cissoid](https://github.com/cissoid)、[李广胜](https://github.com/liguangsheng)、[polyval](https://github.com/polyval)、冰斌、赵叶宇、л stalgic、硕恩、[strongit](https://github.com/strongit)、yuukilp、[chenjiandongx](https://github.com/chenjiandongx)、[autopenguin](https://github.com/autopenguin)、[visonforcoding](https://github.com/visonforcoding)、[Super赛亚人](https://github.com/No-96)、[Since-future](https://github.com/Since-future)、[knktc](https://github.com/knktc)、[zhucebuliaopx](https://github.com/zhucebuliaopx)、[wardseptember](https://github.com/wardseptember)、[vmp65l3](https://github.com/vmp65l3)、[JiaxingZhao](https://github.com/JiaxingZhao)、[zhtyyx](https://github.com/zhtyyx)、[Lynn Cao](https://github.com/caolincn)、[River](https://github.com/lihuafengzi)、You
+
+注：名单不分排名，不定期补充更新
+
+## 资源列表
+
+### 环境管理
+
+管理 Python 版本和环境的工具
+
+*   [p](https://github.com/qw3rtman/p)：非常简单的交互式 Python 版本管理工具。
+*   [pyenv](https://github.com/yyuu/pyenv)：简单的 Python 版本管理工具。
+*   [Vex](https://github.com/sashahart/vex)：可以在虚拟环境中执行命令。
+*   [virtualenv](https://pypi.python.org/pypi/virtualenv)：创建独立 Python 环境的工具。
+*   [virtualenvwrapper](https://pypi.python.org/pypi/virtualenvwrapper)：virtualenv 的一组扩展。
+*   [buildout](http://www.buildout.org/en/latest)：在隔离环境初始化后使用声明性配置管理。
+
+### 包管理
+
+管理包和依赖的工具。
+
+*   [pip](https://pip.pypa.io/)：Python 包和依赖关系管理工具。
+*   [pip-tools](https://github.com/nvie/pip-tools)：保证 Python 包依赖关系更新的一组工具。
+*   [PyPI](https://pypi.org/)：Python 正式的第三方包软件存储库。
+*   [pipenv](https://github.com/pypa/pipenv)：Python 官方推荐的新一代包管理工具。
+*   [poetry](https://poetry.eustace.io)：可完全取代 setup.py 的包管理工具。
+*   [conda](https://github.com/conda/conda/)：跨平台的 Python 二进制包管理工具。
+*   [Curdling](http://clarete.li/curdling/)：管理 Python 包的命令行工具。
+*   [wheel](http://pythonwheels.com/)：Python 分发的新标准，意在取代 eggs。
+
+### 包仓库
+
+本地 PyPI 仓库服务和代理。
+
+*   [warehouse](https://github.com/pypa/warehouse)：下一代 PyPI。
+*   [bandersnatch](https://bitbucket.org/pypa/bandersnatch)：PyPA 提供的 PyPI 镜像工具。
+*   [devpi](http://doc.devpi.net/)：PyPI 服务和打包/测试/分发工具。
+*   [localshop](https://github.com/mvantellingen/localshop)：本地 PyPI 服务（自定义包并且自动对 PyPI 镜像）。
+
+### 分发
+
+打包为可执行文件以便分发。
+
+*   [PyInstaller](https://github.com/pyinstaller/pyinstaller)：将 Python 程序转换成独立的执行文件（跨平台）。
+*   [cx_Freeze](https://cx-freeze.readthedocs.io/en/latest/index.html)：将python程序转换为带有一个动态链接库的可执行文件。
+*   [dh-virtualenv](http://dh-virtualenv.readthedocs.org/)：构建并将 virtualenv 虚拟环境作为一个 Debian 包来发布。
+*   [Nuitka](http://nuitka.net/)：将脚本、模块、包编译成可执行文件或扩展模块。
+*   [py2app](http://pythonhosted.org/py2app/)：将 Python 脚本变为独立软件包（Mac OS X）。
+*   [py2exe](http://www.py2exe.org/)：将 Python 脚本变为独立软件包（Windows）。
+*   [pynsist](http://pynsist.readthedocs.org/)：一个用来创建 Windows 安装程序的工具，可以在安装程序中打包 Python 本身。
+*   [pyarmor](https://github.com/dashingsoft/pyarmor)：一个用于加密 python 脚本的工具，也可以将加密后的脚本绑定到固件上，或设置已加密脚本的有效期。
+*   [shiv](https://github.com/linkedin/shiv)：一个命令行工具，可用于构建完全独立的 zip 应用（PEP 441 所描述的那种），同时包含了所有的依赖项。
+
+### 构建工具
+
+将源码编译成软件。
+
+*   [buildout](http://www.buildout.org/)：一个构建系统，从多个组件来创建，组装和部署应用。
+*   [BitBake](http://www.yoctoproject.org/docs/1.6/bitbake-user-manual/bitbake-user-manual.html)：针对嵌入式 Linux 的类似 make 的构建工具。
+*   [fabricate](https://code.google.com/archive/p/fabricate)：对任何语言自动找到依赖关系的构建工具。
+*   [PlatformIO](https://github.com/platformio/platformio)：多平台命令行构建工具。
+*   [PyBuilder](https://github.com/pybuilder/pybuilder)：纯 Python 实现的持续化构建工具。
+*   [SCons](http://www.scons.org/)：软件构建工具。
+
+### 交互式解析器
+
+交互式 Python 解析器。
+
+*   [IPython](https://github.com/ipython/ipython)：功能丰富的工具，非常有效的使用交互式 Python。
+*   [bpython](https://github.com/bpython/bpython)：界面丰富的 Python 解析器。
+*   [ptpython](https://github.com/jonathanslenders/ptpython)：高级交互式 Python 解析器， 构建于 [python-prompt-toolkit](https://github.com/jonathanslenders/python-prompt-toolkit) 之上。
+*   [Jupyter Notebook (IPython)](https://jupyter.org)：一个能够让你最大限度地以交互式方式使用 Python 的丰富工具包。
+    * [awesome-jupyter](https://github.com/markusschanta/awesome-jupyter)
+
+### 文件
+
+文件管理和 MIME（多用途的网际邮件扩充协议）类型检测。
+
+*   [aiofiles](https://github.com/Tinche/aiofiles)：基于 asyncio，提供文件异步操作。
+*   [imghdr](https://docs.python.org/2/library/imghdr.html)：（Python 标准库）检测图片类型。
+*   [mimetypes](https://docs.python.org/2/library/mimetypes.html)：（Python 标准库）将文件名映射为 MIME 类型。
+*   [path.py](https://github.com/jaraco/path.py)：对 os.path 进行封装的模块。
+*   [pathlib](https://pathlib.readthedocs.org/en/pep428/)：（Python3.4+ 标准库）跨平台的、面向对象的路径操作库。
+*   [python-magic](https://github.com/ahupp/python-magic)：文件类型检测的第三方库 libmagic 的 Python 接口。
+*   [Unipath](https://github.com/mikeorr/Unipath)：用面向对象的方式操作文件和目录。
+*   [watchdog](https://github.com/gorakhargosh/watchdog)：管理文件系统事件的 API 和 shell 工具。
+*   [PyFilesystem2](https://github.com/pyfilesystem/pyfilesystem2)：Python 的文件系统抽象层。
+
+### 日期和时间
+
+操作日期和时间的类库。
+
+*   [arrow](https://github.com/crsmithdev/arrow)：更好的 Python 日期时间操作类库。
+*   [Chronyk](https://github.com/KoffeinFlummi/Chronyk)：Python 3 的类库，用于解析手写格式的时间和日期。
+*   [dateutil](https://pypi.python.org/pypi/python-dateutil)：Python datetime 模块的扩展。
+*   [delorean](https://github.com/myusuf3/delorean/)：解决 Python 中有关日期处理的棘手问题的库。
+*   [maya](https://github.com/kennethreitz/maya)：人性化的时间处理库。
+*   [pendulum](https://github.com/sdispater/pendulum)：一个比 arrow 更具有明确的，可预测的行为的时间操作库。
+*   [PyTime](https://github.com/shinux/PyTime)：一个简单易用的 Python 模块，用于通过字符串来操作日期/时间。
+*   [pytz](https://launchpad.net/pytz)：现代以及历史版本的世界时区定义。将时区数据库引入 Python。
+*   [when.py](https://github.com/dirn/When.py)：提供用户友好的函数来帮助用户进行常用的日期和时间操作。
+*   [dateutil](https://github.com/dateutil/dateutil)：Python 标准包 [datetime](https://docs.python.org/3/library/datetime.html) 的扩展。
+*   [moment](https://github.com/zachwill/moment)：一个处理日期/时间的库，灵感来自 [Moment.js](http://momentjs.com/)。
+*   [pytz](https://launchpad.net/pytz)：支持跨平台时区计算，并将 [tz database](https://en.wikipedia.org/wiki/Tz_database) 引入 Python。
+
+### 文本处理
+
+用于解析和操作文本的库。
+
+*   通用
+    *   [chardet](https://github.com/chardet/chardet)：字符编码检测器，兼容 Python 2 和 Python 3。
+    *   [difflib](https://docs.python.org/2/library/difflib.html)：(Python 标准库)帮助我们进行差异化比较。
+    *   [ftfy](https://github.com/LuminosoInsight/python-ftfy)：让 Unicode 文本更完整更连贯。
+    *   [thefuzz](https://github.com/seatgeek/thefuzz)：模糊字符串匹配。
+    *   [Levenshtein](https://github.com/ztane/python-Levenshtein/)：快速计算编辑距离以及字符串的相似度。
+    *   [pangu.py](https://github.com/vinta/pangu.py)：在中日韩语字符和数字字母之间添加空格。
+    *   [pypinyin](https://github.com/mozillazg/python-pinyin)：汉字拼音转换工具 Python 版。
+    *   [shortuuid](https://github.com/stochastic-technologies/shortuuid)：一个生成器库，用以生成简洁的，明白的，URL 安全的 UUID。
+    *   [simplejson](https://github.com/simplejson/simplejson)：Python 的 JSON 编码、解码器。
+    *   [unidecode](https://pypi.python.org/pypi/Unidecode)：Unicode 文本的 ASCII 转换形式 。
+    *   [uniout](https://github.com/moskytw/uniout)：打印可读的字符，而不是转义的字符串。
+    *   [xpinyin](https://github.com/lxneng/xpinyin)：一个用于把汉字转换为拼音的库。
+    *   [pyfiglet](https://github.com/pwaller/pyfiglet)：figlet 的 Python 实现。
+    *   [flashtext](https://github.com/vi3k6i5/flashtext)：一个高效的文本查找替换库。
+    *   [textdistance](https://github.com/orsinium/textdistance)：支持 30 多种算法来计算序列之间的距离。
+*   Slug 化
+    *   [awesome-slugify](https://github.com/dimka665/awesome-slugify)：一个 Python slug 化库，可以保持 Unicode。
+    *   [python-slugify](https://github.com/un33k/python-slugify)：Python slug 化库，可以把 unicode 转化为 ASCII。
+    *   [unicode-slugify](https://github.com/mozilla/unicode-slugify)：一个 slug 工具，可以生成 unicode slugs ,需要依赖 Django 。
+*   解析器
+    *   [phonenumbers](https://github.com/daviddrysdale/python-phonenumbers)：解析，格式化，储存，验证电话号码。
+    *   [python-phonenumbers](https://github.com/daviddrysdale/python-phonenumbers)：解析，格式化，存储，校验国际电话号码。
+    *   [PLY](http://www.dabeaz.com/ply/)：lex 和 yacc 解析工具的 Python 实现。
+    *   [Pygments](http://pygments.org/)：通用语法高亮工具。
+    *   [pyparsing](http://pyparsing.wikispaces.com/)：生成通用解析器的框架。
+    *   [python-nameparser](https://github.com/derek73/python-nameparser)：把一个人名分解为几个独立的部分。
+    *   [python-user-agents](https://github.com/selwin/python-user-agents)：浏览器 user agent 解析器。
+    *   [sqlparse](https://sqlparse.readthedocs.org/en/latest/)：一个无验证的 SQL 解析器。
+
+### 特殊文本格式处理
+
+一些用来解析和操作特殊文本格式的库。
+
+*   通用
+    *   [tablib](https://github.com/kennethreitz/tablib)：一个用来处理中表格数据的模块。
+*   Office
+    *   [Marmir](https://github.com/brianray/mm)：把输入的 Python 数据结构转换为电子表单。
+    *   [openpyxl](https://openpyxl.readthedocs.org/en/latest/)：一个用来读写 Excel 2010 xlsx/xlsm/xltx/xltm 文件的库。
+    *   [pyexcel](https://github.com/pyexcel/pyexcel)：一个提供统一 API，用来读写，操作 Excel 文件的库。
+    *   [python-docx](https://github.com/python-openxml/python-docx)：读取，查询以及修改 Microsoft Word 2007/2008 docx 文件。
+    *   [python-pptx](https://github.com/scanny/python-pptx)：可用于创建和修改 ppt 文件的 Python 库。
+    *   [relatorio](http://relatorio.tryton.org/)：模板化 OpenDocument 文件。
+    *   [unoconv](https://github.com/dagwieers/unoconv)：在 LibreOffice/OpenOffice 支持的任意文件格式之间进行转换。
+    *   [XlsxWriter](https://xlsxwriter.readthedocs.org/en/latest/)：一个用于创建 Excel .xlsx 文件的 Python 模块。
+    *   [xlwings](http://xlwings.org/)：一个使得在 Excel 中方便调用 Python 的库（反之亦然），基于 BSD 协议。
+    *   [xlwt](https://github.com/python-excel/xlwt) / [xlrd](https://github.com/python-excel/xlrd)：读写 Excel 文件的数据和格式信息。
+    *   [docxtpl](https://github.com/elapouya/python-docx-template)：通过 jinja2 模版编辑 docx 文档。
+*   PDF
+    *   [PDFMiner](https://github.com/euske/pdfminer)：一个用于从 PDF 文档中抽取信息的工具。
+    *   [PyPDF2](https://github.com/mstamy2/PyPDF2)：一个可以分割，合并和转换 PDF 页面的库。
+    *   [ReportLab](http://www.reportlab.com/opensource/)：快速创建富文本 PDF 文档。
+*   Markdown
+    *   [Mistune](https://github.com/lepture/mistune)：快速并且功能齐全的纯 Python 实现的 Markdown 解析器。
+    *   [Python-Markdown](https://github.com/waylan/Python-Markdown)：John Gruber’s Markdown 的 Python 版实现。
+    *   [Python-Markdown2](https://github.com/trentm/python-markdown2)：纯 Python 实现的 Markdown 解析器，比 Python-Markdown 更快，更准确，可扩展。
+*   YAML
+    *   [PyYAML](http://pyyaml.org/)：Python 版本的 YAML 解析器。
+*   CSV
+    *   [csvkit](https://github.com/wireservice/csvkit)：用于转换和操作 CSV 的工具。
+*   Archive
+    *   [unp](https://github.com/mitsuhiko/unp)：一个用来方便解包归档文件的命令行工具。
+
+### 自然语言处理
+
+用来处理人类语言的库。
+
+*   [NLTK](http://www.nltk.org/)：一个先进的平台，用以构建处理人类语言数据的 Python 程序。
+*   [gensim](https://github.com/piskvorky/gensim)：人性化的话题建模库。
+*   [jieba](https://github.com/fxsjy/jieba)：中文分词工具。
+*   [langid.py](https://github.com/saffsd/langid.py)：独立的语言识别系统。
+*   [Pattern](http://www.clips.ua.ac.be/pattern)：Python 网络信息挖掘模块。
+*   [SnowNLP](https://github.com/isnowfy/snownlp)：一个用来处理中文文本的库。
+*   [TextBlob](http://textblob.readthedocs.org/en/latest/)：为进行普通自然语言处理任务提供一致的 API。
+*   [TextGrocery](https://github.com/2shou/TextGrocery)：一简单高效的短文本分类工具，基于 LibLinear 和 Jieba。
+*   [thulac](https://github.com/thunlp/THULAC-Python)：清华大学自然语言处理与社会人文计算实验室研制推出的一套中文词法分析工具包。
+*   [polyglot](https://github.com/aboSamoor/polyglot)：支持数百种语言的自然语言处理管道。
+*   [pytext](https://github.com/facebookresearch/pytext)：基于 PyTouch 的自然语言模型框架。
+*   [PyTorch-NLP](https://github.com/PetrochukM/PyTorch-NLP)：一个支持快速深度学习 NLP 原型研究的工具包。
+*   [spacy](https://spacy.io/)：Python 和 Cython 中用于工业级自然语言处理的库。
+*   [Stanza](https://github.com/stanfordnlp/stanza)：斯坦福 NLP 集团的官方 Python 库，支持 60 多种语言。
+*   [funNLP](https://github.com/fighting41love/funNLP)：中文自然语言处理的工具和数据集。
+*   [pkuseg-python](https://github.com/lancopku/pkuseg-python)：一个支持对不同领域进行中文分词的工具箱。
+
+### 文档
+
+用以生成项目文档的库。
+
+*   [Sphinx](http://www.sphinx-doc.org/en/latest/)：Python 文档生成器。
+    * [awesome-sphinxdoc](https://github.com/yoloseem/awesome-sphinxdoc)
+*   [MkDocs](http://www.mkdocs.org/)：对 Markdown 友好的文档生成器。
+*   [pdoc](https://github.com/BurntSushi/pdoc)：一个可以替换 Epydoc 的库，可以自动生成 Python 库的 API 文档。
+*   [Pycco](https://github.com/pycco-docs/pycco)：文学编程（literate-programming）风格的文档生成器。
+*   [readthedocs](https://github.com/rtfd/readthedocs.org/)：一个基于 Sphinx/MkDocs 的在线文档托管系统，对开源项目免费开放使用。
+
+### 配置
+
+用来保存和解析配置的库。
+
+*   [config](https://www.red-dove.com/config-doc/)：[logging](https://docs.python.org/2/library/logging.html) 模块作者写的分级配置模块。
+*   [ConfigObj](http://www.voidspace.org.uk/python/configobj.html)：INI 文件解析器，带验证功能。
+*   [ConfigParser](https://docs.python.org/2/library/configparser.html)：(Python 标准库) INI 文件解析器。
+*   [profig](http://profig.readthedocs.org/en/default/)：通过多种格式进行配置，具有数值转换功能。
+*   [python-decouple](https://github.com/henriquebastos/python-decouple)：将设置和代码完全隔离。
+*   [hydra](https://github.com/facebookresearch/hydra)：一个优雅地配置复杂应用程序的框架。
+
+### 命令行工具
+
+用于创建命令行程序的库。
+
+*   命令行程序开发
+    *   [cement](http://builtoncement.com/)：Python 的命令行程序框架。
+    *   [click](http://click.pocoo.org/dev/)：一个通过组合的方式来创建精美命令行界面的包。
+    *   [cliff](http://docs.openstack.org/developer/cliff/)：一个用于创建命令行程序的框架，可以创建具有多层命令的命令行程序。
+    *   [clint](https://github.com/kennethreitz/clint)：Python 命令行程序工具。
+    *   [docopt](http://docopt.org/)：Python 风格的命令行参数解析器。
+    *   [Gooey](https://github.com/chriskiehl/Gooey)：一条命令，将命令行程序变成一个 GUI 程序。
+    *   [python-prompt-toolkit](https://github.com/jonathanslenders/python-prompt-toolkit)：一个用于构建强大的交互式命令行程序的库。
+    *   [python-fire](https://github.com/google/python-fire)：Google 出品的一个基于 Python 类的构建命令行界面的库。
+    *   [Pythonpy](https://github.com/Russell91/pythonpy/wiki)：在命令行中直接执行任何 Python 指令。
+*   终端呈现方式
+    * [asciimatics](https://github.com/peterbrittain/asciimatics)：跨平台，全屏终端包（即鼠标/键盘输入和彩色，定位文本输出），完整的复杂动画和特殊效果的高级 API。
+    * [alive-progress](https://github.com/rsalmei/alive-progress)：一款新的进度条，具有实时吞吐量信息以及非常酷的动画。
+    * [colorama](https://pypi.python.org/pypi/colorama)：跨平台彩色终端文本。
+    * [bashplotlib](https://github.com/glamp/bashplotlib)：在终端中进行基本绘图。
+    * [rich](https://github.com/willmcgugan/rich)：一个在终端中支持富文本和格式美化的 Python 库， 同时提供了`RichHandler`日志处理程序。
+    * [tqdm](https://github.com/tqdm/tqdm)：一个可在循环和命令行中使用的快速、可扩展的进度条。
+*   生产力工具
+    *   [aws-cli](https://github.com/aws/aws-cli)：Amazon Web Services 的通用命令行界面。
+    *   [caniusepython3](https://github.com/brettcannon/caniusepython3)：判断是哪个项目妨碍你你移植到 Python 3。
+    *   [cookiecutter](https://github.com/audreyr/cookiecutter)：从 cookiecutters（项目模板）创建项目的一个命令行工具。
+    *   [doitlive](https://github.com/sloria/doitlive)：一个用来在终端中进行现场演示的工具。
+    *   [pyftpdlib](https://github.com/giampaolo/pyftpdlib)：一个速度极快和可扩展的 Python FTP 服务库。
+    *   [howdoi](https://github.com/gleitz/howdoi)：通过命令行获取即时的编程问题解答。
+    *   [PathPicker](https://github.com/facebook/PathPicker)：从 bash 输出中选出文件。
+    *   [percol](https://github.com/mooz/percol)：向 UNIX shell 传统管道概念中加入交互式选择功能。
+    *   [thefuck](https://github.com/nvbn/thefuck)：修正你之前的命令行指令。
+    *   [try](https://github.com/timofurrer/try)：一个极其简单的命令行工具，用来试用 python 库。
+    *   [copier](https://github.com/pykong/copier)：用于呈现项目模板的库和命令行实用程序。
+    *   [Invoke](https://github.com/pyinvoke/invoke#readme)：用于管理面向 shell 的子进程，同时支持将可执行的 Python 代码组织成命令行可调用的状态。
+    *   [tmuxp](https://github.com/tony/tmuxp)： [tmux](https://github.com/tmux/tmux) 会话管理器。
+*   高级 CLI
+    * [httpie](https://github.com/jkbrzt/httpie)：一个命令行 HTTP 客户端，cURL 的替代品，易用性更好。
+    * [iredis](https://github.com/laixintao/iredis)：支持自动补全和高亮显示的 redis 命令行工具。
+    * [kube-shell](https://github.com/cloudnativelabs/kube-shell)：K8S 命令行集成的 shell 工具。
+    * [litecli](https://github.com/dbcli/litecli)：支持自动补全和语法高亮的 SQLite 命令行工具。
+    * [mycli](https://github.com/dbcli/mycli)：支持自动补全和语法高亮的 MySQL 命令行客户端
+    * [pgcli](https://github.com/dbcli/pgcli)：支持自动补全和语法高亮的 Postgres 命令行工具。
+    * [SAWS](https://github.com/donnemartin/saws)：一个加强版的 AWS 命令行。
+*   Shell
+    * [xonsh](https://github.com/xonsh/xonsh/)：一种基于 python 的跨平台，面向 unix 的 shell 语言和命令提示符。
+
+### 下载器
+
+用来进行下载的库.
+
+*   [s3cmd](https://github.com/s3tools/s3cmd)：一个用来管理 Amazon S3 和 CloudFront 的命令行工具。
+*   [s4cmd](https://github.com/bloomreach/s4cmd)：超级 S3 命令行工具，性能更加强劲。
+*   [you-get](https://www.soimort.org/you-get/)：一个 YouTube/Youku/Niconico 视频下载器，使用 Python 3 编写。
+*   [youtube-dl](http://rg3.github.io/youtube-dl/)：一个小巧的命令行程序，用来下载 YouTube 视频。
+*   [akshare](https://github.com/jindaxiang/akshare)：为方便人使用而创建的金融数据接口库。
+
+### 图像处理
+
+用来操作图像的库.
+
+*   [pillow](http://pillow.readthedocs.org/en/latest/)：Pillow 是一个更加易用版的 [PIL](http://www.pythonware.com/products/pil/)。
+*   [hmap](https://github.com/rossgoodwin/hmap)：图像直方图映射。
+*   [imgSeek](https://sourceforge.net/projects/imgseek/)：一个使用视觉相似性搜索一组图片集合的项目。
+*   [nude.py](https://github.com/hhatto/nude.py)：裸体检测。
+*   [python-barcode](https://github.com/WhyNotHugo/python-barcode)：不借助其他库在 Python 程序中生成条形码。
+*   [pygram](https://github.com/ajkumar25/pygram)：类似 Instagram 的图像滤镜。
+*   [python-qrcode](https://github.com/lincolnloop/python-qrcode)：一个纯 Python 实现的二维码生成器。
+*   [Quads](https://github.com/fogleman/Quads)：基于四叉树的计算机艺术。
+*   [scikit-image](http://scikit-image.org/)：一个用于（科学）图像处理的 Python 库。
+*   [thumbor](https://github.com/thumbor/thumbor)：一个小型图像服务，具有剪裁，尺寸重设和翻转功能。
+*   [wand](https://github.com/dahlia/wand)：[MagickWand ](http://www.imagemagick.org/script/magick-wand.php)的 Python 绑定。MagickWand 是 ImageMagick 的 C API 。
+*   [face_recognition](https://github.com/ageitgey/face_recognition)：简单易用的 Python 人脸识别库。
+*   [pagan](https://github.com/daboth/pagan)：基于输入和哈希的复古风图标（头像）生成工具。
+*   [PyMatting](https://github.com/pymatting/pymatting)：支持 alpha matting 的库。
+*   [pywal](https://github.com/dylanaraps/pywal)：由图像生成配色方案的工具。
+*   [pyvips](https://github.com/libvips/pyvips)：低内存消耗且快速的图像处理库。
+
+### OCR
+
+光学字符识别库。
+*   [paddleocr](https://github.com/PaddlePaddle/PaddleOCR): 除光学字符识别外还引入了表格识别。
+*   [pyocr](https://gitlab.gnome.org/World/OpenPaperwork/pyocr)：Tesseract 和 Cuneiform 的一个封装。
+*   [pytesseract](https://github.com/madmaze/pytesseract)：[Google Tesseract OCR](https://github.com/tesseract-ocr) 的一个封装。
+
+### 音频
+
+用来操作音频的库
+
+*   [audiolazy](https://github.com/danilobellini/audiolazy)：Python 的数字信号处理包。
+*   [audioread](https://github.com/beetbox/audioread)：交叉库 (GStreamer + Core Audio + MAD + FFmpeg) 音频解码。
+*   [beets](http://beets.io/)：一个音乐库管理工具及 [MusicBrainz](https://musicbrainz.org/) 标签添加工具。
+*   [dejavu](https://github.com/worldveil/dejavu)：音频指纹提取和识别。
+*   [django-elastic-transcoder](https://github.com/StreetVoice/django-elastic-transcoder)：Django + [Amazon Elastic Transcoder](http://aws.amazon.com/elastictranscoder/)。
+*   [eyeD3](http://eyed3.nicfit.net/)：一个用来操作音频文件的工具，具体来讲就是包含 ID3 元信息的 MP3 文件。
+*   [id3reader](http://nedbatchelder.com/code/modules/id3reader.py)：一个用来读取 MP3 元数据的 Python 模块。
+*   [m3u8](https://github.com/globocom/m3u8)：一个用来解析 m3u8 文件的模块。
+*   [mutagen](https://bitbucket.org/lazka/mutagen)：一个用来处理音频元数据的 Python 模块。
+*   [pydub](https://github.com/jiaaro/pydub)：通过简单、简洁的高层接口来操作音频文件。
+*   [pyechonest](https://github.com/echonest/pyechonest)：[Echo Nest](http://developer.echonest.com/) API 的 Python 客户端。
+*   [talkbox](http://scikits.appspot.com/talkbox)：一个用来处理演讲/信号的 Python 库。
+*   [TimeSide](https://github.com/Parisson/TimeSide)：开源 web 音频处理框架。
+*   [tinytag](https://github.com/devsnd/tinytag)：一个用来读取 MP3, OGG, FLAC 以及 Wave 文件音乐元数据的库。
+*   [mingus](http://bspaans.github.io/python-mingus/)：一个高级音乐理论和曲谱包，支持 MIDI 文件和回放功能。
+*   [kapre](https://github.com/keunwoochoi/kapre)：Keras 音频处理器。
+*   [librosa](https://github.com/librosa/librosa)：音频音乐分析 Python 库。
+*   [matchering](https://github.com/sergree/matchering)：用于音频母带制作的库。
+* [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis)：音频特征提取，分类，分段和应用。
+* [beets](https://github.com/beetbox/beets)：一个音乐库管理器和 [MusicBrainz](https://musicbrainz.org/) 标记器。
+
+### Video
+
+用来操作视频和 GIF 的库。
+
+*   [moviepy](http://zulko.github.io/moviepy/)：一个用来进行基于脚本的视频编辑模块，适用于多种格式，包括动图 GIFs。
+*   [scikit-video](https://github.com/aizvorski/scikit-video)：SciPy 视频处理常用程序。
+*   [vidgear](https://github.com/abhiTronix/vidgear)： 强大的多线程视频处理框架。
+
+### 地理位置
+
+地理编码地址以及用来处理经纬度的库。
+
+*   [GeoDjango](https://docs.djangoproject.com/en/dev/ref/contrib/gis/)：世界级地理图形 web 框架。
+*   [GeoIP](https://github.com/maxmind/geoip-api-python)：MaxMind GeoIP Legacy 数据库的 Python API。
+*   [geojson](https://github.com/frewsxcv/python-geojson)：GeoJSON 的 Python 绑定及工具。
+*   [geopy](https://github.com/geopy/geopy)：Python 地址编码工具箱。
+*   [GeoIP2](https://github.com/maxmind/GeoIP2-python)：GeoIP2 Webservice 客户端与数据库 Python API。
+*   [django-countries](https://github.com/SmileyChris/django-countries)：一个 Django 应用程序，提供用于表格的国家选择功能，国旗图标静态文件以及模型中的国家字段。
+*   [pygeoip](https://github.com/appliedsec/pygeoip)：Python GeoIP 接口。
+
+### HTTP
+
+使用 HTTP 的库。
+
+*   [aiohttp](https://github.com/aio-libs/aiohttp)：基于 asyncio 的异步 HTTP 网络库。
+*   [requests](http://docs.python-requests.org/en/latest/)：人性化的 HTTP 请求库。
+*   [grequests](https://github.com/kennethreitz/grequests)：requests 库 + gevent ，用于异步 HTTP 请求。
+*   [httplib2](https://github.com/jcgregorio/httplib2)：全面的 HTTP 客户端库。
+*   [treq](https://github.com/twisted/treq)：类似 requests 的 Python API 构建于 Twisted HTTP 客户端之上。
+*   [urllib3](https://github.com/shazow/urllib3)：一个具有线程安全连接池，支持文件 post，清晰友好的 HTTP 库。
+*   [httpx](https://github.com/encode/httpx)：下一代 Python HTTP 客户端。
+
+### 数据库
+
+Python 实现的数据库。
+
+*   [pickleDB](https://pythonhosted.org/pickleDB/)：一个简单，轻量级键值储存数据库。
+*   [PipelineDB](https://www.pipelinedb.com/)：流式 SQL 数据库。
+*   [TinyDB](https://github.com/msiemens/tinydb)：一个微型的，面向文档型数据库。
+*   [ZODB](http://www.zodb.org/en/latest/)：一个 Python 原生对象数据库。一个键值和对象图数据库。
+
+### 数据库驱动
+
+用来连接和操作数据库的库。
+
+*   MySQL：[awesome-mysql](http://shlomi-noach.github.io/awesome-mysql/) 系列
+    *   [aiomysql](https://github.com/aio-libs/aiomysql)：基于 asyncio 的异步 MySQL 数据库操作库。
+    *   [mysql-python](https://sourceforge.net/projects/mysql-python/)：Python 的 MySQL 数据库连接器。
+    *   ysqlclient：[mysql-python](https://github.com/PyMySQL/mysqlclient-python) 分支，支持 Python 3。
+    *   [oursql](https://pythonhosted.org/oursql/)：一个更好的 MySQL 连接器，支持原生预编译指令和 BLOBs。
+    *   [PyMySQL](https://github.com/PyMySQL/PyMySQL)：纯 Python MySQL 驱动，兼容 mysql-python。
+*   PostgreSQL
+    *   [psycopg2](http://initd.org/psycopg/)：Python 中最流行的 PostgreSQL 适配器。
+    *   [queries](https://github.com/gmr/queries)：psycopg2 库的封装，用来和 PostgreSQL 进行交互。
+    *   [txpostgres](http://txpostgres.readthedocs.org/en/latest/)：基于 Twisted 的异步 PostgreSQL 驱动。
+*   其他关系型数据库
+    *   [apsw](http://rogerbinns.github.io/apsw/)：另一个 Python SQLite 封装。
+    *   dataset：在数据库中存储 Python 字典
+    *   [pymssql](http://www.pymssql.org/en/latest/)：一个简单的 Microsoft SQL Server 数据库接口。
+*   NoSQL 数据库
+    *   [asyncio-redis](https://github.com/jonathanslenders/asyncio-redis)：基于 asyncio 的 redis 客户端 (PEP 3156)。
+    *   [cassandra-python-driver](https://github.com/datastax/python-driver)：Cassandra 的 Python 驱动。
+    *   [HappyBase](http://happybase.readthedocs.org/en/latest/)：一个为 Apache HBase 设计的，对开发者友好的库。
+    *   [Plyvel](https://plyvel.readthedocs.org/en/latest/)：一个快速且功能丰富的 LevelDB 的 Python 接口。
+    *   [py2neo](http://py2neo.org/2.0/)：Neo4j restful 接口的 Python 封装客户端。
+    *   [pycassa](https://github.com/pycassa/pycassa)：Cassandra 的 Python Thrift 驱动。
+    *   [PyMongo](https://docs.mongodb.org/ecosystem/drivers/python/)：MongoDB 的官方 Python 客户端。
+    *   [redis-py](https://github.com/andymccurdy/redis-py)：Redis 的 Python 客户端。
+    *   [telephus](https://github.com/driftx/Telephus)：基于 Twisted 的 Cassandra 客户端。
+    *   [txRedis](https://github.com/deldotdr/txRedis)：基于 Twisted 的 Redis 客户端。
+    *   [kafka-python](https://github.com/dpkp/kafka-python)：Apache Kafka Python 客户端。
+*   异步客户端
+    * [motor](https://github.com/mongodb/motor)：支持 MongoDB 的异步 Python 驱动程序。
+
+### ORM
+
+实现对象关系映射或数据映射技术的库。
+
+*   关系型数据库
+    *   [Django Models](https://docs.djangoproject.com/en/dev/topics/db/models/)：Django 的一部分。
+    *   [SQLAlchemy](http://www.sqlalchemy.org/)：Python SQL 工具以及对象关系映射工具。
+        * [awesome-sqlalchemy](https://github.com/dahlia/awesome-sqlalchemy)
+    *   [awesome-sqlalchemy](https://github.com/dahlia/awesome-sqlalchemy) 系列
+    *   [Peewee](https://github.com/coleifer/peewee)：一个小巧，富有表现力的 ORM。
+    *   [PonyORM](https://ponyorm.com/)：提供面向生成器的 SQL 接口的 ORM。
+    *   [python-sql](https://pypi.python.org/pypi/python-sql)：编写 Python 风格的 SQL 查询。
+    *   [dataset](https://github.com/pudo/dataset)：在数据库中存储字典，支持 SQLite，MySQL 和 PostgreSQL。
+    *   [orator](https://github.com/sdispater/orator)：Orator ORM，提供了一个简单而美观的 ActiveRecord 实现。
+    *   [orm](https://github.com/encode/orm)：一个异步的 ORM。
+    *   [pony](https://github.com/ponyorm/pony/)：提供面向生成器的SQL接口的ORM。
+    *   [pydal](https://github.com/web2py/pydal/)：纯 Python 数据库抽象接口层。
+*   NoSQL 数据库
+    *   [django-mongodb-engine](https://github.com/django-nonrel/mongodb-engine)：Django MongoDB 后端。
+    *   [PynamoDB](https://github.com/jlafon/PynamoDB)：[Amazon DynamoDB](https://aws.amazon.com/dynamodb/) 的一个 Python 风格接口。
+    *   [flywheel](https://github.com/mathcamp/flywheel)：Amazon DynamoDB 的对象映射工具。
+    *   [MongoEngine](http://mongoengine.org/)：一个 Python 对象文档映射工具，用于 MongoDB。
+    *   [hot-redis](https://github.com/stephenmcd/hot-redis)：为 Redis 提供 Python 丰富的数据类型。
+    *   [redisco](https://github.com/kiddouk/redisco)：一个 Python 库，提供可以持续存在在 Redis 中的简单模型和容器。
+*   其他
+    *   [butterdb](https://github.com/Widdershin/butterdb)：Google Drive 电子表格的 Python ORM。
+
+### Web 框架
+
+全栈 Web 框架。
+
+*   [Django](https://www.djangoproject.com/)：Python 界最流行的 web 框架。
+    *   [awesome-django(by shahraizali)](https://github.com/shahraizali/awesome-django) 系列
+    *   [awesome-django(by wsvincent)](https://github.com/wsvincent/awesome-django) 系列
+*   [Flask](http://flask.pocoo.org/)：一个 Python 微型框架。
+    *   [awesome-flask](https://github.com/humiaozuzu/awesome-flask) 系列
+*   [Pyramid](https://pylonsproject.org/)：一个小巧，快速，接地气的开源 Python web 框架。
+    *   [awesome-pyramid](https://github.com/uralbash/awesome-pyramid) 系列
+*   [Bottle](http://bottlepy.org/docs/dev/index.html)：一个快速小巧，轻量级的 WSGI 微型 web 框架。
+*   [CherryPy](http://www.cherrypy.org/)：一个极简的 Python web 框架，服从 HTTP/1.1 协议且具有 WSGI 线程池。
+*   [TurboGears](http://www.turbogears.org/)：一个可以扩展为全栈解决方案的微型框架。
+*   [web.py](http://webpy.org/)：一个 Python 的 web 框架，既简单，又强大。
+*   [web2py](http://www.web2py.com/)：一个全栈 web 框架和平台，专注于简单易用。
+*   [Tornado](http://www.tornadoweb.org/en/latest/)：一个 web 框架和异步网络库。
+*   [sanic](https://github.com/channelcat/sanic/)：基于 Python3.5+ 的异步网络框架。
+*   [starlette](https://www.starlette.io/)： 一款轻量级，高性能的 ASGI 框架。
+*   [Masonite](https://github.com/MasoniteFramework/masonite)：以开发者为中心的现代 Python Web 框架。
+
+### WebSocket
+
+Web socket 相关库。
+
+* [autobahn-python](https://github.com/crossbario/autobahn-python)：适用于 Twisted 和 asyncio 的 Python WebSocket 和 WAMP。
+* [channels](https://github.com/django/channels)：开发者友好的 Django 异步工具。
+* [websockets](https://github.com/aaugustin/websockets)：一个用于构建 WebSocket 服务器和客户端的库，着重于正确性和简单性。
+
+### 权限
+
+允许或拒绝用户访问数据或功能的库。
+
+*   [Carteblanche](https://github.com/neuman/python-carteblanche/)：站在用户和设计者角度开发的一个代码对齐模块，很好地处理了代码导航及权限。
+*   [django-guardian](https://github.com/django-guardian/django-guardian)：Django 1.2+ ，实现了单个对象权限。
+*   [django-rules](https://github.com/dfunckt/django-rules)：一个小巧但是强大的应用，提供对象级别的权限管理，且不需要使用数据库。
+
+### CMS
+
+内容管理系统。
+
+*   [odoo-cms](http://www.odoo.com)：一个开源的，企业级 CMS，基于 odoo。
+*   [django-cms](http://www.django-cms.org/en/)：一个开源的，企业级 CMS，基于 Django。
+*   [djedi-cms](http://djedi-cms.org/)：一个轻量级但却非常强大的 Django CMS ，考虑到了插件，内联编辑以及性能。
+*   [FeinCMS](http://www.feincms.org/)：基于 Django 构建的最先进的内容管理系统之一。
+*   [Kotti](http://kotti.pylonsproject.org/)：一个高级的，Python 范的 web 应用框架，基于 Pyramid 构建。
+*   [Mezzanine](http://mezzanine.jupo.org/)：一个强大的，持续的，灵活的内容管理平台。
+*   [Opps](http://opps.github.io/opps/)：一个为杂志，报纸网站以及大流量门户网站设计的 CMS 平台，基于 Django。
+*   [Plone](https://plone.org/)：一个构建于开源应用服务器 Zope 之上的 CMS。
+*   [Quokka](https://quintagroup.com/cms/python/quokka)：灵活，可扩展的小型 CMS，基于 Flask 和 MongoDB。
+*   [Wagtail](https://wagtail.io/)：一个 Django 内容管理系统。
+*   [Widgy](https://wid.gy/)：最新的 CMS 框架，基于 Django。
+*   [indico](https://github.com/indico/indico)：一个功能丰富的事件管理系统，由 @[CERN](https://en.wikipedia.org/wiki/CERN) 开发。
+
+### 电子商务
+
+用于电子商务以及支付的框架和库。
+
+*   [django-oscar](http://oscarcommerce.com/)：一个用于 Django 的开源的电子商务框架。
+*   [django-shop](https://github.com/awesto/django-shop)：一个基于 Django 的店铺系统。
+*   [Cartridge](https://github.com/stephenmcd/cartridge)：一个基于 Mezzanine 构建的购物车应用。
+*   [shoop](https://www.shoop.io/en/)：一个基于 Django 的开源电子商务平台。
+*   [alipay](https://github.com/lxneng/alipay)：非官方的 Python 支付宝 API。
+*   [merchant](https://github.com/agiliq/merchant)：一个可以接收来自多种支付平台支付的 Django 应用。
+*   [money](https://github.com/carlospalol/money)：一个货币类库。带有可选的 CLDR 后端本地化格式，提供可扩展的货币兑换解决方案。
+*   [python-currencies](https://github.com/Alir3z4/python-currencies)：显示货币格式以及它的数值。
+*   [forex-python](https://github.com/MicroPyramid/forex-python)：外汇汇率，比特币价格指数和货币换算。
+*   [saleor](http://getsaleor.com/)：一款兼容 Django 的电子商务平台。
+
+### RESTful API
+
+用来开发 RESTful APIs 的库
+
+*   Django
+    *   [django-rest-framework](http://www.django-rest-framework.org/)：一个强大灵活的工具，用来构建 web API。
+    *   [django-tastypie](http://tastypieapi.org/)：为 Django 应用开发 API。
+    *   [django-formapi](https://github.com/5monkeys/django-formapi)：为 Django 的表单验证，创建 JSON APIs 。
+*   Flask
+    *   [flask-api](http://www.flaskapi.org/)：为 flask 开发的，可浏览 Web APIs 。
+    *   [flask-restful](http://flask-restful.readthedocs.org/en/latest/)：为 flask 快速创建 REST APIs 。
+    *   [flask-restless](https://flask-restless.readthedocs.org/en/latest/)：为 SQLAlchemy 定义的数据库模型创建 RESTful APIs 。
+    *   [flask-api-utils](https://github.com/marselester/flask-api-utils)：为 Flask 处理 API 表示和验证。
+    *   [eve](https://github.com/nicolaiarocci/eve)：REST API 框架，由 Flask, MongoDB 等驱动。
+*   Pyramid
+    *   [cornice](https://cornice.readthedocs.org/en/latest/)：一个 Pyramid 的 REST 框架 。
+*   与框架无关的
+    *   [falcon](http://falconframework.org/)：一个用来建立云 API 和 web app 后端的高性能框架。
+    *   [sandman](https://github.com/jeffknupp/sandman)：为现存的数据库驱动系统自动创建 REST APIs 。
+    *   [restless](http://restless.readthedocs.org/en/latest/)：框架无关的 REST 框架 ，基于从 Tastypie 学到的知识。
+    *   [ripozo](https://github.com/vertical-knowledge/ripozo)：快速创建 REST/HATEOAS/Hypermedia APIs。
+    *   [apistar](https://github.com/encode/apistar)：专为Python 3设计的智能 Web API 框架。
+    *   [fastapi](https://github.com/tiangolo/fastapi)：一个现代，快速，基于标准 Py
+
+<!-- README_TRUNCATED -->

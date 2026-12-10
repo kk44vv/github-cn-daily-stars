@@ -1,0 +1,1367 @@
+# AI55 · AI 工具导航
+
+这里收录 AI 助手、智能搜索、Agent、开发工具、创作工具和行业应用，按使用场景分类，方便查找和比较。
+
+[浏览导航网站](https://ai55.cc/) · [提交站点](https://github.com/xx025/carrot/issues/new/choose) · [反馈失效或更正信息](https://github.com/xx025/carrot/issues)
+
+点击站点名称即可访问。各站点的免费额度、登录要求和网络条件以实际页面为准。
+
+## 分类导航
+
+热门 · 通用助手与智能搜索 · Agent 与自动化 · 模型、API 与算力 · 编程与开发工具 · 图像、设计与视觉创作 · 音频、视频与数字人 · 写作、办公与知识管理 · 学习、教育与科研 · 营销、商业与客户服务 · 垂直应用与生活娱乐 · 导航、资讯与社区
+
+收录标记说明
+
+🆕 最近更新 · ⭐ 推荐 · 😄 免费使用 · 🔑 需要登录或密码 · ✈️ 需国际网络访问
+
+标记出现在站点简介或标签中，具体可用性请以站点当前页面为准。
+
+热门 (21)
+
+        图标站点简介
+
+        DeepSeek
+        热门的国产AI 大模型
+
+        豆包
+        豆包- 字节跳动旗下AI 智能助手
+
+        纳米 AI
+        360推出的多智能体AI助手，提供搜索、问答、创作及任务协作能力。
+
+        文心
+        既能写文案、读文档，又能脑洞大开、答疑解惑，还能倾听你的故事、感受你的心声。
+
+        DeepSeek API
+        🆕DeepSeek 官方开发者开放平台。
+
+        千问
+        阿里巴巴推出的通用AI助手，支持问答、创作、推理和多模态交互。
+
+        Kimi
+        月之暗面推出的通用AI助手，支持长文本理解、搜索、推理与创作。
+
+        WorkBuddy
+        腾讯推出的全场景AI办公工作台，可自主规划、调用工具并交付文档、表格和多模态成果。
+
+        百度文库
+        🆕文档检索、知识整理与 AI 办公。
+
+        DeepSeek Harness
+        开发者预览版，需本地安装运行。DeepSeek官方开源Agent运行框架，以插件组合模型、工具、技能、沙箱、子Agent和工作流。
+
+        ChatGPT
+        🌏ChatGPT官方网站
+
+        Gemini
+        谷歌 Gemini
+
+        Claude
+        Anthropic推出的通用AI助手，擅长推理、写作、分析与编程协作。
+
+        Grok
+        🌏Grok 是由 xAI 设计的免费 AI 助手
+
+        Character.AI
+        😀
+
+        Perplexity
+        以实时网页检索和引用回答为特色的AI搜索与研究助手。
+
+        PolyBuzz
+        🆕AI 角色对话与角色创作。
+
+        Muse
+        🆕Meta 的个人 AI 任务助手。
+
+        Meta AI
+        🆕Meta 的对话与创作助手。
+
+        Microsoft 365 Copilot
+        🆕Microsoft 365 的 AI 办公助手。
+
+        Qwen Chat
+        Qwen Chat 网页版是阿里通义团队推出的一个集成了多个 Qwen AI 大模型的网站，并且 Qwen Chat 是基于 Open WebUI 构建的。
+
+[返回分类导航](#categories)
+
+通用助手与智能搜索 (105)
+
+        图标站点简介
+
+        ChatGPT
+        🌏ChatGPT官方网站
+
+        Gemini
+        谷歌 Gemini
+
+        Claude
+        Anthropic推出的通用AI助手，擅长推理、写作、分析与编程协作。
+
+        DeepSeek
+        热门的国产AI 大模型
+
+        豆包
+        豆包- 字节跳动旗下AI 智能助手
+
+        千问
+        阿里巴巴推出的通用AI助手，支持问答、创作、推理和多模态交互。
+
+        Perplexity
+        以实时网页检索和引用回答为特色的AI搜索与研究助手。
+
+        智谱清言
+        智谱推出的通用AI助手，基于GLM大模型，支持问答、创作、推理、工具调用与任务执行。
+
+        Kimi
+        月之暗面推出的通用AI助手，支持长文本理解、搜索、推理与创作。
+
+        Meta AI
+        🆕Meta 的对话与创作助手。
+
+        Grok
+        🌏Grok 是由 xAI 设计的免费 AI 助手
+
+        AItianhu
+        无限制的GPT-3.5 服务,GPT4
+
+        华为小艺
+        华为小艺是华为公司推出的AI智慧助手，基于最新的人工智能技术，提供了AI知识问答、AI写作、AI文档阅读和AI识图等多种AI功能，全面提升用户的生活质量和工作效率，打造“随时随地 问问小艺”的便捷体验。接入了DEEPSEEK。
+
+        SCNet人工智能助手
+        DeepSeek 是一款基于人工智能技术的智能聊天伙伴，它运用先进的自然语言处理技术，为用户带来优质、高效的对话感受。 它能精准领会您的问题并予以确切答复，在诸多场景都能发挥作用。
+
+        知乎直答
+        知乎直答是知乎推出的一款使用 AI 大模型等先进技术的产品，以知乎社区的优质内容为核心，多种数据源为辅助，为人们提供一种全新的获取可靠信息的途径。接入了DEEPSEEK。
+
+        Monica
+        Monica 是一个万能的助手，懂你的伙伴，由 DeepSeek 官方模型驱动。能记住与你的每次对话，像老朋友一样了解你的一切，无需解释就能懂你，给你最需要的答案。
+
+        TypeGpt
+        多种模型，无限制免费使用
+
+        heck.ai
+        100%免费使用GPT4o，免费AI搜索，支持多语言搜索。
+
+        问小白
+        问小白让你更有料, AI 智能聊天, 问答助手, AI 智能搜索, 免费无限量使用 DeepSeek R1 模型，支持联网搜索。
+
+        聊点聚合站
+        更新最快的 AI 聚合站，所有模型第一时间更新
+
+        免费GPT、Claude、Grok 镜像站
+        免费、免注册 主流镜像站都有
+
+        CnsGPT.fun
+        免费稳定支持gpt3.5 免翻直连 无需代理
+
+        ChatGPT Web
+        😄密码：alz-ai111
+
+        Skybyte Free AI Chat
+        😄⭐
+
+        Temporary AI ChatBot
+        Temporary AI ChatBot是一个免费的临时AI聊天机器人，旨在为用户提供即时的对话支持。它结合了先进的人工智能技术，允许用户随时随地与机器人互动，满足临时需求。通过简单易用的界面，YAGC为用户提供快速、灵活的解决方案，帮助他们在需要时获得所需的信息和支持。
+
+        免费且免登录GPT
+        注册即可免费试用的国内无需梯子的chatgpt
+
+         ChatPro
+        支持GPT4-to-mini的无限次免费使用，无需登录
+
+        GPT-Plus共享
+        免费使用，ChatGPT多号池站点，稳定快捷
+
+        Fast Palm AI ChatBot
+        Fast Palm AI ChatBot 💬 人工智能聊天机器人
+
+        免费Claude 3.5 Sonnet
+        😄无需注册登录，国内可用，限120次/天
+
+        AI365
+        打开即用 免费gpt-3.5 gpt4o和claude-3-haiku-20240307
+
+        毕方AI助手
+        登录后永久免费使用GPT4
+
+        AIChatOS
+        😀无限制的GPT-3.5 服务
+
+        数字玩家
+        使用免费的ChatGPT账户
+
+        智能AI助手
+        😄免费的gpt3.5，免登录，可以免费使用newbing、百度文心一言、Gemini pro
+
+        ChatGPTPlus.cn
+        RawChat公益站点
+
+        ChatForAI
+        😄无限制的GPT-3.5 服务
+
+        ChatGPT原生态
+        原生态、流式响应、免登录、随时无限使用、免梯子
+
+        Poe
+        🔑😄Poe - Fast, Helpful AI Chat
+
+        PowerChat
+        😄Fast, Helpful AI Chat
+
+        100AI
+        🔑不用梯子，就可使用的集成了openai.gpt-4o,claude3.5的AI搜索网站工具
+
+        海鲸AI
+        多模型聚合平台，支持GPT3.5、GPT4.0，谷歌Gemini，通义千问等模型
+
+        ChatWeb
+
+        dongstop.link
+        😄
+
+        xiamoai.top
+        😄免费chatgpt3，以及各种工具
+
+        lra.cn
+        😄
+
+        1ai.fun
+        😄
+
+        智慧虾米AI
+        😄扫码登录 直达官方页面 可使用官网所有功能 免梯免魔法 稳定
+
+        ChatGPTWeb
+        😄免费的ChatGPT平台，ChatGPT镜像站，国内使用无限制
+
+        AIVESA 智能
+        😄Aivesa智能 - 免费可联网的人工智能服务
+
+        ic.free-chat.asia
+        😄
+
+        EasyGPT
+        😄
+
+        ai.ls
+        😄
+
+        free-accounts.vercel.app
+        😄账号分享
+
+        chat2doc.cn
+        😄
+
+        夸克
+        阿里巴巴旗下AI搜索与智能助手，支持问答、总结、创作和多模态工具。
+
+        纳米 AI
+        360推出的多智能体AI助手，提供搜索、问答、创作及任务协作能力。
+
+        元宝
+        元宝-体验DeepSeek全新版-高效AI助手
+
+        PcPc.AI
+        PcPc.AI是一个一站式AI聚合平台，支持Gemini 3、GPT 5 等大模型
+
+        讯飞星火
+        讯飞星火认知大模型
+
+        360智脑
+        360智脑 — 以人为本，安全可信
+
+        天工
+        天工超能AI — 江苏卫视《最强大脑》特约合作伙伴
+
+        秘塔AI搜索
+        秘塔AI搜索是由上海秘塔网络科技有限公司开发的一款基于大模型技术的智能搜索引擎。它通过理解用户的搜索意图，为用户提供无广告、高质量的搜索结果。接入了DEEPSEEK。
+
+        小浣熊家族 Raccoon - AI 智能助手
+        Qwen Chat 网页版是阿里通义团队推出的一个集成了多个 Qwen AI 大模型的网站，并且 Qwen Chat 是基于 Open WebUI 构建的。
+
+        Qwen Chat
+        Qwen Chat 网页版是阿里通义团队推出的一个集成了多个 Qwen AI 大模型的网站，并且 Qwen Chat 是基于 Open WebUI 构建的。
+
+        鱼聪明AI
+        鱼聪明AI - 做您强大的AI助手鱼聪明AI - 做您强大的AI助手
+
+        在问
+        😄让知识无界,智能触手可及
+
+        动点助手
+        🔑
+
+        chat35.com
+
+        Wielded
+        🔑不仅可以与 OpenAI 无缝集成，还支持 Azure OpenAI、Claude 和 AWS Bedrock
+
+        toyaml.com
+        😄
+
+        Teach Anything
+        Teach you Anything in seconds
+
+        ChatGPT - AI
+        ⭐ ChatGPT - AI 人工智能聊天机器人
+
+        Forefront.ai
+        Your AI assistant and beyond
+
+        核桃
+        🔑国内ERNIE-Bot模型
+
+        无际AI
+        🔑无际Ai-基于ChatGPT3.5的智能聊天机器人国产镜像
+
+        开放猫
+        🔑
+
+        aixforce.app
+        🤑🎁网站提供匿名试用，登录每日赠送额度
+
+        gptplus.io
+        🔑
+
+        ai.ci
+        😄⭐
+
+        柯基助手
+        🔑柯基乐趣——AI助手
+
+        AIGC小站
+        🔑
+
+        desk.im
+        😄⭐
+
+        TIG.AI
+        走进 AI，拥抱未来
+
+        hxkj.vip
+         🔑百晓生 - 让每个人都拥有一个属于自己的 AI 助手！
+
+        AI Short
+        让生产力加倍的 AI 快捷指令
+
+        wrtn.ai
+        🔑
+
+        openprompt.co
+
+        gptbot.me
+        🔑
+
+        小贺AI
+        🆕面向中文用户的第三方网页 AI 对话服务，使用站内账号登录，提供付费套餐。
+
+        Off Grid AI Desktop
+        🆕支持 macOS、Windows 和 Linux 的个人 AI 助手，可在设备上运行本地模型，提供对话、文件搜索和语音转写等功能。
+
+        Whizi
+        🆕多模型 AI 对话平台，可切换模型并处理文档，提供图像生成等功能，采用订阅付费。
+
+        unbottled.ai
+        🆕多模型 AI 聊天与创作平台，提供不同过滤程度的模型及图片、视频、音乐生成，支持开源自部署；免费账户提供每月积分。
+
+        onomeo
+        🆕多模型网页对话与 OpenAI 兼容 API 服务，提供按次数限制的免费模型、图像生成和按量付费选项。
+
+        Honer AI — HONER 的 Android AI 助手
+        🆕面向 Android 的 AI 助手，支持俄语和英语聊天、写作、翻译、网络搜索及照片和文档分析，含听写与朗读功能。
+
+        Jev 聊天助手
+        🆕开源聊天辅助工具，分析当前对话并起草候选回复，由用户决定是否发送，需自备模型 API Key。
+
+        樱桃茶·智域GPT
+        🆕多模型 AI 平台，提供对话、绘画、视频、音乐与知识库功能，支持中文和英文，需登录并按积分付费。
+
+        Chaos AI Assistant
+        [推广] 40+模型免费不限使用.
+
+        盖酷AI实验室
+        💲酷盖AI实验室,人工智能,OpenAI,智能聊天工具
+
+        OhMyGPT
+        🔑登录用户每天可以免费使用150次
+
+        1Ai-GPT4.0专业版
+        [推广] 4.0无限次、10+免费模型、全系顶级模型
+
+        GPT中文站
+        🤑🎁
+
+        文心
+        既能写文案、读文档，又能脑洞大开、答疑解惑，还能倾听你的故事、感受你的心声。
+
+        HOTOKE AI
+        搭载gpt-3.5-turbo的机械佛将为您提供咨询
+
+        open-gpt.app
+        ChatGPT 应用
+
+[返回分类导航](#categories)
+
+Agent 与自动化 (27)
+
+        图标站点简介
+
+        Manus
+        能够规划并执行复杂任务的通用AI智能体，可交付研究、分析和内容成果。
+
+        Muse
+        🆕Meta 的个人 AI 任务助手。
+
+        OpenClaw(龙虾)
+        👍真正行动的人工智能。清理你的收件箱，发送邮件，管理你的日程，帮你办理航班值机。所有这些都来自 WhatsApp、Telegram 或任何聊天......
+
+        扣子
+        扣子是新一代 AI 大模型智能体开发平台。 整合了插件、长短期记忆、工作流、卡片等丰富能力，扣子能帮你低门槛、快速搭建个性化或具备商业价值的智能体，并发布到豆包、飞书等各个平台。接入了DEEPSEEK。
+
+         chatnio
+        提供无限制的dDeepSeek-V3.1-Terminus、gpt-5-nano、gpt-4.1-nano、gpt-4-mini，免费众多多模态生图生视频模型、Google Gemini、Claude、Grok等国外模型镜像。扩展插件支持MJ/SD AI生成图片。
+
+        ConversAI
+        免费无限制GPT4、豆包、联网、多功能插件
+
+         HammerAI
+        ⭐ 欢迎体验与使用HammerAI公益站，这是一款ChatGPT官网镜像站，1比1还原官网所有功能。不限次数使用 GPT-4 / GPT-4o / GPT-4omini模型！支持全态模型：支持语音对话、上传PDF、上传图片分析、上传文件分析。支持所有GPTs、Plugin插件，支持DALL·E-3模型！
+
+        reworkd.ai
+        Agent GPT
+
+        Gnomic智能体平台
+        🔑
+
+        Genspark
+        面向搜索、研究和内容交付的AI智能体工作空间，可自动完成多步骤任务。
+
+        WorkBuddy
+        腾讯推出的全场景AI办公工作台，可自主规划、调用工具并交付文档、表格和多模态成果。
+
+        DeepSeek Harness
+        开发者预览版，需本地安装运行。DeepSeek官方开源Agent运行框架，以插件组合模型、工具、技能、沙箱、子Agent和工作流。
+
+        QClaw
+        QClaw - 微信远程办公AI 助手| 腾讯出品
+
+        Cursor CLI
+        编程编写功能强大的脚本和自动化程序。自动更新文档、触发安全审查或构建自定义编码代理。
+
+        Codex
+        Codex 应用专为多代理工作流程而设计，是代理编码的指挥中心。
+
+        Revenue Scout MCP
+        🆕用于发现和跟进公开社交媒体销售线索的 MCP 集成，可查看原帖、线索相关性和回复草稿，由用户审核后决定如何跟进。
+
+        Concord
+        🆕为多个编程智能体提供共享协作空间，可互发消息、认领任务、共享上下文并交接工作，提供开源组件和托管服务。
+
+        remio
+        🆕面向知识工作的桌面 AI 智能体，可搜索和利用文件、网页、会议、邮件等资料，并生成可编辑的 Word 文档、Excel 表格和 PowerPoint 演示文稿。
+
+        SourceWeft
+        🆕开源、可自托管的 AI 工作空间，结合多智能体协作、Skills、MCP 与带引用的知识库，支持研究、规划和创作，提供 Web 与桌面端。
+
+        Orkas
+        🆕开源、本地优先的 AI 团队桌面应用，通过 Commander 对话协调专业 Agent，并接入多种本地编程智能体会话。
+
+        精酿 BrewReel
+        🆕开源视频创作 Agent Skill，通过模型编写分镜 JSON、Remotion 渲染竖版宣传片，提供配方、行业模板和配乐。
+
+        Mobile AI Use - 智能手机AI自动化
+        🆕通过浏览器以自然语言操作手机设备的自动化智能体，可理解指令并与应用界面交互执行任务。
+
+        小蓝助手 Blue（BlueDoAI）
+        🆕面向 Windows 的桌面智能体，在授权后处理本地文档、图片、脚本与多步骤任务，可自配 API 或使用付费托管模型。
+
+        PlaceCall
+        🆕为 AI Agent 提供真实电话任务，可联系美国商家订位、预约和询价，返回结果、文字记录与录音，提供 MCP 和 REST API。
+
+        唐可创研 TANCO SkillHub
+        面向 AI Agent 与 AI 工作流的可复用 Skill 中心，提供调研、项目拆解、任务链和多 Agent 交接等工作流。
+
+        豆包智能体下架自救指南
+        豆包及通义千问智能体的数据备份、人设导出、迁移指南和替代平台横评。
+
+        PlugClaw
+        即插即用的私人 AI 计算机，可运行应用、管理工作流并自动执行任务。
+
+[返回分类导航](#categories)
+
+模型、API 与算力 (44)
+
+        图标站点简介
+
+        DeepSeek API
+        🆕DeepSeek 官方开发者开放平台。
+
+        商汤秒画
+        商汤秒画SenseMirage – AI作画，有手就行！还是免费的！
+
+        robot
+        新增Cogvideox-Flash模型，支持通过文字描述生成短视频，创意瞬间变为视觉作品！同时，推出商汤日日新大模型和Cloudflare AI系列大模型，支持自定义或修改历史对话与知识库，多端信息同步。提供无限制的GPT-4-mini，免费使用的GPT-4/GPT-4o，以及SD生图模型优化、Google Gemini、Moonshot AI、Together.ai、OpenRouter、Groq等国外模型镜像。扩展插件支持MJ/SD AI生成图片，设置国内海外双线路，实现访问加速。
+
+        免费ChatGPT API
+        多种模型，支持GPT-4，每日300次免费使用。无需注册，可以使用免费API Key.
+
+        ChatGPT Gratis
+         GPT4-omni、llama3.1-405b模型
+
+        Proxify
+        一个开源、轻量、自托管的 AI 接口反向代理
+
+        ggwk
+        ggwkChat：高效快捷的api服务，包括Claude，GPT，gemini，GPTs全系列、gpt-4-all等官网主流模型，全面提升您的学习与工作效率。
+
+        MiniMax开放平台
+        MiniMax面向开发者的AI开放平台，提供语言、视频、语音、图像与音乐模型API，支持构建多模态智能应用。
+
+        智谱 BigModel开放平台
+        智谱面向开发者和企业的大模型开放平台，提供GLM系列模型及文本、视觉、多模态能力的API与开发工具。
+
+        百川大模型
+        汇聚世界知识，创作妙笔生花
+
+        腾讯混元
+        由腾讯研发的大语言模型，具备强大的中文创作能力， 复杂语境下的逻辑推理能力，以及可靠的任务执行能力
+
+        AIMLAPI.com
+        Access 300+ AI Models with a Single AI API
+
+        Llama
+        Meta 羊驼
+
+        Wbot-2
+        WZH团队推出的第二代语言模型，提供免费API供开发者调用，支持联网
+
+        YesIamAI-是的我是AI
+        🔑WZH团队推出的第二代语言模型，提供免费API供开发者调用，支持联网
+
+        huggingface.co
+        😄
+
+        Impact Relay
+        🆕第三方多模型 API 网关，提供 OpenAI 兼容接口，可查看模型目录及请求用量。
+
+        小辰 AI 中转站
+        🆕第三方 AI API 中转服务，提供统一接入入口、模型与价格目录及用量管理。
+
+        CChello
+        🆕为 Windows 和 macOS 上的 Claude 桌面应用提供第三方接入和配置指南，控制台可查看按请求统计的用量。
+
+        NiceAI
+        🆕第三方多模型 API 中转服务，兼容 OpenAI 和 Anthropic 协议，提供公开的客户端接入文档。
+
+        WAMO 万模汇
+        🆕面向开发者的第三方多模型 API 接入服务，提供模型调用、在线对话和图像视频创作入口，官网列有接入文档。
+
+        shenmeai
+        🆕第三方多模型 API 网关，提供 OpenAI 兼容的文本、图像和视频接口，官网公开接入文档和计费说明。
+
+        比克 API（BIKAPI）
+        🆕面向办公工具的第三方多模型 API 接入服务，按用量计费，官网提供 WorkBuddy、Cherry Studio 等客户端的接入指导。
+
+        北洛API
+        🆕面向开发者的第三方多模型 API 接入服务，提供 OpenAI、Claude 和 Gemini 兼容接口及用量、额度管理。
+
+        YisamaAPI
+        🆕第三方多模型 API 网关，提供文本、图像和视频模型接入，支持兼容接口，并按模型和分组计费用量。
+
+        MoeRouter
+        🆕多模型 API 网关，一个 API Key 接入多种模型，兼容 OpenAI、Anthropic 等接口，支持线路选择与故障切换，注册后按实际用量以人民币计费。
+
+        9Link 久连
+        🆕第三方模型 API 接入服务，兼容 Anthropic、OpenAI 接口及 Responses API，可配置用于 Claude Code、Codex CLI 等开发工具；需注册，按实际用量计费。
+
+        HiAPI
+        🆕按量付费的 AI API 聚合平台，提供图片、视频、音频及文本模型接口，支持异步任务、回调和公开模型定价。
+
+        TokenDos
+        🆕AI API 与会员会话算力共享平台，提供供应方报价、活动与公开节点记录，使用需自行核对服务来源和节点表现。
+
+        GPTZZZ
+        🆕面向中文开发者的第三方 AI API 中转服务，提供多厂商模型、OpenAI 兼容接口和 Claude Messages 接口。
+
+        TokenWorks（硅碳相变 Token工厂）
+        🆕大模型 API 聚合网关，接入 DeepSeek、Kimi、GLM、通义千问、MiniMax 等模型，兼容 OpenAI 与 Anthropic 协议。
+
+        LinkAGI
+        🆕面向开发者的 AI API 中转服务，提供 GPT、Claude、Gemini 等模型、独立 API Key、按量计费与用量查询。
+
+        apimodels.app
+        🆕通过一套 OpenAI 兼容接口调用图像、视频、语音与语言模型的聚合 API 平台。
+
+        Twinkle Model
+        🆕提供 GPT、Claude 及国产大模型的第三方 API 中转服务，可在模型广场查询公开价格。
+
+        Teapot Router
+        🆕面向开发者的 AI API 网关，兼容 Anthropic 与 OpenAI 协议，支持编程工具接入和按量计费。
+
+        qionggeme
+        面向开发者的 OpenAI-compatible 多模型 AI API 中转服务。
+
+        TeamoRouter
+        兼容 Anthropic 与 OpenAI 协议的多模型 AI API 网关，面向国内开发者和编程客户端。
+
+        DaoXE
+        面向非中国大陆地区中文开发者的多协议 AI API 网关。
+
+        呆呆兽中转站
+        提供 Claude 与 Codex 模型的 AI API 中转服务。
+
+        ApiSmart
+        通过兼容 API 统一接入多个主流 AI 模型的平台。
+
+        CoderPlan
+        统一 LLM API 网关，支持 Claude、OpenAI 和 Gemini 系列模型。
+
+        玄枢API
+        面向企业、团队和开发者的多模型 AI 网关，统一接入 Claude、GPT、Grok 和 Gemini。
+
+        飞源 API
+        面向 AI 客户端、IDE、Agent 和自动化脚本的 OpenAI-compatible 多模型 API 服务。
+
+        openkey.cloud
+        😄Free ChatGPT API
+
+[返回分类导航](#categories)
+
+编程与开发工具 (38)
+
+        图标站点简介
+
+        Cursor
+        AI代码编辑器，提供代码补全、问答、重构和智能体式开发能力。
+
+         FreelyAi
+        全网最爽AI神器！🔥完全免费+免登录，满血DeepSeek-R1无限次用，畅玩众多智能模型，写作绘图代码全搞定💥
+
+        NexusAI
+        NexusAI is your gateway to unlimited image generation and AI-powered chat experiences! We provide access to cutting-edge AI models like FLUX.1.1 [pro], FLUX.1 [pro], DALL-E-3, o1-preview, gpt-4o, and more – all for FREE! 🌎
+
+        永久免费GPT4
+        😄免注册永久免费使用GPT4
+
+        完全免费无广告GPT3.5
+        完全免费无广告，基于AI的编程助手，提供智能代码补全。
+
+        ChatGPT
+        😀ChatGPT中文版在线使用、永久免费、无需登录
+
+        X-Copilot
+        🔑多种模型免费使用， 需要登录
+
+        zyq-chatgpt.github.io
+        🔑
+
+        TRAE
+        字节跳动推出的AI编程工具，支持代码生成、理解、调试与智能体开发。
+
+        Lovable
+        通过自然语言生成和迭代全栈Web应用的AI软件开发平台。
+
+        豆包MarsCode AI
+        豆包旗下的编程助手，提供智能补全、智能预测、智能问答等能力，节省开发时间，释放脑海中的创造力
+
+        DetectorTools.ai
+        用于文本、深度伪造和代码的 AI 检测器工具
+
+        创想AI
+        免登录、免费GPT，支持GPT4，支持Midjourney绘图
+
+        AI Game Makers
+        🆕面向 Roblox 的 AI 游戏制作工具，可根据文字描述生成地图、脚本和界面，在网页预览后导入 Roblox Studio。
+
+        云起 Claude Code 远程开发电脑
+        🆕可在浏览器访问的第三方 Linux 远程开发桌面，预装 Claude Code 和 VS Code，支持保留项目文件。Claude 账号需自行准备。
+
+        Tesseract
+        🆕桌面智能体 IDE，在同一应用中使用多种编程智能体，集成代码编辑器、终端和实时预览，可使用自己的账号或 API Key。
+
+        Kliv
+        🆕通过自然语言构建并托管应用的 AI 开发平台，集成数据库、用户登录、支付、邮件和自定义域名。
+
+        Public Free Suffix
+        🆕面向开发者、学生和 AI 应用的免费子域名与 Anycast DNS 托管服务，提供 REST API 和 MCP，支持域名注册及 DNS 记录管理。
+
+        POMOAI
+        🆕面向中文用户的开源 AI 工作台，提供 GitHub 项目发现、活跃度分析、部署说明和桌面端一键启动。
+
+        Xquik
+        🆕提供 X / Twitter 搜索、推文与账号数据导出、回复及关注者查询的开发工具，支持 API 和 MCP 接入。
+
+        agent-qa
+        🆕面向网页、Android 与 iOS 应用的测试智能体，提供 CLI、MCP 和持久记忆，输出可复核的测试证据。
+
+        ReadGZH
+        🆕将微信公众号文章转换为适合 AI 读取的精简页面，提供 REST API、MCP 与有限免费额度。
+
+        FaviconDL
+        🆕按网址查找并下载网站发布的 ICO、PNG 和 SVG 图标，提供免 Key JSON API 与图片转 favicon 功能。
+
+        All API Hub
+        🆕AI API 中转站账号管理扩展，集中查看余额与用量，提供模型比价及自动签到。
+
+        FlashData Google Search 与 YouTube 数据工具（MCP / CLI）
+        🆕为 AI Agent 提供 Google 搜索、YouTube 搜索与元数据、已有字幕及媒体交付的数据工具，支持 MCP 与 CLI，API 按 Credits 计费。
+
+        easi.run
+        🆕可自托管的 Chrome 浏览器会话服务，供外部 AI Agent 通过 MCP 或 REST 操作，支持实时查看、人工接管与隔离配置。
+
+        Aural
+        开源、可自托管的 AI 面试平台，支持多模态面试、自适应追问、评分、代码编辑器与白板。
+
+        AI代码生成器
+        😄Amazon AI代码生成器
+
+        智普AI
+         认知大模型
+
+        Tabnine AI
+        The AI coding assistant that you control
+
+        Notion AI
+        Knowledge, answers, ideas. One click away.
+
+        github.com
+         GitHubCopilot
+
+        aihelperbot.com
+        AI Build SQL
+
+        bito.ai
+        AI编程辅助工具
+
+        replit.com
+        😄
+
+        regex.ai
+         AI正则表达式
+
+        codeium.com
+        😄
+
+        kodezi.com
+        AI编程助手
+
+[返回分类导航](#categories)
+
+图像、设计与视觉创作 (38)
+
+        图标站点简介
+
+        Midjourney
+        主流AI图像生成平台，通过文本提示创作高质量艺术与设计视觉。
+
+         AIBox-一站式AI工具平台
+        一站式AI工具平台，提供GPT4o、o1、Claude3.5、Gemini1.5等模型，支持Midjourney绘图、AIPPT等应用，每日提供免费使用额度。
+
+        免费ChatGPT-4、Claude 3.5 Sonne
+        免费gpt-4和claude3，无要注册登录，无付费渠道，可画图识文件，基础模型150次/天，部分模型50次/天（gpt-4-all），可用模型包括：openai系列，claude系列，Goolgle Gemini Pro, Meta开源模型
+
+        360鸿图
+        只要输入文字描述的创意，就能快速生成多种不同风格的精美画作～. 高级设置. 叠加风格. 请输入，按回车确认. 插画. 油画. 摄影. 水彩. 素描. 水墨画. 光线.
+
+         AI问答宝
+        😄免费GPT-4，支持联网搜索、画图，无需登录
+
+        小狐狸GPT
+        😄只能绘画，智能写作
+
+        3AM
+        註冊後完全免費無限制使用GPT3.5Turbo ， Claude3 Haiku ， Midjourney Relax模式，專注繁體中文AI 體驗 介面簡潔，支持微信/支付宝 國際信用卡；企業級騰訊雲香港服務器集群，服務SLA 可靠
+
+         比心123问答绘画
+        😄
+
+        财源AI
+        支持GPT4，支持Midjourney绘图
+
+        Canva AI
+        Canva内置AI创意套件，支持生成设计、图像、文案、演示和视频。
+
+        即梦 AI
+        字节跳动旗下AI创作平台，支持文生图、图生图与视频生成编辑。
+
+        Leonardo.Ai
+        面向创作者的AI视觉平台，提供图像生成、编辑、画布与视频创作工具。
+
+        HelloGen
+        HelloGen 是 AI 图片和视频生成工作台，生图免费不限量、无水印且带商用授权。图片可选 Z-Image Turbo、Qwen Image Edit、GPT Image 2、Nano Banana、Seedream，视频可选 Seedance 2、Veo 3.1、Kling 3.0、MiniMax H3；也可以直接用大白话描述需求，由助手选模型。视频按秒计费，生成前先报价，失败不扣费。
+
+        ArtImageHub
+        AI 老照片修复工具，修复划痕、褪色、损坏照片，支持上色，免费试用
+
+        nano-banana PRO中文版
+        nano-banana PRO 纳米香蕉中文官方站|Ai生成高清4K图片|手绘手办节日提示词大全
+
+        nano-banana PRO中文版
+        nano-banana PRO 纳米香蕉中文官方站|Ai生成高清4K图片|手绘手办节日提示词大全
+
+        瓜皮AI绘画 (MJ)
+        瓜皮AI绘画是基于 Midjourney 的一款 AI 绘图工具
+
+        closeai.red
+        🔑AI对话、文生图、文字生成PPT
+
+        Wipe AI Metadata
+        🆕在浏览器本地查看、清理图片中的 AI 生成信息、C2PA 内容凭据和 EXIF 定位数据。
+
+        BeardStyles
+        🆕在线胡须造型试戴工具，可用自拍生成不同造型的预览，并浏览造型图鉴。
+
+        帧灵 FrameSprite
+        🆕用单张角色图生成 2D 游戏动作，可导出透明 PNG 序列帧、GIF 或精灵图。
+
+        MiniMax H3 Image
+        🆕使用 MiniMax H3 Image 的独立第三方图像工具，可用文字或参考图生成和编辑图片。
+
+        ImageToPrompts
+        🆕将参考图像转换成可编辑的绘图提示词，可从图片提取主体、构图、光线和风格等信息。
+
+        Mint Modeler
+        🆕在浏览器中通过文本描述或参考图片创建 3D 模型，支持下载带纹理的 GLB 文件，并提供公开模型示例。
+
+        Kite
+        🆕供团队与 AI 智能体共同编辑的设计画布，支持组件、自动布局和可编辑图层，可与 Figma 交换设计内容。
+
+        Image2AI
+        🆕在线 AI 图像生成与图片编辑工具，支持多模型选择，按积分使用，并提供图片处理工具。
+
+        PicYep
+        🆕浏览器端 AI 写真与图片编辑工具，支持通过文字或参考照片生成职业照、全家福、宠物写真和产品图，并提供图生视频；按点数付费。
+
+        TattooStencil
+        🆕将照片、手稿或手写字转换为可打印的纹身转印线稿，提供免费预览与按额度生成。
+
+        Vivify GPT Image 2.5
+        🆕文生图与参考图编辑工具，提供 GPT Image 2.5 模型选项，适用于产品图、海报和社交素材，按积分生成。
+
+        aigeneratornsfw.com
+        🆕面向成年用户的浏览器图像与视频创作工具，支持参考图编辑、图生视频和文生视频，提供有限免费积分及付费选项。
+
+        Fomrix
+        🆕从文字或参考图生成 GLB 三维资产，另提供浏览器模型查看与格式转换工具；AI 生成需账号和积分。
+
+        Describe Image
+        🆕将图片、截图和文档转换为描述、替代文本、OCR 文本与提示词，另支持视觉问答和视频笔记，含有限免费额度。
+
+        BabyVideo.ai
+        🆕基于经授权的照片生成娱乐性未来宝宝预览，并提供照片动画与创意视频功能，使用签到或付费积分。
+
+        中文 AI 创作卡片工具
+        帮助小红书、短视频、朋友圈、电商和职场场景快速生成中文内容的 AI 创作卡片工具。
+
+        InnerCanvas
+        通过绘画提示生成非诊断性的 AI 引导反思报告，用于私人自我觉察和日记。
+
+        pixsolo.com
+        基于 Web 的 Apple App Store 和 Google Play 商店截图设计与美化工具。
+
+        Easy Remove Watermark
+        在浏览器本地去除 Gemini 生成图片右下角可见水印的免费工具。
+
+        AI Colors
+        AI Color Palette Generator - Browse, Edit, Visualize and Generate Unique Palettes
+
+[返回分类导航](#categories)
+
+音频、视频与数字人 (26)
+
+        图标站点简介
+
+        可灵 AI
+        快手推出的AI视频与图像生成平台，支持文本或图片生成高质量视频。
+
+        海螺视频
+        MiniMax旗下AI视频创作平台，支持文生视频、图生视频、多模态参考、图片生成与创意特效。
+
+        ElevenLabs
+        AI语音生成平台，提供文本转语音、声音克隆、配音与音频智能体。
+
+        Suno
+        通过提示词生成完整歌曲、歌词和人声的主流AI音乐创作平台。
+
+        Unlucid AI
+        为梦想家们提供的免费、无限制的 AI 工具。利用 AI 的力量创作、编辑和制作动画视频。
+
+        云衍AI
+        🔑3.5模型永久免费。对接官网全部GPTS应用，无需自己再写提示词，一站式AI应用，AI对话，AI绘画，AI音乐，AI视频，一套全搞定！！
+
+        magi2
+        🆕独立第三方网页视频工具，基于 MAGI-2 模型将文字或参考图片生成带声音的短视频。
+
+        Tera Studio
+        🆕在线 AI 翻唱工作室，可用本人录制的歌声创建声音模型，再为选定或上传的歌曲生成翻唱。
+
+        Clipping AI
+        🆕在线 AI 视频剪辑工具，可从长视频提取片段，自动生成字幕并调整为竖屏构图。
+
+        一幕 YiMoo
+        🆕在线 AI 视频处理工具，支持中英日韩配音与字幕转译，以及视频字幕和水印清理。按处理时长计费。
+
+        Live Face Swap
+        🆕浏览器端视频创作工具，可预览摄像头画面，并试用实时换脸、画面风格转换和虚拟试衣。AI 处理按积分使用。
+
+        Suno Checker
+        🆕在线 AI 音乐检测工具，可分析音频文件或录制的声音，呈现疑似 AI 生成信号，并提供可能的生成工具及版本推测。
+
+        气泡AI音乐工作台
+        🆕在线 AI 音乐创作与后期工具，支持歌词创作、按描述生成歌曲、中文发音优化，以及智能母带和人声伴奏分轨。
+
+        FastScribe
+        🆕在线音视频转写工具，提供带时间戳的逐字稿、内容整理，以及 TXT、DOCX、XLSX 和 SRT 导出。
+
+        Mimi
+        🆕免费开源的实时双语字幕工具，可将系统声音转成悬浮字幕；云端语音与翻译服务需要自行配置凭证，可能按用量收费。
+
+        GetYouTubeTranscript
+        🆕YouTube 文字稿提取工具，支持时间戳、字幕下载、AI 摘要与对话，并提供 REST API 与 MCP；免费账户含 100 一次性积分，付费方案 $5/月起。
+
+        光梦 AlphaDrama
+        🆕AI 短剧、漫剧与带货视频创作平台，支持小说转剧本、角色形象一致性、自动分镜、配音字幕和多模型视频生成；国内入口为 ad.yosweet.cn。
+
+        LiveFaceSwap
+        🆕面向实时摄像头画面的换脸工具，可通过虚拟摄像头接入 OBS、Zoom 等应用，云端处理按积分使用。
+
+        压缩 (yasuo.app) / NeatCompress
+        🆕在浏览器本地压缩视频、图片和 PDF，使用 WebCodecs 与 WebAssembly，无需上传文件。
+
+        Hotel Lobby AI
+        🆕基于短视频模板或自备视频替换经授权的成年人肖像，另有双人图像创作工具，提供有限试用。
+
+        VocalRemove Studio
+        🆕提供 AI 人声分离、降噪和多轨拆分，另含浏览器本地音频裁剪、拼接及格式转换；AI 功能需登录及会员。
+
+        声之帆 VoxSail
+        🆕音视频本地化工作台，支持转写、字幕翻译、AI 配音、在线校对与媒体导出，提供体验积分及付费订阅。
+
+        kxAI 音频转录专家
+        提供音视频和实时内容转文字及翻译。
+
+        思畅AI
+        私密、无审查的中文 AI 角色扮演、沉浸对话及图像视频创作平台。
+
+        优秀同传
+        面向会议、课堂、旅行和日常交流的实时语音识别与翻译工具。
+
+        BibiGPT
+        一键总结音视频内容
+
+[返回分类导航](#categories)
+
+写作、办公与知识管理 (32)
+
+        图标站点简介
+
+        百度文库
+        🆕文档检索、知识整理与 AI 办公。
+
+        Microsoft 365 Copilot
+        🆕Microsoft 365 的 AI 办公助手。
+
+        腾讯ima.copilot
+        腾讯 ima. copilot 是腾讯旗下基于自研的混元大模型技术推出的 AI 智能工作台，主要面向学习、办公等场景
+
+        心流AI助手
+        心流是一款AI助手，帮助你高效获取知识，无论是日常娱乐生活百科还是专业学术论文知识，都可以轻松解答，让你快速进入心流状态，让知识随心流动！
+
+        厉害猫AI
+        免费问答，内涵2w+写作模式
+
+        WPS AI
+        金山办公推出的AI办公助手，覆盖文档、表格、演示和PDF智能处理。
+
+        Gamma
+        AI驱动的演示、文档与网页创作工具，可快速生成并协作编辑内容。
+
+        NotebookLM
+        Google的来源驱动型AI研究与笔记助手，可总结资料并生成引用回答。
+
+        Lynote.ai
+        AI 文本人性化改写平台：自动融合 LLM 多轮重写与跨引擎翻译等管线，为每段文本选择最优方案，让 AI 草稿更自然、更易读，提供免费试用
+
+        opao.xyz
+        🔑
+
+        票汇 Pro（Piaohui）
+        🆕开源电子发票整理工具，可在浏览器中处理 PDF、OFD 和 XML，支持发票查重、Excel 报销明细导出及 A4 拼版打印。
+
+        Save Gmail Emails as PDF in Bulk
+        🆕Chrome 和 Edge 扩展，可批量将 Gmail 邮件保存为 PDF，支持将最多 50 封邮件合并为一个 PDF，并保留附件。
+
+        Traductor Total
+        🆕西班牙语界面的 OCR、翻译与转录工具，支持图片文字提取、图片与 PDF 翻译、音视频转录及保留时间轴的字幕翻译。
+
+        HumanPen
+        🆕文档改写与翻译工具，支持 DOCX/PPTX，提供文档精简和引用格式调整；注册赠送积分，后续按积分计费。
+
+        ImagineYourBook
+        🆕AI 整本书写作工具，支持书稿生成、改写与系列续写，附封面并可导出 Word、EPUB 和 Markdown；7 天零元试用需绑卡，之后 $24.99/月。
+
+        kdpbook.io
+        🆕对话式 AI 图书工作室，支持写作、配图、排版，并导出 Amazon KDP 内页、封面 PDF 和 Kindle 电子书。
+
+        Pagekin（AI 小说作家）
+        🆕开源长篇小说创作桌面软件，在同一工作台管理角色、世界观、大纲、章节、审稿与修稿。
+
+        ORANO
+        🆕将收藏的视频、文章和 PDF 整理为可搜索的摘要、要点和行动计划，支持网页及移动端，另有 Pro 订阅。
+
+        漫画翻译器
+        🆕识别并翻译漫画图片中的文字，支持批量翻译、在线校对与排版编辑，并提供 API 接入。
+
+        Doc2X
+        🆕AI 文档解析与翻译工具，将 PDF、扫描件和图片转换为 Word、Markdown 或 LaTeX，识别公式与表格，提供插件和 API。
+
+        HumanizeAI
+        🆕将 AI 生成的英文草稿改写为更自然的文字，支持多种风格，提供免注册使用入口。
+
+        Voxt
+        AI 语音生产力应用，提供转录、翻译、语音对话、笔记、自动化以及会议字幕和摘要。
+
+        Talks-AI
+        😄5分钟训练你的专属AI聊天机器人，秒懂文档，类似chatpdf\chatdoc\quivr\chatgpt，效率神器。
+
+        ChatDOC
+        AI Chat with PDF Documents | 与文件交谈获取即时答案，并附带引用来源。
+
+        DocsGPT
+        Technical documentation assistant
+
+        DeepL Write
+         人工智能驱动的写作助手
+
+        朱鸾AI写作助手
+        AI文章生成器
+
+        Friday AI
+        Friday AI, 智能写作系统
+
+        Writesonic
+        Best AI Writer, Copywriting & Paraphrasing Tool
+
+        MotionGo
+         命令式智能对话一键生成PPT，让PPT文档表达更加快速、高效
+
+        OnePoint
+        😄AI 聊天、编写、阅读和编码
+
+        xiezuocat.com
+         密塔写作猫
+
+[返回分类导航](#categories)
+
+学习、教育与科研 (14)
+
+        图标站点简介
+
+        范文喵
+        针对大学生群体的写作工具
+
+        DocGPT-第二大脑
+        免费使用GPT-4o mini，支持上传文献，论文撰写
+
+         ichat2019
+        款基于ChatGPT3.5，ChatGPT4，DALL·E 3，ERNIE-Bot 4（文言一心）等Ai大模型的工作生活学习相关的聊天对话助手，ChatGPT3.5无需梯子，无需登录，免费使用
+
+        YAGC
+         YAGC是一个动态的移动学习平台，提供多样化的教育资源，支持用户随时随地进行学习，促进灵活的教育方式。
+
+        leapsea
+        🆕面向科研与工程的 AI 智能体平台，提供科研工作流、可复用技能与连接器，支持文献检索和数据分析。
+
+        精选副业 · AI 编程与独立开发案例
+        🆕整理中文 AI 编程与独立开发案例，覆盖需求验证、开发、上线和获客，提供案例解读与原帖入口。
+
+        TheoremOS
+        🆕面向数学研究与学习的 Lean 4 工作台，提供公开证明档案、回放和浏览器练习。托管版实时运行需内测权限和兼容的模型密钥。
+
+        StyleFuse
+        🆕面向学术写作的风格分析与改写工具，可参考范文调整表达，提供修改对照、局部重改及 Word 导出。
+
+        AI能做啥 · 中文提示词学习指南
+        🆕面向中文 AI 初学者的提示词学习指南，通过任务示例对照不同写法，说明目标、背景和交付要求的表达方式。
+
+        HSKWin
+        🆕HSK 3.0 一级至九级限时模拟测试，提供即时评分、逐题解析、词汇练习和 AI 作文批改。
+
+        海螺知物
+        🆕面向 0—6 岁儿童的睡前故事与 AI 绘本网站，提供年龄分级故事、插画绘本、英文点读和打印。
+
+        3D Solar System
+        🆕浏览器端交互太阳系模拟器，支持真实或压缩尺度及公转动画，用于科普与课堂展示，无需安装。
+
+        优秀雅思
+        提供雅思听力、阅读、写作与口语在线练习和备考支持。
+
+        优秀 PTE
+        提供 PTE 口语、写作等能力的在线练习、模拟考试与备考支持。
+
+[返回分类导航](#categories)
+
+营销、商业与客户服务 (14)
+
+        图标站点简介
+
+         LLM+RAG，支持Showdoc批量导入
+        Empower Your Business with LLM & RAG。快速搭建企业知识机器人，实现数据获取与深度挖掘的加速
+
+         得理法律大模型
+        基于法律大模型开发的智慧法律系统 为用户提供“AI+律师”的解决方案
+
+        曜道媒介 · GEO 检测与优化
+        🆕面向品牌的 AI 搜索可见度与内容优化服务，提供品牌资料梳理、公开引用核对、内容结构调整与分阶段复测。
+
+        Frank AI Researcher
+        🆕AI 客户访谈与用户研究工具，可组织语音访谈、整理访谈记录，并分析主题和情绪。
+
+        红鸦 AI（RedYA）
+        🆕小红书图文营销与内容运营工具，支持从主题、参考链接或商品图生成标题、正文和配图大纲，并提供批量配图、Live 实况图文和敏感词检测。
+
+        AmzDL
+        🆕面向亚马逊商品素材整理的 Chrome 和 Edge 扩展，可下载商品视频、高清图片，并将评论导出为 Excel。
+
+        ShopEDown
+        🆕面向 Shopee 商品素材整理的 Chrome 扩展，可保存商品视频和原尺寸图片，并将评论导出为 Excel，按商品整理到独立文件夹。
+
+        灵感蜂巢 PromptHive
+        🆕面向中文自媒体创作的 AI 提示词库，按平台与创作环节整理带变量槽位的结构化模板。
+
+        星云业务通
+        🆕连接 AI 工作入口与企业 ERP、CRM、OA 系统，支持自然语言查询、分析与业务办理，并提供授权、人工确认和审计。
+
+        奇荐GEO
+        🆕面向企业的 AI 搜索品牌监测与 GEO 分析工具，追踪品牌提及、竞品表现及引用来源，并保留回答与页面快照。
+
+        SocialEcho
+        面向出海企业和营销团队的全社媒 AI 工作台，支持内容、发布、客服、监听、分析与自动化。
+
+        Beepop
+        将单张 SKU 图片生成 Amazon 商品详情内容和可销售的商品图片。
+
+        TWTchat智能客服
+        集成在线客服、工单、群聊、远程协助、音视频与 AI 的全球化智能服务协作平台。
+
+        Jasper.AI
+        面向企业营销团队的 AI 副驾驶
+
+[返回分类导航](#categories)
+
+垂直应用与生活娱乐 (12)
+
+        图标站点简介
+
+        PolyBuzz
+        🆕AI 角色对话与角色创作。
+
+        Character.AI
+        😀
+
+        千里策 ApplyMentor
+        🆕面向求职者的开源本地工具，支持岗位整理、简历定制、投递跟踪和面试练习，可选用 AI，官网提供示例演示。
+
+        ZeroAi
+        🆕16688 平台上的第三方 AI 会员充值店铺，提供多种 AI 服务的订阅相关商品，交付方式和售后条件以店铺说明为准。
+
+        Sammi: AI Girlfriend
+        🆕安卓 AI 角色陪伴应用，支持文字聊天、语音互动、角色定制与剧情扮演；Google Play 可免费下载，含应用内购买。
+
+        苏哲AI
+        🆕面向中文用户的 AI 会员开通平台，提供 ChatGPT、Gemini 等会员服务，支持支付宝付款与网页自助激活。
+
+        MemeBako 表情包图片大全
+        🆕表情包与网络热梗图片站，提供高清专题、贴纸、GIF、壁纸及在线表情包制作，支持免登录浏览和复制。
+
+        DisconfirmAI / 证伪AI
+        🆕面向投资研究的阅读与研究平台，整理公开信源、财报与数据，帮助寻找反面证据并构建研究框架，不执行自动交易。
+
+        Color Genius
+        🆕通过拖动 RGB 滑块还原目标颜色的浏览器色感测试小游戏，无需注册。
+
+        MESL 机场
+        🆕提供多地区节点的网络订阅服务，采用 BGP 入口与 IEPL/IPLC 中继，面向 AI 工具访问与日常网络需求。
+
+        DeepSeek酱语录
+        DeepSeek 娘化梗图库，支持瀑布流浏览、台词搜索、图片保存和分享图生成。
+
+        aigZero
+        提供 AI 内容检测、查重、事实核查与文本 Humanize 的在线工具。
+
+[返回分类导航](#categories)
+
+导航、资讯与社区 (60)
+
+        图标站点简介
+
+        Navtools.ai
+        人工智能工具导航站，探索最佳人工智能网站与工具
+
+        曼巴比特
+        为每项任务找到完美的人工智能工具。
+
+        Gpt Demo
+        😄ChatGPT、生成式 AI 和 GPT 应用程序
+
+        Toolkitly
+        Toolkitly: AI Tools for Productivity & Innovation
+
+        AI Tools Saver
+        AI Tools Saver 是一个全球 AI 软件优惠与精选目录，覆盖 40+ 类别（如 AI 图像生成、聊天机器人、文本写作与照片编辑等），帮助你快速比较并领取真实可用的折扣，免费使用。
+
+        Startup Ai Tools
+        Browse Best AI Tools Directory in 40+ categories like ai content detection, plagiarism tools, ai tools like chatgpt, generative ai, chatbot builder, ai no code website builder and much more ai tools.
+
+         AI TOP100
+        AI TOP100是国内专业的AI工具，资讯，AIGC大赛，AI视频创作平台
+
+        https://www.bitaigpt.com/
+        比特智能AI导航
+
+        MeoAI
+        17000＋AI工具导航 | 全球AI工具集合 | 免费AI工具 | 专注AI人工智能
+
+        ai导航-好导航94c
+        ai导航-好导航94c,chatgpt镜像,ai画画,免费ai工具集网站,你的ai助手,为你收集国内外aigc软件服务网址导航
+
+        Tool List Ai
+        Find the best AI tools for every task
+
+        MCPX Windows 图文教程
+        🆕Anagnoraxis 发布的中文第三方指南，介绍 MCPX 在 Windows 上的安装、连接、目录权限和操作验收。
+
+        SaaSCity
+        🆕以交互式城市地图展示新发布的 SaaS 和 AI 产品，可浏览每周发布、参与投票或提交产品。
+
+        小豆实战蓝皮书
+        🆕豆包小豆的非官方中文图解指南，介绍开通步骤，并通过截图演示定时提醒、商品盯价和用会议记录整理周报。
+
+        资料星球 · AI 与编程资料目录
+        🆕按主题浏览中文 AI 与编程学习资料的索引，提供条目介绍和目录预览，领取方式以各条目页面为准。
+
+        Creati.ai
+        🆕多语言 AI 工具、智能体与 MCP 导航目录，支持按任务和平台查找工具，提供 AI 资讯与排行。
+
+        Rise of Machine
+        🆕面向创作者与中小企业的 AI 工具导航，通过智能体整理工具，支持按类别浏览、搜索和收藏。
+
+        AI Tools Radar
+        🆕AI 工具导航与产业资讯站，提供工具发现、产品对比、新闻、博客和每日 Newsletter。
+
+        AI Price Institute
+        🆕AI 服务价格与免费额度资讯站，整理官方价格、第三方 API 报价和额度信息，并提供数字订阅比价工具。
+
+        51发现导航
+        🆕中文 AI 工具导航，按任务整理工具，标注国内访问与免费情况，并提供工具对比和热榜。
+
+        WarpNav 曲速导航 · AI 模型应用导航
+        🆕中文 AI 应用导航，按视频、图像、文本、编码和多模态分类整理官方入口，并提供教程与技术科普。
+
+        探兔AI导航
+        🆕提供 AI 工具推荐与 AI 应用分类发现的中文导航站。
+
+        巨浪 AI
+        🆕面向模型 API 使用者的中文报价查询站，整理服务商公开价格与来源，并提供接入和故障排查指南。
+
+        听说了吗？（AnyMesgs）
+        🆕提供 AI 与科技资讯解读，说明事件与背景，支持中文、英文和日文，附原始来源与 RSS。
+
+        Nano Banana 指南
+        🆕整理 Nano Banana / Gemini 图像 API 用法和本地、离线替代方案的开发者资源指南。
+
+        DSH Meme Hub
+        DeepSeek Harness 社区插件导航站，收录插件、分类与每日 Star 排行榜。
+
+        OkkMax
+        AI 中转站点评与监测工具，用于在使用或充值前评估站点。
+
+        白嫖 BaiPiao
+        面向程序员的免费 AI API 额度、编程工具、算力和镜像站聚合导航。
+
+        YiceKit
+        中文 AI 工具导航与在线工具箱，覆盖写作、绘画、视频、编程、办公、营销和 SEO。
+
+        主流好用的AI镜像平台
+        [推广]官网一致、稳定、免费（GPT、Claude、Grok等）
+
+        未来百科
+        为发现全球优质AI工具产品而生
+
+        AIGC导航
+        生成式AI工具导航平台-全品类AI应用商店
+
+        AI导航网
+        精选AI人工智能工具
+
+        AIHub
+        发现最新优质AI工具
+
+        AI工具导航
+
+        AI Ddepot
+        Discover The Best New AI Tools
+
+        Creaitives.com
+        Browse the largest database of AI
+
+        Futurepedia
+        Discover what AI can do for you
+
+        TopTools
+        AI tools directory and discover the best AI tools
+
+        AI Tool Navigation
+        Discover the best AI tools
+
+        AI Valley
+
+        Future Tools
+        Find The Exact AI Tool For Your Needs
+
+        aiagc.com
+        😄AIAGC 导航
+
+        图钉AI导航网
+        😄
+
+        AI研究所
+
+        AI导航
+        最新最前沿的AI产品
+
+        深度导航
+        分享互联网最具价值的网站
+
+        图翼AI导航
+
+        优设AI导航
+        专业AIGC网站导航 - 热门AI工具每周更新
+
+        explainthis.io
+        AI 工具导航
+
+        easywithai.com
+
+        ai-bot.cn
+        😄
+
+        allthingsai.com
+
+        saasaitools.com
+
+        topai.tools
+
+        aitoolsdirectory.com
+
+        feizhuke.com
+
+        iforai.com
+
+        0mo.com
+
+        cooltools.top
+
+
+<!-- README_TRUNCATED -->

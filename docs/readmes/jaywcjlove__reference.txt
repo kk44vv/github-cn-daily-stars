@@ -1,0 +1,482 @@
+Quick Reference
+===
+
+这是一份为中文开发者整理的技术栈速查清单，基于英文版 [Reference](https://github.com/Randy8080/reference) 翻译扩展而来，新增了更多实用内容，旨在提升查阅效率与使用体验。欢迎分享你的清单，我会尽量搬运实现；如发现内容不妥，也可通过提交 [PR](https://github.com/jaywcjlove/reference/blob/main/CONTRIBUTING.md) 进行修复或完善。项目持续更新，欢迎参与贡献！
+
+## 赞助支持
+
+非常感谢一直以来支持我开源项目的朋友们！如果您认可我的工作，欢迎通过 [赞助](https://wangchujiang.com/#/sponsor) 我或下载并使用我开发的 [macOS 应用](https://wangchujiang.com/#/app) 来支持我。以下是我个人独立开发的 macOS 应用列表：
+
+  特别感谢：
+
+      Amical - 语音输入，让文字自然呈现。
+      按下快捷键，自然地说出你想表达的内容，文字会自动适配当前应用的格式。使用本地 AI 模型，支持离线运行，免费且开源。
+
+      Enconvo - 遍布整个 Mac 的 AI 智能体
+      它能看到您的屏幕，在您的应用中工作，并真正把事情做完。
+
+      getapps.cafe
+      60 多款原生 Mac 应用，涵盖实用工具、办公、创意和生产力等类别，全部在本地运行，确保你的数据永远不会离开你的设备。
+
+      ScreenSage Pro，在 macOS 上几分钟内录制精美的屏幕录像
+
+## 正在建设中...
+
+坑已挖，需要您的参与完善和[贡献](./docs/quickreference.md)！🙏
+
+[Ansible](./docs/ansible.md)
+[C#](./docs/cs.md)
+[Flask](./docs/flask.md)
+[FastAPI](./docs/fastapi.md)
+[Flutter](./docs/flutter.md)
+[Gitlab CI/CD](./docs/gitlab-ci.md)
+[Lua](./docs/lua.md)
+[NestJS](./docs/nestjs.md)
+[MATLAB](./docs/matlab.md)
+[Pytorch](./docs/pytorch.md)
+[Vue 3](./docs/vue.md)
+[R 语言](./docs/r.md)
+[Elixir](./docs/elixir.md)
+[Tauri](./docs/tauri.md)
+[Cisco 网络设备](./docs/cisco-devices.md)
+[Huawei 网络设备](./docs/huawei-devices.md)
+
+## AI
+
+[AI 工具](./docs/ai-tools.md)
+[ChatGPT](./docs/chatgpt.md)
+[Codex CLI](./docs/codex-cli.md)
+[Claude Code](./docs/claude.md)
+[Cursor CLI](./docs/cursor-cli.md)
+[Gemma 4](./docs/gemma4.md)
+[Gemini CLI](./docs/gemini-cli.md)
+[Grok CLI](./docs/grok-cli.md)
+[Grok](./docs/grok.md)
+
+## 编程
+
+[Bash](./docs/bash.md)
+[Powershell](./docs/powershell.md)
+[C 语言](./docs/c.md)
+[C#](./docs/cs.md)
+[C++](./docs/cpp.md)
+[Dart](./docs/dart.md)
+[Elixir](./docs/elixir.md)
+[Erlang](./docs/erlang.md)
+[Flutter](./docs/flutter.md)
+[Golang](./docs/golang.md)
+[GraphQL](./docs/graphql.md)
+[Hook](./docs/hook.md)
+[Java](./docs/java.md)
+[Julia](./docs/julia.md)
+[Kotlin](./docs/kotlin.md)
+[Kubernetes](./docs/kubernetes.md)
+[Helm](./docs/helm.md)
+[LaTeX](./docs/latex.md)
+[Laravel 8](./docs/laravel.md)
+[Leaf](./docs/leaf.md)
+[Lua](./docs/lua.md)
+[Markdown](./docs/markdown.md)
+[MATLAB](./docs/matlab.md)
+[Nix](./docs/nix.md)
+[PHP](./docs/php.md)
+[R 语言](./docs/r.md)
+[Ruby](./docs/ruby.md)
+[Rust](./docs/rust.md)
+[Scala](./docs/scala.md)
+[Swift](./docs/swift.md)
+[SwiftUI](./docs/swiftui.md)
+[Spring Boot](./docs/springboot.md)
+[Minio](./docs/minio.md)
+
+## Docker
+
+[Docker](./docs/docker.md)
+[Docker Compose](./docs/docker-compose.md)
+[Dockerfile](./docs/dockerfile.md)
+
+## 配置
+
+[INI](./docs/ini.md)
+[JSON](./docs/json.md)
+[TOML](./docs/toml.md)
+[YAML](./docs/yaml.md)
+
+## 前端
+
+[前端导航](./docs/feds.md)
+[Emmet](./docs/emmet.md)
+[ES 6](./docs/es6.md)
+[HTML](./docs/html.md)
+[HTML Canvas](./docs/canvas.md)
+[JavaScript](./docs/javascript.md)
+[jQuery](./docs/jquery.md)
+[Next.js](./docs/nextjs.md)
+[RxJS](./docs/rxjs.md)
+[React](./docs/react.md)
+[React Router](./docs/reactrouter.md)
+[TypeScript](./docs/typescript.md)
+[Vue 2](./docs/vue2.md)
+[Vue 3](./docs/vue.md)
+[ htmx](./docs/htmx.md)
+[Pinia](./docs/pinia.md)
+
+## CSS
+
+[CSS 3](./docs/css.md)
+[Styled Components](./docs/styled-components.md)
+[Stylus](./docs/stylus.md)
+[Sass](./docs/sass.md)
+[Less.js](./docs/lessjs.md)
+[Tailwind CSS](./docs/tailwindcss.md)
+[StyleX](./docs/stylex.md)
+
+## 客户端
+
+[Electron](./docs/electron.md)
+[React Native](./docs/react-native.md)
+[Tauri](./docs/tauri.md)
+[Wails](./docs/wails.md)
+
+## Nodejs
+
+[Express.js](./docs/expressjs.md)
+[Ejs](./docs/ejs.md)
+[Jest](./docs/jest.md)
+[Koa.js](./docs/koajs.md)
+[Lerna](./docs/lerna.md)
+[npm](./docs/npm.md)
+[NestJS](./docs/nestjs.md)
+[PM2](./docs/pm2.md)
+[package.json](./docs/package.json.md)
+[Yarn](./docs/yarn.md)
+[nvm](./docs/nvm.md)
+[pnpm](./docs/pnpm.md)
+[Bun](./docs/bun.md)
+
+## Python
+
+[Python](./docs/python.md)
+[Django](./docs/django.md)
+[Flask](./docs/flask.md)
+[FastAPI](./docs/fastapi.md)
+[Pytorch](./docs/pytorch.md)
+[Jupyter](./docs/jupyter.md)
+[Conda](./docs/conda.md)
+[pip](./docs/pip.md)
+[uv](./docs/uv.md)
+
+## 命令
+
+[ADB, Android Debug Bridge](./docs/adb.md)
+[Ansible](./docs/ansible.md)
+[Awk](./docs/awk.md)
+[Curl](./docs/curl.md)
+[Chmod](./docs/chmod.md)
+[Chown](./docs/chown.md)
+[Cron](./docs/cron.md)
+[CMake](./docs/cmake.md)
+[CMD](./docs/cmd.md)
+[.NET CLI](./docs/dotnet-cli.md)
+[Find](./docs/find.md)
+[FFmpeg](./docs/ffmpeg.md)
+[FTP](./docs/ftp.md)
+[Gdb](./docs/gdb.md)
+[Glances](./docs/glances.md)
+[Grep](./docs/grep.md)
+[Htop](./docs/htop.md)
+[iptables](./docs/iptables.md)
+[jq](./docs/jq.md)
+[Justfile](./docs/justfile.md)
+[Lsof](./docs/lsof.md)
+[Make](./docs/make.md)
+[Netstat](./docs/netstat.md)
+[Netcat](./docs/netcat.md)
+[OpenSSL](./docs/openssl.md)
+[ps](./docs/ps.md)
+[Pandoc](./docs/pandoc.md)
+[Sed](./docs/sed.md)
+[Systemd](./docs/systemd.md)
+[SSH](./docs/ssh.md)
+[Screen](./docs/screen.md)
+[Sysdig](./docs/sysdig.md)
+[Tmux](./docs/tmux.md)
+[Taskset](./docs/taskset.md)
+[tar](./docs/tar.md)
+[7zip](./docs/7zip.md)
+[Yazi](./docs/yazi.md)
+[Zip](./docs/zip.md)
+
+## 工具
+
+[Emacs](./docs/emacs.md)
+[Linux Command](./docs/linux-command.md)
+[Mitmproxy](./docs/mitmproxy.md)
+[nginx](./docs/nginx.md)
+[RegEx 正则表达式](./docs/regex.md)
+[Semver 语义化版本](./docs/semver.md)
+[Vim](./docs/vim.md)
+[XPath](./docs/xpath.md)
+
+## 软件包管理器
+
+[APT](./docs/apt.md)
+[Conan](./docs/conan.md)
+[CocoaPods](./docs/cocoapods.md)
+[Cargo](./docs/cargo.md)
+[Homebrew](./docs/homebrew.md)
+[Pacman](./docs/pacman.md)
+[YUM](./docs/yum.md)
+[SDKMAN](./docs/sdkman.md)
+
+## Git 版本控制
+
+[Git](./docs/git.md)
+[Github](./docs/github.md)
+[Github Copilot](./docs/github-copilot.md)
+[Github CLI](./docs/github-cli.md)
+[Github Actions](./docs/github-actions.md)
+[Gitlab CI/CD](./docs/gitlab-ci.md)
+[Subversion (SVN)](./docs/subversion.md)
+
+## 数据库
+
+[MySQL](./docs/mysql.md)
+[MongoDB](./docs/mongodb.md)
+[Oracle](./docs/oracle.md)
+[PostgreSQL](./docs/postgres.md)
+[Redis](./docs/redis.md)
+[Elasticsearch](./docs/elasticsearch.md)
+[Neo4j](./docs/neo4j.md)
+[SQLite](./docs/sqlite.md)
+
+## 网络设备
+
+[Cisco 网络设备](./docs/cisco-devices.md)
+[Huawei 网络设备](./docs/huawei-devices.md)
+
+## 快捷键 - 创意设计
+
+[Adobe Lightroom](./docs/adobe-lightroom.md)
+[Adobe Photoshop](./docs/adobe-photoshop.md)
+[Adobe Illustrator](./docs/adobe-illustrator.md)
+[Adobe XD](./docs/adobe-xd.md)
+[Adobe After Effects](./docs/adobe-ae.md)
+[Adobe Premiere](./docs/adobe-pr.md)
+[Blender](./docs/blender.md)
+[CorelDRAW](./docs/coreldraw.md)
+[Figma](./docs/figma.md)
+[Sketch](./docs/sketch.md)
+
+## 快捷键 - 开发工具 / IDE
+
+[Android Studio](./docs/android-studio.md)
+[IntelliJ IDEA](./docs/intelli-j-idea.md)
+[PyCharm](./docs/pycharm.md)
+[PhpStorm](./docs/phpstorm.md)
+[Sublime Text](./docs/sublime-text.md)
+[VSCode](./docs/vscode.md)
+[WebStorm](./docs/webstorm.md)
+[Xcode](./docs/xcode.md)
+[Zed](./docs/zed.md)
+
+## 快捷键 - 其它
+
+[Firefox](./docs/firefox.md)
+[Google Chrome](./docs/google-chrome.md)
+[Vimium](./docs/vimium.md)
+[Finder](./docs/finder.md)
+[Gmail](./docs/gmail.md)
+[Gitlab](./docs/gitlab.md)
+[Twitter(X)](./docs/twitter.md)
+
+## 其它
+
+[Quick Reference](./docs/quickreference.md)
+[Aspect Ratio](./docs/aspect-ratio.md)
+[ASCII Code](./docs/ascii-code.md)
+[Excel 函数](./docs/excel-fn.md)
+[Symbol Code](./docs/symbol-code.md)
+[Colors Named](./docs/colors-named.md)
+[Google Search](./docs/google-search.md)
+[HTTP 状态码](./docs/http-status-code.md)
+[HTML 字符实体](./docs/html-char.md)
+[ISO-3166 国家代码](./docs/iso-3166-1.md)
+[ISO-639 语言代码](./docs/iso-639-1.md)
+[Emoji](./docs/emoji.md)
+[MIME types](./docs/mime.md)
+[Resolutions](./docs/resolutions.md)
+[时区列表](./docs/time-zones.md)
+[常见端口对照](./docs/ports.md)
+
+## 看到缺少什么了吗？
+
+上面的列表没有看到你想要的？ 您是否正在寻找一些备忘清单或参考资料，或者您有一些片段备忘清单要分享，这是一个最好的机会！
+
+[`请求添加备忘单(速查表)`](https://github.com/jaywcjlove/reference/issues/new?template=cheatsheet-request.yml)
+[`我有一张备忘单(速查表)`](https://github.com/jaywcjlove/reference/blob/main/CONTRIBUTING.md)
+
+## 感谢所有贡献者
+
+请参阅 [Quick Reference](./docs/quickreference.md) 了解如何开始。一如既往，感谢我们出色的[贡献者](https://github.com/jaywcjlove/reference/graphs/contributors)！
+
+[贡献者](https://github.com/jaywcjlove/reference/graphs/contributors)列表，由 [contributors](https://github.com/jaywcjlove/github-action-contributors) 根据提交次数的先后顺序自动生成
+
+## 国内镜像网站
+
+由于中国国内访问，时常打不开，你可以访问下面镜像网站(国内打不开的不再收录)。推荐自己的[镜像网站](https://github.com/jaywcjlove/reference/discussions/206#discussion-4625735)
+
+[vzservice.top](https://ref.vzservice.top)
+[baiyapeng.cc](https://ref.cc.baiyapeng.cc)
+[stacktao.cn](https://ref.stacktao.cn)
+[chanlun.pro](https://ref.chanlun.pro)
+[ljdyjh.cn](https://ref.ljdyjh.cn)
+[szsyw.cn](https://projects.szsyw.cn/reference/)
+[hanauta.icu](https://ref.hanauta.icu)
+[doc.xyz.sb](https://doc.xyz.sb)
+[quickref.cn](https://quickref.cn)
+[axchen.top](https://ref.tool.axchen.top)
+[tamamo.top](https://ref.tamamo.top)
+[sakuraovo.site](https://quick-re.site-ali.sakuraovo.site)
+[nyanon.online](https://quick-re.nyanon.online)
+[78888889.xyz](https://reference.78888889.xyz)
+[pusukeji.com](https://reference.pusukeji.com/)
+[magese.com](https://ref.magese.com)
+[doraemon.press](https://reference.doraemon.press/)
+[foreverlink.love](https://reference.foreverlink.love)
+[xod.cc](https://ref.xod.cc)
+[jhao.me](http://reference.jhao.me/)
+[maoo.me](https://note.maoo.me)
+[luckyits.com](https://ref.luckyits.com/)
+[http418.org](https://devref.http418.org)
+[ylmty.cc](https://docs.ylmty.cc)
+[mingming.dev](https://ref.mingming.dev)
+[itzcy.com](https://reference.itzcy.com/)
+[ref.v-ta.com](https://ref.v-ta.com)
+[eryajf.net](https://ref.eryajf.net/)
+[isteed.cc](https://ref.isteed.cc/)
+[666666.dev](https://cheat.666666.dev)
+[ref.srebro.cn](https://ref.srebro.cn)
+[guoxudong.io](https://reference.guoxudong.io/)
+[terryyoung.cn](http://ref.terryyoung.cn/)
+[quickref.binscor.top](https://quickref.binscor.top)
+[zone.id](https://cyref.zone.id/)
+[aibk.cn](https://quickref.aibk.cn)
+[docflow.cn](https://ref.docflow.cn)
+[quickref.hestudio.net](https://quickref.hestudio.net)
+[qiubit.cc](http://ref.qiubit.cc)
+[moeyuuko.com](https://ref.moeyuuko.com/)
+[haah.net](https://ref.haah.net)
+[ownit.top](https://memo.ownit.top)
+[laoleng.vip](http://bbs.laoleng.vip/reference/)
+[if010.com](https://quickref.if010.com/)
+[cms.im](https://quickref.cms.im/)
+[itcent.cn](https://code.itcent.cn/)
+[coolxy.top](https://refer.coolxy.top)
+[kclouder.cn](https://www.kclouder.cn/reference)
+[xalaok.top](https://ref.xalaok.top)
+[hao.kim](https://ref.hao.kim)
+[tool.sakura.vin](https://tool.sakura.vin/ref/)
+[chenchen.site](https://img.chenchen.site/reference/)
+[jgeek.cn](http://reference.jgeek.cn/)
+[gaojs.com.cn](https://study.gaojs.com.cn)
+[15926.tech](https://ref.15926.tech)
+[okhk.net](https://ref.okhk.net)
+[wdft.com](https://ref.wdft.com)
+[likui.info](https://r.likui.info)
+[ruiange.work](https://code.ruiange.work/)
+[denganliang.com](https://ref.denganliang.com)
+[ivanz.cc](https://ref.ivanz.cc)
+[dev6.site](https://ref.dev6.site/)
+[zishu.me](https://ref.zishu.me/)
+[sucan2233.cn](http://reference.sucan2233.cn)
+[bobh.cool](https://quickref.bobh.cool)
+[tangwudi.com](https://doc.tangwudi.com)
+[osz.icu](https://ref.osz.icu/)
+[docs.willxup.top](https://docs.willxup.top)
+[wangchunfei.com](https://ref.wangchunfei.com/)
+[object.cool](https://r.object.cool)
+[jeremyjone.com](https://ref.jeremyjone.com/)
+[gistudy.net](https://reference.gistudy.net/)
+[deyout.com](https://ref.deyout.com)
+[const.team](https://reference.const.team)
+[liamng.de](https://refer.liamng.de)
+[zcsk18.cn](https://reference.zcsk18.cn/)
+[hhxyrk.icu](http://hhxy.hhxyrk.icu/)
+[vhcffh.com](https://docs.vhcffh.com)
+[childish.vip](https://reference.childish.vip)
+[hackshen.com](https://reference.hackshen.com)
+[afetera.top](https://note.afetera.top)
+[trtuaazz.com](https://reference.trtuaazz.com)
+[anhaoyang.com](http://dev-doc.anhaoyang.com/)
+[xxcxx.lat](https://xxcxx.lat/)
+[fishlee.net](https://cr.fishlee.net/)
+[yunshangmanyou.com](https://quick.yunshangmanyou.com)
+[xiaokaixuan.com](https://xiaokaixuan.com/xkx/rq/index.html)
+[opzz.top](https://reference.opzz.top)
+[songbaixin.xin](https://home.songbaixin.xin:26009/)
+[dev.bi](https://dev.bi)
+[ecdata.cn](http://ref.ecdata.cn)
+[cnxiaobai.com](https://quickref.cnxiaobai.com)
+[web.app](https://reference-f1cf1.web.app)
+[OneNAS.space](https://ref.onenas.space)
+[leonus.cn](https://ref.leonus.cn/)
+[taotaome.com](http://www.taotaome.com/)
+[hurcaguari.top](https://help.hurcaguari.top)
+[cutterman.cn](https://blog.cutterman.cn/reference/index.html)
+[notes-bin.top](https://notes-bin.top:10443)
+[dongdong741236.cn](https://code.dongdong741236.cn/)
+[reference-vz.pages.dev](https://reference-vz.pages.dev)
+[000.moe](https://ref.000.moe)
+
+下面网站暂时飞走了
+
+[lideshan.top](https://dev.lideshan.top/)
+[94vessel.com](https://book.94vessel.com)
+[7yueee.cn](https://memo.7yueee.cn/)
+[maisblog.cn](https://reference.maisblog.cn/)
+[ruochen.net](https://dev.ruochen.net/)
+[cizai.io](https://reference.cizai.io)
+[alomerry.com](https://ref.alomerry.com)
+[pages.dev](https://reference-bk9.pages.dev/)
+[hrzweb.xyz](https://r.hrzweb.xyz)
+[zsccodelnc.cn](https://zsccodelnc.cn/coderef/)
+[jeffjade.com](https://codehelp.jeffjade.com)
+[fifo.site](https://ref.fifo.site)
+[longdada.me](https://ref.longdada.me)
+[chenze.cloud](https://quick.chenze.cloud)
+[lzzzt.cn](https://ref.lzzzt.cn)
+[fifo.site](https://ref.fifo.site)
+[longdada.me](https://ref.longdada.me)
+[btaw.cn](https://btaw.cn/qr)
+[lzw.me](https://lzw.me/x/reference/)
+[kjchmc.cn](https://ref.kjchmc.cn/)
+[quickreference.pages.dev](https://quickreference.pages.dev/)
+[surcode.cn](https://ref.surcode.cn)
+[xushanxiang.com](https://xushanxiang.com/ref/)
+[mmoke.com](https://ref.mmoke.com)
+[dbyun.net](https://www.dbyun.net/reference/index.html)
+[xiechengqi.top](https://ref.xiechengqi.top)
+[bingchunmoli.com](https://reference.bingchunmoli.com/)
+[131414.xyz](https://reference.131414.xyz/)
+
+如果你有资源，可以很方便地 [部署 web 版](https://github.com/jaywcjlove/reference/issues/102#issue-1451649637)，这一过程非常简单。只需要克隆 [gh-pages](https://github.com/jaywcjlove/reference/tree/gh-pages) 分支的代码到你的静态服务即可。你还可以使用 [docker](https://hub.docker.com/r/wcjiang/reference) 快捷部署 web 版，或者直接一键部署到 [Netlify](https://app.netlify.com/start/deploy?repository=https://github.com/jaywcjlove/reference)。
+
+## 其它资源
+
+- [Quick Reference for VSCode](https://marketplace.visualstudio.com/items?itemName=jackiotyu.quick-reference) 由 [jackiotyu](https://github.com/jackiotyu/vscode-quick-reference) 提供
+- [懒猫微服应用商店](https://appstore.lazycat.cloud/#/shop/detail/io.zeroc.app.quickref)
+
+## 开发
+
+```sh
+# 克隆仓库
+$ git clone https://github.com/jaywcjlove/reference.git
+$ npm install          # 安装依赖
+$ npm start            # 启动监听，实时生成 HTML
+$ open dist/index.html # 在浏览器打开生成 HTML
+```
+
+## License
+
+MIT © [Kenny Wong](https://github.com/jaywcjlove)

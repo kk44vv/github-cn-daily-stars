@@ -1,30 +1,13 @@
-<div align="center">
-
-<img src="docs/assets/rea-logo.png" alt="REA: Reverse Engineer Anything logo" width="200">
-
 # REA: Reverse Engineer Anything
 
 **See a feature you like. Understand how it works, down to the binary level.**
 
-Ask your coding agent about an app, a game or a website. REA lets it look inside,<br />
+Ask your coding agent about an app, a game or a website. REA lets it look inside,
 explain how a feature works, show the evidence, and build a version for your project.
 
-[![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](https://github.com/morluto/rea/stargazers)
-[![Monthly npm downloads](https://img.shields.io/npm/dm/rea-agents?style=flat-square&label=npm%20downloads)](https://www.npmjs.com/package/rea-agents)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](LICENSE)
-[![skills.sh](https://skills.sh/b/morluto/rea?style=flat-square)](https://skills.sh/morluto/rea/reverse-engineer-anything)
+**English** · [简体中文](docs/readme/README_zh.md) · [繁體中文](docs/readme/README_zh-TW.md) · [日本語](docs/readme/README_ja.md) · [한국어](docs/readme/README_ko.md) · [Türkçe](docs/readme/README_tr.md) · [Русский](docs/readme/README_ru.md) · [Tiếng Việt](docs/readme/README_vi.md) · [ไทย](docs/readme/README_th.md) · [Deutsch](docs/readme/README_de.md) · [Español](docs/readme/README_es.md) · [Français](docs/readme/README_fr.md) · [Українська](docs/readme/README_uk.md) · [Polski](docs/readme/README_pl.md) · [Português (Brasil)](docs/readme/README_pt-BR.md) · [العربية](docs/readme/README_ar.md) · [فارسی](docs/readme/README_fa.md) · [Bahasa Indonesia](docs/readme/README_id.md) · [Italiano](docs/readme/README_it.md) · [Ελληνικά](docs/readme/README_el.md) · [മലയാളം](docs/readme/README_ml.md) · [Roman Urdu](docs/readme/README_ur-Latn.md) · [Română](docs/readme/README_ro.md) · [Български](docs/readme/README_bg.md) · [हिन्दी](docs/readme/README_hi.md) · [Nederlands](docs/readme/README_nl.md) · [বাংলা](docs/readme/README_bn.md)
 
-<sub>**English** · [简体中文](docs/readme/README_zh.md) · [繁體中文](docs/readme/README_zh-TW.md) · [日本語](docs/readme/README_ja.md) · [한국어](docs/readme/README_ko.md) · [Türkçe](docs/readme/README_tr.md) · [Русский](docs/readme/README_ru.md) · [Tiếng Việt](docs/readme/README_vi.md) · [ไทย](docs/readme/README_th.md) · [Deutsch](docs/readme/README_de.md) · [Español](docs/readme/README_es.md) · [Français](docs/readme/README_fr.md) · [Українська](docs/readme/README_uk.md) · [Polski](docs/readme/README_pl.md) · [Português (Brasil)](docs/readme/README_pt-BR.md) · [العربية](docs/readme/README_ar.md) · [فارسی](docs/readme/README_fa.md) · [Bahasa Indonesia](docs/readme/README_id.md) · [Italiano](docs/readme/README_it.md) · [Ελληνικά](docs/readme/README_el.md) · [മലയാളം](docs/readme/README_ml.md) · [Roman Urdu](docs/readme/README_ur-Latn.md) · [Română](docs/readme/README_ro.md) · [Български](docs/readme/README_bg.md) · [हिन्दी](docs/readme/README_hi.md) · [Nederlands](docs/readme/README_nl.md) · [বাংলা](docs/readme/README_bn.md)</sub>
-
-<a href="https://rea.tools/get-started/"><img alt="Get started" src="https://img.shields.io/badge/Get%20started-4493F8?style=for-the-badge" height="40"></a> <a href="https://discord.gg/GkcryMnJDM"><img alt="Join us on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a> <a href="https://x.com/intent/follow?screen_name=reatools"><img alt="Follow REA on X" src="https://img.shields.io/badge/Follow%20us%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" height="40"></a>
-
-<br />
-
-<img src="docs/assets/readme/hero.jpg" alt="Your coding agent asks REA what /usr/bin/true does. REA opens it in Hopper, finds the entry point at 0x100000368, and shows the two instructions: mov w0, #0x0 and ret. The program reports success and exits." width="1000" />
-
-<sub>REA opening a real program in Hopper for an agent. The answer comes with the instructions behind it.</sub>
-
-</div>
+REA opening a real program in Hopper for an agent. The answer comes with the instructions behind it.
 
 ## What REA does
 
@@ -77,28 +60,20 @@ the evidence REA returned and how the result was checked.
 
 ### Dinosaur game: change how fast it runs
 
-<a href="https://rea.tools/examples/dino-lab/"><img src="docs/assets/readme/dino.jpg" alt="The rebuilt dinosaur game mid-jump with a speed slider, next to the agent's answer: the speed starts at 6 and grows by 0.001 each update while it is below 13." width="800" /></a>
-
 Find the rule that makes the game speed up, then rebuild it with a speed slider.
 [Play the rebuilt game](https://rea.tools/examples/dino-lab/)
 
 ### Notion: follow a copy from the page to the clipboard
-
-<a href="https://rea.tools/showcase/notion/"><img src="docs/assets/readme/notion.jpg" alt="The path of Notion's copy action, from the page through the preload and main process to Electron's clipboard, joined by the notion:clipboard:write channel." width="800" /></a>
 
 Trace how Notion's desktop app copies text and HTML, step by step, with the
 code at each step. [Read the case study](https://rea.tools/showcase/notion/)
 
 ### Aegis: rebuild an Android app's login codes
 
-<a href="https://rea.tools/showcase/aegis/"><img src="docs/assets/readme/aegis.jpg" alt="A demo that turns a clock time into a 30-second block and a six-digit code, next to the agent's answer: the app mixes the block number with the account key." width="800" /></a>
-
 Find how the Aegis authenticator makes its six-digit login codes, then rebuild
 the calculation with a clock you can move. [Read the case study](https://rea.tools/showcase/aegis/)
 
 ### DX-Ball: recover a game's sound panning
-
-<a href="https://rea.tools/showcase/dx-ball/"><img src="docs/assets/readme/dx-ball.jpg" alt="The DX-Ball sound-pan calculation, from the function at 0x00406400 to maintained C code checked against 3,205 original cases." width="800" /></a>
 
 Recover how a brick's position sets where you hear the hit, and check the
 rebuilt C against the original in 3,205 cases.
@@ -107,15 +82,11 @@ rebuilt C against the original in 3,205 cases.
 
 ### CTF: solve a flag checker
 
-<a href="https://rea.tools/showcase/ctf/"><img src="docs/assets/readme/ctf.jpg" alt="One of the flag checker's masks selecting a single position, next to the agent's answer: 26 masks give 26 equations, and solving them gives the flag." width="800" /></a>
-
 Find the checks in DownUnderCTF's masked squares challenge, turn them into
 equations, and confirm the flag with the original program.
 [Read the case study](https://rea.tools/showcase/ctf/)
 
 ### TH04: recover a DOS game's bullet rings
-
-<a href="https://rea.tools/showcase/th04/"><img src="docs/assets/readme/th04.jpg" alt="Two 16-bullet rings, one fixed and one aimed at the player, spaced 16 angle units apart." width="800" /></a>
 
 Find how the PC-98 game spaces a ring of bullets and aims it at the player.
 [Read the case study](https://rea.tools/showcase/th04/) ·
@@ -140,16 +111,12 @@ question, and what you found.
 
 Agents connect to REA through MCP, and the command-line tool runs the same steps.
 
-<a id="current-status"></a>
-
 ## What you can analyze
 
 REA covers native binaries, JavaScript and Electron apps, websites, .NET
 assemblies, Android apps, firmware, and recorded runtime and network activity.
 See [supported targets and requirements](docs/reference/supported-targets.md)
 and the [guides](https://rea.tools/guides/).
-
-<a id="choosing-a-deep-analysis-provider"></a>
 
 For native decompilation, choose a provider that supports your target format
 and host OS. See [choosing a deep analysis provider](docs/reference/supported-targets.md#choosing-a-deep-analysis-provider).
@@ -198,18 +165,6 @@ development setup and checks, and the [testing guide](docs/development/testing.m
 for verification lanes.
 
 Thanks to everyone using REA, reporting bugs, testing builds, and contributing fixes.
-
-<a href="https://rea.tools/contributors/">
-  <img src="website/public/contributors/avatars.png" alt="REA contributors" />
-</a>
-
-<a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
-    <img alt="REA GitHub star history" src="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
-  </picture>
-</a>
 
 ## Disclaimer
 

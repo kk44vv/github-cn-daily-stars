@@ -1,0 +1,1723 @@
+# Awesome Free ChatGPT
+
+> 4 月 1 日，OpenAI 宣布可以不登录即可使用 ChatGPT 3.5，参阅 [Start using ChatGPT instantly](https://openai.com/blog/start-using-chatgpt-instantly)。
+
+🎁 免费的 ChatGPT ()() 镜像网站列表，以及更多免费资源，持续更新。
+
+此处列出的网站均来源于互联网，请注意不要在这些网站上输入任何个人敏感信息。
+
+🌈 欢迎贡献
+
+- [添加镜像站点](https://github.com/LiLittleCat/awesome-free-chatgpt/issues/new?assignees=LiLittleCat&labels=&projects=&template=%E6%B7%BB%E5%8A%A0%E9%95%9C%E5%83%8F%E7%AB%99%E7%82%B9.md&title=%E6%B7%BB%E5%8A%A0%E9%95%9C%E5%83%8F%E7%AB%99%E7%82%B9)
+- [反馈站点失效](https://github.com/LiLittleCat/awesome-free-chatgpt/issues/new?assignees=LiLittleCat&labels=&projects=&template=%E5%8F%8D%E9%A6%88%E7%AB%99%E7%82%B9%E5%A4%B1%E6%95%88.md&title=%E5%8F%8D%E9%A6%88%E7%AB%99%E7%82%B9%E5%A4%B1%E6%95%88)
+- 更多(todo)
+
+如果您发现此项目有用，不要忘记 star 🌟，您的支持是我前进的动力。
+
+---
+
+|                                                                                        🏆 赞助商 🏆                                                                                         |
+  |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|                                                  👉 [RawChat 公益站点](https://chatgptplus.cn) RawChat 公益站点，免费 GPT4，免费 Claude3.5，无需登录，打开即用。                                                  |
+|     👉 [heck.ai](https://heck.ai) 是完全免费的 ChatGPT AI 搜索。支持 Claude 3.7 Sonnet & GPT 4.5，支持不限量免费 GPT-4o，DeepSeek v3。支持联网问答，上传图片，深度思考。不需要登陆。点击 [heck.ai](https://heck.ai) 立刻尝试 [Ulimited Free ChatGPT](https://heck.ai) 。    |
+
+---
+
+## 目录
+
+* [Awesome Free ChatGPT](#awesome-free-chatgpt)
+  * [目录](#目录)
+  * [💬 ChatGPT 镜像列表](#-chatgpt-镜像列表)
+  * [🗨️ ChatGPT 替代方案](#-chatgpt-替代方案)
+  * [📚 更多...](#-更多)
+    * [💿 构建你自己的 ChatGPT 镜像](#-构建你自己的-chatgpt-镜像)
+    * [💡 提示词（Prompt）](#-提示词prompt)
+    * [📝 自建内容库](#-自建内容库)
+    * [💻 开发者工具](#-开发者工具)
+    * [🌟 Star History](#-star-history)
+    * [💞 Contributors](#-contributors)
+
+## 💬 ChatGPT 镜像列表
+
+> 注：
+>
+> 1. 排序规则，见 [#80](https://github.com/LiLittleCat/awesome-free-chatgpt/discussions/80)
+> 2. 标签含义
+>    - 🆓完全免费，打开即用
+>    - 🔓有免费额度
+>    - 🔒需要登陆
+>    - 🔑需要输入 API Key
+>    - 💰需要充值
+>    - 👀需要关注公众号
+>    - 💪支持 GPT4
+>    - 🧰不仅仅是 Chat，支持其他模型或其他功能
+>    - 🌎需要国际网络
+>    - 🏆赞助商
+
+        序号
+        网站
+        标签
+        添加时间
+        备注
+
+            1
+             https://heck.ai
+
+                        🏆
+                        🆓
+                        💪
+                        🧰
+
+            2024-12-21
+
+完全免费无登录，支持 Claude 3.7 Sonnet & GPT 4.5，不限量支持 GPT-4o，DeepSeek V3，支持联网问答，上传图片，深度思考。
+
+            2
+             https://freegpt.es
+
+                        🏆
+                        🆓
+                        💪
+                        🧰
+
+            2024-10-11
+            免费ChatGPT，支持免费画图和上传文件，无需登录。
+模型支持：
+gpt-4o-mini、gpt-4o、gpt-4o-all、gpt-4、gpt-4-all、o3-mini、claude、gemini、grok、deepseek 等。
+
+            3
+             https://chat5.aiyunos.top
+
+                        🏆
+                        🆓
+                        💪
+                        🧰
+
+            2023-11-15
+
+            4
+             https://ai.wendabao.net
+
+                        🏆
+                        🆓
+                        💪
+
+            2024-02-04
+
+            5
+             https://link.fuckicoding.com/
+
+                        🆓
+                        💪
+                        🧰
+
+            2024-07-23
+
+            6
+             https://myai.asia/
+
+                        🆓
+                        💪
+                        🧰
+
+            2024-06-23
+
+            7
+             https://chatgptgratis.eu/
+
+                        🆓
+                        💪
+
+            2024-09-27
+
+            8
+             https://easychat.fun/
+
+                        🆓
+                        💪
+
+            2024-09-04
+
+            9
+             https://free.netfly.top/
+
+                        🆓
+                        💪
+
+            2024-07-21
+
+            10
+             https://claude.free2gpt.xyz
+
+                        🆓
+                        💪
+
+            2024-07-05
+            免费 Claude 3.5 Sonnet，限 120 次/天
+
+            11
+             https://origin.eqing.tech/
+
+                        🆓
+                        💪
+
+            2024-06-27
+
+            12
+             https://www.yeschat.ai/zh-CN/gpt-4o
+
+                        🆓
+                        💪
+
+            2024-06-13
+
+            13
+             https://aitopk.com/
+
+                        🆓
+                        💪
+
+            2024-03-21
+
+            14
+             https://sharedchat.cn/shared.html
+
+                        🆓
+                        💪
+
+            2024-02-21
+
+            15
+             https://kelaode.ai/
+
+                        🆓
+                        🧰
+
+            2024-08-22
+            Claude 镜像站，有 pro 账号
+
+            16
+             https://chat.ai365vip.com/
+
+                        🆓
+                        🧰
+
+            2024-07-01
+
+            17
+             https://www.zxf7460.cn/
+
+                        🆓
+                        🔓
+                        💪
+                        🧰
+
+            2024-06-13
+
+            18
+             https://ai.myym.fun
+
+                        🆓
+                        💪
+                        🧰
+                        🌎
+
+            2024-06-06
+
+            19
+             https://www.ichat2019.com/
+
+                        🆓
+                        🔓
+                        💪
+                        🧰
+
+            2024-02-01
+
+            20
+             http://nmwaicg.top/
+
+                        🆓
+                        🔓
+                        💪
+                        🧰
+
+            2024-01-27
+
+            21
+             https://newpc.icoding.ink/?debug=true
+
+                        🆓
+                        🧰
+
+            2023-10-18
+
+            22
+             https://chat.lemonchat.xyz
+
+                        🆓
+
+            2024-12-21
+
+            23
+             https://44ai.cc/
+
+                        🆓
+
+            2024-11-11
+
+            24
+             https://grok.free2gpt.com
+
+                        🆓
+
+            2024-11-08
+            Grok-beta 模型
+
+            25
+             https://gy.44vl.cc/
+
+                        🆓
+
+            2024-09-06
+
+            26
+             https://www.opkfc.com/
+
+                        🆓
+
+            2024-06-29
+
+            27
+             https://chatgpt4online.org/chatgpt-free-online/#chat
+
+                        🆓
+
+            2024-06-13
+
+            28
+             https://chatgptplus.cn/
+
+                        🆓
+
+            2024-06-01
+
+            29
+             https://www.51supergpt.com/
+
+                        🆓
+
+            2024-05-30
+            GPT3.5 授权码 51supergpt.com
+
+            30
+             https://tudouai.chat/chat
+
+                        🆓
+
+            2024-05-28
+
+            31
+             https://chat.mynanian.top/
+
+                        🆓
+
+            2024-05-11
+
+            32
+             https://free.icoding.ink/index2.html
+
+                        🆓
+
+            2024-05-11
+
+            33
+             https://chat.programapps.top/
+
+                        🆓
+
+            2024-04-16
+
+            34
+             https://chat.1-ai.sbs/
+
+                        🆓
+
+            2024-03-15
+
+            35
+             https://ichuang.top
+
+                        🆓
+
+            2024-03-09
+
+            36
+             https://ai.daladada.xyz/
+
+                        🆓
+
+            2024-03-01
+
+            37
+             https://chat.gptchatai.life/
+
+                        🆓
+
+            2024-01-04
+
+            38
+             https://promptboom.com/PowerChat/PowerChatTalk
+
+                        🆓
+
+            2024-01-01
+
+            39
+             https://1.bixin123.com
+
+                        🆓
+
+            2023-12-28
+
+            40
+             https://chat.leapgpt.top/
+
+                        🆓
+
+            2023-11-09
+            登录码 leap@gpt+
+
+            41
+             https://hai.dongstop.link/
+
+                        🆓
+
+            2023-10-19
+
+            42
+             https://zz.aifree.site/
+
+                        🆓
+
+            2023-10-17
+
+            43
+             https://chat.aiearth.dev/
+
+                        🆓
+
+            2023-10-11
+            设置中输入访问密码 freegpt3
+
+            44
+             https://academic.aiearth.dev/
+
+                        🆓
+
+            2023-10-11
+
+            45
+             https://cgs.skybyte.me/
+
+                        🆓
+
+            2023-10-09
+
+            46
+             http://decentrealizedweb.xyz/chat/bot
+
+                        🆓
+
+            2023-08-29
+
+            47
+             https://aibn.cc/
+
+                        🆓
+
+            2023-08-29
+
+            48
+             https://chatgptduo.com/
+
+                        🆓
+
+            2023-08-25
+
+            49
+             https://chatp.free2gpt.xyz/
+
+                        🆓
+
+            2023-08-24
+
+            50
+             http://chatgpt.bybyte.cn/
+
+                        🆓
+
+            2023-08-14
+
+            51
+             https://chat.leadscloud.xyz/
+
+                        🆓
+
+            2023-08-14
+
+            52
+             http://gptgo.ai/
+
+                        🆓
+
+            2023-08-07
+
+            53
+             https://powerchat.top/
+
+                        🆓
+
+            2023-08-06
+
+            54
+             https://f.aifree.site/
+
+                        🆓
+
+            2023-08-01
+
+            55
+             https://ai.qidianym.net/
+
+                        🆓
+
+            2023-07-31
+
+            56
+             https://gpt.freet.top
+
+                        🆓
+
+            2023-07-29
+
+            57
+             https://www.chatfree.cc/
+
+                        🆓
+
+            2023-07-25
+
+            58
+             https://chat.aifree.site/
+
+                        🆓
+
+            2023-07-20
+
+            59
+             https://chatz.free2gpt.xyz/
+
+                        🆓
+
+            2023-07-13
+
+            60
+             http://c.newstop.uk
+
+                        🆓
+
+            2023-07-12
+
+            61
+             https://openai.aifree.site/
+
+                        🆓
+
+            2023-07-11
+
+            62
+             https://ai.azstudio.top/
+
+                        🆓
+
+            2023-07-10
+
+            63
+             https://ai.zenglingkun.cn/
+
+                        🆓
+
+            2023-07-10
+
+            64
+             https://chatgpt.kiask.xyz/
+
+                        🆓
+
+            2023-07-09
+
+            65
+             https://chat.acytoo.com/
+
+                        🆓
+
+            2023-07-01
+
+            66
+             http://g01.plitun.com/
+
+                        🆓
+
+            2023-06-29
+
+            67
+             https://c1ns.cn/chat/
+
+                        🆓
+
+            2023-06-26
+
+            68
+             https://newstop.c1ns.cn/
+
+                        🆓
+
+            2023-06-25
+
+            69
+             https://gpt.aifree.site/
+
+                        🆓
+
+            2023-06-24
+
+            70
+             https://hteyun.com/
+
+                        🆓
+
+            2023-06-23
+
+            71
+             https://chat.weuseing.com/
+
+                        🆓
+
+            2023-06-17
+
+            72
+             https://zyq-chatgpt.github.io
+
+                        🆓
+
+            2023-06-16
+
+            73
+             http://chat.aisoftworks.com
+
+                        🆓
+
+            2023-06-15
+
+            74
+             https://gptdidi.com/
+
+                        🆓
+
+            2023-06-14
+
+            75
+             http://chat.darkflow.top/
+
+                        🆓
+
+            2023-06-13
+
+            76
+             https://chat.flares.ai/
+
+                        🆓
+
+            2023-06-08
+
+            77
+             https://devgpt.com/
+
+                        🆓
+
+            2023-06-08
+
+            78
+             https://chat.newstop.asia/
+
+                        🆓
+
+            2023-06-06
+
+            79
+             https://nb8.c1ns.cn/
+
+                        🆓
+
+            2023-06-02
+
+            80
+             https://chatyou.lovebaby.today/
+
+                        🆓
+
+            2023-06-01
+
+            81
+             https://www.magicaibot.com/talk
+
+                        🆓
+
+            2023-06-01
+
+            82
+             https://521.zeabur.app/
+
+                        🆓
+
+            2023-06-01
+
+            83
+             https://chat.kunshanyuxin.com/
+
+                        🆓
+
+            2023-05-31
+
+            84
+             https://chat.jubianxingqiu.com/
+
+                        🆓
+
+            2023-05-31
+
+            85
+             https://a.aiask.me/
+
+                        🆓
+
+            2023-05-26
+
+            86
+             https://ai.gptforlove.com/
+
+                        🆓
+
+            2023-05-26
+
+            87
+             https://as1.betai55.uk/
+
+                        🆓
+
+            2023-05-25
+            设置中输入访问密码 586-482-535B
+
+            88
+             https://chat.pinkfong.cn/
+
+                        🆓
+
+            2023-05-18
+
+            89
+             https://ai.heptax.com/
+
+                        🆓
+
+            2023-04-30
+
+            90
+             https://index.chat.bnu120.space/
+
+                        🆓
+
+            2023-04-28
+
+            91
+             https://f12.xjai.cc/
+
+                        🆓
+
+            2023-04-27
+
+            92
+             https://nav4ai.net/chatgptweb
+
+                        🆓
+
+            2023-04-19
+
+            93
+             https://mirrorchat.extkj.cn/
+
+                        🆓
+
+            2023-04-18
+
+            94
+             https://chat13.xeasy.me/
+
+                        🆓
+
+            2023-04-11
+
+            95
+             https://dev.yqcloud.top/
+
+                        🆓
+
+            2023-03-22
+
+            96
+             https://www.promptboom.com/
+
+                        🆓
+                        🌎
+                        🧰
+
+            2023-04-24
+
+            97
+             https://chatgptfree.ai/
+
+                        🆓
+                        🌎
+
+            2024-06-13
+
+            98
+             https://chatcat.zhaoyoung.me
+
+                        🆓
+                        🌎
+
+            2023-06-04
+            设置中输入访问密码 chatcat
+
+            99
+             https://ai.mcbbs.gq/
+
+                        🆓
+                        🌎
+
+            2023-05-28
+
+            100
+             https://ai.gogpt.site/
+
+                        🆓
+                        🌎
+
+            2023-05-26
+
+            101
+             https://aichat.gogpt.site/
+
+                        🆓
+                        🌎
+
+            2023-05-26
+
+            102
+             https://vvanglro.eu.org/
+
+                        🆓
+                        🌎
+
+            2023-05-23
+
+            103
+             http://chat1.manongzyg.one/
+
+                        🆓
+                        🌎
+
+            2023-05-17
+            设置中输入访问密码 857857
+
+            104
+             https://pro.ai.ls/
+
+                        🆓
+                        🌎
+
+            2023-04-26
+
+            105
+             https://www.aitianhu.com/
+
+                        🆓
+                        🌎
+
+            2023-04-20
+
+            106
+             https://chatcat.pages.dev/
+
+                        🆓
+                        🌎
+
+            2023-04-11
+            设置中输入访问密码 chatcat
+
+            107
+             https://chat2.geekr.dev/
+
+                        🆓
+                        🌎
+
+            2023-04-04
+
+            108
+             https://ailink.icu/
+
+                        🆓
+                        🌎
+
+            2023-04-03
+
+            109
+             https://desk.im/
+
+                        🆓
+                        🌎
+
+            2023-03-22
+
+            110
+             https://ai.ls/
+
+                        🆓
+                        🌎
+
+            2023-03-22
+
+            111
+             https://ai.ci/
+
+                        🆓
+                        🌎
+
+            2023-03-22
+
+            112
+             https://chat2.xeasy.me/
+
+                        🆓
+                        🌎
+
+            2023-03-22
+
+            113
+             https://gpt.xeasy.me/
+
+                        🆓
+                        🌎
+
+            2023-03-22
+
+            114
+             https://gpt.getshare.net/
+
+                        🆓
+                        🌎
+
+            2023-03-22
+
+            115
+             http://chatai.fyi/
+
+                        🆓
+                        🌎
+
+            2023-03-22
+
+            116
+             https://chat.51buygpt.com/
+
+                        🆓
+                        🌎
+
+            2023-03-22
+
+            117
+             https://trychatgp.com/
+
+                        🆓
+                        🌎
+
+            2023-03-22
+
+            118
+             https://chat12.xeasy.me/
+
+                        🆓
+                        🌎
+
+            2023-03-10
+
+            119
+             https://gpthi.cn/
+
+                        🔓
+                        💪
+                        🧰
+
+            2024-11-12
+
+            120
+             https://chatgpt.dairoot.cn/
+
+                        🔓
+                        💪
+                        🧰
+
+            2024-07-02
+
+            121
+             https://site.eqing.tech/
+
+                        🔓
+                        💪
+                        🧰
+
+            2024-06-07
+
+            122
+             https://free2.nbmj.xyz/
+
+                        🧰
+
+            2024-05-24
+            Midjourney
+
+            123
+             https://newchat.hklan.top/
+
+                        🔓
+                        💪
+                        🧰
+
+            2023-12-09
+
+            124
+             https://t1.c1ns.cn/
+
+                        🔓
+                        💪
+                        🧰
+
+            2023-06-20
+
+            125
+             https://webai.gpt-666.com
+
+                        🔓
+                        💪
+
+            2023-09-05
+
+            126
+             https://likeyouto.cloudns.biz/
+
+                        🔓
+                        🧰
+
+            2023-11-08
+
+            127
+             http://www.airight.fun/
+
+                        🔓
+                        🧰
+
+            2023-08-04
+
+            128
+             https://unifyai.cn/
+
+                        🔓
+                        🧰
+
+            2023-07-25
+
+            129
+             https://chatgpt.hklan.top/
+
+                        🔓
+                        🧰
+
+            2023-07-21
+
+            130
+             https://deepai.org/
+
+                        🔓
+                        🧰
+
+            2023-06-29
+
+            131
+             https://aixforce.app/
+
+                        🔓
+                        🧰
+
+            2023-05-29
+
+            132
+             https://www.perplexity.ai/
+
+                        🔓
+                        💪
+                        🌎
+
+            2023-08-27
+
+            133
+             https://99.opao.xyz/
+
+                        🔓
+
+            2023-07-02
+
+            134
+             http://www.tdchat.pro/
+
+                        🔓
+
+            2023-05-05
+
+            135
+             https://chat.zhulei.xyz/
+
+                        🔓
+
+            2023-04-21
+
+            136
+             https://ai1.yjie.fun/
+
+                        🆓
+                        👀
+                        💪
+                        🧰
+
+            2024-10-08
+
+            137
+             https://chatplus.buzz
+
+                        🔑
+                        💪
+                        🧰
+
+            2023-07-10
+
+            138
+             https://www.typingmind.com/
+
+                        🔑
+                        💪
+                        🧰
+
+            2023-03-26
+
+            139
+             https://caffcat.com
+
+                        🔑
+                        💪
+
+            2023-08-15
+
+            140
+             https://www.jinwangyile.xyz
+
+                        🔑
+                        💪
+
+            2023-08-15
+
+            141
+             https://bettergpt.chat/
+
+                        🆓
+                        🔑
+                        🌎
+
+            2023-05-26
+
+内容过长，点击展开
+免费操作步骤：转到 API 设置并选择“使用自定义 API 端点”。然后，输入 https://free.churchless.tech/v1/chat/completions 作为端点，并将 API 密钥字段留空。
+
+            142
+             https://chatgpt-cn.co/
+
+                        🔓
+                        🌎
+
+            2023-04-23
+
+            143
+             https://chatforai.com/
+
+                        🔓
+                        🌎
+
+            2023-03-22
+
+            144
+             https://ai.okmiku.com/chat
+
+                        🔓
+                        🌎
+
+            2023-03-22
+
+            145
+             https://beta.aicatgirl.com/
+
+                        🔑
+
+            2023-11-21
+
+            146
+             https://free.aitom.cc/
+
+                        🔑
+
+            2023-09-12
+
+            147
+             https://nb.aitom.cc
+
+                        🔑
+
+            2023-09-03
+
+            148
+             https://coffeecat.ai
+
+                        🔑
+
+            2023-08-03
+
+            149
+             https://freegpt.dingtoucake.xyz/
+
+                        🔑
+
+            2023-07-26
+
+            150
+             https://freegpt.cc/
+
+                        🔑
+                        🌎
+                        💪
+
+            2023-03-22
+
+            151
+             https://chattools.top
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-11-02
+
+            152
+             https://aicnn.cn
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-09-21
+
+            153
+             https://free-gpt.soruxgpt.com
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-09-02
+
+            154
+             https://robotai.liujiarong.top
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-08-14
+
+            155
+             https://www.llmchathub.fun/
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-08-04
+
+            156
+             https://ssgpt.chat/
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-08-01
+
+            157
+             https://chatof.ai
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-07-23
+
+            158
+             https://search.100ai.fun
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-07-19
+
+            159
+             https://www.aicnn.cn/oaifree
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-07-18
+
+            160
+             https://usergpt.top
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-07-15
+
+            161
+             https://www.bfbke.com/chatgpt
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-07-04
+
+            162
+             https://all.xjai.top
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-07-01
+
+            163
+             https://zhijianai.com.cn/chat
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-06-22
+
+            164
+             https://assistant.old-eight.top/#/chat/1002
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-06-09
+
+            165
+             https://www.allyfy.chat/
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-05-31
+
+            166
+             https://robot.liujiarong.me
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-05-27
+
+            167
+             https://web.sydney-ai.com
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-05-21
+            免费共享账户：maomi 密码：maomimaomi
+
+            168
+             https://chatnio.liujiarong.top/
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-05-20
+            部分国产模型免费
+
+            169
+             https://3am.com.hk
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-05-19
+
+            170
+             https://robot.liujiarong.top
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-05-18
+
+            171
+             http://ai.omegaxyz.cn/
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-05-16
+
+            172
+             https://chat.freeuse.top/
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-04-30
+
+            173
+             https://ai.dfcsf.asia/
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-04-18
+
+            174
+             https://vip.talktoai.club/chat
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-01-26
+
+            175
+             https://chat.anchongai.com
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-01-16
+
+            176
+             https://www.tomchat.fun
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-01-16
+
+            177
+             https://www.atalk-ai.com/
+
+                        🔒
+                        💪
+                        🧰
+
+            2024-01-10
+
+            178
+             http://nmwaicg.top/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-12-05
+
+            179
+             https://ai7.pro
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-12-05
+
+            180
+             https://shaopchat.com
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-12-03
+
+            181
+             https://shaopchat.com
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-11-27
+
+            182
+             https://www.ealxc.cn
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-11-08
+
+            183
+             https://ai.haydenstudio.hk/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-10-16
+
+            184
+             https://api.aiearth.dev/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-10-11
+
+            185
+             https://botqna.com/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-10-09
+
+            186
+             https://chat.ai-zc.com/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-10-08
+
+            187
+             https://api.daifuku.cloud/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-10-06
+
+            188
+             https://aigc.kungfu.wang/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-09-23
+
+            189
+             https://chat.gptwecan.com/chat
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-09-19
+
+            190
+             https://chat.bltcy.top/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-09-05
+
+            191
+             https://chat.sb-chat.com/index.php
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-08-30
+
+            192
+             https://www.tomchat.uk
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-08-25
+
+            193
+             https://www.tomchat.work
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-08-05
+
+            194
+             https://i.aibusx.com
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-08-04
+
+            195
+             https://visionarybrush.com/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-07-29
+
+            196
+             https://to.opengpt88.com/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-07-12
+
+            197
+             https://aigptx.top/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-07-11
+
+            198
+             https://www.sreaigc.com/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-07-06
+
+            199
+             https://chattoai.cc/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-06-23
+
+            200
+             http://linkchat.fuckicoding.com/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-06-17
+
+            201
+             https://wrtn.ai/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-06-13
+
+            202
+             https://ai.hxkj.vip/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-06-12
+
+内容过长，点击展开
+未登录用户三天免费额度，登录用户无限制，支持AI绘图（Stable Diffusion 和 Midjourney）
+
+            203
+             https://carps.ink/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-06-02
+
+            204
+             https://chat.wenwen-ai.com/
+
+                        🔒
+                        💪
+                        🧰
+
+            2023-05-10
+
+            205
+      
+
+<!-- README_TRUNCATED -->

@@ -1,0 +1,228 @@
+简体中文 | English
+
+      赞助商
+
+        TimiData – 全球高品质住宅代理服务商
+        为跨地区资源下载、网页采集及自动化任务提供可靠的住宅代理服务。支持精准地区定位、轮换与粘性会话、HTTP/SOCKS5 协议，住宅流量永久有效。住宅代理低至 $0.2/GB，灵活套餐满足不同业务需求，现可申请免费测试！
+
+        Swiftproxy – 全球优质住宅代理网络
+        Swiftproxy 提供覆盖全球 220 多个地区的 9000 万+真实住宅 IP，支持动态和静态住宅代理，帮助用户访问不同地区的网络内容，满足跨地区下载、网络测试和自动化浏览等需求。支持 HTTP(S)、SOCKS5 协议及灵活的地理位置定位，并提供免费测试。使用优惠码 PROXY90 可享 9 折优惠。
+
+        IPStar – 全球优质住宅代理服务商，专为跨地区下载、网页采集及自动化任务打造。覆盖全球190+国家和地区，拥有9000万+真实住宅IP，请求成功率超过99.9%，支持HTTP(S)/SOCKS5协议。
+        ✅ 动态住宅代理低至 $0.33/GB
+        ✅ 静态住宅代理低至 $0.60/IP
+        ✅ 流量永久有效，支持免费测试
+        🎁 充值最高享8%返点，钱包预充额外再送5%
+        立即体验 IPStar →
+
+## 下载器的集大成者
+
+[atomgit-stars-url]
+[atomgit-downloads-url]
+[forks-url]
+[stars-url]
+[issues-url]
+[release-url]
+[release-url]
+
+##### [使用文档](https://gd.xychr.com/zh/docs/) · [观看视频](https://www.bilibili.com/video/BV14WHT6xEXg) · [Bug 报告](https://github.com/XiaoYouChR/Ghost-Downloader-3/issues/new?template=bug_report.yml) · [功能需求](https://github.com/XiaoYouChR/Ghost-Downloader-3/issues/new?template=feature_request.yml)
+
+## 功能特性
+
+* **快在刀刃。** 好网快是本分，烂网快才是本事。智能分块无需合并文件，自动适配带宽。真实浏览器 TLS 指纹，不触发风控。
+* **合而不同。** 集大成，而不失其专。`HTTP`、`磁力/BT`、`FTP`、`M3U8`、`MPEG-DASH`、`eD2k` 全协议通吃。`YouTube` 与 `Bilibili` 框选片段、任意画质与字幕、播放列表与合集分 P。`GitHub` 与 `HuggingFace` 镜像加速。
+* **一触即发。** 下载按钮跟随视频画面，任意画质随心选。扩展窗口列出页面上所有媒体，在扩展中点一下，或者仅是照常下载，桌面端无缝接管。链接不用复制，而且带着验证状态。
+* **始终如一。** 细节见真章。同一个软件，四个系统，体验处处原生。Android 端同样支持直播录制与后台下载。
+* **尽在掌控。** 游刃有余。兼容 `aria2` RPC API，第三方工具直接推送。下载途中改链接、改请求头、改代理，进度不丢失。
+
+## 关于本项目
+
+始于兴趣，最初是为了帮一位 B 站 UP 主整合资源。如今已覆盖四大平台、支持几乎所有主流下载协议，功能包插件体系也在逐步开放中。
+
+| 平台 | 版本要求 | 架构支持 |
+|:--|:--|:--|
+|  **Windows** | `10+` | `x86_64` / `arm64` |
+|  **macOS** | `13.0+` | `x86_64` / `arm64` |
+|  **Linux** | `glibc 2.35+` | `x86_64` / `arm64` |
+|  **Android** | `9.0+` | `arm64-v8a` |
+
+> [!WARNING]
+> 由于 Qt `6.6+` 已经不再支持 `不支持 AVX 指令集的 CPU`
+
+> [!TIP]
+> **Arch Linux AUR 支持**：现已可通过社区维护的软件包 `ghost-downloader-bin` 和 `ghost-downloader-git` 进行安装（维护者：[@zxp19821005](https://github.com/zxp19821005)）
+
+## 截图
+
+https://github.com/user-attachments/assets/c1e21cdd-4454-4df3-b55a-6bc010709c74
+
+## 翻译
+
+Ghost Downloader 的翻译统一在 [Crowdin](https://gdi18n.xychr.com) 上进行，请勿提交修改翻译文件的 PR。
+
+- 如果 Crowdin 上还没有你的语言，请在 [Discussions](https://github.com/XiaoYouChR/Ghost-Downloader-3/discussions/categories/翻译-translations) 中申请。
+- 原文为简体中文。英文译文经 [@i0ntempest](https://github.com/i0ntempest) 人工校对，可在 Crowdin 编辑器的 **Other Languages** 面板中参考。
+- 新语言的桌面端翻译完成 60% 后即会加入应用，尚未翻译的内容以英文显示。
+
+## 命令行
+
+在 **设置 -> 命令行工具** 中安装 `ghd` 后即可使用。
+
+| 命令 | 作用 |
+|:--|:--|
+| `ghd probe ` | 预览链接，不添加任务 |
+| `ghd add ...` | 添加并开始任务 |
+| `ghd tasks` | 列出任务 |
+| `ghd task ` | 查看任务详情 |
+| `ghd pause ...` | 暂停任务 |
+| `ghd start ...` | 继续任务 |
+| `ghd remove ...` | 移除任务，并删除未完成的文件 |
+| `ghd wait ...` | 等待任务结束 |
+
+```sh
+# 查看种子包含哪些文件
+ghd probe "https://example.com/a.torrent"
+# 只下载其中第 0、3 个文件，保存到 ./downloads
+ghd add "https://example.com/a.torrent" --select 0,3 -o ./downloads
+# 等待下载完成
+ghd wait tsk_0123
+```
+
+## 计划
+
+- 面向外部开发者公开插件 API（功能包体系已运作，API 稳定中）
+- 更强大的任务编辑功能（一个任务绑定多个 Sessions 等）
+
+到 [Open issues](https://github.com/XiaoYouChR/Ghost-Downloader-3/issues) 页面查看所有被请求的功能 (以及已知的问题) 。
+
+## 赞助商
+
+| 标志 | 描述 |
+|------|---|
+|  | 由 [SignPath.io](https://about.signpath.io/) 提供免费代码签名，由 [SignPath Foundation](https://signpath.org/) 提供证书 |
+|  | 由 [i0ntempest.com](https://i0ntempest.com/) 提供免费代码签名 |
+
+## 贡献
+
+贡献让开源社区成为了一个非常适合学习、启发和创新的地方。你所做出的任何贡献都是**受人尊敬**的。
+
+如果你有好的建议，请分支（Fork）本仓库并且创建一个拉取请求（Pull Request）。你也可以简单地创建一个议题（Issue），并且添加标签「Enhancement」。不要忘记给项目点一个 Star！再次感谢！
+
+1. 复刻（Fork）本项目
+2. 创建你的 Feature 分支 (git checkout -b feature/AmazingFeature)
+3. 提交你的变更 (git commit -m 'Add some AmazingFeature')
+4. 推送到该分支 (git push origin feature/AmazingFeature)
+5. 创建一个拉取请求（Pull Request）
+
+感谢所有为该项目做出贡献的人！
+
+## 翻译贡献者
+
+          XiaoYouChR
+
+        325283 words
+
+          Nguyễn Anh Kiệt
+
+          (hzzmonet)
+
+        15226 words
+
+          Mohamed Ezzat
+
+          (Mu7amad)
+
+        7621 words
+
+          CHEONG-KYUN
+
+          (oocr)
+
+        6913 words
+
+          Daniel Neves
+
+          (Havokdan)
+
+        6023 words
+
+          i0ntempest
+
+        2351 words
+
+          ROBERTO BORIOTTI
+
+          (bovirus)
+
+        1439 words
+
+          Huy Võ
+
+          (hoanghuy309)
+
+        1384 words
+
+          ReM2812
+
+        1010 words
+
+          Ryuu
+
+          (ryuuDre)
+
+        633 words
+
+          Kay Xue學昀楷
+
+          (s0990)
+
+        602 words
+
+          R. KETFI
+
+          (mediaket)
+
+        245 words
+
+          Dima88888
+
+        115 words
+
+## 许可证
+
+根据 GPL v3.0 许可证分发。打开 `LICENSE` 查看更多内容。
+
+Copyright © 2023-2026 XiaoYouChR.
+
+## 联系
+
+> [!IMPORTANT]
+> 欢迎加入 Ghost Downloader 用户交流群 [756042420](https://qm.qq.com/q/gPk6FR1Hby)
+
+* [E-mail](mailto:XiaoYouChR@qq.com) - XiaoYouChR@qq.com
+
+## 引用
+
+* [aioftp](https://github.com/aio-libs/aioftp) Ftp client/server for asyncio
+* [cat-catch](https://github.com/xifangczy/cat-catch) 猫抓 浏览器资源嗅探扩展
+* [desktop-notifier](https://github.com/samschott/desktop-notifier) Python library for cross-platform desktop notifications
+* [FFmpeg](https://ffmpeg.org/) A complete, cross-platform solution to record, convert and stream audio and video
+* [Kelpie](https://github.com/XiaoYouChR/Kelpie) Ghost Downloader 的 eD2k 下载引擎
+* [libtorrent](https://github.com/arvidn/libtorrent) An efficient feature complete C++ bittorrent implementation
+* [loguru](https://github.com/Delgan/loguru) A library which aims to bring enjoyable logging in Python
+* [N_m3u8DL-RE](https://github.com/nilaoda/N_m3u8DL-RE) Cross-platform DASH/HLS/MSS download tool powering Ghost Downloader's M3U8 support
+* [Nuitka](https://github.com/Nuitka/Nuitka) The Python compiler
+* [PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) 强大、可扩展、美观优雅的 Fluent Design 风格组件库
+* [PySide6](https://github.com/PySide/pyside-setup) The official Python module
+* [QuickJS-NG](https://github.com/quickjs-ng/quickjs) A small and embeddable JavaScript engine
+* [uvloop](https://github.com/MagicStack/uvloop) Ultra fast asyncio event loop
+* [winloop](https://github.com/Vizonex/Winloop) An alternative to uvloop for Windows
+* [wreq](https://github.com/0x676e67/wreq-python) An ergonomic Python HTTP client with TLS fingerprint emulation
+* [yt-dlp](https://github.com/yt-dlp/yt-dlp) A feature-rich command-line audio/video downloader
+
+## 致谢
+
+* [@zhiyiYo](https://github.com/zhiyiYo/) 是大佬！为该项目的开发提供了很多帮助！
+* [@空糖_SuGar](https://github.com/SuGar0218/) 设计了项目的 Banner！（现版本为基于原设计的 3D 重制）
+
+## Star History

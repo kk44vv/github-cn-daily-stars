@@ -1,8 +1,4 @@
-<div align="center">
-
-<img src="./images/logo-lockup.svg" alt="icon" width="220px" style="margin: 16px"/>
-
-<h1 align="center">GPT-API-free / DeepSeek-API-free</h1>
+GPT-API-free / DeepSeek-API-free
 
 免费使用 gpt-5 | deepseek
 
@@ -15,16 +11,6 @@
 [快速开始](#如何使用) / [API文档](https://docs.chatanywhere.tech/) / [注册并绑定Github免费使用](https://chatanywhere.tech/) / [官网](https://chatanywhere.tech/) / [服务可用性](https://status.chatanywhere.tech/)
 
 [QQ群: 1126992066](https://qm.qq.com/cgi-bin/qm/qr?k=EeqggNDeacyPAkJQIKxFvVCoaRCK0n6r&jump_from=webapi&authKey=y8opGazwpQrVhqljETMjo7Z4oVG8wAvL7345n5WlClM53pWnpmbHq/5Bwlg0jkMs)
-
-[![](https://status.chatanywhere.org/api/badge/6/uptime/24?labelPrefix=GPT:)](https://status.chatanywhere.tech/)
-[![](https://status.chatanywhere.org/api/badge/10/uptime/24?labelPrefix=GPT-CA系列:)](https://status.chatanywhere.tech/)
-
-[![](https://status.chatanywhere.org/api/badge/8/uptime/24?labelPrefix=Claude:)](https://status.chatanywhere.tech/)
-[![](https://status.chatanywhere.org/api/badge/3/uptime/24?labelPrefix=Gemini:)](https://status.chatanywhere.tech/)
-[![](https://status.chatanywhere.org/api/badge/4/uptime/24?labelPrefix=Deepseek:)](https://status.chatanywhere.tech/)
-
-
-</div>
 
 ## 隐私声明
 
@@ -62,7 +48,6 @@
 - **转发Host1: `https://api.chatanywhere.tech` (国内中转，延时更低)**
 - **转发Host2: `https://api.chatanywhere.org` (国外使用)**
 
-
 我们会定期根据使用量进行相应的扩容，一直提供免费API，如果该项目对你有帮助，还请为我们点一个***Star***。如果遇到问题可以在[Issues](https://github.com/chatanywhere/GPT_API_free/issues)中反馈，有空会解答。
 
 该API Key用于转发API，需要将Host改为`api.chatanywhere.tech`(国内首选)或者`api.chatanywhere.org`(国外使用)。
@@ -82,7 +67,6 @@
 - [实时模型清单&价格](https://chatanywhere.tech/pricing)
 - 列表可能未及时更新，部分模型可能已被官方下架，请以官方信息为准。
 - 以下是转发接口的详细计费[单位(CA币)：元]标准(价格随着供应商的变动而变动)：
-
 
 | **模型（Model）** | **请求（Input）** | **回答（Output）** | **是否支持** | **特点** |
 | --- | --- | --- | --- | --- |
@@ -240,9 +224,6 @@
 | gemini-3.8-flash | 0.003 / 1K Tokens | 0.015 / 1K Tokens | 支持 | Google Gemini 的模型, 此模型由第三方供应商提供，有小概率可能会出现响应速度较慢或报错的情况。|
 |gemini-4-argon | 0.008 / 1K Tokens | 0.04 / 1K Tokens | 支持 | Google Gemini 的模型, 此模型由第三方供应商提供，有小概率可能会出现响应速度较慢或报错的情况。|
 
-
-
-
 | **模型（Model）** | **价格** | **是否支持** |
 | --- | --- | --- |
 | gpt-image-2 | 文字输入: 0.035CA/1K Tokens, 图片输入: 0.056CA/1K Tokens, 图片输出：0.21 CA/1K Tokens | 支持 |
@@ -262,10 +243,7 @@
 | text-embedding-3-small | 0.00014 / 1K Tokens | 支持 |
 | text-embedding-3-large | 0.00091 / 1K Tokens | 支持 |
 
-
-
 产品价格可能发生变动，我们保留修改价格的权利。请您依据实际用量按需充值，定期查看此页面以获知最新价格信息。
-
 
 [1] Tokens: GPT中指文本数据的最小处理单位。一个token可以是一个字、一个词或者一个字符，这取决于所使用的语言和处理方式。例如，在英文中，一个token可能是一个单词，如"apple"；在中文中，一个token可能是一个字符，如"苹"。 1K Tokens = 1000个Token。（根据经验估算：gpt-4o模型 1000Tokens≈1000-1200个中文字符；非gpt-4o模型1000Tokens≈700-800中文字符）
 [2] 阶梯计价
@@ -275,13 +253,11 @@
 > | 0 - 272K | 0.007  CA/1K Tokens | 0.035   CA/1K Tokens |
 > | > 272K | 0.014 CA/1K Tokens | 0.0525 CA/1K Tokens |
 
-
 > **claude-haiku-5-5**
 > | 输入范围 | 输入价格 | 输出价格 |
 > |---------|---------|---------|
 > | 0 - 100K | 0.0005  CA/1K Tokens | 0.0025   CA/1K Tokens |
 > | > 100K | 0.0025 CA/1K Tokens | 0.0125 CA/1K Tokens |
-
 
 > **gpt-6.1-sol**
 > | 输入范围 | 输入价格 | 输出价格 |

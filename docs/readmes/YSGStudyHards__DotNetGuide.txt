@@ -1,0 +1,354 @@
+# 🌈C#/.NET/.NET Core学习、工作、面试指南
+> 让现在的自己不再迷茫✨✨✨。
+
+## 📚DotNetGuide简介
+在当下技术生态中，Java、Python、Android、Golang 等技术的学习资料、实战心得、面试攻略随处可得。反观 C#/.NET 生态，优质学习资料、实战经验、面试指南都比较零散、碎片化，很难系统性一站式查阅。**经常在 QQ 技术群、微信技术群、知乎等平台看到大家提问：有没有靠谱的 C#/.NET 学习书籍、视频教程、实战项目、主流项目框架和高频面试题推荐？** 其实并不是没人分享，而是因为网上内容太分散、缺少一个系统化汇总的知识库，新手入门、老手进阶都要到处找资料，白白浪费大量时间。作为一名 .NET 开发者，我也不想一直看着这种现状持续下去。创建 DotNetGuide 知识库的初衷，就是为了整理、收录、沉淀全网优质 C#/.NET/.NET Core 学习资源：包含完整学习路线、精品视频教程、优质文章、经典书籍、开源项目、主流框架、开发实战案例、编程技巧、必备工具、技术周刊、行业动态、高频面试题、面试经验、简历模板、行业招聘，以及个人学习与工作中的实战心得。旨在帮助那些想要入门 .NET 或者正在从事 .NET 开发的同学，少走弯路、高效成长。一个人的力量终究有限，由衷欢迎大家在 Issues 投稿，或直接提交 PR，一起共建、完善这份 C#/.NET/.NET Core 学习、工作、面试一站式指南知识库🤞。
+
+## 👨‍👩‍👦DotNetGuide技术社区
+- DotNetGuide技术社区是一个面向.NET开发者的开源技术社区，旨在为开发者们提供全面的C#/.NET/.NET Core相关学习资料、技术分享和咨询、项目框架推荐、求职和招聘资讯、以及解决问题的平台。
+- 在DotNetGuide技术社区中，开发者们可以分享自己的技术文章、项目经验、学习心得、遇到的疑难技术问题以及解决方案，并且还有机会结识志同道合的开发者。
+- 我们致力于构建一个积极向上、和谐友善的.NET技术交流平台。无论您是初学者还是有丰富经验的开发者，我们都希望能为您提供更多的价值和成长机会。
+
+> 欢迎关注作者（DotNetGuide官方公众号：**[追逐时光者](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzIxMTUzNzM5Ng==&action=getalbum&album_id=1881849804402589699#wechat_redirect)**），与大姚一起沟通、交流学习、共同进步。
+
+* **[🤖强大的.NET AI智能体](https://yuanqi.tencent.com/agent/RsFcawDgQn9a)**
+* **[🎯DotNetGuide编程学院](https://www.yuque.com/ysgstudyhard/eonn6x/wbbtrsgegg6g9dhc)**
+* **[😎了解作者&获取更多学习资料](https://mp.weixin.qq.com/s/dCyKG6n6l5ICTl24dKNqbw)**
+* **[👨‍👩‍👦DotNetGuide技术社区微信交流群](https://mp.weixin.qq.com/s/07UYvW8uuspWaaBrWjw2MQ)**
+
+## 🎉Issues宝藏存库
+🙌知识库中有总结不足的地方，欢迎各位大佬给我提意见(**[💖留下您宝贵的建议](https://github.com/YSGStudyHards/DotNetGuide/issues/7)**)。
+如果DotNetGuide知识库对大家有帮助的话记得给作者一个星星哟⭐(您的小星星就是对我最大的肯定和鼓励)！
+
+> 点击下面的图片，前往 **[Issues](https://github.com/YSGStudyHards/DotNetGuide/issues?q=is%3Aissue+is%3Aopen+sort%3Acomments-desc)** 留下您压箱底的大宝藏👇：
+
+## 🔍目录导航(善用Ctrl+F)
+* [🏷️优质学习资料收录栈](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%EF%B8%8F%E4%BC%98%E8%B4%A8%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%E6%94%B6%E5%BD%95%E6%A0%88)
+* [🏹编程效率提升技巧集](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%E7%BC%96%E7%A8%8B%E6%95%88%E7%8E%87%E6%8F%90%E5%8D%87%E6%8A%80%E5%B7%A7%E9%9B%86)
+* [⚒️程序员常用的工具软件](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%EF%B8%8F%E7%A8%8B%E5%BA%8F%E5%91%98%E5%B8%B8%E7%94%A8%E7%9A%84%E5%B7%A5%E5%85%B7%E8%BD%AF%E4%BB%B6)
+* [🔋C#/.NET/.NET Core充电站](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#cnetnet-core%E5%85%85%E7%94%B5%E7%AB%99)
+* [👨‍🎓C#/.NET/.NET Core人才招聘](https://github.com/YSGStudyHards/DotNetGuide/issues/43)
+* [🎁C#/.NET/.NET Core面试宝典](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#cnetnet-core%E9%9D%A2%E8%AF%95%E5%AE%9D%E5%85%B8)
+* [🚀C#/.NET/.NET Core拾遗补漏](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#cnetnet-core%E6%8B%BE%E9%81%97%E8%A1%A5%E6%BC%8F)
+* [📰C#/.NET/.NET Core最新资讯](https://github.com/YSGStudyHards/DotNetGuide/issues/16)
+* [🕹C#/.NET/.NET Core学习路线集合](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#cnetnet-core%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF%E9%9B%86%E5%90%88)
+* [🥇C#/.NET/.NET Core开发实战教程](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#cnetnet-core%E5%BC%80%E5%8F%91%E5%AE%9E%E6%88%98%E6%95%99%E7%A8%8B)
+* [✋C#/.NET/.NET Core疑难问题答疑](https://github.com/YSGStudyHards/DotNetGuide/issues/23)
+* [📚C#/.NET/.NET Core推荐学习书籍](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#cnetnet-core%E6%8E%A8%E8%8D%90%E5%AD%A6%E4%B9%A0%E4%B9%A6%E7%B1%8D)
+* [📺C#/.NET/.NET Core学习视频大全](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#cnetnet-core%E5%AD%A6%E4%B9%A0%E8%A7%86%E9%A2%91%E5%A4%A7%E5%85%A8)
+* [🏗️C#/.NET/.NET Core优秀项目框架](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%EF%B8%8Fcnetnet-core%E4%BC%98%E7%A7%80%E9%A1%B9%E7%9B%AE%E6%A1%86%E6%9E%B6)
+* [🏆C#/.NET/.NET Core技术前沿周刊](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#cnetnet-core%E6%8A%80%E6%9C%AF%E5%89%8D%E6%B2%BF%E5%91%A8%E5%88%8A)
+* [⚔C#/.NET/.NET Core编程技巧练习集](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#cnetnet-core%E7%BC%96%E7%A8%8B%E6%8A%80%E5%B7%A7%E7%BB%83%E4%B9%A0%E9%9B%86)
+* [🌍Web前端开发指南](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#web%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
+* [🤖AIGC&AI赋能](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#aigcai%E8%B5%8B%E8%83%BD)
+* [🧱设计模式](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F)
+* [🛠️数据结构](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%EF%B8%8F%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)
+* [🧮逻辑算法](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%E9%80%BB%E8%BE%91%E7%AE%97%E6%B3%95)
+* [🍇关系型数据库](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%E5%85%B3%E7%B3%BB%E5%9E%8B%E6%95%B0%E6%8D%AE%E5%BA%93sql)
+* [🍉非关系型数据库](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%E9%9D%9E%E5%85%B3%E7%B3%BB%E5%9E%8B%E6%95%B0%E6%8D%AE%E5%BA%93nosql)
+* [💡系统设计](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1)
+* [💻操作系统](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F)
+* [🛰️计算机网络](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%EF%B8%8F%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C)
+* [☁️容器技术](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%EF%B8%8F%E5%AE%B9%E5%99%A8%E6%8A%80%E6%9C%AF)
+* [🧰DevOps&CI&CD](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#devopscicd%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E5%85%B7)
+* [🧲版本控制工具](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6%E5%B7%A5%E5%85%B7)
+* [📨面试经验分享](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%E9%9D%A2%E8%AF%95%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB)
+* [🙇面试须知](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%E9%9D%A2%E8%AF%95%E9%A1%BB%E7%9F%A5)
+* [👩‍💻简历模板](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%E7%AE%80%E5%8E%86%E6%A8%A1%E6%9D%BF)
+* [🧭宝藏指南](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%E5%AE%9D%E8%97%8F%E6%8C%87%E5%8D%97)
+* [⚖社区组织](https://github.com/YSGStudyHards/DotNetGuide?tab=readme-ov-file#%E7%A4%BE%E5%8C%BA%E7%BB%84%E7%BB%87)
+
+## 🏷️优质学习资料收录栈
+* [📝.NET的发展简史](https://www.yuque.com/ysgstudyhard/da6e0c/zvfr2h5wen2l6kz2)
+* [🎃.NET常见术语表](https://www.yuque.com/ysgstudyhard/da6e0c/kyzpda9fsyu0yvcy)
+* [🌟.NET中的新增功能](https://www.yuque.com/ysgstudyhard/da6e0c/hbm1b9h05g5z7qe6)
+* [🥇高质量付费学习课程推荐](https://www.yuque.com/ysgstudyhard/da6e0c/nkoqf7)
+* [🚤适合后端程序员的前端框架](https://github.com/YSGStudyHards/DotNetGuide/issues/12)
+* [📚.NET应用程序体系结构文档](https://docs.microsoft.com/zh-cn/dotnet/architecture/)
+* [🏄‍♂️一文带你了解.NET能做什么？](https://mp.weixin.qq.com/s/XMnvST5qUk2QJWKENB3jeQ)
+* [🎯Java开发者快速上手.NET指南](https://mp.weixin.qq.com/s/ncn-xhr2_vXBfT5hI-R_CA)
+* [🎯C#设计模式快速入门实战指南](https://mp.weixin.qq.com/s/9XqcJUdfFgbUkKclfHGz7Q)
+* [🎯C#数据结构与算法实战入门指南](https://mp.weixin.qq.com/s/XPRmwWmoZa4zq29Kx-u4HA)
+* [🎯C#/.NET/.NET Core自学入门指南](https://mp.weixin.qq.com/s/yY5Znvg6J2FcG5NSIFKBfA)
+* [🎯2025年ASP.NET Core开发者学习指南](https://github.com/MoienTajik/AspNetCore-Developer-Roadmap/tree/master)
+* [🎯ASP.NET Core Blazor简介和快速入门](https://mp.weixin.qq.com/s/hcZBhbTab02HqWqryB_oEA)
+* [🎯C# LINQ快速入门实战指南，建议收藏学习](https://mp.weixin.qq.com/s/dYJLNMqaGGO9tLdODot9vg)
+* [🥏值得推荐的.NET/.NET Core ORM框架汇总](https://www.cnblogs.com/Can-daydayup/p/15911410.html)
+* [🧱.NET常见的几种项目架构模式，你知道几种？](https://mp.weixin.qq.com/s/kr1vlt4tj3dSyXyRv-GqOw)
+* [🐮C#/.NET/.NET Core推荐博客&博主&公众号](https://github.com/YSGStudyHards/DotNetGuide/issues/8)
+* [⛵C#/.NET/.NET Core推荐学习路线&文档&文章](https://github.com/YSGStudyHards/DotNetGuide/issues/10)
+* [📚C#指南(微软提供的最权威，最全面的C#学习资料)](https://docs.microsoft.com/zh-cn/dotnet/csharp/)
+* [📚.NET文档(微软提供的最权威，最全面的.NET学习资料)](https://docs.microsoft.com/zh-cn/dotnet/)
+* [💥微软官方.NET免费教程(面向从初学者到高级开发人员)](https://dotnet.microsoft.com/zh-cn/learn)
+* [☁️Azure文档(微软提供的最权威，最全面的Azure学习资料)](https://docs.azure.cn/zh-cn/?product=popular)
+* [🔎面向开发人员和技术专业人员的Microsoft文档和学习主页](https://docs.microsoft.com/zh-cn/)
+* [📚.NET MAUI(微软提供的最权威，最全面的.NET MAUI学习资料)](https://learn.microsoft.com/zh-cn/dotnet/maui/?view=net-maui-8.0)
+* [🧀C#编程语言设计的官方存储库（C#功能讨论&提案&语言规范）](https://github.com/dotnet/csharplang)
+
+[🔝返回目录](https://github.com/YSGStudyHards/DotNetGuide#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+
+## 🏹编程效率提升技巧集
+### AI实用编程工具
+* [AI编程助手：CodeGeeX ](https://codegeex.cn/zh-CN)
+* [AI智能助手：代码小浣熊](https://raccoon.sensetime.com/code)
+* [智能编码助手：通义灵码](https://tongyi.aliyun.com/lingma)
+* [强大的AI编码助手：Fynix](https://www.fynix.ai/)
+* [AI编程工具：CodeWhisperer](https://aws.amazon.com/cn/pm/codewhisperer)
+* [AI辅助神器：GitHub Copilot](https://docs.github.com/zh/copilot/quickstart)
+* [新一代AI开发编程助手：Trae](https://www.trae.cn)
+* [智能编码助手：Baidu Comate](https://comate.baidu.com/zh)
+* [高效的AI代码编辑助手：Cursor](https://www.cursor.com)
+* [领先的开源AI代码助手：Continue](https://github.com/continuedev/continue)
+* [免费好用的AI编程助手：Fitten Code](https://code.fittentech.com)
+* [AI 时代的智能编程伙伴：CodeBuddy](https://copilot.tencent.com)
+* [重新定义 AI 编程体验：Qoder](https://qoder.com)
+
+### .NET相关开发环境
+* [所有 .NET 版本下载](https://dotnet.microsoft.com/zh-cn/download/dotnet)
+* [.NET Framework 版本下载](https://dotnet.microsoft.com/zh-cn/download/dotnet-framework)
+* [.NET 和 ASP.NET Core 官方映像](https://hub.docker.com/_/microsoft-dotnet)
+* [下载本地化的 .NET IntelliSense](https://dotnet.microsoft.com/zh-cn/download/intellisense)
+
+### Visual Studio
+* [Visual Studio 2026下载](https://visualstudio.microsoft.com/zh-hans/downloads/)
+* [Visual Studio 2022下载](https://learn.microsoft.com/zh-cn/visualstudio/releases/2022/release-history#evergreen-bootstrappers)
+* [Visual Studio for Mac下载](https://visualstudio.microsoft.com/zh-hans/vs/mac/)
+* [Visual Studio常用快捷键](https://mp.weixin.qq.com/s/6Ekqufb4r2VvQGd9TifpEg)
+* [Visual Studio的奇淫技巧](https://mp.weixin.qq.com/s/4vo2OvWdj9fMrKCIKi70Dg)
+* [37款Visual Studio实用插件推荐](https://mp.weixin.qq.com/s/pPotUmbPPVWnF6F_jXvRIg)
+* [使用Visual Studio分析.NET Dump](https://mp.weixin.qq.com/s/JDCsr-sH1Z7jMEcxNfjbmg)
+* [使用Visual Studio调试 .NET源代码](https://mp.weixin.qq.com/s/LnFV2K2CoqiorArBM8XkDg)
+* [Visual Studio 2022 Git多存储库管理](https://mp.weixin.qq.com/s/-X04QR3rgXAubCnMVGJosQ)
+* [Visual Studio 2022进行文件差异比较](https://mp.weixin.qq.com/s/7eiN_RAf_DfPXM86pQOuuw)
+* [Visual Studio中的四款代码格式化工具](https://mp.weixin.qq.com/s/AhQq4IJLEUiTuRqsjTGG_w)
+* [Visual Studio IDE 详细介绍&使用文档](https://learn.microsoft.com/zh-cn/visualstudio/ide/?view=vs-2022)
+* [在Visual Studio中查看EF Core查询计划](https://mp.weixin.qq.com/s/m0UKt78brvZVx5-GODlIKA)
+* [Visual Studio 2022版本17.8中的实用功能](https://mp.weixin.qq.com/s/YnW9ifsHluV69HLnu4mc7A)
+* [Visual Studio文件编码显示与修改扩展插件](https://mp.weixin.qq.com/s/EkxAdqceID7PCkNGtNSqwg)
+* [Visual Studio实用的搜索、查找、替换技巧](https://mp.weixin.qq.com/s/Cijr_e1qOjNXOS1TtZjxgA)
+* [Visual Studio中使用CodeGeeX AI编程助手](https://mp.weixin.qq.com/s/1r4QK1bYDH7MdOTNLZli-g)
+* [合理使用Visual Studio 2022内置任务列表-TODO](https://mp.weixin.qq.com/s/Cc2kgPBjj-mjVigxceKtRw)
+* [Visual Studio将JSON格式数据自动转化为对应的类](https://mp.weixin.qq.com/s/-5dL_b5pMLV0LQoVMsFjjQ)
+* [Visual Studio 2026 现已正式发布，更快、更智能！](https://mp.weixin.qq.com/s/8TjLcw4RExpCohGJYgmBOA)
+* [Visual Studio使用Git忽略不想上传到远程仓库的文件](https://mp.weixin.qq.com/s/T2Ya3NWlv1gQN7_FQcHWnw)
+* [Visual Studio 2022 v17.13新版发布：强化稳定性和安全](https://mp.weixin.qq.com/s/tAgn_4ImjHlojWTgLDdlpw)
+* [Visual Studio使用GitHub Copilot提高.NET开发工作效率](https://mp.weixin.qq.com/s/E731dDi00Bf_uL1iU2roGQ)
+* [Visual Studio使用Web Deploy发布应用到指定服务器的IIS中](https://mp.weixin.qq.com/s/Z_nZ31j7X_fgGH4NG2sFBg)
+* [一款实用的 Visual Studio 发布部署插件，助力提高部署效率！](https://mp.weixin.qq.com/s/U0oq-6jq0NCBMmZ81sZj-Q)
+* [Visual Studio 2022 中的 EF Core 反向工程和模型可视化工具](https://mp.weixin.qq.com/s/nnJndy3C1VwZz5Yu1yPd_A)
+* [使用 Visual Studio 快速创建 NuGet 程序包并发布到 NuGet 官网](https://mp.weixin.qq.com/s/bvTwu8aiKq2U3WoJ0zMkjw)
+* [Visual Studio现已支持新的、更简洁的解决方案文件（slnx）格式](https://mp.weixin.qq.com/s/ysq58eg3Eiyie_0wY_k_Gg)
+* [Visual Studio 2026 正式版下载与安装详细教程（附带产品密钥）！](https://mp.weixin.qq.com/s/wbZiTPjhKlFOeU3MgIbq0A)
+* [Visual Studio 2026 预览体验版现已发布，一起来看看带来哪些新功能！](https://mp.weixin.qq.com/s/b5QWP8Bj9YJMRx2adyjDRg)
+* [一个致力于为C#程序员提供更佳的编码体验和效率的Visual Studio扩展插件](https://mp.weixin.qq.com/s/UWuCIY4Q5PJeNClrQWPGEw)
+
+### Visual Studio Code
+* [VS Code下载](https://code.visualstudio.com/?wt.mc_id=vscom_downloads)
+* [VS Code常用快捷键](https://mp.weixin.qq.com/s/BTja1gAsbWnPQ_b9uFr27g)
+* [C# for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
+* [Visual Studio Code的C#开发工具包](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit)
+* [37款Visual Studio Code实用插件推荐](https://mp.weixin.qq.com/s/Gen98f2ei9HzSbW1zRQHRw)
+* [VS Code使用Git可视化管理源代码详细教程](https://mp.weixin.qq.com/s/nvlLTMP-svb4vqpAvIjkWA)
+* [VS Code调试和发布ASP.NET Core Web应用](https://mp.weixin.qq.com/s/YxHpE1WljKWF6aZJkmBquA)
+* [VS Code安装C#开发工具包并编写ASP.NET Core Web应用](https://mp.weixin.qq.com/s/kKVPdxp9p-7QZ45XMosDWw)
+* [VS Code安装CodeGeeX AI编程助手提高.NET开发工作效率](https://mp.weixin.qq.com/s/xGFgBh_OsQ0hwOtUFQzxdg)
+
+### .NET开发效率工具
+* [JetBrains官方宣布 Rider 非商用免费开放！](https://mp.weixin.qq.com/s/9lGdDchHgHCQMlfgqpaXQg)
+* [一个强大的在线.NET代码预览与分析利器 - SharpLab](https://sharplab.io)
+* [一个方便易用的在线.NET代码编辑工具 - .NET Fiddle](https://mp.weixin.qq.com/s/jjcFweq6lmX6W9nKNa_diQ)
+
+### GitHub使用指南
+* [GitHub漫游指南](https://github.com/phodal/github)
+* [C# GitHub趋势榜](https://github.com/trending/c%23?since=daily)
+* [GitHub官方使用文档](https://docs.github.com/zh)
+* [GitHub Issues 快速入门](https://docs.github.com/zh/issues/tracking-your-work-with-issues/quickstart)
+* [如何给GitHub上的开源项目提交PR?](https://mp.weixin.qq.com/s/YJwW9AFPoEKuU_MXqL_Pcg)
+* [我找回了我喜欢的GitHub Old Feed](https://mp.weixin.qq.com/s/liXDb4MGXlSrAryRDSkcbw)
+* [五分钟教你使用GitHub寻找优质开源项目](https://www.cnblogs.com/Can-daydayup/p/17581307.html)
+* [详细概述Gitee和GitHub生成/添加SSH公钥](https://mp.weixin.qq.com/s/B84wXcX_AlTfCphcL_4MHA)
+* [30分钟快速搭建并部署一个免费的个人博客](https://mp.weixin.qq.com/s/x7uZvQvtipr2wbNzxqJ5Ng)
+* [GitHub 汉化神器，2步快速解锁中文化 GitHub 界面！](https://mp.weixin.qq.com/s/z9vQKyMk_m5vtk6GKEG6GQ)
+* [使用 GitDiagram 快速将 GitHub 仓库转换为交互式图表](https://mp.weixin.qq.com/s/OXNjmjC2xvaoAln2NkrwgA)
+* [DeepWiki：AI驱动、免费且实用的 GitHub 源码阅读与分析神器！](https://mp.weixin.qq.com/s/QpISCYltDePhgj_QBtZCfg)
+* [Zread：智谱AI推出的 Github 项目阅读神器，一键生成超详细中文文档！](https://mp.weixin.qq.com/s/hv3EPiLV2e8YL4590EDESg)
+* [一个免费且实用的 GitHub 工具，可将 GitHub 的 README 翻译成多种语言！](https://mp.weixin.qq.com/s/UDmh8oFYYktQeQ5iCKeuBA)
+
+### Git管理工具
+* [GitHub Desktop使用教程](https://docs.github.com/zh/desktop)
+* [10款实用便捷的Git可视化管理工具](https://mp.weixin.qq.com/s/18J-YoEArJS_rCxkx4-D5w)
+* [最全面的SourceTree使用教程详解](https://mp.weixin.qq.com/s/thZS99hNOc6dM_pEDa3LMQ)
+* [TortoiseGit使用教程（图文详细版）](https://mp.weixin.qq.com/s/nWX11NUogNSTAjg-NQJzBQ)
+* 超详细的Visual Studio Git使用图解
+* [VS Code使用Git可视化管理源代码详细教程](https://mp.weixin.qq.com/s/nvlLTMP-svb4vqpAvIjkWA)
+
+[🔝返回目录](https://github.com/YSGStudyHards/DotNetGuide#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+
+## ⚒️程序员常用的工具软件
+在当今这个技术日新月异的时代，开发者只有持续学习，才能紧跟时代的浪潮。为了助力开发者在高效学习与工作中实现平衡（告别996的束缚），众多卓越且实用的开发工具应运而生，它们如同强大的助力器，极大地提升了我们的工作效率与创造力。Awesome Tools，程序员常用高效实用工具、软件资源精选，办公效率提升利器。
+
+* **实用效率工具公众号详细介绍专栏：** [前往订阅👉](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzIxMTUzNzM5Ng==&action=getalbum&album_id=2983928075727978497&scene=126&sessionid=-1550706823#wechat_redirect)
+* **欢迎PR或Issues投稿：** https://github.com/YSGStudyHards/Awesome-Tools/issues
+* **Awesome Tools，程序员常用高效实用工具、软件资源精选：** https://github.com/YSGStudyHards/Awesome-Tools
+
+[🔝返回目录](https://github.com/YSGStudyHards/DotNetGuide#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+
+## 🔋C#/.NET/.NET Core充电站
+### 在线学习站
+* [.NET官网](https://dotnet.microsoft.com/zh-cn/)
+* [.NET开发者社区](https://dotnet.microsoft.com/zh-cn/platform/community)
+* [.NET Blog官方博客](https://devblogs.microsoft.com/dotnet/)
+* [.NET中文官方博客](https://devblogs.microsoft.com/dotnet-ch/?c=85&WT.mc_id=dotnet-35129-website)
+* [Stack Overflow](https://stackoverflow.com/)
+   - [Stack Overflow C#问题专栏](https://stackoverflow.com/questions/tagged/c%23)
+   - [Stack Overflow .NET问题专栏](https://stackoverflow.com/questions/tagged/.net)
+* [Visual Studio Blog](https://devblogs.microsoft.com/visualstudio/?cis=vshelp)
+* [CSDN .NET社区论坛](https://bbs.csdn.net/forums/DotNET)
+* [博客园 .NET技术专区](https://www.cnblogs.com/cate/108698/)
+* [InfoQ .NET文章集合](https://www.infoq.com/dotnet/)
+* [51CTO博客 .NET专栏](https://blog.51cto.com/nav/aspnet)
+* [.NET在线源码查询](http://source.dot.net)
+* [.NET Fx在线源码查询](https://referencesource.microsoft.com)
+* [.NET API在线目录查询](https://apisof.net/catalog)
+* [NuGet包下载趋势在线查询](https://nugettrends.com)
+* [.NET在线的包管理器NuGet](https://www.nuget.org)
+* [.NET开源模板大全在线搜索](https://www.nuget.org/packages?q=&includeComputedFrameworks=true&packagetype=template&prerel=true&sortby=totalDownloads-desc)
+
+### Awesome Collection
+* [Awesome .NET](https://github.com/quozd/awesome-dotnet)
+* [Awesome .NET Core](https://github.com/thangchung/awesome-dotnet-core)
+* [Awesome Abp](https://github.com/EasyAbp/awesome-abp)
+* [Awesome Blazor](https://github.com/AdrienTorris/awesome-blazor)
+* [Awesome Unity3D](https://github.com/insthync/awesome-unity3d)
+* [Awesome Avalonia](https://github.com/AvaloniaCommunity/awesome-avalonia)
+* [Awesome .NET WPF](https://github.com/Carlos487/awesome-wpf)
+* [Awesome .NET MAUI](https://github.com/jsuarezruiz/awesome-dotnet-maui)
+* [Awesome MonoGame](https://github.com/aloisdeniel/awesome-monogame)
+* [Awesome Unity Tutorial](https://github.com/chutianshu1981/AwesomeUnityTutorial)
+* [Awesome .NET WinForms](https://github.com/tbolon/awesome-dotnet-winforms)
+* [Awesome Nuget Packages](https://github.com/mjebrahimi/Awesome-Nuget-Packages)
+* [Awesome .NET Performance](https://github.com/adamsitnik/awesome-dot-net-performance)
+* [Awesome Microservices .NET](https://github.com/mjebrahimi/Awesome-Microservices-DotNet)
+
+[🔝返回目录](https://github.com/YSGStudyHards/DotNetGuide#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+
+## 🎁C#/.NET/.NET Core面试宝典
+> 因为个人的能力和精力有限没法把涉及的所有知识点都总结归纳（现在主要是对一些常见的知识点进行了总结和归纳），希望有更多的小伙伴能加入和我一起完善这方面的相关知识点。对知识库有贡献者可获得更多学习资源。
+
+**🐱‍🚀C#/.NET/.NET Core相关技术常见面试题汇总，不仅仅为了面试而学习，更多的是查漏补缺、扩充知识面和大家共同学习进步。**
+
+* **面试宝典地址（点赞收藏不迷路）：** [https://www.yuque.com/ysgstudyhard/da6e0c👉](https://www.yuque.com/ysgstudyhard/da6e0c)
+
+[🔝返回目录](https://github.com/YSGStudyHards/DotNetGuide#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+
+## 🚀C#/.NET/.NET Core拾遗补漏
+在这个快速发展的技术世界中，时常会有一些重要的知识点、信息或细节被忽略或遗漏。《C#/.NET/.NET Core拾遗补漏》专栏我们将探讨一些可能被忽略或遗漏的重要知识点、信息或细节，以帮助大家更全面地了解这些技术栈的特性和发展方向。
+
+* [✍C#/.NET/.NET Core拾遗补漏Issues投稿](https://github.com/YSGStudyHards/DotNetGuide/issues/37)
+* [🚀C#/.NET/.NET Core拾遗补漏Gitee合集](https://gitee.com/ysgdaydayup/DotNetGuide/blob/main/docs/DotNet/DotNetStudy.md)
+* [📚C#/.NET/.NET Core拾遗补漏GitHub合集](https://github.com/YSGStudyHards/DotNetGuide/blob/main/docs/DotNet/DotNetStudy.md)
+
+[🔝返回目录](https://github.com/YSGStudyHards/DotNetGuide#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+
+## 🕹C#/.NET/.NET Core学习路线集合
+C#、.NET、.NET Core、WPF、WinForm、MAUI、Avalonia、Unity 等相关技术学习、工作路线集合，无论你是 .NET 初学者还是希望进阶的 .NET 开发者，都能在这里找到清晰的学习路线与实用资源。内容将持续更新，助力 .NET 开发者高效掌握技术要点，少走弯路，稳步进阶！
+
+* **C#/.NET/.NET Core学习路线集合地址：** [https://www.yuque.com/ysgstudyhard/lg56l0/ub8s6b0re9h26epr👉](https://www.yuque.com/ysgstudyhard/lg56l0/ub8s6b0re9h26epr)
+
+[🔝返回目录](https://github.com/YSGStudyHards/DotNetGuide#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+
+## 🥇C#/.NET/.NET Core开发实战教程
+### 全面的.NET Core MongoDB入门到实战教程
+* [MongoDB从入门到实战之MongoDB简介](https://mp.weixin.qq.com/s/lYCp7Bsw1GBQQea7eK7Kew)
+* [MongoDB从入门到实战之MongoDB快速入门](https://mp.weixin.qq.com/s/Y_iaK3047lJUavMQQNpRcg)
+* [MongoDB从入门到实战之Docker快速安装MongoDB](https://mp.weixin.qq.com/s/YRbgLNe7sJ7hNyDTT1k63A)
+* [MongoDB从入门到实战之MongoDB工作常用操作命令](https://www.cnblogs.com/Can-daydayup/p/16840085.html)
+* [MongoDB从入门到实战之.NET Core使用MongoDB开发ToDoList系统（1）-后端项目框架搭建](https://www.cnblogs.com/Can-daydayup/p/17020707.html)
+* [MongoDB从入门到实战之.NET Core使用MongoDB开发ToDoList系统（2）-Swagger框架集成](https://www.cnblogs.com/Can-daydayup/p/17020885.html)
+* [MongoDB从入门到实战之.NET Core使用MongoDB开发ToDoList系统（3）-系统数据集合设计](https://www.cnblogs.com/Can-daydayup/p/17033785.html)
+* [MongoDB从入门到实战之.NET Core使用MongoDB开发ToDoList系统（4）-Mongo数据仓储和工作单元模式封装](https://www.cnblogs.com/Can-daydayup/p/17157135.html)
+* [MongoDB从入门到实战之.NET Core使用MongoDB开发ToDoList系统（5）-Mongo数据仓储和工作单元模式实操](https://www.cnblogs.com/Can-daydayup/p/17294749.html)
+* [MongoDB从入门到实战之.NET Core使用MongoDB开发ToDoList系统（6）-Blazor介绍和快速入门](https://www.cnblogs.com/Can-daydayup/p/17157143.html)
+* [MongoDB从入门到实战之.NET Core使用MongoDB开发ToDoList系统（7）-Blazor UI框架选型](https://www.cnblogs.com/Can-daydayup/p/17439106.html)
+* [MongoDB从入门到实战之.NET Core使用MongoDB开发ToDoList系统（8）-Ant Design Blazor前端框架搭建](https://www.cnblogs.com/Can-daydayup/p/17453162.html)
+
+### .NET 9操作SQLite入门到实战详细教程
+#### 选型、开发详细教程
+* [第一天、SQLite 简介](https://mp.weixin.qq.com/s/wCKjqDv2hpvsu-01meSMNA)
+* [第二天、在 Windows 上配置 SQLite环境](https://mp.weixin.qq.com/s/fbsLOfE1gQLG3OPpz3UZMA)
+* [第三天、SQLite快速入门](https://mp.weixin.qq.com/s/wgMDqIdaQsMfOuiLl07ggw)
+* [第四天、EasySQLite前后端项目框架搭建](https://mp.weixin.qq.com/s/RTqRsTrzn7LdTBcMmBtkVw)
+* [第五天、引入 SQLite-net ORM 并封装常用方法](https://mp.weixin.qq.com/s/RIT7HnPlrLg5KFtJ6a_Biw)
+* [第六天、后端班级管理相关接口完善和Swagger自定义配置](https://mp.weixin.qq.com/s/dI6tb7WtOyB6p1iqYraH5g)
+* [第七天、BootstrapBlazor UI组件库引入（1）](https://mp.weixin.qq.com/s/UIeKSqym8ibLRvDwra8aww)
+* [第七天、Blazor班级管理页面编写和接口对接（2）](https://mp.weixin.qq.com/s/lpXu5Hx_3F7nf970iBo-5A)
+* [第七天、Blazor学生管理页面编写和接口对接（3）](https://mp.weixin.qq.com/s/9a6y8Lw1kGSjfddLQhQRoQ)
+* [第八天、将 EasySQLite 从 .NET 8 升级到 .NET 9](https://mp.weixin.qq.com/s/EN5fu-RvBK-xX8lJMZ5QvA)
+* [第九天、在 .NET 9 中使用 Scalar 替代 Swagger](https://mp.weixin.qq.com/s/oYYqRa_1Bwn65SdcPWelSQ)
+* [第十天、将 EasySQLite 解决方案文件格式从 .sln 升级为更简洁的 .slnx](https://mp.weixin.qq.com/s/fNYD9GgbRik4gicn8DDT9g)
+* [第十一天、在 .NET 9 中使用 Mapster 快速、高效的实现对象映射](https://mp.weixin.qq.com/s/QFEbHE2EWzzZN9VvnUwD4A)
+
+####  发布部署详细教程
+* [Windows10 IIS Web服务器安装配置](https://mp.weixin.qq.com/s/oaqypmpHOTLA9_5sF6-W7Q)
+* [在IIS上部署ASP.NET Core Web API和Blazor Wasm](https://mp.weixin.qq.com/s/MfScgBu0QMRT3D5aIT5A3w)
+
+####  拓展文章教程
+* [10款值得推荐的Blazor UI组件库](https://mp.weixin.qq.com/s/HHqkwpXIi7p3K5eUnTcLTw)
+* [全面的ASP.NET Core Blazor简介和快速入门](https://mp.weixin.qq.com/s/hcZBhbTab02HqWqryB_oEA)
+* [.NET中使用BootstrapBlazor组件库Table实操篇](https://mp.weixin.qq.com/s/qFHUC9UKg_2wY2jSthI9Kw)
+* [ASP.NET Core Web中使用AutoMapper进行对象映射](https://mp.weixin.qq.com/s/i4Wn0ox22gIffB8UwoBZXQ)
+
+### .NET微信网页开发相关文章教程
+* [微信网页开发官方详细文档](https://developers.weixin.qq.com/doc/offiaccount/OA_Web_Apps/iOS_WKWebview.html)
+* [全面的.NET微信网页开发之JS-SDK使用步骤、配置信息和接口请求签名生成详解](https://mp.weixin.qq.com/s/zlSKXQg8IgzEFC-7v-Gngg)
+* [.NET微信网页开发之通过UnionID机制解决多应用用户帐号统一问题](https://mp.weixin.qq.com/s/XiFxwEREJxmOuFLwZzDBww)
+* [.NET微信网页开发之网页授权获取用户基本信息](https://mp.weixin.qq.com/s/5eGEt1JEVKflsR360NexHA)
+* [.NET微信网页开发之使用微信JS-SDK自定义微信分享内容](https://mp.weixin.qq.com/s/_E6TXunEPt9j6U-5836rZQ)
+* [.NET微信网页开发之使用微信JS-SDK调用微信扫一扫功能](https://mp.weixin.qq.com/s/dLeHIASFrrZZh3j1ggD41Q)
+* [.NET微信网页开发之使用微信JS-SDK获取当前地理位置](https://mp.weixin.qq.com/s/j3_TKYiwk_ZqUQ4tj0Y9BQ)
+
+### .NET Core NPOI实操教程
+* [.NET Core使用NPOI导出复杂Word详解](https://www.cnblogs.com/Can-daydayup/p/11588531.html)
+* [.NET之NPOI Excel数据导出和批量导入功能](https://www.cnblogs.com/Can-daydayup/p/10513764.html)
+* [.NET Core使用NPOI导出复杂，美观的Excel详解](https://www.cnblogs.com/Can-daydayup/p/12501400.html)
+* [.NET Core使用NPOI将Excel中的数据批量导入到MySQL](https://www.cnblogs.com/Can-daydayup/p/12593165.html)
+
+### .NET高级调试系列-WinDbg调试实战教程
+> 文章源于一线码农大佬，更多高级调试系列教程欢迎关注大佬的GitHub仓库[dotnetfly👉](https://github.com/ctripxchuang/dotnetfly)。
+* [记一次 .NET某零售管理系统 存储不足分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247498809&idx=1&sn=5bfe1f19d60650436413154dddbd8dd6&chksm=a69b8f7491ec06626668e491b98c82c84b81b8b56673f8bc3795fd4fbc1be7aa3b6488377da5&token=515366489&lang=zh_CN#rd)
+* [记一次 .NET某新能源MES 非托管泄露](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247498174&idx=1&sn=e74bc981a2cf505eed652b44746aa8e1&chksm=a69b8af391ec03e570ed0c4231ef2f268161130bf2e24ab6a1359e342d50b246c25660cdf99c&token=785224166&lang=zh_CN#rd)
+* [记一次 .NET 某手术室行为信息系统 内存泄露分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247496819&idx=1&sn=48c91cbbc6ecd7783aac2308cf89110c&chksm=a69b873e91ec0e287b0c4cdd3112956271360e78a5c1f6a7f03207299c1719de03f9effbc77d&token=1657656528&lang=zh_CN#rd)
+* [记一次 .NET 某传感器采集系统 线程爆高分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247496797&idx=1&sn=76c6a17a86b1333555ce278b91b8121b&chksm=a69b871091ec0e06f73e37a692448b605c7cd94a0a14290caff4b255b33d973dafbd3c4198c2&token=1657656528&lang=zh_CN#rd)
+* [记一次.NET某企业ERP网站系统 崩溃分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247496710&idx=1&sn=2c2027c3020c0de6c9161920c4f9bb14&chksm=a69b874b91ec0e5d1ec0ed0b7124682944308f1c349851ad37e60f7fbbc156621f23a4f93ac5&token=143112780&lang=zh_CN#rd)
+* [记一次 .NET 某医疗住院系统 崩溃分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247496658&idx=1&sn=f7e019eeef2cb478c84223c2c6841940&chksm=a69b809f91ec0989d649d3f9fbc59030713373adbd77874c9147388a5bb83b06a46759b9f5ab&token=143112780&lang=zh_CN#rd)
+* [记一次 .NET某汽车零件采集系统 卡死分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247496599&idx=1&sn=b3673090594341e35703de20fadb72f2&chksm=a69b80da91ec09cc509d4665233b9b1340f519070e0a3226a085fe39d24113dd39c9bca3f5db&token=272209279&lang=zh_CN#rd)
+* [记一次 .NET某家装ERP 内存暴涨分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247496557&idx=1&sn=65252d960b0e22a4c19e2b9696671440&chksm=a69b802091ec0936ebd715a4311db47797a8390a4c8ad0f3892bdd6a3f1afd9d6f658c0ff5e0&token=1227076055&lang=zh_CN#rd)
+* [记一次 .NET某家装ERP 内存暴涨分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247496557&idx=1&sn=65252d960b0e22a4c19e2b9696671440&chksm=a69b802091ec0936ebd715a4311db47797a8390a4c8ad0f3892bdd6a3f1afd9d6f658c0ff5e0&token=1227076055&lang=zh_CN#rd)
+* [记一次 .NET 某医保平台 CPU爆高分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247496507&idx=2&sn=2f78f01f01754259b9b059f30429bfd6&chksm=a69b807691ec0960db2f7adecf19e8466ef270ccb91b7f12569a6f978def54b05e65c0da0d4e&token=1227076055&lang=zh_CN#rd)
+* [记一次 .NET 某游戏网站 CPU爆高分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247496418&idx=1&sn=f47f12b9aa479de45c5ea9bfd09f14ca&chksm=a69b81af91ec08b9d86ac97b14d0a5ae130f55d7204117cfe3659037dd417a92dbe5af3169fe&token=246753473&lang=zh_CN#rd)
+* [记一次.NET 某安全生产系统 CPU爆高分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247495965&idx=1&sn=2087fb7e30e536bff7aee6f2928ae86c&chksm=a69b825091ec0b46e8a44099ded5a83b2a8d0ab88b58f6765d262f8eafd49dac5a80e3559f26&token=103031729&lang=zh_CN#rd)
+* [记一次 .NET 某工控MES程序 崩溃分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247495943&idx=2&sn=c2e34e949edd8cb24c1a275f71e98891&chksm=a69b824a91ec0b5c727fdaa67e3f7a11a135d97eef00c19eddce537a06260314f23be10efd6b&token=103031729&lang=zh_CN#rd)
+* [记一次 .NET 某工控软件 内存泄露分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247495897&idx=1&sn=2f81da9c5a6a3efc3433229469a2a908&chksm=a69b839491ec0a8272d3ecabd1ca2dd308beeb4127b40960a51e046a4be35a1ff019c66fb725&token=103031729&lang=zh_CN#rd)
+* [记一次 .NET 某电子厂OA系统 非托管内存泄露分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247495866&idx=1&sn=9cc3c442b43855f0f8129b1c1911b2c2&chksm=a69b83f791ec0ae1b2d495dcbb8b334385b9f89d6c4bbee2e81188bb0e5a0fd792c4be1353ad&token=1751121168&lang=zh_CN#rd)
+* [记一次 .NET 某自动化采集软件 崩溃分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247495763&idx=1&sn=f1ff8b53898edfc14d38e65e6028f977&chksm=a69b831e91ec0a0889913af94ba6ea92025eb64dab4201962ab47d5a2926294bbe25796ddc82&token=1946171397&lang=zh_CN#rd)
+* [记一次.NET某工控图片上传CPU爆高分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247495731&idx=1&sn=289d6388bedc172fe6a2438e4304b99a&chksm=a69b837e91ec0a685f15f9dce9d843cc4b186542d1c1a156fc9272bb53775c16438aac04c0a8&token=1946171397&lang=zh_CN#rd)
+* [记一次 .NET 某制造业 MES 系统崩溃分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247495663&idx=1&sn=eacf1e9e70184ce6349e90fa7bb63429&chksm=a69b9ca291ec15b497d0442d7729ca9aeb8638ce79db32ac5c0dcc7c3513a57a0a0c1de3e670&token=1947614004&lang=zh_CN#rd)
+* [记一次 .NET 某医疗器械 程序崩溃分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247495591&idx=1&sn=ffa939a902fbec5e961afe1fcb4b8347&chksm=a69b9cea91ec15fc82aaaefb5d54dd0f2b24dab1dc1762804000051841f61e8600ba81003068&token=730191575&lang=zh_CN#rd)
+* [记一次 .NET 某娱乐聊天流平台 CPU 爆高分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247495548&idx=1&sn=9f377a2c229981481a2af6eefd652a10&chksm=a69b9c3191ec1527596da4e18106e26e01ff678e4701c4ac1d2faff0a0b8e7a3dd46d02cfb1c&token=1362409699&lang=zh_CN#rd)
+* [记一次 .NET 某企业OA后端服务 卡死分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247495503&idx=1&sn=9b3066ad6b3f846ede84cb18a355f294&chksm=a69b9c0291ec15140121b12fddf4d5c9645f4ccc824ea1cbc27f16b2f9694f02d09e22b3b715&token=1362409699&lang=zh_CN#rd)
+* [记一次 .NET 某电子病历 CPU 爆高分析](https://mp.weixin.qq.com/s?__biz=MjM5MzI5Mzg1OA==&mid=2247495487&idx=1&sn=727e2a2d7afc15857e42c603b4d28114&chksm=a69b9c7291ec1564dadb868713b16b11587d53a56547c7dd0ccb8b74b5dbaaea1d044f2dd125&token=1007664770&lang=zh_CN#rd)
+
+### C#开发PACS、RIS、3D医学影像处理系统系列教程
+> 文章源于博客园乔克灬叔叔，更多C#开发PACS、RIS、3D医学影像处理系统系列教程欢迎关注[乔克灬叔叔博客👉](https://www.cnblogs.com/Uncle-Joker)。
+* [C#开发PACS医学影像处理系统(一)：开发背景和功能预览](https://www.cnblogs.com/Uncle-Joker/p/13646949.html)
+* [C#开发PACS医学影像处理系统(二)：界面布局之菜单栏](https://www.cnblogs.com/Uncle-Joker/p/13650213.html)
+* [C#开发PACS医学影像处理系统(三)：界面布局之工具栏](https://www.cnblogs.com/Uncle-Joker/p/13650330.html)
+* [C#开发PACS医学影像处理系统(四)：界面布局之状态栏](https://www.cnblogs.com/Uncle-Joker/p/13650514.html)
+* [C#开发PACS医学影像处理系统(五)：查询病人信息列表](https://www.cnblogs.com/Uncle-Joker/p/13651660.html)
+* [C#开发PACS医学影像处理系统(六)：加载Dicom影像](https://www.cnblogs.com/Uncle-Joker/p/13665748.html)
+* [C#开发PACS医学影像处理系统(七)：读取影像Dicom信息](https://www.cnblogs.com/Uncle-Joker/p/13666034.html)
+* [C#开发PACS医学影像处理系统(八)：单元格变换](https://www.cnblogs.com/Uncle-Joker/p/13666817.html)
+* [C#开发PACS医学影像处理系统(九)：序列控件与拖拽](https://www.cnblogs.com/Uncle-Joker/p/13672042.htm)
+* [C#开发PACS医学影像处理系统(十)
+
+<!-- README_TRUNCATED -->

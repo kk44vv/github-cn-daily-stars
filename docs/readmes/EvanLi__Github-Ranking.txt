@@ -1,0 +1,272 @@
+[Github Ranking](./README.md)
+==========
+
+**A list of the most github stars and forks repositories.**
+
+*Last Automatic Update Time: 2026-12-10T04:07:46Z*
+
+## Sponsor me
+
+[Buy Me a Coffee | Alipay & WeChat Pay](https://afdian.com/a/EvanLi/plan)
+
+[afdian 爱发电 EvanLi | 支付宝/微信支付](https://afdian.com/a/EvanLi/plan)
+
+## Table of Contents
+
+* [Most Stars](#most-stars)
+* [Most Forks](#most-forks)
+* [ActionScript](#actionscript)
+* [C](#c)
+* [C\#](#c-1)
+* [C\+\+](#c-2)
+* [Clojure](#clojure)
+* [CoffeeScript](#coffeescript)
+* [CSS](#css)
+* [Dart](#dart)
+* [DM](#dm)
+* [Elixir](#elixir)
+* [Go](#go)
+* [Groovy](#groovy)
+* [Haskell](#haskell)
+* [HTML](#html)
+* [Java](#java)
+* [JavaScript](#javascript)
+* [Julia](#julia)
+* [Kotlin](#kotlin)
+* [Lua](#lua)
+* [MATLAB](#matlab)
+* [Objective\-C](#objective-c)
+* [Perl](#perl)
+* [PHP](#php)
+* [PowerShell](#powershell)
+* [Python](#python)
+* [R](#r)
+* [Ruby](#ruby)
+* [Rust](#rust)
+* [Scala](#scala)
+* [Shell](#shell)
+* [Swift](#swift)
+* [TeX](#tex)
+* [TypeScript](#typeScript)
+* [Vim script](#vim-script)
+## Most Stars
+
+This is top 10, for more click **[Top 100 Stars](Top100/Top-100-stars.md)**
+
+| Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
+| ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
+| 1 | [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 568396 | 53080 | Markdown | 279 | Master programming by recreating your favorite technologies from scratch. | 2026-11-19T05:32:02Z |
+| 2 | [awesome](https://github.com/sindresorhus/awesome) | 550215 | 38971 | None | 15 | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] | 2026-09-02T02:10:47Z |
+| 3 | [public-apis](https://github.com/public-apis/public-apis) | 504021 | 57097 | Python | 86 | A collective list of free APIs | 2026-12-05T18:29:59Z |
+| 4 | [rea](https://github.com/morluto/rea) | 494920 | 119163 | TypeScript | 634 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools | 2026-12-10T04:01:25Z |
+| 5 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460127 | 47405 | TypeScript | 67 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | 2026-12-09T22:54:29Z |
+| 6 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403562 | 67339 | Python | 39 | :books: Freely available programming books | 2026-12-10T03:17:26Z |
+| 7 | [openclaw](https://github.com/openclaw/openclaw) | 395946 | 83136 | TypeScript | 5923 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  | 2026-12-10T04:01:48Z |
+| 8 | [system-design-primer](https://github.com/donnemartin/system-design-primer) | 379893 | 59495 | Python | 294 | Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. | 2026-09-15T01:10:09Z |
+| 9 | [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373622 | 45508 | TypeScript | 3 | Interactive roadmaps, guides and other educational content to help developers grow in their careers. | 2026-12-09T12:41:50Z |
+| 10 | [coding-interview-university](https://github.com/jwasham/coding-interview-university) | 365598 | 85242 | None | 23 | A complete computer science study plan to become a software engineer. | 2026-11-07T16:03:02Z |
+
+## Most Forks
+
+This is top 10, for more click **[Top 100 Forks](Top100/Top-100-forks.md)**
+
+| Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
+| ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
+| 1 | [datasharing](https://github.com/jtleek/datasharing) | 6808 | 241253 | None | 309 | The Leek group guide to data sharing  | 2024-08-07T08:29:32Z |
+| 2 | [Spoon-Knife](https://github.com/octocat/Spoon-Knife) | 14310 | 162116 | HTML | 2864 | This repo is for demonstration purposes only. | 2024-08-21T15:25:42Z |
+| 3 | [ProgrammingAssignment2](https://github.com/rdpeng/ProgrammingAssignment2) | 899 | 143062 | R | 205 | Repository for Programming Assignment 2 for R Programming on Coursera | 2024-08-14T21:14:33Z |
+| 4 | [rea](https://github.com/morluto/rea) | 494920 | 119163 | TypeScript | 634 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools | 2026-12-10T04:01:25Z |
+| 5 | [first-contributions](https://github.com/firstcontributions/first-contributions) | 57138 | 113894 | None | 46 | 🚀✨ Help beginners to contribute to open source projects | 2026-12-03T17:03:34Z |
+| 6 | [claw-code](https://github.com/ultraworkers/claw-code) | 194636 | 106793 | Rust | 3 | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention. | 2026-12-08T20:59:28Z |
+| 7 | [css-exercises](https://github.com/TheOdinProject/css-exercises) | 2747 | 94819 | HTML | 0 | None | 2026-10-18T23:47:55Z |
+| 8 | [Complete-Python-3-Bootcamp](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp) | 29850 | 86926 | Jupyter Notebook | 157 | Course Files for Complete Python 3 Bootcamp Course on Udemy | 2025-06-24T04:54:16Z |
+| 9 | [SmartThingsPublic](https://github.com/SmartThingsCommunity/SmartThingsPublic) | 2673 | 85695 | Groovy | 73 | SmartThings open-source DeviceType Handlers and SmartApps code | 2023-07-18T18:42:27Z |
+| 10 | [coding-interview-university](https://github.com/jwasham/coding-interview-university) | 365598 | 85242 | None | 23 | A complete computer science study plan to become a software engineer. | 2026-11-07T16:03:02Z |
+
+## ActionScript
+
+This is top 10, for more click **[Top 100 Stars in ActionScript](Top100/ActionScript.md)**
+
+| Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
+| ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
+| 1 | [VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8071 | 608 | ActionScript | 29 | The source code to VVVVVV! http://thelettervsixtim.es/ | 2026-11-29T20:09:05Z |
+| 2 | [open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7313 | 111 | ActionScript | 25 | Petition to open source Flash and Shockwave spec | 2021-02-24T08:44:01Z |
+| 3 | [Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3136 | 814 | ActionScript | 77 | The Cross Platform Game Engine | 2026-10-10T18:06:19Z |
+| 4 | [webcamjs](https://github.com/jhuckaby/webcamjs) | 2507 | 1092 | ActionScript | 154 | HTML5 Webcam Image Capture Library with Flash Fallback | 2020-04-22T07:50:12Z |
+| 5 | [as3corelib](https://github.com/mikechambers/as3corelib) | 1506 | 450 | ActionScript | 107 |  An ActionScript 3 Library that contains a number of classes and utilities for working with ActionScript? 3. These include classes for MD5 and SHA 1 hashing, Image encoders, and JSON serialization as well as general String, Number and Date APIs. | 2024-08-18T20:22:14Z |
+| 6 | [mapgen2](https://github.com/amitp/mapgen2) | 1381 | 212 | ActionScript | 2 | Map generator for games written in Flash. *There's an HTML5 version* on github/redblobgames/mapgen2 . Generates island maps with a focus on mountains, rivers, coastlines. | 2025-05-07T23:38:10Z |
+| 7 | [scratch-flash](https://github.com/scratchfoundation/scratch-flash) | 1357 | 524 | ActionScript | 0 | Open source version of the Scratch 2.0 project editor.  This is the basis for the online and offline versions of Scratch found on the website. | 2019-02-05T18:30:34Z |
+| 8 | [flixel](https://github.com/AdamAtomic/flixel) | 1142 | 197 | ActionScript | 68 | flixel is a free Actionscript (Flash) library that I distilled from a variety of Flash games that I've worked on over the last couple years, including Gravity Hook, Fathom and Canabalt.  It's primary function is to provide some useful base classes that you can extend to make your own game objects. | 2015-11-05T01:35:36Z |
+| 9 | [as3-signals](https://github.com/robertpenner/as3-signals) | 1062 | 198 | ActionScript | 4 | Signals is a new approach for AS3 events, inspired by C# events and signals/slots in Qt.  | 2025-05-19T18:05:34Z |
+| 10 | [bfxr](https://github.com/increpare/bfxr) | 1037 | 93 | ActionScript | 10 | Flash + AIR sound effects generator.   Based on Sfxr. | 2025-04-17T12:18:05Z |
+
+## C
+
+This is top 10, for more click **[Top 100 Stars in C](Top100/C.md)**
+
+| Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
+| ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
+| 1 | [linux](https://github.com/torvalds/linux) | 257635 | 66972 | C | 0 | Linux kernel source tree | 2026-12-10T00:30:22Z |
+| 2 | [scrcpy](https://github.com/Genymobile/scrcpy) | 156999 | 14382 | C | 2855 | Display and control your Android device | 2026-12-06T14:10:22Z |
+| 3 | [PowerToys](https://github.com/microsoft/PowerToys) | 142020 | 8797 | C | 6720 | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows | 2026-12-10T01:59:33Z |
+| 4 | [Ventoy](https://github.com/ventoy/Ventoy) | 81618 | 5114 | C | 907 | A new bootable USB solution. | 2026-12-07T10:07:55Z |
+| 5 | [obs-studio](https://github.com/obsproject/obs-studio) | 80714 | 11548 | C | 867 | OBS Studio - Free and open source software for live streaming and screen recording | 2026-12-10T03:08:01Z |
+| 6 | [redis](https://github.com/redis/redis) | 77991 | 24994 | C | 2339 | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine. | 2026-12-09T11:18:31Z |
+| 7 | [FFmpeg](https://github.com/FFmpeg/FFmpeg) | 69154 | 14927 | C | 0 | Mirror of https://git.ffmpeg.org/ffmpeg.git | 2026-12-09T23:08:10Z |
+| 8 | [git](https://github.com/git/git) | 64689 | 28735 | C | 0 | Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements. | 2026-12-10T03:07:09Z |
+| 9 | [colibri](https://github.com/JustVugg/colibri) | 55673 | 6701 | C | 98 | A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own. | 2026-12-09T23:48:36Z |
+| 10 | [tmux](https://github.com/tmux/tmux) | 50952 | 3084 | C | 13 | tmux source code | 2026-12-09T17:58:42Z |
+
+## C\#
+
+This is top 10, for more click **[Top 100 Stars in C\#](Top100/CSharp.md)**
+
+| Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
+| ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
+| 1 | [v2rayN](https://github.com/2dust/v2rayN) | 122497 | 16491 | C# | 16 | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others | 2026-12-10T02:38:11Z |
+| 2 | [jellyfin](https://github.com/jellyfin/jellyfin) | 60344 | 5983 | C# | 560 | The Free Software Media System - Server Backend & API | 2026-12-09T16:45:06Z |
+| 3 | [shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | 59470 | 16075 | C# | 186 | A C# port of shadowsocks | 2025-01-01T08:09:55Z |
+| 4 | [PowerShell](https://github.com/PowerShell/PowerShell) | 56466 | 8592 | C# | 1322 | PowerShell for every system! | 2026-12-09T23:23:48Z |
+| 5 | [Files](https://github.com/files-community/Files) | 47118 | 3078 | C# | 396 | A modern file manager that helps users organize their files and folders. | 2026-12-10T04:02:38Z |
+| 6 | [ShareX](https://github.com/ShareX/ShareX) | 42015 | 4156 | C# | 662 | ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations. | 2026-12-01T12:54:22Z |
+| 7 | [RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) | 39599 | 4132 | C# | 62 | :trollface: A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了） | 2026-11-17T06:18:04Z |
+| 8 | [aspnetcore](https://github.com/dotnet/aspnetcore) | 38565 | 11435 | C# | 4043 | ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux. | 2026-12-10T03:14:14Z |
+| 9 | [Filee](https://github.com/KnifeLemon/Filee) | 35172 | 2011 | C# | 144 | Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed. | 2026-12-09T10:13:14Z |
+| 10 | [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 33881 | 2327 | C# | 28 | OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required. | 2026-12-08T08:29:42Z |
+
+## C\+\+
+
+This is top 10, for more click **[Top 100 Stars in C\+\+](Top100/CPP.md)**
+
+| Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
+| ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
+| 1 | [tensorflow](https://github.com/tensorflow/tensorflow) | 201378 | 77300 | C++ | 415 | An Open Source Machine Learning Framework for Everyone | 2026-12-10T03:58:46Z |
+| 2 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | 138462 | 26931 | C++ | 782 | LLM inference in C/C++ | 2026-12-10T03:05:52Z |
+| 3 | [react-native](https://github.com/react/react-native) | 127083 | 25486 | C++ | 799 | A framework for building native applications using React | 2026-12-10T03:26:45Z |
+| 4 | [electron](https://github.com/electron/electron) | 124379 | 17955 | C++ | 628 | :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS | 2026-12-10T03:54:14Z |
+| 5 | [godot](https://github.com/godotengine/godot) | 121855 | 27865 | C++ | 13514 | Godot Engine – Multi-platform 2D and 3D game engine | 2026-12-09T19:04:31Z |
+| 6 | [terminal](https://github.com/microsoft/terminal) | 105631 | 9773 | C++ | 1695 | The new Windows Terminal and the original Windows console host, all in the same place! | 2026-12-10T01:17:10Z |
+| 7 | [bitcoin](https://github.com/bitcoin/bitcoin) | 92280 | 39869 | C++ | 387 | Bitcoin Core integration/staging tree | 2026-12-09T23:45:43Z |
+| 8 | [opencv](https://github.com/opencv/opencv) | 91948 | 57156 | C++ | 2595 | Open Source Computer Vision Library | 2026-12-09T13:18:44Z |
+| 9 | [tesseract](https://github.com/tesseract-ocr/tesseract) | 77847 | 10942 | C++ | 427 | Tesseract Open Source OCR Engine (main repository) | 2026-12-09T21:24:17Z |
+| 10 | [imgui](https://github.com/ocornut/imgui) | 77443 | 12111 | C++ | 1016 | Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies | 2026-12-09T18:53:15Z |
+
+## Clojure
+
+This is top 10, for more click **[Top 100 Stars in Clojure](Top100/Clojure.md)**
+
+| Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
+| ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
+| 1 | [FiraCode](https://github.com/tonsky/FiraCode) | 82235 | 3196 | Clojure | 420 | Free monospaced font with programming ligatures | 2026-11-30T21:03:00Z |
+| 2 | [penpot](https://github.com/penpot/penpot) | 63345 | 4552 | Clojure | 768 | Penpot: The open-source design platform for Product teams that need scalable collaboration. | 2026-12-09T22:28:13Z |
+| 3 | [metabase](https://github.com/metabase/metabase) | 50863 | 7120 | Clojure | 3830 | The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart: | 2026-12-10T03:43:02Z |
+| 4 | [logseq](https://github.com/logseq/logseq) | 45842 | 2901 | Clojure | 776 | A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV | 2026-12-10T04:01:17Z |
+| 5 | [LightTable](https://github.com/LightTable/LightTable) | 11681 | 908 | Clojure | 164 | The Light Table IDE ⛺ | 2022-06-17T00:20:21Z |
+| 6 | [clojurescript](https://github.com/clojure/clojurescript) | 9391 | 787 | Clojure | 0 | Clojure to JS compiler | 2026-12-10T00:28:22Z |
+| 7 | [jepsen](https://github.com/jepsen-io/jepsen) | 7616 | 760 | Clojure | 67 | A framework for distributed systems verification, with fault injection | 2026-12-09T20:50:18Z |
+| 8 | [leiningen](https://github.com/technomancy/leiningen) | 7289 | 1551 | Clojure | 0 | Moved to Codeberg; this is a temporary convenience mirror | 2026-12-02T19:04:40Z |
+| 9 | [om](https://github.com/omcljs/om) | 6612 | 351 | Clojure | 68 | ClojureScript interface to Facebook's React | 2020-08-17T12:30:25Z |
+| 10 | [athens](https://github.com/athensresearch/athens) | 6298 | 395 | Clojure | 295 | Athens is no longer maintainted. Athens was an open-source, collaborative knowledge graph, backed by YC W21 | 2023-02-03T12:32:15Z |
+
+## CoffeeScript
+
+This is top 10, for more click **[Top 100 Stars in CoffeeScript](Top100/CoffeeScript.md)**
+
+| Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
+| ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
+| 1 | [SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | 22600 | 3658 | CoffeeScript | 806 | No longer maintained, see pinned issues | 2024-12-27T12:00:30Z |
+| 2 | [mojs](https://github.com/mojs/mojs) | 18978 | 913 | CoffeeScript | 37 | The motion graphics toolbelt for the web | 2026-07-30T16:54:33Z |
+| 3 | [coffeescript](https://github.com/jashkenas/coffeescript) | 16597 | 1974 | CoffeeScript | 75 | Unfancy JavaScript | 2026-10-25T18:33:28Z |
+| 4 | [zxcvbn](https://github.com/dropbox/zxcvbn) | 16104 | 1005 | CoffeeScript | 120 | Low-Budget Password Strength Estimation | 2024-08-19T09:54:34Z |
+| 5 | [dynamics.js](https://github.com/michaelvillar/dynamics.js) | 7530 | 398 | CoffeeScript | 8 | Javascript library to create physics-based animations | 2019-02-26T06:19:21Z |
+| 6 | [morris.js](https://github.com/morrisjs/morris.js) | 6857 | 1186 | CoffeeScript | 283 | Pretty time-series line graphs | 2021-10-07T12:56:12Z |
+| 7 | [At.js](https://github.com/ichord/At.js) | 5231 | 648 | CoffeeScript | 149 | Add Github like mentions autocomplete to your application. | 2021-11-18T12:53:24Z |
+| 8 | [node-xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) | 4956 | 605 | CoffeeScript | 206 | XML to JavaScript object converter. | 2026-04-30T09:04:18Z |
+| 9 | [aglio](https://github.com/danielgtaylor/aglio) | 4738 | 471 | CoffeeScript | 123 | An API Blueprint renderer with theme support that outputs static HTML | 2019-05-13T14:40:13Z |
+| 10 | [vibrant.js](https://github.com/jariz/vibrant.js) | 4576 | 227 | CoffeeScript | 0 | Extract prominent colors from an image. JS port of Android's Palette. | 2017-11-28T15:50:23Z |
+
+## CSS
+
+This is top 10, for more click **[Top 100 Stars in CSS](Top100/CSS.md)**
+
+| Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
+| ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
+| 1 | [animate.css](https://github.com/animate-css/animate.css) | 83125 | 15912 | CSS | 49 | 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing. | 2024-07-29T19:34:21Z |
+| 2 | [hallmark](https://github.com/Nutlope/hallmark) | 68992 | 3878 | CSS | 34 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | 2026-11-11T11:56:16Z |
+| 3 | [nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | 65453 | 3982 | CSS | 28 | Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, & more | 2026-10-17T22:06:24Z |
+| 4 | [normalize.css](https://github.com/necolas/normalize.css) | 53478 | 10231 | CSS | 57 | A modern alternative to CSS resets | 2024-06-12T20:36:06Z |
+| 5 | [bulma](https://github.com/jgthms/bulma) | 50021 | 3850 | CSS | 343 | Modern CSS framework based on Flexbox | 2026-11-24T01:29:23Z |
+| 6 | [CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines) | 45530 | 5549 | CSS | 240 | The C++ Core Guidelines are a set of tried-and-true guidelines, rules, and best practices about coding in C++ | 2026-11-02T16:17:44Z |
+| 7 | [50projects50days](https://github.com/bradtraversy/50projects50days) | 40625 | 9692 | CSS | 0 | 50+ mini web projects using HTML, CSS & JS | 2025-02-26T13:49:39Z |
+| 8 | [awesome-english-ebooks](https://github.com/hehonghui/awesome-english-ebooks) | 40372 | 3359 | CSS | 0 | 经济学人(含音频)、纽约客、卫报、连线、大西洋月刊等英语杂志免费下载,支持epub、mobi、pdf格式, 每周更新 | 2026-12-04T21:46:10Z |
+| 9 | [freecodecamp.cn](https://github.com/FreeCodeCampChina/freecodecamp.cn) | 37789 | 1413 | CSS | 143 | FCC China open source codebase and curriculum. Learn to code and help nonprofits. | 2023-07-16T16:48:59Z |
+| 10 | [hangzhou_house_knowledge](https://github.com/houshanren/hangzhou_house_knowledge) | 26841 | 5145 | CSS | 98 | 2017年买房经历总结出来的买房购房知识分享给大家，希望对大家有所帮助。买房不易，且买且珍惜。Sharing the knowledge of buy an own house that according  to the experience at hangzhou in 2017 to all the people. It's not easy to buy a own house, so I hope that it would be useful to everyone. | 2022-02-28T10:57:30Z |
+
+## Dart
+
+This is top 10, for more click **[Top 100 Stars in Dart](Top100/Dart.md)**
+
+| Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
+| ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
+| 1 | [flutter](https://github.com/flutter/flutter) | 181634 | 31999 | Dart | 12863 | Flutter makes it easy and fast to build beautiful apps for mobile and beyond | 2026-12-10T03:57:58Z |
+| 2 | [localsend](https://github.com/localsend/localsend) | 103086 | 6009 | Dart | 924 | An open-source cross-platform alternative to AirDrop | 2026-12-10T02:19:42Z |
+| 3 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 80195 | 6459 | Dart | 896 | Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative. | 2026-12-07T04:06:47Z |
+| 4 | [FlClash](https://github.com/concord-net/FlClash) | 68442 | 4574 | Dart | 60 | A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free. | 2026-12-10T02:29:52Z |
+| 5 | [awesome-flutter](https://github.com/Solido/awesome-flutter) | 62164 | 6959 | Dart | 0 | An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more. | 2026-09-03T04:34:54Z |
+| 6 | [Kazumi](https://github.com/Predidit/Kazumi) | 45666 | 1602 | Dart | 686 | 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。 | 2026-12-07T13:18:48Z |
+| 7 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 42219 | 1995 | Dart | 1402 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | 2026-12-10T02:07:36Z |
+| 8 | [hiddify-app](https://github.com/hiddify/hiddify-app) | 34940 | 3331 | Dart | 88 | Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free. | 2026-12-07T15:01:07Z |
+| 9 | [YesPlayMusic](https://github.com/qier222/YesPlayMusic) | 33983 | 4687 | Dart | 38 | All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support. | 2026-12-06T08:53:52Z |
+| 10 | [ente](https://github.com/ente/ente) | 30973 | 1979 | Dart | 167 | 💚 End-to-end encrypted cloud for everything. | 2026-12-10T03:36:57Z |
+
+## DM
+
+This is top 10, for more click **[Top 100 Stars in DM](Top100/DM.md)**
+
+| Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
+| ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
+| 1 | [tgstation](https://github.com/tgstation/tgstation) | 1946 | 5368 | DM | 2407 | The /tg/station branch of SS13. | 2026-12-10T03:34:47Z |
+| 2 | [Paradise](https://github.com/ParadiseSS13/Paradise) | 451 | 1325 | DM | 896 | Paradise Station's GitHub main repository. | 2026-12-10T00:16:41Z |
+| 3 | [Baystation12](https://github.com/Baystation12/Baystation12) | 423 | 1687 | DM | 105 | Baystation's flavor of Space Station 13 | 2026-12-07T06:51:31Z |
+| 4 | [goonstation](https://github.com/goonstation/goonstation) | 412 | 1837 | DM | 3411 | Repository for the Goonstation branch of SS13 | 2026-12-09T14:23:01Z |
+| 5 | [vgstation13](https://github.com/vgstation-coders/vgstation13) | 275 | 553 | DM | 3189 | Butts | 2026-12-07T13:21:46Z |
+| 6 | [BeeStation-Hornet](https://github.com/BeeStation/BeeStation-Hornet) | 216 | 733 | DM | 345 | 99.95% station. 0.05% bees | 2026-12-09T23:03:56Z |
+| 7 | [Paradise](https://github.com/ss220-space/Paradise) | 212 | 497 | DM | 0 | Основной репозиторий SS1984 | 2026-12-10T01:22:46Z |
+| 8 | [blog](https://github.com/erbing/blog) | 205 | 40 | DM | 0 | 前端基础积累 / 新技术 / Vue / React / H5 / 奇怪的BUG / 面试 / 招聘 | 2020-04-01T16:58:50Z |
+| 9 | [TerraGov-Marine-Corps](https://github.com/tgstation/TerraGov-Marine-Corps) | 190 | 928 | DM | 179 | TGMC: TerraGov Marine Corps, a SS13 mod | 2026-12-07T19:59:24Z |
+| 10 | [cmss13](https://github.com/cmss13-devs/cmss13) | 173 | 948 | DM | 703 | Contains the code for CM-SS13 | 2026-12-10T02:55:32Z |
+
+## Elixir
+
+This is top 10, for more click **[Top 100 Stars in Elixir](Top100/Elixir.md)**
+
+| Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
+| ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
+| 1 | [anoma](https://github.com/anoma/anoma) | 33497 | 4113 | Elixir | 90 | Reference implementation of Anoma | 2026-06-15T14:56:43Z |
+| 2 | [analytics](https://github.com/plausible/analytics) | 30064 | 1967 | Elixir | 23 | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. | 2026-12-09T23:03:01Z |
+| 3 | [symphony](https://github.com/openai/symphony) | 28366 | 2917 | Elixir | 0 | Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents. | 2026-09-15T22:14:59Z |
+| 4 | [elixir](https://github.com/elixir-lang/elixir) | 26858 | 3640 | Elixir | 20 | Simple from zero to scale | 2026-12-09T21:11:39Z |
+| 5 | [phoenix](https://github.com/phoenixframework/phoenix) | 23318 | 3154 | Elixir | 19 | Peace of mind from prototype to production | 2026-12-08T10:41:56Z |
+| 6 | [awesome-elixir](https://github.com/h4cc/awesome-elixir) | 13160 | 1192 | Elixir | 10 | A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things. Updates: | 2025-10-12T18:06:13Z |
+| 7 | [teslamate](https://github.com/teslamate-org/teslamate) | 9378 | 1059 | Elixir | 54 | A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld] | 2026-12-09T18:45:23Z |
+| 8 | [firezone](https://github.com/firezone/firezone) | 9222 | 470 | Elixir | 301 | Blazing-fast remote access | 2026-12-10T03:06:15Z |
+| 9 | [realtime](https://github.com/supabase/realtime) | 7707 | 497 | Elixir | 48 | Broadcast, Presence, and Postgres Changes via WebSockets | 2026-12-10T01:09:09Z |
+| 10 | [phoenix_live_view](https://github.com/phoenixframework/phoenix_live_view) | 6841 | 1077 | Elixir | 12 | Rich, real-time user experiences with server-rendered HTML | 2026-12-09T10:02:56Z |
+
+## Go
+
+This is top 10, for more click **[Top 100 Stars in Go](Top100/Go.md)**
+
+| Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
+| ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
+| 1 | [awesome-go](https://github.com/avelino/awesome-go) | 198713 | 13917 | Go | 5 | A curated list of awesome Go frameworks, libraries and software | 2026-12-09T19:14:18Z |
+| 2 | [ollama](https://github.com/ollama/ollama) | 189777 | 19497 | Go | 2753 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | 2026-12-10T03:48:35Z |
+| 3 | [go](https://github.com/golang/go) | 139502 | 20113 | Go | 9235 | The Go programming language | 2026-12-10T03:10:56Z |
+| 4 | [kubernetes](https://github.com/kubernetes/kubernetes) | 128934 | 45088 | Go | 1932 | Production-Grade Container Scheduling and Management | 2026-12-10T00:16:06Z |
+| 5 | [caveman](https://github.com/JuliusBrussee/caveman) | 125865 | 7390 | Go | 76 | why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. | 2026-12-08T21:35:11Z |
+| 6 | [TypeScript](https://github.com/microsoft/TypeScript) | 112048 | 14527 | Go | 4988 | TypeScript is a superset of JavaScript that compiles to clean JavaScript output. | 2026-12-09T23:57:21Z |
+| 7 | [frp](https://github.com/fatedier/frp) | 111137 | 15362 | Go | 38 | A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. | 2026-12-09T13:34:17Z |
+| 8 | [ragflow](https://github.com/infiniflow/ragflow) | 95380 | 11576 | Go | 825 | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. | 2026-12-10T03:59:16Z |
+| 9 | [syncthing](https://github.com/syncthing/syncthing) | 91588 | 5665 | Go | 398 | Open Source Continuous File Synchronization | 2026-12-09T10:17:50Z 
+
+<!-- README_TRUNCATED -->

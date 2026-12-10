@@ -1,25 +1,10 @@
-<div align="center">
-  <img src="docs/logo.svg" alt="Resource Radar Logo" width="88" height="88" />
-  <h1>资源雷达 · Resource Radar</h1>
-  <p><strong>全网福利、黑五好价、拼车交易、开源项目与新闻资讯的多兴趣自托管聚合雷达站</strong></p>
-  <p>六大内容形态分流 · 28 类分频道目录 · 统一屏蔽词省额度 · AI 语义定级 · 多路由精准推送</p>
+资源雷达 · Resource Radar
+  全网福利、黑五好价、拼车交易、开源项目与新闻资讯的多兴趣自托管聚合雷达站
+  六大内容形态分流 · 28 类分频道目录 · 统一屏蔽词省额度 · AI 语义定级 · 多路由精准推送
 
   ---
-  <a href="https://trendshift.io/repositories/356297?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-356297" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/356297/daily?language=TypeScript" alt="ZiChuanLan%2Ffreebie-radar | Trendshift" width="250" height="55"/></a>
-  <a href="https://trendshift.io/repositories/356297?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-356297" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/356297/weekly?language=TypeScript" alt="ZiChuanLan%2Ffreebie-radar | Trendshift" width="250" height="55"/></a>
 
-  <p>
-    <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a>
-  </p>
-
-  <p>
-    <a href="https://github.com/ZiChuanLan/freebie-radar/releases"><img src="https://img.shields.io/github/v/tag/ZiChuanLan/freebie-radar?label=release&color=2563eb" alt="Release" /></a>
-    <a href="https://hub.docker.com/r/zichuanlan/freebie-radar"><img src="https://img.shields.io/docker/pulls/zichuanlan/freebie-radar?logo=docker&logoColor=white" alt="Docker Pulls" /></a>
-    <a href="https://hub.docker.com/r/zichuanlan/freebie-radar"><img src="https://img.shields.io/docker/image-size/zichuanlan/freebie-radar/latest?logo=docker&logoColor=white&label=image" alt="Image Size" /></a>
-    <img src="https://img.shields.io/badge/Node.js-%E2%89%A522.5-339933?logo=nodedotjs&logoColor=white" alt="Node.js" />
-    <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" />
-  </p>
-</div>
+    简体中文 · English · 日本語
 
 ---
 
@@ -29,7 +14,7 @@
 - 想看 **黑五 VPS / 合规拼车 / 开源项目 / 重大新闻**？切顶部兴趣频道，各有独立下级分类与推送路由。
 - 想找库外的东西？**「外部检索」** 一页搜遍 SearchGal / PanSou / SearXNG，结果只带去源头、不入库。
 
-> 在线演示：<https://radar.zichuanlan.top> · 文档站：<https://zichuanlan.github.io/freebie-radar/>
+> 在线演示： · 文档站：
 
 ---
 
@@ -37,11 +22,11 @@
 
 | 工作台列表视图 | 三列图文卡片视图 |
 | :---: | :---: |
-| ![列表](docs/ui-public.png) | ![卡片](docs/ui-grid.png) |
+|  |  |
 
 | 多路由精准推送 | AI 语义引擎 |
 | :---: | :---: |
-| ![推送](docs/ui-push-panel.png) | ![AI](docs/ui-ai-panel.png) |
+|  |  |
 
 ---
 
@@ -54,16 +39,7 @@
 | **多路由推送** | 每条路由独立设定形态/分类/价格/关键词/即时或攒批，支持推前过 AI、先推后审、夜间静默与命中诊断 |
 | **116 个内置源** | LINUX DO、NodeSeek、V2EX、NGA、B站、微博、Epic、Steam、GamerPower、Reddit、Bluesky、Telegram 频道等，默认精选启用 67 个 |
 | **外部检索** | 独立 `#search` 页面，内置 3 个第三方源 + 13 个可一键安装的商店条目，结果永不入库 |
-| **零外部依赖** | `node:24-alpine` + 内置 `node:sqlite`，自动迁移，常驻内存 < 100 MB |
-| **部署形态** | 一个 `SITE_MODE` 切换单用户自建 / 公开多用户（OAuth、邀请码、个人 Bot 与 RSS） |
-
-分类口径、治理细节、外部检索与代码结构 → [能力清单](docs/features.md)
-
-## 工作流架构
-
-```mermaid
-flowchart LR
-  S["116 个内置源 + 自定义 RSS + 回环/油猴"] --> E["规则初筛与特征抽取（14 路封面图 / 兑换码 / 价格 / 双语去重指纹）"]
+| **零外部依赖** | `node:24-alpine` + 内置 `node:sqlite`，自动迁移，常驻内存  E["规则初筛与特征抽取（14 路封面图 / 兑换码 / 价格 / 双语去重指纹）"]
   E --> F{"统一屏蔽与噪音初筛（block_rules + NOISE_TITLE）"}
   F -->|命中屏蔽/硬噪音| D["跳过 AI 省额度并隔离"]
   F -->|通过| M{"AI 审核分流"}

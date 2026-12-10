@@ -1,81 +1,37 @@
-<p align="left">
-    <span>
-        <b>中文</b>
-    </span>
-    <span> • </span>
-    <a href="README_en.md">
+中文
+
+     •
+
         English
-    </a>
-    <span> • </span>
-    <a href="README_ja.md">
+
+     •
+
         日本語
-    </a>
-</p>
 
-<p align="center">
-  <a href="https://github.com/hiroi-sora/Umi-OCR">
-    <img width="200" height="128" src="https://tupian.li/images/2022/10/27/icon---256.png" alt="Umi-OCR">
-  </a>
-</p>
+Umi-OCR 文字识别工具
 
-<h1 align="center">Umi-OCR 文字识别工具</h1>
-
-<p align="center">
-  <a href="https://github.com/hiroi-sora/Umi-OCR/releases/latest">
-    <img src="https://img.shields.io/github/v/release/hiroi-sora/Umi-OCR?style=flat-square" alt="Umi-OCR">
-  </a>
-  <a href="https://github.com/hiroi-sora/Umi-OCR/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/hiroi-sora/Umi-OCR?style=flat-square" alt="LICENSE">
-  </a>
-  <a href="#下载发行版">
-    <img src="https://img.shields.io/github/downloads/hiroi-sora/Umi-OCR/total?style=flat-square" alt="forks">
-  </a>
-  <a href="https://star-history.com/#hiroi-sora/Umi-OCR">
-    <img src="https://img.shields.io/github/stars/hiroi-sora/Umi-OCR?style=flat-square" alt="stars">
-  </a>
-  <a href="https://github.com/hiroi-sora/Umi-OCR/forks">
-    <img src="https://img.shields.io/github/forks/hiroi-sora/Umi-OCR?style=flat-square" alt="forks">
-  </a>
-  <a href="https://hosted.weblate.org/engage/umi-ocr/">
-    <img src="https://hosted.weblate.org/widget/umi-ocr/svg-badge.svg" alt="翻译状态">
-  </a>
-</p>
-
-<div align="center">
-  <h3>
-    <a href="#目录">
       使用说明
-    </a>
-    <span> • </span>
-    <a href="#下载发行版">
-      下载地址
-    </a>
-    <span> • </span>
-    <a href="CHANGE_LOG.md">
-      更新日志
-    </a>
-    <span> • </span>
-    <a href="https://github.com/hiroi-sora/Umi-OCR/issues">
-      提交Bug
-    </a>
-  </h3>
-</div>
-<br>
 
-<div align="center">
-  <strong>免费，开源，可批量的离线OCR软件</strong><br>
-  <sub>适用于 Windows7 x64 、Linux x64
-</div><br>
+     •
+
+      下载地址
+
+     •
+
+      更新日志
+
+     •
+
+      提交Bug
+
+  免费，开源，可批量的离线OCR软件
+  适用于 Windows7 x64 、Linux x64
 
 - **免费**：本项目所有代码开源，完全免费。
 - **方便**：解压即用，离线运行，无需网络。
 - **高效**：自带高效率的离线OCR引擎，内置多种语言识别库。
 - **灵活**：支持命令行、HTTP接口等外部调用方式。
 - **功能**：截图OCR / 批量OCR / PDF识别 / 二维码 / 公式识别
-
-<p align="center"><img src="https://tupian.li/images/2023/11/19/65599097ab5f4.png" alt="1-标题-1.png" style="width: 80%;"></p>
-
-![1-标题-2.png](https://tupian.li/images/2023/11/19/6559909fdeeba.png)
 
 ## 目录
 
@@ -102,9 +58,7 @@
 - **GitHub** https://github.com/hiroi-sora/Umi-OCR/releases/latest
 - **Source Forge** https://sourceforge.net/projects/umi-ocr
 
-
-<details>
-<summary><b>•&nbsp;&nbsp;Scoop Installer</b>（点击展开）</summary>
+•  Scoop Installer（点击展开）
 
 [Scoop](https://scoop.sh/) 是一款Windows下的命令行安装程序，可方便地管理多个应用。您可以先安装 Scoop ，再使用以下指令安装 `Umi-OCR` ：
 
@@ -125,9 +79,6 @@ scoop install extras/umi-ocr-paddle
 
 - 不要同时安装二者，快捷方式可能会被覆盖。但您可以额外导入 [插件](https://github.com/hiroi-sora/Umi-OCR_plugins) ，随时切换不同OCR引擎。
 
-</details>
-</br>
-
 ## 开始使用
 
 软件发布包下载为 `.7z` 压缩包或 `.7z.exe` 自解压包。自解压包可在没有安装压缩软件的电脑上，解压文件。
@@ -142,8 +93,6 @@ Umi-OCR 支持的界面多国语言。在第一次打开软件时，将会按照
 
 如果需要手动切换语言，请参考下图，`全局设置`→`语言/Language` 。
 
-<p align="center"><img src="https://tupian.li/images/2023/11/19/65599c3f9e600.png" alt="1-标题-1.png" style="width: 80%;"></p>
-
 ## 标签页
 
 Umi-OCR v2 由一系列灵活好用的**标签页**组成。您可按照自己的喜好，打开需要的标签页。
@@ -152,8 +101,6 @@ Umi-OCR v2 由一系列灵活好用的**标签页**组成。您可按照自己�
 
 ### 截图OCR
 
-<p align="center"><img src="https://tupian.li/images/2023/11/19/65599097aba8e.png" alt="2-截图-1.png" style="width: 80%;"></p>
-
 **截图OCR**：打开这一页后，就可以用快捷键唤起截图，识别图中的文字。
 - 左侧的图片预览栏，可直接用鼠标划选复制。
 - 右侧的识别记录栏，可以编辑文字，允许划选多个记录复制。
@@ -161,8 +108,6 @@ Umi-OCR v2 由一系列灵活好用的**标签页**组成。您可按照自己�
 - 关于 [公式识别](https://github.com/hiroi-sora/Umi-OCR/issues/254) 功能
 
 #### 文本后处理
-
-<p align="center"><img src="https://tupian.li/images/2023/11/19/6559909f3e378.png" alt="2-截图-2.png" style="width: 80%;"></p>
 
 关于 **OCR文本后处理 - 排版解析方案**： 可以整理OCR结果的排版和顺序，使文本更适合阅读和使用。预设方案：
 - `多栏-按自然段换行`：适合大部分情景，自动识别多栏布局，按自然段规则进行换行。
@@ -178,8 +123,6 @@ Umi-OCR v2 由一系列灵活好用的**标签页**组成。您可按照自己�
 
 ### 批量OCR
 
-<p align="center"><img src="https://tupian.li/images/2023/11/19/655990a2511e0.png" alt="3-批量-1.png" style="width: 80%;"></p>
-
 **批量OCR**：这一页用于批量导入本地图片进行识别。
 - 支持格式：`jpg, jpe, jpeg, jfif, png, webp, bmp, tif, tiff`。
 - 保存识别结果的支持格式：`txt, jsonl, md, csv(Excel)`。
@@ -191,21 +134,16 @@ Umi-OCR v2 由一系列灵活好用的**标签页**组成。您可按照自己�
 
 #### 忽略区域
 
-<p align="center"><img src="https://tupian.li/images/2023/11/19/6559911d28be7.png" alt="3-批量-2.png" style="width: 80%;"></p>
-
 关于 **OCR文本后处理 - 忽略区域**： 批量OCR中的一种特殊功能，适用于排除图片中的不想要的文字。
 - 在批量识别页的右栏设置中可进入忽略区域编辑器。
 - 如上方样例，图片顶部和右下角存在多个水印 / LOGO。如果批量识别这类图片，水印会对识别结果造成干扰。
 - 按住右键，绘制多个矩形框。这些区域内的文字将在任务中被忽略。
 - 请尽量将矩形框画得大一些，完全包裹住水印所有可能出现的位置。
 - 注意，只有处于忽略区域框内部的整个文本块（而不是单个字符）会被忽略。如下图所示，黄色边框的深色矩形是一个忽略区域。那么只有`key_mouse`才会被忽略。`pubsub_connector.py`、`pubsub_service.py` 这两个文本块得以保留。
-<p align="center"><img src="https://tupian.li/images/2024/05/30/66587bf03ae15.png" alt="忽略区域范围示例.png" style="width: 80%;"></p>
 
 ---
 
 ### 文档识别
-
-<p align="center"><img src="https://github.com/hiroi-sora/Umi-OCR/assets/56373419/fc2266ee-b9b7-4079-8b10-6610e6da6cf5" alt="" style="width: 80%;"></p>
 
 **文档识别**：
 - 支持格式：`pdf, xps, epub, mobi, fb2, cbz`。
@@ -217,16 +155,12 @@ Umi-OCR v2 由一系列灵活好用的**标签页**组成。您可按照自己�
 
 ### 二维码
 
-<p align="center"><img src="https://tupian.li/images/2023/11/19/655991268d6b1.png" alt="4-二维码-1.png" style="width: 80%;"></p>
-
 **扫码**：
 - 截图/粘贴/拖入本地图片，读取其中的二维码、条形码。
 - 支持一图多码。
 - 支持19种协议，如下：
 
 `Aztec`,`Codabar`,`Code128`,`Code39`,`Code93`,`DataBar`,`DataBarExpanded`,`DataMatrix`,`EAN13`,`EAN8`,`ITF`,`LinearCodes`,`MatrixCodes`,`MaxiCode`,`MicroQRCode`,`PDF417`,`QRCode`,`UPCA`,`UPCE`
-
-<p align="center"><img src="https://tupian.li/images/2023/11/19/6559911cda737.png" alt="4-二维码-2.png" style="width: 80%;"></p>
 
 **生成码**：
 - 输入文本，生成二维码图片。
@@ -235,8 +169,6 @@ Umi-OCR v2 由一系列灵活好用的**标签页**组成。您可按照自己�
 ---
 
 ### 全局设置
-
-<p align="center"><img src="https://tupian.li/images/2023/11/19/655991252e780.png" alt="5-全局设置-1.png" style="width: 80%;"></p>
 
 **全局设置**：在这里可以调整软件的全局参数。常用功能如下：
 - 一键添加快捷方式或设置开机自启。
@@ -299,7 +231,7 @@ Umi-OCR
 - [Windows](https://github.com/hiroi-sora/Umi-OCR_runtime_windows)
 - [Linux](https://github.com/hiroi-sora/Umi-OCR_runtime_linux)
 
---- 
+---
 
 ## 软件本地化翻译：
 
@@ -338,14 +270,11 @@ Umi-OCR 项目主要由作者 [hiroi-sora](https://github.com/hiroi-sora) 用业
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=hiroi-sora/Umi-OCR&type=Date)](https://star-history.com/#hiroi-sora/Umi-OCR&Date)
-
 ## [更新日志](CHANGE_LOG.md)
 
 ## 开发计划
 
-<details>
-<summary>已完成的工作</summary>
+已完成的工作
 
 - 标签页框架。
 - OCR API控制器。
@@ -377,26 +306,21 @@ Umi-OCR 项目主要由作者 [hiroi-sora](https://github.com/hiroi-sora) 用业
 - Linux 平台移植。
 - HTTP 文档识别接口。
 
-</details>
-
-<!-- ##### 正在进行的工作 -->
-
 ##### 远期计划
 
-<details>
-<summary>展开</summary>
+展开
 
 这些是预想中的功能，在开发初期已预留好接口，将在远期慢慢实现。
 
 但开发途中受限于实际情况，可能更改功能设计、新增及取消功能。
 
-- [ ] 重构底层插件机制。
-- [ ] 在线 OCR API 插件。
-- [ ] 独立的数学公式识别插件。
-- [ ] “数学公式”标签页，提供独立的数学公式识别/Latex渲染。
-- [ ] 检查更新机制。
-- [ ] 排版解析之外的文本后处理模块（如保留数字、半全角字符转换、文本纠错）。
-- [ ] 关键接口函数添加事件触发方式。
+- 重构底层插件机制。
+- 在线 OCR API 插件。
+- 独立的数学公式识别插件。
+- “数学公式”标签页，提供独立的数学公式识别/Latex渲染。
+- 检查更新机制。
+- 排版解析之外的文本后处理模块（如保留数字、半全角字符转换、文本纠错）。
+- 关键接口函数添加事件触发方式。
 
 - 基于GPU的离线OCR。
 - 图片翻译
@@ -405,5 +329,3 @@ Umi-OCR 项目主要由作者 [hiroi-sora](https://github.com/hiroi-sora) 用业
 - 识别表格图片，输出为Excel。
 - 历史记录系统。
 - 兼容 MacOS / Ubuntu 等平台。
-
-</details>

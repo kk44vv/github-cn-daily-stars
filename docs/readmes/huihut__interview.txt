@@ -1,28 +1,20 @@
-<div align="center">
 📖 Github
-&emsp;&emsp; | &emsp;&emsp;
-<a href="https://interview.huihut.com">📚 Docsify</a>
-</div> 
-<br>
+   |
+📚 Docsify
 
-<div align="center">
 简体中文
-&emsp;&emsp; | &emsp;&emsp;
-<a href="https://github.com/huihut/interview/blob/master/README_en.md">English</a>
-</div> 
-<br>
+   |
+English
 
-<b><details><summary>💡 关于</summary></b>
+💡 关于
 
 📚 本仓库是面向 C/C++ 技术方向校招求职者、初学者的基础知识总结，包括语言、程序库、数据结构、算法、系统、网络、链接装载库等知识及面试经验、招聘、内推等信息。
 
 💡 侧边目录支持方式：[📚 Docsify 文档](https://interview.huihut.com)、[Github + TOC 导航](https://github.com/jawil/GayHub)（[TOC预览.png](https://gitee.com/huihut/interview/raw/master/images/TOC预览.png)）
 
-📄 保存为 PDF 方式：使用 Chrome 浏览器打开 <a href="https://interview.huihut.com">📚 Docsify 文档</a> 页面，缩起左侧目录-右键 - 打印 - 选择目标打印机是另存为PDF - 保存（[打印预览.png](https://gitee.com/huihut/interview/raw/master/images/打印预览.png)）
+📄 保存为 PDF 方式：使用 Chrome 浏览器打开 📚 Docsify 文档 页面，缩起左侧目录-右键 - 打印 - 选择目标打印机是另存为PDF - 保存（[打印预览.png](https://gitee.com/huihut/interview/raw/master/images/打印预览.png)）
 
 🙏 仓库内容如有错误或改进欢迎 issue 或 pr，建议或讨论可在 [#12](https://github.com/huihut/interview/issues/12) 提出。由于本人水平有限，仓库中的知识点有来自本人原创、读书笔记、书籍、博文等，非原创均已标明出处，如有遗漏，请 issue 提出。本仓库遵循 [CC BY-NC-SA 4.0（署名 - 非商业性使用 - 相同方式共享）](https://github.com/huihut/interview/blob/master/LICENSE) 协议，转载请注明出处，不得用于商业目的。
-
-</details>
 
 ## 📑 目录
 
@@ -46,9 +38,6 @@
 * [👍 内推](#recommend)
 * [👬 贡献者](#contributor)
 * [📜 License](#license)
-
-
-<a id="cc"></a>
 
 ## ➕ C/C++
 
@@ -102,7 +91,7 @@ void function()
     const A &q = a;             // 指向常对象的引用
 
     // 指针
-    char greeting[] = "Hello";
+    char greeting= "Hello";
     char* p1 = greeting;                // 指针变量，指向字符数组变量
     const char* p2 = greeting;          // 指针变量，指向字符数组常量（const 后面是 char，说明指向的字符（char）不可改变）
     char* const p3 = greeting;          // 自身是常量的指针，指向字符数组变量（const 后面是 p3，说明 p3 指针自身不可改变）
@@ -121,7 +110,7 @@ const int* function6();     // 返回一个指向常量的指针变量，使用�
 int* const function7();     // 返回一个指向变量的常指针，使用：int* const p = function7();
 ```
 
-#### 宏定义 #define 和 const 常量 
+#### 宏定义 #define 和 const 常量
 
 宏定义 #define|const 常量
 ---|---
@@ -191,8 +180,8 @@ inline int A::doA() { return 0; }   // 需要显式内联
 
 #### 编译器对 inline 函数的处理步骤
 
-1. 将 inline 函数体复制到 inline 函数调用点处； 
-2. 为所用 inline 函数中的局部变量分配内存空间； 
+1. 将 inline 函数体复制到 inline 函数调用点处；
+2. 为所用 inline 函数中的局部变量分配内存空间；
 3. 将 inline 函数的输入参数和返回值映射到调用方法的局部变量空间中；
 4. 如果 inline 函数有多个返回点，将其转变为 inline 函数代码块末尾的分支（使用 GOTO）。
 
@@ -201,7 +190,7 @@ inline int A::doA() { return 0; }   // 需要显式内联
 优点
 
 1. 内联函数同宏函数一样将在被调用处进行代码展开，省去了参数压栈、栈帧开辟与回收，结果返回等，从而提高程序运行速度。
-2. 内联函数相比宏函数来说，在代码展开时，会做安全检查或自动类型转换（同普通函数），而宏定义则不会。 
+2. 内联函数相比宏函数来说，在代码展开时，会做安全检查或自动类型转换（同普通函数），而宏定义则不会。
 3. 在类中声明同时定义的成员函数，自动转化为内联函数，因此内联函数可以访问类的成员变量，宏定义则不能。
 4. 内联函数在运行时可调试，而宏定义不可以。
 
@@ -222,35 +211,14 @@ inline int A::doA() { return 0; }   // 需要显式内联
 虚函数内联使用
 
 ```cpp
-#include <iostream>  
+#include
 using namespace std;
 class Base
 {
 public:
 	inline virtual void who()
 	{
-		cout << "I am Base\n";
-	}
-	virtual ~Base() {}
-};
-class Derived : public Base
-{
-public:
-	inline void who()  // 不写inline时隐式内联
-	{
-		cout << "I am Derived\n";
-	}
-};
-
-int main()
-{
-	// 此处的虚函数 who()，是通过类（Base）的具体对象（b）来调用的，编译期间就能确定了，所以它可以是内联的，但最终是否内联取决于编译器。 
-	Base b;
-	b.who();
-
-	// 此处的虚函数是通过指针调用的，呈现多态性，需要在运行时期间才能确定，所以不能为内联。  
-	Base *ptr = new Derived();
-	ptr->who();
+		cout who();
 
 	// 因为Base有虚析构函数（virtual ~Base() {}），所以 delete 时，会先调用派生类（Derived）析构函数，再调用基类（Base）析构函数，防止内存泄漏。
 	delete ptr;
@@ -258,13 +226,13 @@ int main()
 
 	system("pause");
 	return 0;
-} 
+}
 ```
 
 ### volatile
 
 ```cpp
-volatile int i = 10; 
+volatile int i = 10;
 ```
 
 * volatile 关键字是一种类型修饰符，用它声明的类型变量表示可以被某些编译器未知的因素（操作系统、硬件、其它线程等）更改。所以使用 volatile 告诉编译器不应对这样的对象进行优化。
@@ -274,13 +242,13 @@ volatile int i = 10;
 
 ### assert()
 
-断言，是宏，而非函数。assert 宏的原型定义在 `<assert.h>`（C）、`<cassert>`（C++）中，其作用是如果它的条件返回错误，则终止程序执行。可以通过定义 `NDEBUG` 来关闭 assert，但是需要在源代码的开头，`include <assert.h>` 之前。
+断言，是宏，而非函数。assert 宏的原型定义在 ``（C）、``（C++）中，其作用是如果它的条件返回错误，则终止程序执行。可以通过定义 `NDEBUG` 来关闭 assert，但是需要在源代码的开头，`include ` 之前。
 
 assert() 使用
 
 ```cpp
 #define NDEBUG          // 加上这行，则 assert 不可用
-#include <assert.h>
+#include
 
 assert( p != NULL );    // assert 不可用
 ```
@@ -308,8 +276,8 @@ assert( p != NULL );    // assert 不可用
 使用
 
 ```cpp
-#include <cstddef>
-#include <iostream>
+#include
+#include
 
 #pragma pack(push, 1)             // 最大对齐 1 字节，紧凑布局
 struct PackedHeader {
@@ -324,132 +292,7 @@ struct alignas(8) Align8 {
 };
 
 int main() {
-    std::cout << "PackedHeader size: " << sizeof(PackedHeader) << "\n"; // 6
-    std::cout << "Align8 size: " << sizeof(Align8) << "\n";             // 16
-}
-```
-
-### 位域
-
-```cpp
-Bit mode: 2;    // mode 占 2 位
-```
-
-类可以将其（非静态）数据成员定义为位域（bit-field），在一个位域中含有一定数量的二进制位。当一个程序需要向其他程序或硬件设备传递二进制数据时，通常会用到位域。
-
-* 位域在内存中的布局是与机器有关的
-* 位域的类型必须是整型或枚举类型，带符号类型中的位域的行为将因具体实现而定
-* 取地址运算符（&）不能作用于位域，任何指针都无法指向类的位域
-
-### extern 与 extern "C"
-
-* `extern` 是存储类说明符（storage-class-specifier），用于声明变量或函数具有外部链接，表示实体的定义可能在其他翻译单元中。
-* `extern "C"` 是链接指示（linkage directive），它指定函数或变量使用 C 语言链接（不影响编译规则）。
-    1. 禁止 C++ 名称修饰。确保符号名称与该平台下 C 编译器生成的名称一致，避免链接时因名称修饰导致的未定义符号错误，但不保证平台 ABI（应用二进制接口）一致性。
-    2. 实现 C/C++ 互操作。允许 C++ 函数被 C 代码调用（或反之）。
-
-`extern "C"` 使用
-
-```cpp
-#ifdef __cplusplus
-extern "C" {
-#endif
-
-void *memset(void *, int, size_t);
-
-#ifdef __cplusplus
-}
-#endif
-```
-
-### struct 和 typedef struct
-
-#### C 中
-
-```c
-// c
-typedef struct Student {
-    int age; 
-} S;
-```
-
-等价于
-
-```c
-// c
-struct Student { 
-    int age; 
-};
-
-typedef struct Student S;
-```
-
-此时 `S` 等价于 `struct Student`，但两个标识符名称空间不相同。
-
-另外还可以定义与 `struct Student` 不冲突的 `void Student() {}`。
-
-#### C++ 中
-
-由于编译器定位符号的规则（搜索规则）改变，导致不同于C语言。
-
-一、如果在类标识符空间定义了 `struct Student {...};`，使用 `Student me;` 时，编译器将搜索全局标识符表，`Student` 未找到，则在类标识符内搜索。
-
-即表现为可以使用 `Student` 也可以使用 `struct Student`，如下：
-
-```cpp
-// cpp
-struct Student { 
-    int age; 
-};
-
-void f( Student me );       // 正确，"struct" 关键字可省略
-```
-
-二、若定义了与 `Student` 同名函数之后，则 `Student` 只代表函数，不代表结构体，如下：
-
-```cpp
-typedef struct Student { 
-    int age; 
-} S;
-
-void Student() {}           // 正确，定义后 "Student" 只代表此函数
-
-//void S() {}               // 错误，符号 "S" 已经被定义为一个 "struct Student" 的别名
-
-int main() {
-    Student(); 
-    struct Student me;      // 或者 "S me";
-    return 0;
-}
-```
-
-### C++ 中 struct 和 class
-
-总的来说，struct 更适合看成是一个数据结构的实现体，class 更适合看成是一个对象的实现体。
-
-#### 区别
-
-* 最本质的一个区别就是默认的访问控制
-    1. 默认的继承访问权限。struct 是 public 的，class 是 private 的。  
-    2. struct 作为数据结构的实现体，它默认的数据访问控制是 public 的，而 class 作为对象的实现体，它默认的成员变量访问控制是 private 的。
-
-### union 联合
-
-联合（union）是一种节省空间的特殊的类，一个 union 可以有多个数据成员，但是在任意时刻只有一个数据成员可以有值。当某个成员被赋值后其他成员变为未定义状态。联合有如下特点：
-
-* 默认访问控制符为 public
-* 可以含有构造函数、析构函数
-* 不能含有引用类型的成员
-* 不能继承自其他类，不能作为基类
-* 不能含有虚函数
-* 匿名 union 在定义所在作用域可直接访问 union 成员
-* 匿名 union 不能包含 protected 成员或 private 成员
-* 全局匿名联合必须是静态（static）的
-
-union 使用
-
-```cpp
-#include<iostream>
+    std::cout
 
 union UnionTest {
     UnionTest() : i(10) {};
@@ -470,27 +313,7 @@ int main() {
         double d;
     };
 
-    std::cout << u.i << std::endl;  // 输出 UnionTest 联合的 10
-
-    ::i = 20;
-    std::cout << ::i << std::endl;  // 输出全局静态匿名联合的 20
-
-    i = 30;
-    std::cout << i << std::endl;    // 输出局部匿名联合的 30
-
-    return 0;
-}
-```
-
-### C 实现 C++ 类
-
-C 实现 C++ 的面向对象特性（封装、继承、多态）
-
-* 封装：使用函数指针把属性与方法封装到结构体中
-* 继承：结构体嵌套
-* 多态：父类与子类方法的函数指针不同
-
-> [Can you write object-oriented code in C? [closed]](https://stackoverflow.com/a/351745)
+    std::cout  [Can you write object-oriented code in C? [closed]](https://stackoverflow.com/a/351745)
 
 ### explicit（显式）关键字
 
@@ -522,12 +345,12 @@ int main()
 	A a2 = 1;		// OK：复制初始化
 	A a3{ 1 };		// OK：直接列表初始化
 	A a4 = { 1 };		// OK：复制列表初始化
-	A a5 = (A)1;		// OK：允许 static_cast 的显式转换 
+	A a5 = (A)1;		// OK：允许 static_cast 的显式转换
 	doA(1);			// OK：允许从 int 到 A 的隐式转换
 	if (a1);		// OK：使用转换函数 A::operator bool() 的从 A 到 bool 的隐式转换
 	bool a6(a1);		// OK：使用转换函数 A::operator bool() 的从 A 到 bool 的隐式转换
 	bool a7 = a1;		// OK：使用转换函数 A::operator bool() 的从 A 到 bool 的隐式转换
-	bool a8 = static_cast<bool>(a1);  // OK ：static_cast 进行直接初始化
+	bool a8 = static_cast(a1);  // OK ：static_cast 进行直接初始化
 
 	B b1(1);		// OK：直接初始化
 	B b2 = 1;		// 错误：被 explicit 修饰构造函数的对象不可以复制初始化
@@ -538,7 +361,7 @@ int main()
 	if (b1);		// OK：被 explicit 修饰转换函数 B::operator bool() 的对象可以从 B 到 bool 的按语境转换
 	bool b6(b1);		// OK：被 explicit 修饰转换函数 B::operator bool() 的对象可以从 B 到 bool 的按语境转换
 	bool b7 = b1;		// 错误：被 explicit 修饰转换函数 B::operator bool() 的对象不可以隐式转换
-	bool b8 = static_cast<bool>(b1);  // OK：static_cast 进行直接初始化
+	bool b8 = static_cast(b1);  // OK：static_cast 进行直接初始化
 
 	return 0;
 }
@@ -546,7 +369,7 @@ int main()
 
 ### friend 友元类和友元函数
 
-* 能访问私有成员  
+* 能访问私有成员
 * 破坏封装性
 * 友元关系不可传递
 * 友元关系的单向性
@@ -605,92 +428,16 @@ using namespace std;
 ```cpp
 int x;
 std::cin >> x ;
-std::cout << x << std::endl;
-```
-
-或者
-
-```cpp
-using std::cin;
-using std::cout;
-using std::endl;
-int x;
-cin >> x;
-cout << x << endl;
-```
-
-### :: 范围解析运算符
-
-#### 分类
-
-1. 全局作用域符（`::name`）：用于类型名称（类、类成员、成员函数、变量等）前，表示作用域为全局命名空间
-2. 类作用域符（`class::name`）：用于表示指定类型的作用域范围是具体某个类的
-3. 命名空间作用域符（`namespace::name`）:用于表示指定类型的作用域范围是具体某个命名空间的
-
-:: 使用
-
-```cpp
-int count = 11;         // 全局（::）的 count
-
-class A {
-public:
-	static int count;   // 类 A 的 count（A::count）
-};
-int A::count = 21;
-
-void fun()
-{
-	int count = 31;     // 初始化局部的 count 为 31
-	count = 32;         // 设置局部的 count 的值为 32
-}
-
-int main() {
-	::count = 12;       // 测试 1：设置全局的 count 的值为 12
-
-	A::count = 22;      // 测试 2：设置类 A 的 count 为 22
-
-	fun();		        // 测试 3
-
-	return 0;
-}
-```
-
-### enum 枚举类型
-
-#### 限定作用域的枚举类型
-
-```cpp
-enum class open_modes { input, output, append };
-```
-
-#### 不限定作用域的枚举类型
-
-```cpp
-enum color { red, yellow, green };
-enum { floatPrec = 6, doublePrec = 10 };
-```
-
-### decltype
-
-decltype 关键字用于检查实体的声明类型或表达式的类型及值分类。语法：
-
-```cpp
-decltype ( expression )
-```
-
-decltype 使用
-
-```cpp
-// 尾置返回允许我们在参数列表之后声明返回类型
-template <typename It>
+std::cout > x;
+cout
 auto fcn(It beg, It end) -> decltype(*beg)
 {
     // 处理序列
     return *beg;    // 返回序列中一个元素的引用
 }
 // 为了使用模板参数成员，必须用 typename
-template <typename It>
-auto fcn2(It beg, It end) -> typename remove_reference<decltype(*beg)>::type
+template
+auto fcn2(It beg, It end) -> typename remove_reference::type
 {
     // 处理序列
     return *beg;    // 返回序列中一个元素的拷贝
@@ -738,61 +485,39 @@ auto fcn2(It beg, It end) -> typename remove_reference<decltype(*beg)>::type
 initializer_list 使用
 
 ```cpp
-#include <iostream>
-#include <vector>
-#include <initializer_list>
- 
-template <class T>
+#include
+#include
+#include
+
+template
 struct S {
-    std::vector<T> v;
-    S(std::initializer_list<T> l) : v(l) {
-         std::cout << "constructed with a " << l.size() << "-element list\n";
-    }
-    void append(std::initializer_list<T> l) {
+    std::vector v;
+    S(std::initializer_list l) : v(l) {
+         std::cout  l) {
         v.insert(v.end(), l.begin(), l.end());
     }
-    std::pair<const T*, std::size_t> c_arr() const {
+    std::pair c_arr() const {
         return {&v[0], v.size()};  // 在 return 语句中复制列表初始化
                                    // 这不使用 std::initializer_list
     }
 };
- 
-template <typename T>
+
+template
 void templated_fn(T) {}
- 
+
 int main()
 {
-    S<int> s = {1, 2, 3, 4, 5}; // 复制初始化
+    S s = {1, 2, 3, 4, 5}; // 复制初始化
     s.append({6, 7, 8});      // 函数调用中的列表初始化
- 
-    std::cout << "The vector size is now " << s.c_arr().second << " ints:\n";
- 
-    for (auto n : s.v)
-        std::cout << n << ' ';
-    std::cout << '\n';
- 
-    std::cout << "Range-for over brace-init-list: \n";
- 
-    for (int x : {-1, -2, -3}) // auto 的规则令此带范围 for 工作
-        std::cout << x << ' ';
-    std::cout << '\n';
- 
-    auto al = {10, 11, 12};   // auto 的特殊规则
- 
-    std::cout << "The list bound to auto has size() = " << al.size() << '\n';
- 
-//    templated_fn({1, 2, 3}); // 编译错误！“ {1, 2, 3} ”不是表达式，
-                             // 它无类型，故 T 无法推导
-    templated_fn<std::initializer_list<int>>({1, 2, 3}); // OK
-    templated_fn<std::vector<int>>({1, 2, 3});           // 也 OK
+
+    std::cout >({1, 2, 3}); // OK
+    templated_fn>({1, 2, 3});           // 也 OK
 }
 ```
 
 ### 面向对象
 
 面向对象程序设计（Object-oriented programming，OOP）是种具有对象概念的程序编程典范，同时也是一种程序开发的抽象方针。
-
-![面向对象特征](https://gitee.com/huihut/interview/raw/master/images/面向对象基本特征.png)
 
 面向对象三大特征 —— 封装、继承、多态
 
@@ -806,7 +531,7 @@ int main()
 
 ### 继承
 
-* 基类（父类）——&gt; 派生类（子类）
+* 基类（父类）——> 派生类（子类）
 
 ### 多态
 
@@ -906,7 +631,7 @@ public:
 int main()
 {
     Shape * shape1 = new Circle(4.0);
-    shape1->calcArea();    
+    shape1->calcArea();
     delete shape1;  // 因为Shape有虚析构函数，所以delete释放内存时，先调用子类析构函数，再调用基类析构函数，防止内存泄漏。
     shape1 = NULL;
     return 0;
@@ -923,9 +648,9 @@ virtual int A() = 0;
 
 ### 虚函数、纯虚函数
 
-* 类里如果声明了虚函数，这个函数是实现的，哪怕是空实现，它的作用就是为了能让这个函数在它的子类里面可以被覆盖（override），这样的话，编译器就可以使用后期绑定来达到多态了。纯虚函数只是一个接口，是个函数的声明而已，它要留到子类里去实现。 
+* 类里如果声明了虚函数，这个函数是实现的，哪怕是空实现，它的作用就是为了能让这个函数在它的子类里面可以被覆盖（override），这样的话，编译器就可以使用后期绑定来达到多态了。纯虚函数只是一个接口，是个函数的声明而已，它要留到子类里去实现。
 * 虚函数在子类里面可以不重写；但纯虚函数必须在子类实现才可以实例化子类。
-* 虚函数的类用于 “实作继承”，继承接口的同时也继承了父类的实现。纯虚函数关注的是接口的统一性，实现由子类完成。 
+* 虚函数的类用于 “实作继承”，继承接口的同时也继承了父类的实现。纯虚函数关注的是接口的统一性，实现由子类完成。
 * 带纯虚函数的类叫抽象类，这种类不能直接生成对象，而只有被继承，并重写其虚函数后，才能使用。抽象类被继承后，子类可以继续是抽象类，也可以是普通类。
 * 虚基类是虚继承中的基类，具体见下文虚继承。
 
@@ -997,14 +722,14 @@ assert(str != nullptr);
 释放内存后指针置空
 
 ```cpp
-free(p); 
+free(p);
 p = nullptr;
 ```
 
 #### new、delete
 
-1. new / new[]：完成两件事，先底层调用 malloc 分配了内存，然后调用构造函数（创建对象）。
-2. delete/delete[]：也完成两件事，先调用析构函数（清理资源），然后底层调用 free 释放空间。
+1. new / new：完成两件事，先底层调用 malloc 分配了内存，然后调用构造函数（创建对象）。
+2. delete/delete：也完成两件事，先调用析构函数（清理资源），然后底层调用 free 释放空间。
 3. new 在申请内存时会自动计算所需字节数，而 malloc 则需我们自己输入申请内存空间的字节数。
 
 new、delete 使用
@@ -1040,7 +765,7 @@ new (place_address) type [size] { braced initializer list }
 
 合法，但：
 
-1. 必须保证 this 对象是通过 `new`（不是 `new[]`、不是 placement new、不是栈上、不是全局、不是其他对象成员）分配的
+1. 必须保证 this 对象是通过 `new`（不是 `new`、不是 placement new、不是栈上、不是全局、不是其他对象成员）分配的
 2. 必须保证调用 `delete this` 的成员函数是最后一个调用 this 的成员函数
 3. 必须保证成员函数的 `delete this ` 后面没有调用 this 了
 4. 必须保证 `delete this` 后没有人使用了
@@ -1049,12 +774,12 @@ new (place_address) type [size] { braced initializer list }
 
 #### C++ 标准库（STL）中
 
-头文件：`#include <memory>`
+头文件：`#include `
 
 #### C++ 98
 
 ```cpp
-std::auto_ptr<std::string> ps (new std::string(str));
+std::auto_ptr ps (new std::string(str));
 ```
 
 #### C++ 11
@@ -1092,7 +817,7 @@ unique_ptr 是 C++11 才开始提供的类型，是一种在异常时可以帮�
 ##### auto_ptr 与 unique_ptr 比较
 
 * auto_ptr 可以赋值拷贝，复制拷贝后所有权转移；unique_ptr 无拷贝赋值语义，但实现了`move` 语义；
-* auto_ptr 对象不能管理数组（析构调用 `delete`），unique_ptr 可以管理数组（析构调用 `delete[]` ）；
+* auto_ptr 对象不能管理数组（析构调用 `delete`），unique_ptr 可以管理数组（析构调用 `delete` ）；
 
 ### 强制类型转换运算符
 
@@ -1100,56 +825,56 @@ unique_ptr 是 C++11 才开始提供的类型，是一种在异常时可以帮�
 
 #### static_cast
 
-* 编译时类型转换（无运行时检查）  
+* 编译时类型转换（无运行时检查）
 * 不依赖 RTTI
 
 | 转换类型                  | 安全性       | 示例                     |
 |--------------------------|--------------|--------------------------|
-| 数值类型转换      | ✅ 安全      | `float f=3.14; int i=static_cast<int>(f);` |
-| 类向上转换      | ✅ 安全      | `Derived* d; Base* b=static_cast<Base*>(d);` |
-| 类向下转换      | ⚠️ 不安全    | `Base* b=new Base; Derived* d=static_cast<Derived*>(b);` |
-| 类不变转换      | ✅ 安全      | `MyClass* p; MyClass* same=static_cast<MyClass*>(p);` |
-| 显式构造函数调用 | ✅ 安全      | `func(static_cast<std::string>("text"));` |
-| 任意→void*      | ✅ 安全      | `int* p; void* vp=static_cast<void*>(p);` |
-| 枚举↔整型       | ✅ 安全      | `enum Color{RED}; int c=static_cast<int>(RED);` |
+| 数值类型转换      | ✅ 安全      | `float f=3.14; int i=static_cast(f);` |
+| 类向上转换      | ✅ 安全      | `Derived* d; Base* b=static_cast(d);` |
+| 类向下转换      | ⚠️ 不安全    | `Base* b=new Base; Derived* d=static_cast(b);` |
+| 类不变转换      | ✅ 安全      | `MyClass* p; MyClass* same=static_cast(p);` |
+| 显式构造函数调用 | ✅ 安全      | `func(static_cast("text"));` |
+| 任意→void*      | ✅ 安全      | `int* p; void* vp=static_cast(p);` |
+| 枚举↔整型       | ✅ 安全      | `enum Color{RED}; int c=static_cast(RED);` |
 
 #### dynamic_cast
 
-* 运行时类型检查（依赖 RTTI）  
-* 多态类型要求（基类需至少一个虚函数）  
-* 安全失败机制（nullptr 或异常）  
+* 运行时类型检查（依赖 RTTI）
+* 多态类型要求（基类需至少一个虚函数）
+* 安全失败机制（nullptr 或异常）
 
 | 转换类型     | 安全性 | 运行时开销 | 多态要求 | 失败处理               | 示例 |
 |--------------|--------|------------|----------|------------------------|------|
-| 类向上转换 | ✅ 安全 | 无         | ❌ 不需要 | 不适用（总是成功）     | `Derived* d; Base* b = dynamic_cast<Base*>(d);` |
-| 类向下转换 | ✅ 安全 | 有         | ✅ 需要  | 指针→`nullptr`<br>引用→`std::bad_cast` | `Base* b=new Base; Derived* d = dynamic_cast<Derived*>(b);` |
-| 类旁支转换 | ✅ 安全 | 有         | ✅ 需要  | 指针→`nullptr`<br>引用→`std::bad_cast` | `B2* b2 = dynamic_cast<B2*>(b1); // 菱形继承中 B1*→B2*` |
-| 类不变转换 | ✅ 安全 | 无         | ❌ 不需要 | 不适用（总是成功）     | `Derived* d2 = dynamic_cast<Derived*>(d1);` |
-| 任意→void* | ✅ 安全 | 有         | ✅ 需要  | `nullptr`             | `void* p = dynamic_cast<void*>(obj);` |
+| 类向上转换 | ✅ 安全 | 无         | ❌ 不需要 | 不适用（总是成功）     | `Derived* d; Base* b = dynamic_cast(d);` |
+| 类向下转换 | ✅ 安全 | 有         | ✅ 需要  | 指针→`nullptr`引用→`std::bad_cast` | `Base* b=new Base; Derived* d = dynamic_cast(b);` |
+| 类旁支转换 | ✅ 安全 | 有         | ✅ 需要  | 指针→`nullptr`引用→`std::bad_cast` | `B2* b2 = dynamic_cast(b1); // 菱形继承中 B1*→B2*` |
+| 类不变转换 | ✅ 安全 | 无         | ❌ 不需要 | 不适用（总是成功）     | `Derived* d2 = dynamic_cast(d1);` |
+| 任意→void* | ✅ 安全 | 有         | ✅ 需要  | `nullptr`             | `void* p = dynamic_cast(obj);` |
 
 #### const_cast
 
-* 编译时类型修饰符操作  
-* 仅修改 `const`/`volatile` 属性  
-* 不改变底层二进制表示  
+* 编译时类型修饰符操作
+* 仅修改 `const`/`volatile` 属性
+* 不改变底层二进制表示
 
 | 转换类型                | 安全性       | 示例                          |
 |------------------------|--------------|-------------------------------|
-| 移除 const             | ⚠️ 风险      | `const int* cp; int* p=const_cast<int*>(cp);` |
-| 移除 volatile          | ⚠️ 风险      | `volatile int* vp; int* p=const_cast<int*>(vp);` |
-| 添加 const             | ✅ 安全      | `int* p; const int* cp=const_cast<const int*>(p);` |
-| 兼容旧式 API           | ⚠️ 必要风险  | `legacy_api(const_cast<char*>(str.c_str()));` |
+| 移除 const             | ⚠️ 风险      | `const int* cp; int* p=const_cast(cp);` |
+| 移除 volatile          | ⚠️ 风险      | `volatile int* vp; int* p=const_cast(vp);` |
+| 添加 const             | ✅ 安全      | `int* p; const int* cp=const_cast(p);` |
+| 兼容旧式 API           | ⚠️ 必要风险  | `legacy_api(const_cast(str.c_str()));` |
 
 #### reinterpret_cast
 
-* 无编译时类型安全检查 
-* 二进制位级重新解释   
-* 最危险的转换操作符  
+* 无编译时类型安全检查
+* 二进制位级重新解释
+* 最危险的转换操作符
 
 | 转换类型                | 安全性       | 示例                          |
 |------------------------|--------------|-------------------------------|
-| 指针↔指针             | ❌ 高危      | `MyClass* obj; void* p=reinterpret_cast<void*>(obj);` |
-| 指针↔整型             | ❌ 高危      | `intptr_t addr=reinterpret_cast<intptr_t>(&obj);` |
+| 指针↔指针             | ❌ 高危      | `MyClass* obj; void* p=reinterpret_cast(obj);` |
+| 指针↔整型             | ❌ 高危      | `intptr_t addr=reinterpret_cast(&obj);` |
 | 函数指针转换           | ❌ 极高危    | 不同签名函数指针转换           |
 | 内存映射 I/O           | ⚠️ 系统编程  | 硬件寄存器访问                 |
 
@@ -1160,32 +885,11 @@ unique_ptr 是 C++11 才开始提供的类型，是一种在异常时可以帮�
 bad_cast 使用
 
 ```cpp
-try {  
-    Circle& ref_circle = dynamic_cast<Circle&>(ref_shape);   
-}  
-catch (bad_cast b) {  
-    cout << "Caught: " << b.what();  
-} 
-```
-
-### 运行时类型信息 (RTTI) 
-
-#### typeid
-
-* typeid 运算符允许在运行时确定对象的类型
-* typeid 返回一个 type\_info 对象的引用
-* 如果想通过基类的指针获得派生类的数据类型，基类必须带有虚函数
-* 只能获取对象的实际类型
-
-#### type_info
-
-* type_info 类描述编译器在程序中生成的类型信息。 此类的对象可以有效存储指向类型的名称的指针。 type_info 类还可存储适合比较两个类型是否相等或比较其排列顺序的编码值。 类型的编码规则和排列顺序是未指定的，并且可能因程序而异。
-* 头文件：`typeinfo`
-
-typeid、type_info 使用
-
-```cpp
-#include <iostream>
+try {
+    Circle& ref_circle = dynamic_cast(ref_shape);
+}
+catch (bad_cast b) {
+    cout
 using namespace std;
 
 class Flyable                       // 能飞的
@@ -1226,11 +930,7 @@ void doSomething(Flyable *obj)                 // 做些事情
 {
     obj->takeoff();
 
-    cout << typeid(*obj).name() << endl;        // 输出传入对象类型（"class Bird" or "class Plane"）
-
-    if(typeid(*obj) == typeid(Bird))            // 判断对象类型
-    {
-        Bird *bird = dynamic_cast<Bird *>(obj); // 对象转化
+    cout (obj); // 对象转化
         bird->foraging();
     }
 
@@ -1245,8 +945,6 @@ int main(){
 	return 0;
 }
 ```
-
-<a id="effective"></a>
 
 ## ⭐️ Effective
 
@@ -1267,7 +965,7 @@ int main(){
 13. 以对象管理资源（资源在构造函数获得，在析构函数释放，建议使用智能指针，资源取得时机便是初始化时机（Resource Acquisition Is Initialization，RAII））
 14. 在资源管理类中小心 copying 行为（普遍的 RAII class copying 行为是：抑制 copying、引用计数、深度拷贝、转移底部资源拥有权（类似 auto_ptr））
 15. 在资源管理类中提供对原始资源（raw resources）的访问（对原始资源的访问可能经过显式转换或隐式转换，一般而言显示转换比较安全，隐式转换对客户比较方便）
-16. 成对使用 new 和 delete 时要采取相同形式（`new` 中使用 `[]` 则 `delete []`，`new` 中不使用 `[]` 则 `delete`）
+16. 成对使用 new 和 delete 时要采取相同形式（`new` 中使用 `` 则 `delete `，`new` 中不使用 `` 则 `delete`）
 17. 以独立语句将 newed 对象存储于（置入）智能指针（如果不这样做，可能会因为编译器优化，导致难以察觉的资源泄漏）
 18. 让接口容易被正确使用，不易被误用（促进正常使用的办法：接口的一致性、内置类型的行为兼容；阻止误用的办法：建立新类型，限制类型上的操作，约束对象值、消除客户的资源管理责任）
 19. 设计 class 犹如设计 type，需要考虑对象创建、销毁、初始化、赋值、值传递、合法值、继承关系、转换、一般化等等。
@@ -1278,6 +976,54 @@ int main(){
 24. 若所有参数（包括被this指针所指的那个隐喻参数）皆须要类型转换，请为此采用 non-member 函数
 25. 考虑写一个不抛异常的 swap 函数
 26. 尽可能延后变量定义式的出现时间（可增加程序清晰度并改善程序效率）
-27. 尽量少做转型动作（旧式：`(T)expression`、`T(expression)`；新式：`c
+27. 尽量少做转型动作（旧式：`(T)expression`、`T(expression)`；新式：`const_cast(expression)`、`dynamic_cast(expression)`、`reinterpret_cast(expression)`、`static_cast(expression)`、；尽量避免转型、注重效率避免 dynamic_casts、尽量设计成无需转型、可把转型封装成函数、宁可用新式转型）
+28. 避免使用 handles（包括 引用、指针、迭代器）指向对象内部（以增加封装性、使 const 成员函数的行为更像 const、降低 “虚吊号码牌”（dangling handles，如悬空指针等）的可能性）
+29. 为 “异常安全” 而努力是值得的（异常安全函数（Exception-safe functions）即使发生异常也不会泄露资源或允许任何数据结构败坏，分为三种可能的保证：基本型、强列型、不抛异常型）
+30. 透彻了解 inlining 的里里外外（inlining 在大多数 C++ 程序中是编译期的行为；inline 函数是否真正 inline，取决于编译器；大部分编译器拒绝太过复杂（如带有循环或递归）的函数 inlining，而所有对 virtual 函数的调用（除非是最平淡无奇的）也都会使 inlining 落空；inline 造成的代码膨胀可能带来效率损失；inline 函数无法随着程序库的升级而升级）
+31. 将文件间的编译依存关系降至最低（如果使用 object references 或 object pointers 可以完成任务，就不要使用 objects；如果能够，尽量以 class 声明式替换 class 定义式；为声明式和定义式提供不同的头文件）
+32. 确定你的 public 继承塑模出 is-a（是一种）关系（适用于 base classes 身上的每一件事情一定适用于 derived classes 身上，因为每一个 derived class 对象也都是一个 base class 对象）
+33. 避免遮掩继承而来的名字（可使用 using 声明式或转交函数（forwarding functions）来让被遮掩的名字再见天日）
+34. 区分接口继承和实现继承（在 public 继承之下，derived classes 总是继承 base class 的接口；pure virtual 函数只具体指定接口继承；非纯 impure virtual 函数具体指定接口继承及缺省实现继承；non-virtual 函数具体指定接口继承以及强制性实现继承）
+35. 考虑 virtual 函数以外的其他选择（如 Template Method 设计模式的 non-virtual interface（NVI）手法，将 virtual 函数替换为 “函数指针成员变量”，以 `tr1::function` 成员变量替换 virtual 函数，将继承体系内的 virtual 函数替换为另一个继承体系内的 virtual 函数）
+36. 绝不重新定义继承而来的 non-virtual 函数
+37. 绝不重新定义继承而来的缺省参数值，因为缺省参数值是静态绑定（statically bound），而 virtual 函数却是动态绑定（dynamically bound）
+38. 通过复合塑模 has-a（有一个）或 “根据某物实现出”（在应用域（application domain），复合意味 has-a（有一个）；在实现域（implementation domain），复合意味着 is-implemented-in-terms-of（根据某物实现出））
+39. 明智而审慎地使用 private 继承（private 继承意味着 is-implemented-in-terms-of（根据某物实现出），尽可能使用复合，当 derived class 需要访问 protected base class 的成员，或需要重新定义继承而来的时候 virtual 函数，或需要 empty base 最优化时，才使用 private 继承）
+40. 明智而审慎地使用多重继承（多继承比单一继承复杂，可能导致新的歧义性，以及对 virtual 继承的需要，但确有正当用途，如 “public 继承某个 interface class” 和 “private 继承某个协助实现的 class”；virtual 继承可解决多继承下菱形继承的二义性问题，但会增加大小、速度、初始化及赋值的复杂度等等成本）
+41. 了解隐式接口和编译期多态（class 和 templates 都支持接口（interfaces）和多态（polymorphism）；class 的接口是以签名为中心的显式的（explicit），多态则是通过 virtual 函数发生于运行期；template 的接口是奠基于有效表达式的隐式的（implicit），多态则是通过 template 具现化和函数重载解析（function overloading resolution）发生于编译期）
+42. 了解 typename 的双重意义（声明 template 类型参数时，前缀关键字 class 和 typename 的意义完全相同；请使用关键字 typename 标识嵌套从属类型名称，但不得在基类列（base class lists）或成员初值列（member initialization list）内以它作为 base class 修饰符）
+43. 学习处理模板化基类内的名称（可在 derived class templates 内通过 `this->` 指涉 base class templates 内的成员名称，或藉由一个明白写出的 “base class 资格修饰符” 完成）
+44. 将与参数无关的代码抽离 templates（因类型模板参数（non-type template parameters）而造成代码膨胀往往可以通过函数参数或 class 成员变量替换 template 参数来消除；因类型参数（type parameters）而造成的代码膨胀往往可以通过让带有完全相同二进制表述（binary representations）的实现类型（instantiation types）共享实现码）
+45. 运用成员函数模板接受所有兼容类型（请使用成员函数模板（member function templates）生成 “可接受所有兼容类型” 的函数；声明 member templates 用于 “泛化 copy 构造” 或 “泛化 assignment 操作” 时还需要声明正常的 copy 构造函数和 copy assignment 操作符）
+46. 需要类型转换时请为模板定义非成员函数（当我们编写一个 class template，而它所提供之 “与此 template 相关的” 函数支持 “所有参数之隐式类型转换” 时，请将那些函数定义为 “class template 内部的 friend 函数”）
+47. 请使用 traits classes 表现类型信息（traits classes 通过 templates 和 “templates 特化” 使得 “类型相关信息” 在编译期可用，通过重载技术（overloading）实现在编译期对类型执行 if...else 测试）
+48. 认识 template 元编程（模板元编程（TMP，template metaprogramming）可将工作由运行期移往编译期，因此得以实现早期错误侦测和更高的执行效率；TMP 可被用来生成 “给予政策选择组合”（based on combinations of policy choices）的客户定制代码，也可用来避免生成对某些特殊类型并不适合的代码）
+49. 了解 new-handler 的行为（set\_new\_handler 允许客户指定一个在内存分配无法获得满足时被调用的函数；nothrow new 是一个颇具局限的工具，因为它只适用于内存分配（operator new），后继的构造函数调用还是可能抛出异常）
+50. 了解 new 和 delete 的合理替换时机（为了检测运用错误、收集动态分配内存之使用统计信息、增加分配和归还速度、降低缺省内存管理器带来的空间额外开销、弥补缺省分配器中的非最佳齐位、将相关对象成簇集中、获得非传统的行为）
+51. 编写 new 和 delete 时需固守常规（operator new 应该内含一个无穷循环，并在其中尝试分配内存，如果它无法满足内存需求，就应该调用 new-handler，它也应该有能力处理 0 bytes 申请，class 专属版本则还应该处理 “比正确大小更大的（错误）申请”；operator delete 应该在收到 null 指针时不做任何事，class 专属版本则还应该处理 “比正确大小更大的（错误）申请”）
+52. 写了 placement new 也要写 placement delete（当你写一个 placement operator new，请确定也写出了对应的 placement operator delete，否则可能会发生隐微而时断时续的内存泄漏；当你声明 placement new 和 placement delete，请确定不要无意识（非故意）地遮掩了它们地正常版本）
+53. 不要轻忽编译器的警告
+54. 让自己熟悉包括 TR1 在内的标准程序库（TR1，C++ Technical Report 1，C++11 标准的草稿文件）
+55. 让自己熟悉 Boost（准标准库）
+
+### More Effective c++
+
+1. 仔细区别 pointers 和 references（当你知道你需要指向某个东西，而且绝不会改变指向其他东西，或是当你实现一个操作符而其语法需求无法由 pointers 达成，你就应该选择 references；任何其他时候，请采用 pointers）
+2. 最好使用 C++ 转型操作符（`static_cast`、`const_cast`、`dynamic_cast`、`reinterpret_cast`）
+3. 绝不要以多态（polymorphically）方式处理数组（多态（polymorphism）和指针算术不能混用；数组对象几乎总是会涉及指针的算术运算，所以数组和多态不要混用）
+4. 非必要不提供 default constructor（避免对象中的字段被无意义地初始化）
+5. 对定制的 “类型转换函数” 保持警觉（单自变量 constructors 可通过简易法（explicit 关键字）或代理类（proxy classes）来避免编译器误用；隐式类型转换操作符可改为显式的 member function 来避免非预期行为）
+6. 区别 increment/decrement 操作符的前置（prefix）和后置（postfix）形式（前置式累加后取出，返回一个 reference；后置式取出后累加，返回一个 const 对象；处理用户定制类型时，应该尽可能使用前置式 increment；后置式的实现应以其前置式兄弟为基础）
+7. 千万不要重载 `&&`，`||` 和 `,` 操作符（`&&` 与 `||` 的重载会用 “函数调用语义” 取代 “骤死式语义”；`,` 的重载导致不能保证左侧表达式一定比右侧表达式更早被评估）
+8. 了解各种不同意义的 new 和 delete（`new operator`、`operator new`、`placement new`、`operator new`；`delete operator`、`operator delete`、`destructor`、`operator delete`）
+9. 利用 destructors 避免泄漏资源（在 destructors 释放资源可以避免异常时的资源泄漏）
+10. 在 constructors 内阻止资源泄漏（由于 C++ 只会析构已构造完成的对象，因此在构造函数可以使用 try...catch 或者 auto_ptr（以及与之相似的 classes） 处理异常时资源泄露问题）
+11. 禁止异常流出 destructors 之外（原因：一、避免 terminate 函数在 exception 传播过程的栈展开（stack-unwinding）机制种被调用；二、协助确保 destructors 完成其应该完成的所有事情）
+12. 了解 “抛出一个 exception” 与 “传递一个参数” 或 “调用一个虚函数” 之间的差异（第一，exception objects 总是会被复制（by pointer 除外），如果以 by value 方式捕捉甚至被复制两次，而传递给函数参数的对象则不一定得复制；第二，“被抛出成为 exceptions” 的对象，其被允许的类型转换动作比 “被传递到函数去” 的对象少；第三，catch 子句以其 “出现于源代码的顺序” 被编译器检验对比，其中第一个匹配成功者便执行，而调用一个虚函数，被选中执行的是那个 “与对象类型最佳吻合” 的函数）
+13. 以 by reference 方式捕获 exceptions（可避免对象删除问题、exception objects 的切割问题，可保留捕捉标准 exceptions 的能力，可约束 exception object 需要复制的次数）
+14. 明智运用 exception specifications（exception specifications 对 “函数希望抛出什么样的 exceptions” 提供了卓越的说明；也有一些缺点，包括编译器只对它们做局部性检验而很容易不经意地违反，与可能会妨碍更上层的 exception 处理函数处理未预期的 exceptions）
+15. 了解异常处理的成本（粗略估计，如果使用 try 语句块，代码大约整体膨胀 5%-10%，执行速度亦大约下降这个数；因此请将你对 try 语句块和 exception specifications 的使用限制于非用不可的地点，并且在真正异常的情况下才抛出 exceptions）
+16. 谨记 80-20 法则（软件的整体性能几乎总是由其构成要素（代码）的一小部分决定的，可使用程序分析器（program profiler）识别出消耗资源的代码）
+17. 考虑使用 lazy evaluation（缓式评估）（可应用于：Reference Counting（引用计数）来避免非必要的对象复制、区分 operator的读和写动作来做不同的事情、Lazy Fetching（缓式取出）来避免非必要的数据库读取动作、Laz
 
 <!-- README_TRUNCATED -->

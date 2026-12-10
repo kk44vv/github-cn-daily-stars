@@ -4,9 +4,9 @@
 >
 > **说明1**：最近有一个非常火的岗位叫做 **FDE**（前沿部署工程师），国内首套 FDE 实战课已经为大家准备好了，请点击[传送门](./res/FDE.png)。
 >
-> **说明2**：如果访问 GitHub 比较慢的话，可以关注我的知乎账号（[**Python-Jack**](https://www.zhihu.com/people/jackfrued)），上面的[“**从零开始学Python**”](<https://zhuanlan.zhihu.com/c_1216656665569013760>)专栏比较适合初学者，其他的专栏如“[**数据思维和统计思维**](https://www.zhihu.com/column/c_1620074540456964096)”、“[**基于Python的数据分析**](https://www.zhihu.com/column/c_1217746527315496960)”、“[**说走就走的AI之旅**](https://www.zhihu.com/column/c_1628900668109946880)”、“[**AI智能体开发**](https://www.zhihu.com/column/c_1890727809699276443)”等也在持续创作和更新中，欢迎大家关注、点赞和评论。如果有一起打卡学习或付费咨询的需求，可以加入付费交流群，新用户可以通过下方二维码付费之后添加我的私人微信（微信号：**jackfrued**），然后邀请大家进入付费学习打卡群，添加微信时请备注好自己的称呼和需求，我会为大家提供力所能及的帮助。
+> **说明2**：如果访问 GitHub 比较慢的话，可以关注我的知乎账号（[**Python-Jack**](https://www.zhihu.com/people/jackfrued)），上面的[“**从零开始学Python**”]()专栏比较适合初学者，其他的专栏如“[**数据思维和统计思维**](https://www.zhihu.com/column/c_1620074540456964096)”、“[**基于Python的数据分析**](https://www.zhihu.com/column/c_1217746527315496960)”、“[**说走就走的AI之旅**](https://www.zhihu.com/column/c_1628900668109946880)”、“[**AI智能体开发**](https://www.zhihu.com/column/c_1890727809699276443)”等也在持续创作和更新中，欢迎大家关注、点赞和评论。如果有一起打卡学习或付费咨询的需求，可以加入付费交流群，新用户可以通过下方二维码付费之后添加我的私人微信（微信号：**jackfrued**），然后邀请大家进入付费学习打卡群，添加微信时请备注好自己的称呼和需求，我会为大家提供力所能及的帮助。
 >
-> <img src="res/pay_qr_code.png" style="zoom:32%;">
+>
 >
 > **说明3**：本项目对应的部分视频已经同步到 [Bilibili](https://space.bilibili.com/1177252794)，有兴趣的小伙伴可以点赞、投币、关注，一键三连支持一下！
 
@@ -552,7 +552,6 @@ Python在以下领域都有用武之地。
     - XPath解析
     - CSS选择器解析
 
-
 #### Day63 - Python中的并发编程
 
 1. [多线程](./Day61-65/63.Python中的并发编程-1.md)
@@ -820,8 +819,6 @@ Python在以下领域都有用武之地。
      > - **客户合作** 高于 合同谈判
      > - **响应变化** 高于 遵循计划
 
-     ![](./res/agile-scrum-sprint-cycle.png)
-
      > 角色：产品所有者（决定做什么，能对需求拍板的人）、团队负责人（解决各种问题，专注如何更好的工作，屏蔽外部对开发团队的影响）、开发团队（项目执行人员，具体指开发人员和测试人员）。
 
      > 准备工作：商业案例和资金、合同、憧憬、初始产品需求、初始发布计划、入股、组建团队。
@@ -834,11 +831,7 @@ Python在以下领域都有用武之地。
 
    - 团队的构成和角色
 
-     ![company_architecture](./res/company_architecture.png)
-
    - 编程规范和代码审查（`flake8`、`pylint`）
-
-     ![](./res/pylint.png)
 
    - Python中的一些“惯例”（请参考[《Python惯例-如何编写Pythonic的代码》](./番外篇/Python编程惯例.md)）
 
@@ -847,7 +840,7 @@ Python在以下领域都有用武之地。
      - 代码注释太少或者没有注释
      - 代码破坏了语言的最佳实践
      - 反模式编程（意大利面代码、复制-黏贴编程、自负编程、……）
-   
+
 3. 团队开发工具介绍
    - 版本控制：Git、Mercury
    - 缺陷管理：[Gitlab](https://about.gitlab.com/)、[Redmine](http://www.redmine.org.cn/)
@@ -872,8 +865,6 @@ Python在以下领域都有用武之地。
    - 模块划分：画思维导图（XMind），每个模块是一个枝节点，每个具体的功能是一个叶节点（用动词表述），需要确保每个叶节点无法再生出新节点，确定每个叶子节点的重要性、优先级和工作量。
    - 任务分配：由项目负责人根据上面的指标为每个团队成员分配任务。
 
-   ![](./res/requirements_by_xmind.png)
-
 3. 制定项目进度表（每日更新）
 
    | 模块 | 功能     | 人员   | 状态     | 完成 | 工时 | 计划开始 | 实际开始 | 计划结束 | 实际结束 | 备注             |
@@ -887,8 +878,6 @@ Python在以下领域都有用武之地。
 
   - UML（统一建模语言）的类图
 
-    ![uml](./res/uml-class-diagram.png)
-
   - 通过模型创建表（正向工程），例如在Django项目中可以通过下面的命令创建二维表。
 
     ```Shell
@@ -897,8 +886,6 @@ Python在以下领域都有用武之地。
     ```
 
   - 使用PowerDesigner绘制物理模型图。
-
-    ![](./res/power-designer-pdm.png)
 
   - 通过数据表创建模型（反向工程），例如在Django项目中可以通过下面的命令生成模型。
 
@@ -970,7 +957,7 @@ Python在以下领域都有用武之地。
 
 1. 部署前的准备工作
    - 关键设置（SECRET_KEY / DEBUG / ALLOWED_HOSTS / 缓存 / 数据库）
-   - HTTPS / CSRF_COOKIE_SECUR  / SESSION_COOKIE_SECURE  
+   - HTTPS / CSRF_COOKIE_SECUR  / SESSION_COOKIE_SECURE
    - 日志相关配置
 2. Linux常用命令回顾
 3. Linux常用服务的安装和配置

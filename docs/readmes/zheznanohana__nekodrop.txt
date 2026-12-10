@@ -1,44 +1,16 @@
-<p align="center">
-  <img src="app/assets/nekodrop.png" width="128" alt="nekodrop">
-</p>
+nekodrop
 
-<h1 align="center">nekodrop</h1>
-
-<p align="center">
-  <b>用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网；<br>同时打通安卓互传联盟、小米互传、Google Quick Share、华为分享、LocalSend 与跨生态规则中继。</b><br>
+  用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网；同时打通安卓互传联盟、小米互传、Google Quick Share、华为分享、LocalSend 与跨生态规则中继。
   不需要 USB 网卡，不需要关闭安全启动，不需要 Linux 虚拟机，也不需要 Mac。
-</p>
 
-<p align="center">
-  <b>简体中文</b> · <a href="docs/readme/README.zh-Hant.md">繁體中文</a> · <a href="docs/readme/README.en.md">English</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.ru.md">Русский</a> · <a href="docs/readme/README.uk.md">Українська</a>
-</p>
+  简体中文 · 繁體中文 · English · 日本語 · 한국어 · Français · Español · Русский · Українська
 
-<p align="center">
-  <a href="../../releases/latest">下载</a> · <a href="docs/ARCHITECTURE.zh-CN.md">全景架构</a> · <a href="docs/COMPATIBILITY.zh-CN.md">网卡兼容性</a> · <a href="#自助适配网卡">自助适配网卡</a> · <a href="docs/SPONSOR.zh-CN.md">硬件补贴计划</a> · <a href="CHANGELOG.md">更新日志</a>
-</p>
-
-<p align="center">
-  <a href="#交流群"><img alt="QQ群 1137780084" src="https://img.shields.io/badge/QQ%E7%BE%A4-1137780084-12b7f5?logo=qq&logoColor=white"></a>
-  <img alt="platform" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-0078d4">
-  <img alt="speed" src="docs/badges/speed.zh-CN.svg">
-  <img alt="protocols" src="docs/badges/protocols.zh-CN.svg">
-  <img alt="card" src="docs/badges/card.svg">
-  <img alt="license" src="https://img.shields.io/badge/license-GPL--2.0-blue">
-  <a href="#赞助"><img alt="赞助" src="https://img.shields.io/badge/%E8%B5%9E%E5%8A%A9-%E7%88%B1%E5%8F%91%E7%94%B5%20%7C%20Buy%20Me%20a%20Coffee-946ce6"></a>
-</p>
-
-<p align="center">
-  <a href="https://trendshift.io/repositories/374013" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/374013/daily?language=C%2B%2B" alt="zheznanohana/nekodrop | Trendshift #4 C++ Repository of the Day" width="250" height="55"></a>
-</p>
+  下载 · 全景架构 · 网卡兼容性 · 自助适配网卡 · 硬件补贴计划 · 更新日志
 
 > [!CAUTION]
 > **高危病毒/木马警告**：本项目**唯一官方下载渠道**为本仓库的 [GitHub Releases](https://github.com/zheznanohana/nekodrop/releases)，**没有任何独立官网**。搜索引擎中出现的 **`neko-drop.com` 是冒牌病毒/木马网站**（其分发的 67 MB `NekoDrop.v0.1.1.zip` 为恶意投毒包，并诱导绕过 SmartScreen 与授予管理员权限），**绝对不要下载或运行其中的任何文件**！
 
-<p align="center">
-  <img src="docs/demo.gif" width="760" alt="实机拍摄：iPhone 与 Windows 11 用自带 Intel AX201 网卡双向收发原生 AirDrop，同时保持 Wi-Fi 在线">
-  <br>
-  <sub>实机拍摄：未装任何 App 的 iPhone ↔ Windows 11，自带 Intel AX201，全程 Wi-Fi 在线。</sub>
-</p>
+  实机拍摄：未装任何 App 的 iPhone ↔ Windows 11，自带 Intel AX201，全程 Wi-Fi 在线。
 
 ## 一个软件，打通六种互传协议
 
@@ -82,30 +54,30 @@ Intel AX211（`v2.4.1+`，AX210 家族 A-MPDU 聚合修复后）电脑 → iPhon
 
 | 等级 | 判定标准 |
 |---|---|
-| <img src="docs/badges/tier-diamond.png" alt="Diamond" height="24"> | 同时连 Wi-Fi（并发）+ 双向 AirDrop 稳定，且实测**收、发均达到 20 MB/s+**（附实测记录） |
-| <img src="docs/badges/tier-platinum.png" alt="Platinum" height="24"> | 同时连 Wi-Fi（并发）+ 双向 AirDrop 稳定可用，且能正常归还 Windows Wi-Fi |
-| <img src="docs/badges/tier-gold.png" alt="Gold" height="24"> | 按需模式下双向 AirDrop 稳定可用，且能正常归还 Windows Wi-Fi |
-| <img src="docs/badges/tier-silver.png" alt="Silver" height="24"> | 真机已跑通双向 AirDrop，但仍有明显已知限制或仅单机初步验证 |
-| <img src="docs/badges/tier-bronze.png" alt="Bronze" height="24"> | 驱动已内置并编译通过，或仅完成固件 / DMA 验证，尚未与苹果设备实测双向互传 |
-| <img src="docs/badges/tier-unsupported.png" alt="Unsupported" height="24"> | 无上游固件或无开源用户态驱动路径 |
+|  | 同时连 Wi-Fi（并发）+ 双向 AirDrop 稳定，且实测**收、发均达到 20 MB/s+**（附实测记录） |
+|  | 同时连 Wi-Fi（并发）+ 双向 AirDrop 稳定可用，且能正常归还 Windows Wi-Fi |
+|  | 按需模式下双向 AirDrop 稳定可用，且能正常归还 Windows Wi-Fi |
+|  | 真机已跑通双向 AirDrop，但仍有明显已知限制或仅单机初步验证 |
+|  | 驱动已内置并编译通过，或仅完成固件 / DMA 验证，尚未与苹果设备实测双向互传 |
+|  | 无上游固件或无开源用户态驱动路径 |
 
 | 厂商 | 后端 | 型号 | 联网模式 | 支持等级 |
 |---|---|---|---|---|
-| **Intel** | `iwxradio` | AX201（常见 Qu/QuZ CNVi，如 `43F0`） · AX211（常规） | 同时连 Wi-Fi / 按需 | <img src="docs/badges/tier-diamond.png" alt="Diamond" height="24"> |
-| **Intel** | `iwxradio` | AX200 · AX210 · AX203（Arrow Lake） · AX411 / Killer AX1690 · 9560 · 9462 | 同时连 Wi-Fi / 按需 | <img src="docs/badges/tier-platinum.png" alt="Platinum" height="24"> |
-| **Intel** | `iwxradio` | AX201 少见 SoF/HR2 变体（[说明](docs/AX201-SOF.md)，`7AF0` + `SUBSYS_00748086`） | 同时连 Wi-Fi / 按需 | <img src="docs/badges/tier-silver.png" alt="Silver" height="24"><br><sub>149 信道自动用 20 MHz</sub> |
-| **Intel** | `iwxradio` | AX211（Meteor Lake CNVi，`8086:7E40`，Ma） | 同时连 Wi-Fi / 按需 | <img src="docs/badges/tier-silver.png" alt="Silver" height="24"><br><sub>单机已测，异信道降速</sub> |
-| **Intel** | `iwxradio` | BE201（Wi-Fi 7，CNVi，`8086:A840`） | 同时联网（实验性）/ 按需 | <img src="docs/badges/tier-silver.png" alt="Silver" height="24"><br><sub>并发大文件卡住、重连重启固件</sub> |
-| **Intel** | `iwxradio` | BE200（Wi-Fi 7，MLD，`8086:272B`） | 按需（暂不支持同时连 Wi-Fi） | <img src="docs/badges/tier-silver.png" alt="Silver" height="24"><br><sub>双向已跑通，收大文件会中断</sub> |
-| **MediaTek / AMD** | `mtradio` | MT7925 / AMD RZ717 | 5 GHz 同时连 Wi-Fi / 按需 | <img src="docs/badges/tier-diamond.png" alt="Diamond" height="24"> |
-| **MediaTek / AMD** | `mtradio` | MT7902 | 5 GHz 同时连 Wi-Fi / 按需 | <img src="docs/badges/tier-platinum.png" alt="Platinum" height="24"> |
-| **MediaTek / AMD** | `mtradio` | MT7927 / AMD RZ738（`14C3:7927` / `6639` / `0738`，Wi-Fi 7） | 按需 | <img src="docs/badges/tier-silver.png" alt="Silver" height="24"><br><sub>实验性，单卡实测</sub> |
-| **MediaTek / AMD** | `mtkradio` | MT7922 / AMD RZ616 | 5 GHz 同时连 Wi-Fi（实验性）/ 按需 | <img src="docs/badges/tier-gold.png" alt="Gold" height="24"> |
-| **MediaTek / AMD** | `mtkradio` | MT7921 / AMD RZ608 | 按需接管 | <img src="docs/badges/tier-silver.png" alt="Silver" height="24"><br><sub>双向已跑通，发送约 0.5 MB/s</sub> |
-| **Realtek** | `devourer` | RTL8852CE | 按需接管 | <img src="docs/badges/tier-gold.png" alt="Gold" height="24"> |
-| **Realtek** | `rtw89radio` | [RTL8922AE（`10EC:8922`，Wi-Fi 7）](docs/RTL8922AE.md) | 仅按需接管 | <img src="docs/badges/tier-gold.png" alt="Gold" height="24"><br><sub>实测 22–33 MB/s</sub> |
-| **Realtek** | `devourer` | RTL8852BE（`10EC:B852` / `B85B`） | 按需接管 | <img src="docs/badges/tier-silver.png" alt="Silver" height="24"><br><sub>单机实测，双向 32–40 MB/s</sub> |
-| 其他 | — | 高通 Qualcomm、博通 Broadcom、Intel BE211、老款 Intel 9260 / 9560（8–9 代平台）、USB 网卡 | — | <img src="docs/badges/tier-unsupported.png" alt="Unsupported" height="24"> |
+| **Intel** | `iwxradio` | AX201（常见 Qu/QuZ CNVi，如 `43F0`） · AX211（常规） | 同时连 Wi-Fi / 按需 |  |
+| **Intel** | `iwxradio` | AX200 · AX210 · AX203（Arrow Lake） · AX411 / Killer AX1690 · 9560 · 9462 | 同时连 Wi-Fi / 按需 |  |
+| **Intel** | `iwxradio` | AX201 少见 SoF/HR2 变体（[说明](docs/AX201-SOF.md)，`7AF0` + `SUBSYS_00748086`） | 同时连 Wi-Fi / 按需 | 149 信道自动用 20 MHz |
+| **Intel** | `iwxradio` | AX211（Meteor Lake CNVi，`8086:7E40`，Ma） | 同时连 Wi-Fi / 按需 | 单机已测，异信道降速 |
+| **Intel** | `iwxradio` | BE201（Wi-Fi 7，CNVi，`8086:A840`） | 同时联网（实验性）/ 按需 | 并发大文件卡住、重连重启固件 |
+| **Intel** | `iwxradio` | BE200（Wi-Fi 7，MLD，`8086:272B`） | 按需（暂不支持同时连 Wi-Fi） | 双向已跑通，收大文件会中断 |
+| **MediaTek / AMD** | `mtradio` | MT7925 / AMD RZ717 | 5 GHz 同时连 Wi-Fi / 按需 |  |
+| **MediaTek / AMD** | `mtradio` | MT7902 | 5 GHz 同时连 Wi-Fi / 按需 |  |
+| **MediaTek / AMD** | `mtradio` | MT7927 / AMD RZ738（`14C3:7927` / `6639` / `0738`，Wi-Fi 7） | 按需 | 实验性，单卡实测 |
+| **MediaTek / AMD** | `mtkradio` | MT7922 / AMD RZ616 | 5 GHz 同时连 Wi-Fi（实验性）/ 按需 |  |
+| **MediaTek / AMD** | `mtkradio` | MT7921 / AMD RZ608 | 按需接管 | 双向已跑通，发送约 0.5 MB/s |
+| **Realtek** | `devourer` | RTL8852CE | 按需接管 |  |
+| **Realtek** | `rtw89radio` | [RTL8922AE（`10EC:8922`，Wi-Fi 7）](docs/RTL8922AE.md) | 仅按需接管 | 实测 22–33 MB/s |
+| **Realtek** | `devourer` | RTL8852BE（`10EC:B852` / `B85B`） | 按需接管 | 单机实测，双向 32–40 MB/s |
+| 其他 | — | 高通 Qualcomm、博通 Broadcom、Intel BE211、老款 Intel 9260 / 9560（8–9 代平台）、USB 网卡 | — |  |
 
 > **晋级与降级**：任一型号在提交对应标准的真机诊断报告与测速记录后即可晋级（Bronze → Silver → Gold → Platinum → Diamond）；若出现严重回归且长期无人维护，将降回对应等级。
 > 未列出的无线网卡暂不支持 AWDL。完整 PCI ID、固件版本与适配新网卡指南见 **[网卡兼容性](docs/COMPATIBILITY.zh-CN.md)** · **[网卡状态与适配新网卡](docs/CARDS.zh-CN.md)**。
@@ -128,7 +100,7 @@ Intel AX211（`v2.4.1+`，AX210 家族 A-MPDU 聚合修复后）电脑 → iPhon
 3. 在 Claude Code 中说「用 wifi-card-adapter 适配我的网卡」交给 agent，或调用 `/add-wifi-card` 自己一步步来；在 Codex 中调用 `$add-wifi-card`。其他助手可以直接读取 [`.agents/skills/add-wifi-card/SKILL.md`](.agents/skills/add-wifi-card/SKILL.md)，也可以手动按文档操作。
 4. 不想自己动手？用 [**适配新网卡** issue 模板](../../issues/new?template=new_card.yml)提交硬件 ID 和诊断报告，愿意测试版本的话也请勾选。
 
-> 请用 `add-wifi-card` 评估并适配我的网卡。硬件 ID 是 `<完整硬件 ID>`，系统是 `<Windows 版本和内部版本号>`。请先判断能否复用现有后端，并以按需模式验证双向 AirDrop 为目标。
+> 请用 `add-wifi-card` 评估并适配我的网卡。硬件 ID 是 ``，系统是 ``。请先判断能否复用现有后端，并以按需模式验证双向 AirDrop 为目标。
 
 实际可用范围以目标网卡的 Windows 实机结果为准。新的芯片、总线或固件接口可能需要单独移植。如需自购网卡参与社区适配，可查看 **[硬件适配补贴计划与收支记录](docs/SPONSOR.zh-CN.md)** 申请硬件补贴。
 
@@ -138,7 +110,7 @@ Intel AX211（`v2.4.1+`，AX210 家族 A-MPDU 聚合修复后）电脑 → iPhon
 > **免责声明**：安装和使用 nekodrop 涉及替换或接管无线网卡驱动及系统网络组件，存在导致 Wi-Fi 异常、驱动冲突或其他系统问题的风险。**强烈建议在安装或升级前先创建 Windows 系统还原点**（开始菜单搜索「创建还原点」→ 为系统盘启用保护 → 点击「创建」），并妥善备份重要数据。本软件按「现状」提供，不作任何明示或暗示担保，使用风险与损失需自行承担。
 
 1. 确认环境：**Windows 10 2004+ / Windows 11 x64**、受支持的无线网卡、打开蓝牙。
-2. 从 **[Releases](../../releases/latest)** 下载 `nekodrop-<版本>-setup.exe` 并运行（安装包目前未购置商业代码签名，若 Windows SmartScreen 弹出提示，点击「更多信息 → 仍要运行」即可；所有二进制均由本开源仓库构建，详见[隐私说明](docs/PRIVACY.md)）。
+2. 从 **[Releases](../../releases/latest)** 下载 `nekodrop--setup.exe` 并运行（安装包目前未购置商业代码签名，若 Windows SmartScreen 弹出提示，点击「更多信息 → 仍要运行」即可；所有二进制均由本开源仓库构建，详见[隐私说明](docs/PRIVACY.md)）。
 3. 点击系统托盘里的紫色小猫，打开 **允许接收**；iPhone 隔空投送设为 **所有人（10 分钟）**（或登录 Apple ID 开启「仅限联系人」）。
 4. 如需使用 **安卓互传联盟**、**小米互传**、**Quick Share**、**华为分享**、**LocalSend** 或 **跨生态中继**，在 **设置 → 互传与中继** 中按需开启即可。（预览版 2.7.4 起全新安装只带 AirDrop，先在 **设置 → 插件** 里打开对应模块；升级的用户原有功能都保留。）
 
@@ -146,13 +118,9 @@ Intel AX211（`v2.4.1+`，AX210 家族 A-MPDU 聚合修复后）电脑 → iPhon
 
 ## 界面截图
 
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/main-radar.png" width="260" alt="主界面：雷达"><br><sub>雷达上的附近设备</sub></td>
-    <td align="center"><img src="docs/screenshots/send.png" width="230" alt="发送窗口"><br><sub>右键 → 用 nekodrop 发送</sub></td>
-    <td align="center"><img src="docs/screenshots/wifi.png" width="240" alt="Wi-Fi 窗口"><br><sub>nekodrop 自己的 Wi-Fi</sub></td>
-  </tr>
-</table>
+    雷达上的附近设备
+    右键 → 用 nekodrop 发送
+    nekodrop 自己的 Wi-Fi
 
 更多截图和全部功能说明：[使用指南](docs/USAGE.zh-CN.md)。
 
@@ -175,10 +143,6 @@ Intel AX211（`v2.4.1+`，AX210 家族 A-MPDU 聚合修复后）电脑 → iPhon
 
 欢迎加入 nekodrop 用户 QQ 群交流和反馈真机测试结果：**1137780084**
 
-<p>
-  <img src="docs/community/qq-group.jpg" width="240" alt="nekodrop 用户 QQ 群二维码，群号 1137780084">
-</p>
-
 社区友链：[LINUX DO](https://linux.do/)。
 
 ## 贡献者
@@ -195,9 +159,6 @@ Intel AX211（`v2.4.1+`，AX210 家族 A-MPDU 聚合修复后）电脑 → iPhon
 
 赞助将优先用于补贴社区贡献者自购无线网卡进行适配开发与真机测试，收支明细与申请规则公开在 **[硬件适配补贴计划与收支记录](docs/SPONSOR.zh-CN.md)**。
 
-<a href="https://afdian.com/a/nanohana"><img alt="爱发电" src="https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-nanohana-946ce6?style=for-the-badge"></a>
-<a href="https://buymeacoffee.com/nanohana"><img alt="Buy Me a Coffee" src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-nanohana-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"></a>
-
 ## 许可
 
 **GPL-2.0**（[LICENSE](LICENSE)）；打包的第三方组件保留各自的许可证（[详情](docs/CREDITS.zh-CN.md#许可)）。
@@ -210,11 +171,3 @@ Intel AX211（`v2.4.1+`，AX210 家族 A-MPDU 聚合修复后）电脑 → iPhon
 - **无担保与风险自担**：nekodrop 运行时会通过用户态代理临时接管无线网卡，属于实验性软件，依据 GPL-2.0 按「原样（AS IS）」提供，不提供任何明示或暗示担保。因安装、使用或卸载本软件引发的网络中断、系统异常、数据丢失或兼容性风险均由使用者自行承担。
 
 ## Star 趋势
-
-<a href="https://star-history.com/#zheznanohana/nekodrop&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=zheznanohana/nekodrop&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=zheznanohana/nekodrop&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=zheznanohana/nekodrop&type=Date" />
-  </picture>
-</a>

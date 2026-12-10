@@ -1,17 +1,7 @@
-<p align="center">
-    <a href="https://www.apachecn.org">
-        <img width="200" src="docs/img/logo.jpg">
-    </a>
-    <br >
-    <a href="https://www.apachecn.org/"><img src="https://img.shields.io/badge/%3E-HOME-green.svg"></a>
-    <a href="https://home.apachecn.org/about/"><img src="https://img.shields.io/badge/%3E-ABOUT-green.svg"></a>
-    <a href="mailto:apache@163.com"><img src="https://img.shields.io/badge/%3E-Email-green.svg"></a>
-</p>
-
-<h1 align="center"><a href="https://github.com/apachecn/AiLearning">AI learning</a></h1>
+AI learning
 
 > 协议：[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)
-> 
+>
 > 一种新技术一旦开始流行，你要么坐上压路机，要么成为铺路石。——Stewart Brand
 
 * [在线阅读](https://ailearning.apachecn.org)
@@ -19,43 +9,43 @@
 * [QuantLearning](https://qlearn.apachecn.org/#/)
 * [ApacheCN 中文翻译组 713436582](https://qm.qq.com/cgi-bin/qm/qr?k=5u_aAU-YlY3fH-m8meXTJzBEo2boQIUs&jump_from=webapi&authKey=CVZcReMt/vKdTXZBQ8ly+jWncXiSzzWOlrx5hybX5pSrKu6s0fvGX54+vHHlgYNt)
 * [ApacheCN 学习资源](https://www.apachecn.org/)
-* 注: 广告位合作(物美价廉)，请联系 <apachecn@163.com>
+* 注: 广告位合作(物美价廉)，请联系
 
 # 路线图
 
 * 入门只看: 步骤 1 => 2 => 3，你可以当大牛！
-* 中级补充 - 资料库: <https://github.com/apachecn/ai-roadmap>
+* 中级补充 - 资料库:
 
 > 补充
 
-* 算法刷题: <https://www.ixigua.com/pseries/6822642486343631363/>
-* 面试求职: <https://www.ixigua.com/pseries/6822563009391493636/>
-* 机器学习实战: <https://www.ixigua.com/pseries/6822816341615968772/>
-* NLP教学视频: <https://www.ixigua.com/pseries/6828241431295951373/>
-* **AI常用函数说明**: <https://github.com/apachecn/AiLearning/tree/master/AI常用函数说明.md>
+* 算法刷题:
+* 面试求职:
+* 机器学习实战:
+* NLP教学视频:
+* **AI常用函数说明**:
 
 ## 1.机器学习 - 基础
 
-> 支持版本 
+> 支持版本
 
 | Version | Supported          |
 | ------- | ------------------ |
 | 3.6.x   | :x:                |
 | 2.7.x   | :white_check_mark: |
 
-注意事项: 
+注意事项:
 
 - 机器学习实战: 仅仅只是学习，请使用 python 2.7.x 版本 （3.6.x 只是修改了部分）
 
 ### 基本介绍
 
 * 资料来源: Machine Learning in Action(机器学习实战-个人笔记)
-* 统一数据地址: <https://github.com/apachecn/data>
-  * 百度云打包地址: <https://github.com/apachecn/data/issues/3>
-* 书籍下载地址: <https://github.com/apachecn/data/tree/master/book>
-* 机器学习下载地址: <https://github.com/apachecn/data/tree/master/机器学习>
-* 深度学习数据地址: <https://github.com/apachecn/data/tree/master/深度学习>
-* 推荐系统数据地址: <https://github.com/apachecn/data/tree/master/推荐系统>
+* 统一数据地址:
+  * 百度云打包地址:
+* 书籍下载地址:
+* 机器学习下载地址:
+* 深度学习数据地址:
+* 推荐系统数据地址:
 * 视频网站: 优酷 ／bilibili / Acfun / 网易云课堂，可直接在线播放。（最下方有相应链接）
 * -- 推荐 [红色石头](https://github.com/RedstoneWill): [台湾大学林轩田机器学习笔记](https://github.com/apachecn/ntu-hsuantienlin-ml)
 * -- 推荐 [机器学习笔记](https://feisky.xyz/machine-learning): https://feisky.xyz/machine-learning
@@ -67,7 +57,7 @@
 | 机器学习实战 | [第 1 章: 机器学习基础](/docs/ml/1.md) | 介绍 | [@毛红动](https://github.com/ElmaDavies) | 1306014226 |
 | 机器学习实战 | [第 2 章: KNN 近邻算法](/docs/ml/2.md) | 分类 | [@尤永江](https://github.com/youyj521) | 279393323 |
 | 机器学习实战 | [第 3 章: 决策树](/docs/ml/3.md) | 分类 | [@景涛](https://github.com/jingwangfei) | 844300439 |
-| 机器学习实战 | [第 4 章: 朴素贝叶斯](/docs/ml/4.md) | 分类 | [@wnma3mz](https://github.com/wnma3mz)<br/>[@分析](https://github.com/kailian) | 1003324213<br/>244970749 |
+| 机器学习实战 | [第 4 章: 朴素贝叶斯](/docs/ml/4.md) | 分类 | [@wnma3mz](https://github.com/wnma3mz)[@分析](https://github.com/kailian) | 1003324213244970749 |
 | 机器学习实战 | [第 5 章: Logistic回归](/docs/ml/5.md) | 分类 | [@微光同尘](https://github.com/DataMonk2017) | 529925688 |
 | 机器学习实战 | [第 6 章: SVM 支持向量机](/docs/ml/6.md) | 分类 | [@王德红](https://github.com/VPrincekin) | 934969547 |
 | 网上组合内容 | [第 7 章: 集成方法（随机森林和 AdaBoost）](/docs/ml/7.md) | 分类 | [@片刻](https://github.com/jiangzhonglian) | 529815144 |
@@ -100,8 +90,6 @@
 
 > 视频怎么看？
 
-![](img/ApacheCN-ML-bilibili-compare.jpg)
-
 1. 理论科班出身-建议去学习 Andrew Ng 的视频（Ng 的视频绝对是权威，这个毋庸置疑）
 2. 编码能力强 - 建议看我们的[《机器学习实战-教学版》](https://space.bilibili.com/97678687/channel/collectiondetail?sid=707585)
 3. 编码能力弱 - 建议看我们的[《机器学习实战-讨论版》](https://space.bilibili.com/97678687/channel/collectiondetail?sid=707596)，不过在看理论的时候，看 教学版-理论部分；讨论版的废话太多，不过在讲解代码的时候是一行一行讲解的；所以，根据自己的需求，自由的组合。
@@ -119,9 +107,9 @@
 |||
 | - | - |
 | AcFun | B站 |
-| <a title="AcFun（机器学习视频）" href="http://www.acfun.cn/u/12540256.aspx#page=1" target="_blank"><img width="290" src="/docs/img/ApacheCN-ML-AcFun.jpg"></a> | <a title="bilibili（机器学习视频）" href="https://space.bilibili.com/97678687/channel/collectiondetail?sid=707585" target="_blank"><img width="290" src="/docs/img/ApacheCN-ML-bilibili.jpg"></a> |
+|  |  |
 | 优酷 | 网易云课堂 |
-| <a title="YouKu（机器学习视频）" href="http://i.youku.com/apachecn" target="_blank"><img width="290" src="/docs/img/ApacheCM-ML-youku.jpg"></a> | <a title="WangYiYunKeTang（机器学习视频）" href="http://study.163.com/course/courseMain.htm?courseId=1004582003" target="_blank"><img width="290" src="/docs/img/ApacheCM-ML-WangYiYunKeTang.png"></a> |
+|  |  |
 
 > 【免费】机器/深度学习视频 - 吴恩达
 
@@ -129,10 +117,9 @@
 | - | - |
 | [吴恩达机器学习](http://study.163.com/course/courseMain.htm?courseId=1004570029) | [神经网络和深度学习](http://mooc.study.163.com/course/2001281002?tid=2001392029) |
 
-
 ## 2.深度学习
 
-> 支持版本 
+> 支持版本
 
 | Version | Supported          |
 | ------- | ------------------ |
@@ -182,7 +169,7 @@ TensorFlow 2.0学习网址
 
 ## 3.自然语言处理
 
-> 支持版本 
+> 支持版本
 
 | Version | Supported          |
 | ------- | ------------------ |
@@ -196,7 +183,7 @@ TensorFlow 2.0学习网址
 1. 对资源的态度是完全相反的:
   1) 国内: 就好像为了名气，举办工作装逼的会议，就是没有干货，全部都是象征性的PPT介绍，不是针对在做的各位
   2）国外: 就好像是为了推动nlp进步一样，分享者各种干货资料和具体的实现。（特别是: python自然语言处理）
-2. 论文的实现: 
+2. 论文的实现:
   1) 各种高大上的论文实现，却还是没看到一个像样的GitHub项目！（可能我的搜索能力差了点，一直没找到）
   2）国外就不举例了，我看不懂！
 3. 开源的框架
@@ -208,21 +195,18 @@ TensorFlow 2.0学习网址
 当然谢谢国内很多博客大佬，特别是一些入门的Demo和基本概念。【深入的水平有限，没看懂】
 ```
 
-![](nlp/img/F94581F64C21A1094A473397DFA42F9C.jpg)
-
-* **【入门须知】必须了解**: <https://github.com/apachecn/AiLearning/tree/master/nlp>
-* **【入门教程】强烈推荐: PyTorch 自然语言处理**: <https://github.com/apachecn/NLP-with-PyTorch>
-* Python 自然语言处理 第二版: <https://usyiyi.github.io/nlp-py-2e-zh>
-* 推荐一个[liuhuanyong大佬](https://github.com/liuhuanyong)整理的nlp全面知识体系: <https://liuhuanyong.github.io>
-* 开源 - 词向量库集合: 
-  * <https://www.cnblogs.com/Darwin2000/p/5786984.html>
-  * <https://ai.tencent.com/ailab/nlp/embedding.html>
-  * <https://blog.csdn.net/xiezj007/article/details/85073890>
-  * <https://github.com/Embedding/Chinese-Word-Vectors>
-  * <https://github.com/brightmart/nlp_chinese_corpus>
-  * <https://github.com/codemayq/chinese_chatbot_corpus>
-  * <https://github.com/candlewill/Dialog_Corpus>
-
+* **【入门须知】必须了解**:
+* **【入门教程】强烈推荐: PyTorch 自然语言处理**:
+* Python 自然语言处理 第二版:
+* 推荐一个[liuhuanyong大佬](https://github.com/liuhuanyong)整理的nlp全面知识体系:
+* 开源 - 词向量库集合:
+  *
+  *
+  *
+  *
+  *
+  *
+  *
 
 ### 1.使用场景 （百度公开课）
 
@@ -247,7 +231,7 @@ TensorFlow 2.0学习网址
 
 ### 应用领域
 
-#### 中文分词: 
+#### 中文分词:
 
 * 构建DAG图
 * 动态规划查找，综合正反向（正向加权反向输出）求得DAG最大概率路径
@@ -263,7 +247,7 @@ TensorFlow 2.0学习网址
 2. [IMDB电影评论情感分类（斯坦福）](http://ai.stanford.edu/~amaas/data/sentiment)。来自网站imdb.com的一系列电影评论及其积极或消极的情绪。
 3. [新闻组电影评论情感分类（康奈尔）](http://www.cs.cornell.edu/people/pabo/movie-review-data/)。来自网站imdb.com的一系列电影评论及其积极或消极的情绪。
 
-有关更多信息，请参阅帖子: 
+有关更多信息，请参阅帖子:
 [单标签文本分类的数据集](http://ana.cachopo.org/datasets-for-single-label-text-categorization)。
 
 > 情感分析
@@ -288,7 +272,7 @@ TensorFlow 2.0学习网址
 下面是一些很好的初学者语言建模数据集。
 
 1. [古腾堡项目](https://www.gutenberg.org/)，一系列免费书籍，可以用纯文本检索各种语言。
-2. 还有更多正式的语料库得到了很好的研究; 例如: 
+2. 还有更多正式的语料库得到了很好的研究; 例如:
     [布朗大学现代美国英语标准语料库](https://en.wikipedia.org/wiki/Brown_Corpus)。大量英语单词样本。
     [谷歌10亿字语料库](https://github.com/ciprian-chelba/1-billion-word-language-modeling-benchmark)。
 
@@ -296,7 +280,7 @@ TensorFlow 2.0学习网址
 
 * 中文分词新词发现
 * python3利用互信息和左右信息熵的中文分词新词发现
-* <https://github.com/zhanzecheng/Chinese_segment_augment>
+*
 
 > 句子相似度识别
 
@@ -316,7 +300,7 @@ mage字幕是为给定图像生成文本描述的任务。
 1. [上下文中的公共对象（COCO）](http://mscoco.org/dataset/#overview)。包含超过12万张带描述的图像的集合
 2. [Flickr 8K](http://nlp.cs.illinois.edu/HockenmaierGroup/8k-pictures.html)。从flickr.com获取的8千个描述图像的集合。
 3. [Flickr 30K](http://shannon.cs.illinois.edu/DenotationGraph/)。从flickr.com获取的3万个描述图像的集合。
-    欲了解更多，请看帖子: 
+    欲了解更多，请看帖子:
 
 [探索图像字幕数据集，2016年](http://sidgan.me/technical/2016/01/09/Exploring-Datasets)
 
@@ -328,7 +312,7 @@ mage字幕是为给定图像生成文本描述的任务。
 
 1. [加拿大第36届议会的协调国会议员](https://www.isi.edu/natural-language/download/hansard/)。成对的英语和法语句子。
 2. [欧洲议会诉讼平行语料库1996-2011](http://www.statmt.org/europarl/)。句子对一套欧洲语言。
-    有大量标准数据集用于年度机器翻译挑战; 看到: 
+    有大量标准数据集用于年度机器翻译挑战; 看到:
 
 [统计机器翻译](http://www.statmt.org/)
 
@@ -346,7 +330,7 @@ mage字幕是为给定图像生成文本描述的任务。
 1. [斯坦福问题回答数据集（SQuAD）](https://rajpurkar.github.io/SQuAD-explorer/)。回答有关维基百科文章的问题。
 2. [Deepmind问题回答语料库](https://github.com/deepmind/rc-data)。从每日邮报回答有关新闻文章的问题。
 3. [亚马逊问答数据](http://jmcauley.ucsd.edu/data/amazon/qa/)。回答有关亚马逊产品的问题。
-    有关更多信息，请参阅帖子: 
+    有关更多信息，请参阅帖子:
 
 [数据集: 我如何获得问答网站的语料库，如Quora或Yahoo Answers或Stack Overflow来分析答案质量？](https://www.quora.com/Datasets-How-can-I-get-corpus-of-a-question-answering-website-like-Quora-or-Yahoo-Answers-or-Stack-Overflow-for-analyzing-answer-quality)
 
@@ -369,7 +353,7 @@ mage字幕是为给定图像生成文本描述的任务。
 1. [法律案例报告数据集](https://archive.ics.uci.edu/ml/datasets/Legal+Case+Reports)。收集了4000份法律案件及其摘要。
 2. [TIPSTER文本摘要评估会议语料库](http://www-nlpir.nist.gov/related_projects/tipster_summac/cmp_lg.html)。收集了近200份文件及其摘要。
 3. [英语新闻文本的AQUAINT语料库](https://catalog.ldc.upenn.edu/LDC2002T31)。不是免费的，而是广泛使用的。新闻文章的语料库。
-    欲了解更多信息: 
+    欲了解更多信息:
 
 [文档理解会议（DUC）任务](http://www-nlpir.nist.gov/projects/duc/data.html)。
 [在哪里可以找到用于文本摘要的良好数据集？](https://www.quora.com/Where-can-I-find-good-data-sets-for-text-summarization)
@@ -386,7 +370,6 @@ mage字幕是为给定图像生成文本描述的任务。
 * word2vec + textrank
 * word2vec推荐文档: https://www.zhihu.com/question/44832436/answer/266068967
 * textrank推荐文档: https://blog.csdn.net/BaiHuaXiu123/article/details/77847232
-
 
 ## Graph图计算【慢慢更新】
 
@@ -411,7 +394,6 @@ mage字幕是为给定图像生成文本描述的任务。
 7. [NLP数据集](https://github.com/caesar0301/awesome-public-datasets#natural-language)
 8. 国内开放数据集: https://bosonnlp.com/dev/resource
 
-
 ## 参考
 
 * [比赛收集平台](https://github.com/iphysresearch/DataSciComp)
@@ -426,5 +408,3 @@ mage字幕是为给定图像生成文本描述的任务。
 * [人工智能前沿讲习](https://mp.weixin.qq.com/s/f2dqulxOPkt7k5hqPsydyQ)
 
 ## 赞助我们
-
-<img src="http://data.apachecn.org/img/about/donate.jpg" alt="微信&支付宝" />

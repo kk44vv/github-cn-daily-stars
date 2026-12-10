@@ -1,0 +1,180 @@
+# [Go 夜读](https://talkgo.org/)
+
+## Star History
+
+## 加入方法
+
+### 微信群
+
+微信搜索 `night_reading_go` ，添加好友，**备注你的姓名、公司、工作岗位和职责**，
+来自：GitHub，我会拉你入群。
+
+在群内大家会就一些话题进行深入交流和探讨，说不定你还能遇到你的“导师”，我相信你会在里面受益良多，希望这个收益可以让你也能积极参与讨论，让微信群因你的加入而更精彩。
+
+### 知识星球
+
+2023 年，[我的回顾与启航：从心出发](https://mp.weixin.qq.com/s/1yoBdUGgwviPcpswJRMhtQ)。
+
+2024 年，「保持好奇心，向 AI 进发」。
+
+每一年，我们会为大家创建专门的微信群，在这里不仅会有知识星球内容提醒，还会有 Go 夜读各位讲师，你可以直接跟他们沟通。
+
+在知识星球中，我们会放出「Go 夜读」每一期分享内容的资料。
+
+我们的知识星球合伙人、嘉宾、资深工程师们，还会不定期的分享他们的精彩内容，以及他们的精彩分析。
+
+除此之外，我们还筹备了以下专栏（相比于 2023 年，我们做了精简，以求做好）：
+
+- #连接你我 通过 1:1 深度连接你，帮你走出精彩的职场之路。
+- #成长手记 讲述我在经营「Go 夜读」过程中的一些经历。
+- #好书共读 从书中学，书中自有黄金屋，书中自有颜如玉。我不是一个阅读达人，但是我会通过 #21天读书打卡 方式，认真读完每一本书，也会认真写下我的读后感。
+- #从听中学 对于一个每个月收听超过 50 小时的重度播客听众来说，有太多精彩的内容和洞察想要与人分享、交流。从听（播客、视频）中学习行业大咖的经验和总结。
+- #以练代学 开源项目的实践，7 天系列，30 天系列，效率工具，效率提升等。
+- #管理手记 在现代管理学之父德鲁克看来，我们每一个人都是管理者，也会分享一些管理洞见，希望可以相互交流。
+- #私享会 #星友局 属于我们自己的聚会。
+
+我们的使命、愿景、价值观
+- 使命：让每个开发者都能成长
+- 愿景：深度连接 10000 个开发者
+- 价值观：真诚、互助、尊重
+
+欢迎你直接联系我或者提 Issues。
+
+### 订阅 Go 夜读微信公众号
+
+Go 夜读微信公众号主要是 Go 语言相关的话题，例如 Go 新特性分析， Go 周边新闻，Go Proposal解读， Go 源码剖析，以及 Go 工程实践。
+
+Go 夜读还包括读书会和算法学习板块，读书会偶尔会有读书笔记分享，也有共读共学的读书会活动。
+算法学习主要是以题解讨论形式在小范围内进行，偶尔会分享一些题解以供学习交流。
+
+### YouTube, Twitter, Facebook, Telegram, Slack
+
+## 我们的精神
+
+**开源！开源！开源！**
+
+重要的事，一定要说三遍。
+
+希望有兴趣的小伙伴们一起加入，让我们一起把 『Go 夜读』建立成一个对大家都有帮助的开源社区。
+
+## 我们的目标
+
+我们希望可以推进大家深入了解 Go ，快速成长为资深的 Gopher 。
+我们希望每次来了的人和没来的人都能够有收获，成长。
+
+让每个想要学习的人都能参与进来，（包括初中高级 Go 工程师），
+只有层次相当的人才有可能有思维的碰撞和交流，这样最终的产出也尽可能的高质量。
+
+## 主题内容
+
+Go 夜读将定期进行与 Go 语言相关的话题分享，例如源码阅读、工程实践等等。
+
+- 如果你是一个 Go 新手，推荐阅读：[Go 学习之路](https://github.com/talkgo/read)
+- 如果你对 Go 语言的历史比较感兴趣，强烈推荐阅读：[Go: A Documentary](https://golang.design/s/gohistory-talkgo)
+
+### 我们的选题范围
+
+我们的选题范围包括但不限于：
+
+- 入门级
+- 实操级
+- 架构设计级
+- 学习方法、习惯培养等
+- 效率效能提升
+- 论文研讨
+
+### 我们的基本流程和分享方式
+
+1. 通过提交 Issue 的方式来收集大家想要研究的与 Go 相关的源码库或源码模块等话题；
+2. 提交的话题提案必须得到得到 SIG 小组的批准，并成功招募到分享人，该分享才会进入准备阶段。同样欢迎自荐话题并主动进行分享；
+3. 分享人准备分享材料，并在材料准备完毕后交付 SIG 小组审阅；
+4. 当 SIG 小组完成对材料的审阅后，将进行正式排期（这期间包括划定受众范围、审阅任务分工、分发排期计划等）；
+5. 正式在线上进行分享；
+6. 将视频进行后期剪辑并上传至视频网站，再进行后续分发。
+
+**注：**
+
+报名讲师并完成分享后，我们将赠送「Go 夜读」知识星球赠票。
+
+### 回看地址
+
+- [Go 夜读（YouTuBe）](https://youtube.com/c/talkgo_night)
+- [Go 夜读（Bilibili）](https://space.bilibili.com/326749661)
+- ~Go 夜读（腾讯视频）~ 已不再更新
+
+### 往期分享
+
+| 期数  | 标题                                                                                                            | 分享人                                                                                                                                                                                         | 回看                                                                                                                                                   |
+| :---: | :-------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------- |
+|  157  | [2024-07-20 从 0 到 1 用 Claude.ai 开发个人作品集网站](https://talkgo.org/t/topic/5703)                                          | qcrao。微信公众号《码农桃花源》作者，Go 夜读 4 期分享者（本期第五期^_^） | [YouTube](https://youtu.be/X4lm4iA-9Ao) [Bilibili](https://www.bilibili.com/video/BV1bW42197r8/)                                                        |
+|  156  | [2024-07-02 如何设计一个分布式数据实时同步系统](https://talkgo.org/t/topic/5634)                                          | 彭亮，专注于基础架构和中间件开发 | [YouTube](https://youtu.be/3-MXj95vviQ) [Bilibili](https://www.bilibili.com/video/BV1FE421P71f/)                                                        |
+|  155  | [2024-06-16 ](https://talkgo.org/t/topic/5556)                                          | 小徐先生@滴滴出行，营销业务，Go 后端研发 | [YouTube](https://youtu.be/9kHScd5w-_g) [Bilibili](https://www.bilibili.com/video/BV1mf421B7py/)                                                        |
+|  154  | [2024-06-06 建立理解分布式系统的框架](https://talkgo.org/t/topic/5591)                                          | 木鸟，常用网名“木鸟杂记”。 | [YouTube](https://youtu.be/zx3r_JO7e2Y) [Bilibili](https://www.bilibili.com/video/BV1PE421N7aN/)                                                        |
+|  153  | [2024-05-28 chDB: In-Process ClickHouse 引擎](https://talkgo.org/t/topic/5528)                                          | auxten, Technical Director of ClickHouse core team | [YouTube](https://youtu.be/rn_Al4JTgzU) [Bilibili](https://www.bilibili.com/video/BV1cr421A71B/)                                                        |
+|  152  | [2024-05-23 从汇编角度理解 Go 语言](https://talkgo.org/t/topic/5541)                                          | 挖坑的张师傅，来自希沃，负责 DevOps、多云架构等相关的工作 | [YouTube](https://youtu.be/4vDV4EWjNNg) [Bilibili](https://www.bilibili.com/video/BV14U411o7ZU/)                                                        |
+|  151  | [2024-05-16 xgo: 基于编译期代码重写实现 Mock 和 Trace](https://talkgo.org/t/topic/5514)                                          | xhd2015, 先后经历 vivo，字节跳动，目前在一家外企从事 Go 的研发工作。 | [YouTube](https://youtu.be/PFU51LOaj-4) [Bilibili](https://www.bilibili.com/video/BV11D421A7zW/)                                                        |
+|  150  | [2024-01-25 Go 并发模式介绍和创新创造](https://talkgo.org/t/topic/5365)                                          | 鸟窝，微服务框架 rpcx 的作者，《深入理解 Go 并发编程》的作者，《100 个 Go 典型错误》的译者之一，新技术的爱好者。 | [YouTube](https://youtu.be/AfTyEUHyyGs) [Bilibili](https://www.bilibili.com/video/BV1Fw41177tk/)                                                        |
+|  149  | [2024-01-18 如何设计现代云原生网关：Easegress](https://talkgo.org/t/topic/5350)                                          | 龙韵，软件工程师，来自 MegaEase。Easegress 与 EaseMesh 的架构师与开发人员。 | [YouTube](https://youtu.be/2M3MK_mUYBI) [Bilibili](https://www.bilibili.com/video/BV1Et4y1d7Nk/)                                                        |
+|  148  | [2023-09-21 Excelize 构建 WebAssembly 版本跨语言支持实践](https://talkgo.org/t/topic/5127)                                          | 续日，软件工程师，开源爱好者 GitHub: [@xuri](http://github.com/xuri)，Excelize 开源基础库作者。阿里巴巴技术专家，前百度 Go 语言编程委员会成员，从事百度 Go 语言研发体系的建设工作。 | [YouTube](https://youtu.be/hTc49BfDdtQ) [Bilibili](https://www.bilibili.com/video/BV1vw411e7w7/)                                                        |
+|  147  | [2023-08-08 高性能预写日志（Write Ahead Log）的设计与实现](https://talkgo.org/t/topic/5016)                                          | [roseduan](http://github.com/roseduan)，目前在 hashdata 担任数据库内核开发，开源爱好者，开源项目 rosedb、lotusdb、wal、renee 作者 | [YouTube](https://youtu.be/ZLzApE3MRFc) [Bilibili](https://www.bilibili.com/video/BV1V44y1A7Mx/)                                                        |
+|  146  | [2023-06-29 基于 Zinx 的 TCP Server 开发](https://talkgo.org/t/topic/4926)                                          | Aceld，Zinx 作者，《深入理解 Go 语言》作者 | [YouTube](https://youtu.be/1GY0Jje3GGU) [Bilibili](https://www.bilibili.com/video/BV1HF411o76n/)                                                        |
+|  145  | [2023-06-15 go-zero 实战经验分享](https://talkgo.org/t/topic/4876)                                          | Mikael go-zero-looklook 作者 | [YouTube](https://youtu.be/bHLUCyY8WtI) [Bilibili](https://www.bilibili.com/video/BV1CP411i7ic/)                                                        |
+|  144  | [2023-04-06 如何快速学习 Go 语言设计模式](https://talkgo.org/t/topic/4733)                                          | 廖显东，《Go 语言设计模式》作者 | [YouTube](https://youtu.be/hsJvX61tKgQ) [Bilibili](https://www.bilibili.com/video/BV1SL411U7Zh/)                                                        |
+|  143  | [2023-03-23 从零开始的高性能RPC框架设计与实现](https://talkgo.org/t/topic/4679)                                          | rainstorm，开源爱好者，https://github.com/zbh255 | [YouTube](https://youtu.be/QFTIahfEJag) [Bilibili](https://www.bilibili.com/video/BV13c411L7D2/)                                                        |
+|  142  | [2023-03-12 如何用 things 3 管理我们的工作和生活？](https://talkgo.org/t/topic/4672)                                          | qcrao | [YouTube](https://youtu.be/fFkOSjBkIQc) [Bilibili](https://www.bilibili.com/video/BV1p24y1g7A6/)                                                        |
+|  141  | [2022-11-24 KusionStack:"后云原生时代"应用模块化运维管理解决方案](https://talkgo.org/t/topic/4334)                                          | 李大元 (花名：达远) Kusion 项目负责人，蚂蚁集团 PaaS 核心团队技术专家，PaaS IaC 基础平台负责人 | [YouTube](https://youtu.be/00AcKBiH828) [Bilibili](https://www.bilibili.com/video/BV1Vv4y127Re/)                                                        |
+|  140  | [2022-11-16 Go 1.19 pdqsort 算法](https://talkgo.org/t/topic/4342)                                          | 张云浩@字节跳动 | [YouTube](https://youtu.be/H5ZFQbNW61g) [Bilibili](https://www.bilibili.com/video/BV1oG4y1x7xN/)                                                        |
+|  139  | [2022-11-03 Go 语言 Excelize 开源基础库介绍](https://talkgo.org/t/topic/4334)                                          | 续日，软件工程师 | [YouTube](https://youtu.be/kG4F1YK2Eec) [Bilibili](https://www.bilibili.com/video/BV1K84y1q76p/)                                                        |
+|  138  | [2022-07-28 Go 语言链接器](https://talkgo.org/t/topic/4043)                                          | 史斌@Go 语言核心贡献者（TOP 50） | [YouTube](https://youtu.be/whcrrG3fwu8) [Bilibili](https://www.bilibili.com/video/BV1wS4y1b73Q/)                                                        |
+|  137  | [2022-07-27 如何学习开源项目——从全局到局部分析的思路](https://talkgo.org/t/topic/4039)                                          | 李纪昀@CloudWeGo CSG Member | [YouTube](https://youtu.be/_2cowlNwv10) [Bilibili](https://www.bilibili.com/video/BV1xt4y1V7hb)                                                        |
+|  136  | [2022-07-20 如何利用命令行工具 hz 快速开发 hertz 服务——hertz 框架实践](https://talkgo.org/t/topic/4014)                                          | 范广宇@字节跳动架构研发工程师 | [YouTube](https://youtu.be/raugX1XXwao) [Bilibili](https://www.bilibili.com/video/BV1GG4y1i7Cu)                                                        |
+|  135  | [2022-07-13 从精通烤肉到精通 HTTP —— Hertz HTTP 框架入门](https://talkgo.org/t/topic/3996)                                          | 尹旭然@字节跳动架构研发工程师 | [YouTube](https://youtu.be/qEMwHUAYnQo) [Bilibili](https://www.bilibili.com/video/BV1ta411H7pe/)                                                        |
+|  134  | [2022-06-30 JuiceFS 导出/导入元数据的优化之路](https://talkgo.org/t/topic/3949)                                          | 徐桑迪@JuiceData | [YouTube](https://youtu.be/MDMitDtLly4) [Bilibili](https://www.bilibili.com/video/BV1Pf4y1Z7k2/)                                                        |
+|  133  | [2022-06-09 缓存与数据库一致的解决方案](https://talkgo.org/t/topic/3851)                                          | 叶东富 | [YouTube](https://youtu.be/xyVAY6Ia72Y) [Bilibili](https://www.bilibili.com/video/BV1Mg41197MM/)                                                        |
+|  132  | [2022-04-21 TransactionMesh 的一种实现方案](https://talkgo.org/t/topic/3687)                                          | 刘晓敏，目前在中国系统从事云原生开发研究。主要开源项目 seata-golang。 | [YouTube](https://youtu.be/ScRkpEV4Lw0) [Bilibili](https://www.bilibili.com/video/BV1j541117Qo/)                                                        |
+|  131  | [2022-04-14 gRPC-Go 基于 Polaris 北极星的服务治理实践](https://talkgo.org/t/topic/3661)                                          | 单家骏，腾讯专家工程师，具备10年以上中间件研发经验。北极星开源社区（PolarisMesh）联合发起人，负责北极星开源社区项目的技术规划、代码开发和社区运营等工作。 | [YouTube](https://youtu.be/xW4uRIiTlW8) [Bilibili](https://www.bilibili.com/video/BV1VY411j7ty/)                                                        |
+|  130  | [2022-04-07 开源 KV 引擎 NutsDB 的设计与实现](https://talkgo.org/t/topic/3584)                                          | 徐佳军 | [YouTube](https://youtu.be/QDshdLi10aE) [Bilibili](https://www.bilibili.com/video/BV1T34y1x7AS/)                                                        |
+|  129  | [2022-03-31 Go 本地缓存的技术选型对比（freecache、bigcache、fastcache）](https://talkgo.org/t/topic/3519)                                          | 文小飞 | [YouTube](https://youtu.be/pK-9enToXlU) [Bilibili](https://www.bilibili.com/video/BV1aL4y1L7Kk)                                                        |
+|  128  | [2022-03-30 Go 1.18 中的泛型](https://talkgo.org/t/topic/3582)                                          | 欧长坤 | [YouTube](https://youtu.be/ICcss3KKq_0) [Bilibili](https://www.bilibili.com/video/BV1244y1A7BM/)                                                        |
+|  127  | [2022-02-10 消息最终一致性的架构革命](https://talkgo.org/t/topic/3307)                                          | 叶东富，北京大学计算机硕士，曾任常青藤爸爸 CTO，曾任搜狗架构师。开源跨语言分布式事务管理器 dtm 作者；C++ 开源网络框架 handy 作者。在分布式事务、高可用、分布式共识、性能优化等领域有深入研究。 | [YouTube](https://youtu.be/FSBSpO46zxo) [Bilibili](https://www.bilibili.com/video/BV17S4y1C7CP)                                                        |
+|  126  | [2022-01-18 Go 自底向上性能优化实践](https://talkgo.org/t/topic/3296)                                           | 韩森，开源爱好者，hnes@PingCAP                                                                                                                                                                 | [YouTube](https://youtu.be/1C-hxpxrnKQ) [Bilibili](https://www.bilibili.com/video/BV1GT4y127SC/)                                                       |
+|  125  | [2022-01-13 The Tail At Scale（长尾耗时） & HotRing 论文阅读分享](https://talkgo.org/t/topic/3240)              | 陈子昌@滴滴 MPT                                                                                                                                                                                | [YouTube](https://youtu.be/Hg5n1A7chog) [Bilibili](https://www.bilibili.com/video/BV1jZ4y1f73f/)                                                       |
+|  124  | [2021-12-22 go-zero 分布式事务实践](https://talkgo.org/t/topic/3196)                                            | 万俊峰 & 叶东富                                                                                                                                                                                | [YouTube](https://youtu.be/gN_XtJDs1Ks) [Bilibili](https://www.bilibili.com/video/BV1wi4y1R73Z/)                                                       |
+|  123  | [2021-12-09 eBPF 与 Go，超能力组合](https://talkgo.org/t/topic/3111)                                            | 狄卫华 《Linux 内核观测技术 BPF》译者之一，云原生架构师                                                                                                                                        | [YouTube](https://youtu.be/JE_m2honA04/) [Bilibili](https://www.bilibili.com/video/BV19U4y1N7PM/)                                                      |
+|  122  | [2021-11-24 7 天用 Go 从零实现系列背后的故事](https://talkgo.org/t/topic/3028)                                  | 极客兔兔，2017 年毕业于复旦大学，现任华为 OS 内核主任工程师。Go 语言业余爱好者，《 7 天用 Go 从零实现系列》作者。                                                                              | [YouTube](https://youtu.be/iCcQwaHhVgo) [Bilibili](https://www.bilibili.com/video/BV1yL4y1p7xX/)                                                       |
+|  121  | [2021-11-04 微服务的数据一致性问题及解决方案 DTM](https://talkgo.org/t/topic/2925)                              | 叶东富，北京大学计算机硕士，曾任常青藤爸爸 CTO，曾任搜狗架构师。开源跨语言分布式事务管理器 dtm 作者；C++ 开源网络框架 handy 作者。在分布式事务、高可用、分布式共识、性能优化等领域有深入研究。 | [YouTube](https://youtu.be/0FZ1VWJl62w) [Bilibili](https://www.bilibili.com/video/BV1Fu411Z7LS/)                                                       |
+|  120  | [2021-10-28 垃圾回收与 Go 实现](https://talkgo.org/t/topic/2916)                                                | 郑建勋，《Go语言底层原理剖析》作者                                                                                                                                                             | [YouTube](https://youtu.be/L-p0N4f_DUc) [Bilibili](https://www.bilibili.com/video/BV1tQ4y1q742/)                                                       |
+|  119  | [2021-10-21 Go monkey patch 的原理及应用](https://talkgo.org/t/topic/2880)                                      | 涛叔@Bilibili，从事 Go 服务端研发工作                                                                                                                                                          | [YouTube](https://youtu.be/GgSFNZ1rsss) [Bilibili](https://www.bilibili.com/video/BV1CU4y1F7Vs/)                                                       |
+|  118  | [2021-09-29 Go 字符串匹配及 Rabin-Karp 算法](https://talkgo.org/t/topic/2830)                                   | cuishuang，目前就职于B站，担任Go服务端开发师                                                                                                                                                   | [YouTube](https://youtu.be/30rufX6Azew) [Bilibili](https://www.bilibili.com/video/BV1Hb4y117vu/)                                                       |
+|  117  | [2021-07-03 详解开源项目 rosedb 及存储模型](https://talkgo.org/t/topic/2386)                                    | roseduan/玫瑰哥@哔哩哔哩后台开发工程师                                                                                                                                                         | [YouTube](https://youtu.be/Knh7EYfVIKs) [Bilibili](https://www.bilibili.com/video/BV1ih411h7yC/)                                                       |
+|  116  | [2021-06-17 理论结合实践详解 lsm 树存储引擎（bitcask、moss、leveldb 等）](https://talkgo.org/t/topic/2376)      | 文小飞@腾讯 PCG                                                                                                                                                                                | [YouTube](https://youtu.be/adamqSuHHck) [Bilibili](https://www.bilibili.com/video/BV16X4y1A7TV/)                                                       |
+|  115  | [2021-05-27 理论结合实践详解 b+ 树存储引擎（innodb、boltdb、buntdb）](https://talkgo.org/t/topic/2154)          | 文小飞@腾讯 PCG                                                                                                                                                                                | [YouTube](https://youtu.be/9XtACKzFIRc) [Bilibili](https://www.bilibili.com/video/BV1vo4y117Mv/)                                                       |
+|  114  | [2021-05-20 GoLand 2021.1 新特性介绍](https://talkgo.org/t/topic/2150)                                          | Florin Pățan&范圣佑@JetBrians                                                                                                                                                                  | [YouTube](https://youtu.be/5-3EKurCme0) [Bilibili](https://www.bilibili.com/video/BV1Vo4y117q6/)                                                       |
+|  113  | [2021-04-29 性能优化究竟应该怎么做？](https://talkgo.org/t/topic/2127)                                          | 曹春晖                                                                                                                                                                                         | [YouTube](https://youtu.be/cntWx7-MPUg) [Bilibili](https://www.bilibili.com/video/BV1Z64y1m7uc/)                                                       |
+|  112  | [2021-04-27 go-zero 分布式缓存最佳实践](https://talkgo.org/t/topic/1651)                                        | 万俊峰 kevin@晓黑板 CTO，好未来技术委员会资深专家                                                                                                                                              | [YouTube](https://youtu.be/csKogMn4v0Q) [Bilibili](https://www.bilibili.com/video/BV1Rv411L72P/)                                                       |
+|  111  | [2021-02-25 KubeVela：标准化的云原生平台构建引擎](https://talkgo.org/t/topic/1651)                              | 孙健波 (花名：天元)@阿里云技术专家                                                                                                                                                             | [YouTube](https://youtu.be/BHyA5OYJ5ro) [Bilibili](https://www.bilibili.com/video/BV16U4y1W7Yd/)                                                       |
+|  110  | [2021-02-19 What's new in Go 1.16](https://talkgo.org/t/topic/1750)                                             | 杨文@Go 夜读 SIG 成员                                                                                                                                                                          | [YouTube](https://youtu.be/GyyiQc2u64M) [Bilibili](https://www.bilibili.com/video/BV1fV411i7o1/)                                                       |
+|  109  | [2021-01-28 Don’t be clever - understand memory ordering](https://talkgo.org/t/topic/1632)                      | 徐拯@ARM 中国，软件开发总监                                                                                                                                                                    | [YouTube](https://youtu.be/5DngpoH7WIY) [Bilibili](https://www.bilibili.com/video/BV1SU4y1s73u/)                                                       |
+|  108  | [2021-01-21 Golang 反射的应用及源码分析](https://talkgo.org/t/topic/1606)                                       | kippa@早安科技                                                                                                                                                                                 | [YouTube](https://youtu.be/Q66UJijjrUQ) [Bilibili](https://www.bilibili.com/video/BV1My4y117gQ/)                                                       |
+|  107  | [2020-11-07 Paxos 分布式共识算法介绍](https://talkgo.org/t/topic/1248)                                          | 黄威, 趣头条 Go 后端工程师                                                                                                                                                                     | [YouTube](https://youtu.be/bkWL4mtiVbs) [Bilibili](https://www.bilibili.com/video/BV1C5411L7qT)                                                        |
+|  106  | [2020-11-05 嵌入式 Javascript 在 Golang 中的应用](https://talkgo.org/t/topic/1167)                              | Misko Lee（叶秋）， Noise Labs 创始人                                                                                                                                                          | [YouTube](https://youtu.be/UECpCEB13-w) [Bilibili](https://www.bilibili.com/video/BV16T4y1F7Zz/)                                                       |
+|  105  | [2020-10-03 go-zero 微服务框架解答和线上交流](https://talkgo.org/t/topic/1070)                                  | 万俊峰（Kevin）@晓黑板                                                                                                                                                                         | [YouTube](https://youtu.be/TXnS44qPn6A) [Bilibili](https://www.bilibili.com/video/BV1VZ4y1578X/)                                                       |
+|  104  | [2020-09-13 通过 hashicorp/raft 库手把手调试 raft 算法](https://talkgo.org/t/topic/882)                         | 黄威@趣头条                                                                                                                                                                                    | [YouTube](https://youtu.be/EjGNtHrq4UQ) [Bilibili](https://www.bilibili.com/video/BV1tV411m7ir)                                                        |
+|  103  | [2020-08-20 TiDB Operator 架构与实现](https://talkgo.org/t/topic/744/)                                          | 付业成@PingCAP                                                                                                                                                                                 | [YouTube](https://youtu.be/KWHuaRReCdw) [Bilibili](https://www.bilibili.com/video/BV1AV411S7b9/)                                                       |
+|  102  | [2020-08-19 Go 官方标准编译器中实现的优化集锦](https://talkgo.org/t/topic/702)                                  | 老貘@go101 作者                                                                                                                                                                                | [YouTube](https://youtu.be/RCnG5eLH2KM) [Bilibili](https://www.bilibili.com/video/BV1YZ4y1K7w2)                                                        |
+|  101  | [2020-08-16 晓黑板 go-zero 微服务框架的架构设计](https://talkgo.org/t/topic/729)                                | 万俊峰@晓黑板 CTO                                                                                                                                                                              | [YouTube](https://youtu.be/LNG4iX4oNjc) [Bilibili](https://www.bilibili.com/video/BV1rD4y127PD/)                                                       |
+|  100  | [2020-08-13 如何高效的阅读 Go 代码？](https://talkgo.org/t/topic/623)                                           | Go 夜读 SIG 小组                                                                                                                                                                               | [YouTube](https://youtu.be/N4Kderp82uM) [Bilibili](https://www.bilibili.com/video/BV1XD4y1U7Pf/)                                                       |
+|  99   | [2020-08-06 betterGo——用类似 C++的代码生成的方式实现 Go 泛型](https://talkgo.org/t/topic/619)                   | 张钰泽@西安工业大学                                                                                                                                                                            | [YouTube](https://youtu.be/9qpRQXctlrY) [Bilibili](https://www.bilibili.com/video/BV1oT4y1j7L2/)                                                       |
+|  98   | [2020-08-01 Go 中的类型递归](https://talkgo.org/t/topic/613)                                                    | 卢俊杰@英语流利说                                                                                                                                                                              | [YouTube](https://youtu.be/TKcN43zBogI) [Bilibili](https://www.bilibili.com/video/BV1UZ4y1T7U1/)                                                       |
+|  97   | [2020-07-23 我们可以从 mosn 和相关的项目中学习到什么](https://talkgo.org/t/topic/568)                           | 曹春晖@蚂蚁金服                                                                                                                                                                                | [YouTube](https://youtu.be/Ox58S98o6Cs) [Bilibili](https://www.bilibili.com/video/BV1nt4y1X7eT/)                                                       |
+|  96   | [2020-07-11 百度大规模网络流量接入技术 & BFE 开源](https://talkgo.org/t/topic/554)                              | 章淼@百度                                                                                                                                                                                      | [YouTube](https://youtu.be/y6Xq6zPXya0) [Bilibili](https://www.bilibili.com/video/BV1Wp4y1S72o/)                                                       |
+|  95   | [2020-07-09 Dubbo-go 的成长与蜕变之路](https://talkgo.org/t/topic/525)                                          | 邹毅贤                                                                                                                                                                                   | [YouTube](https://youtu.be/xJdH2CHgsvU) [Bilibili](https://www.bilibili.com/video/BV1BV411677w/)                                                       |
+|  94   | [2020-07-02 斗鱼微服务框架 Jupiter 的诞生历程](https://talkgo.org/t/topic/537)                                  | 张明可@斗鱼                                                                                                                                                                                    | [YouTube](https://youtu.be/JmJXP0XqjIU) [Bilibili](https://www.bilibili.com/video/BV16z411e7Pb/)                                                       |
+|  93   | [2020-06-25 Seata Go 分布式事务框架的介绍与实践](https://talkgo.org/t/topic/509)                                | 刘晓敏@成都世纪加华                                                                                                                                                                            | [YouTube](https://youtu.be/oHrOykVAakg) [Bilibili](https://www.bilibili.com/video/BV1oz411e72T/)                                                       |
+|  92   | [2020-06-18 如何用 Go 实现一个压力测试工具](https://talkgo.org/t/topic/460)                                     | 疏辰辰(link1st)@小米                                                                                                                                                                           | [YouTube](https://youtu.be/vA7ego-Ph88) [Bilibili](https://www.bilibili.com/video/BV1Qt4y1X7T7)                                                        |
+|  91   | [2020-06-17 Diagnosing Latency Issues Caused By Go’s Memory System](https://talkgo.org/t/topic/456)             | 李泽钧@PingCAP                                                                                                                                                                                 | [YouTube](https://youtu.be/as-ee-nwPQE) [Bilibili](https://www.bilibili.com/video/BV1fz411i7vV)                                                        |
+|  90   | [2020-06-10 K8S 入门: 使用国内公有云快速部署容器云实验环境](https://talkgo.org/t/topic/415)                     | 陈逸文@PingCAP 实习生                                                                                                                                                                          | [YouTube](https://youtu.be/6VbfgkE5-aE) [Bilibili](https://www.bilibili.com/video/BV18Z4y1W7Jp/)                                                       |
+|  89   | [2020-06-11 Sentinel Golang 面向云原生微服务的高可用流控防护组件](https://talkgo.org/t/topic/428)               | 娄宇庭，FreeWheel/AdServer，Software Engineer Alibaba Sentinel Committer                                                                                                                       | [YouTube](https://youtu.be/Fhck_105l8o) [Bilibili](https://www.bilibili.com/video/BV1Lz411i7jo/)                                                       |
+|  88   | [2020-06-13 哆啦 A 梦—基于 Prometheus 的企业监控平台的设计与实现](https://talkgo.org/t/topic/438)               | 刘恒滔                                         
+
+<!-- README_TRUNCATED -->

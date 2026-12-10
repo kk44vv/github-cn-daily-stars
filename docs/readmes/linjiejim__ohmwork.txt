@@ -1,0 +1,41 @@
+交互式电子电路课：每个概念配一个能拖、能调的小实验。57 节课，从欧姆定律讲到射频和 PCB 设计，最后拆三块真实的开源开发板。不用注册，手机上也能学。
+
+**[开始学 →](https://ohmwork.linjiejim.com)** · [English](README.en.md)
+
+- **能拖的实验**：改一个参数，算式、曲线、波形一起变
+- **一分钟动画讲解**，每节课配几道小题
+- **立体视图**：天线方向图、电磁波、整块开发板，拖着转
+- **随手查**：12 个计算器、符号速查、术语表
+
+## 课程大纲
+
+五个阶段、13 章、57 节课，点章节名直接打开：
+
+| 阶段 | 讲什么 | 章节 |
+| --- | --- | --- |
+| **电路基础** | 电是什么，电路怎么算，常见元件怎么用 | [电的基础](https://ohmwork.linjiejim.com/learn/basics) · [基本元件](https://ohmwork.linjiejim.com/learn/components) · [交流与信号](https://ohmwork.linjiejim.com/learn/ac-signals) |
+| **半导体与模拟电路** | 开关、放大、稳压 | [半导体器件](https://ohmwork.linjiejim.com/learn/semiconductors) · [模拟电路](https://ohmwork.linjiejim.com/learn/analog) · [电源](https://ohmwork.linjiejim.com/learn/power) |
+| **数字、单片机与传感器** | 从 0 和 1 到一个能感知世界的系统 | [数字电路](https://ohmwork.linjiejim.com/learn/digital) · [单片机与通信接口](https://ohmwork.linjiejim.com/learn/mcu) · [传感器](https://ohmwork.linjiejim.com/learn/sensors) |
+| **无线与设计实战** | 射频入门，再画原理图、做板子 | [射频与无线](https://ohmwork.linjiejim.com/learn/rf) · [读懂原理图](https://ohmwork.linjiejim.com/learn/schematics) · [电路与 PCB 设计](https://ohmwork.linjiejim.com/learn/design) |
+| **拆板子** | 真实的开源开发板，按功能一块一块读 | [Arduino Uno](https://ohmwork.linjiejim.com/learn/boards/arduino-uno) · [Raspberry Pi Pico](https://ohmwork.linjiejim.com/learn/boards/raspberry-pi-pico) · [ESP32-DevKitC](https://ohmwork.linjiejim.com/learn/boards/esp32-devkitc) |
+
+## 更多课程
+
+同一系列的其他交互式课程：
+
+- **[Turnery](https://turnery.linjiejim.com/learn)** · 工业建模：讲概念、不绑定软件的 3D 工业建模课，每个概念配一个能亲手操作的 3D 场景，真实零件按特征树一步步重建。
+- **[Headroom](https://headroom.linjiejim.com)** · 系统设计：用能拖、能调、数值真算的小模型，讲排队、缓存、重试、复制、分片。
+- **Descent** · AI 原理：从梯度下降讲到大模型和 Agent，亲手训练一个小语言模型，再把它拆开看。（在做）
+
+## 本地运行
+
+```bash
+npm install
+npm run dev    # http://localhost:5273
+```
+
+[开发文档](docs/DEVELOPMENT.md) · [课程编写规范](docs/AUTHORING.md) · [设计](docs/DESIGN.md)
+
+## 许可
+
+[MIT](LICENSE)。拆板子里改绘自厂家设计的部分沿用原来的许可，写在各课末尾的「图从哪来」。

@@ -6,8 +6,6 @@
 
 **一个普通人的失败、恢复与重新学习。**
 
-<img src="/assets/cover-portrait.png" alt="《人生进阶指南》封面：一个普通人的失败、恢复与重新学习" width="360" height="576" />
-
 这不是一本教你怎么赢的书。它写一个普通人如何在公司倒闭、身体垮掉、关系受损之后，先把自己接住，再重新学习英语、使用 AI、做出作品，并把改变交给九十天和时间。
 
 书里没有一条只向上的曲线。它有过失败、失眠、回老家、看医生和道歉；也有过重新读一页书、写一段话、做出一个能交付的小东西。所谓进阶，很多时候只是把地面扫干净，把该说的话说出来，把今天能完成的那一步完成。
@@ -16,32 +14,26 @@
 
 **这本书不是什么：** 不是成功学，不是心理治疗或医疗建议，也不是一份要求你打卡完成的课程。
 
-<div class="book-meta" aria-label="书稿信息">
-  <span>第一版 1.1.0 · 持续更新</span>
-  <a href="./docs/book-downloads.md">下载中心</a>
-  <a href="./docs/public/downloads/life-level-up-guide-zh.epub" download>下载中文 EPUB</a>
-  <a href="./docs/public/downloads/life-level-up-guide-en.epub" download>Download English EPUB</a>
-  <a href="./docs/public/downloads/life-level-up-guide-zh.pdf" download>下载中文 PDF</a>
-  <a href="./docs/public/downloads/life-level-up-guide-en.pdf" download>Download English PDF</a>
-  <a href="https://github.com/byoungd/up">源码与勘误</a>
-  <a href="./docs/templates/reader-field-note.md">读者实践回执</a>
-  <a href="https://github.com/byoungd/up/blob/main/CITATION.cff">引用格式</a>
-  <a href="https://creativecommons.org/licenses/by-nc/4.0/">正文 CC BY-NC 4.0</a>
-</div>
+  第一版 1.1.0 · 持续更新
+  下载中心
+  下载中文 EPUB
+  Download English EPUB
+  下载中文 PDF
+  Download English PDF
+  源码与勘误
+  读者实践回执
+  引用格式
+  正文 CC BY-NC 4.0
 
-<div class="quick-start" aria-labelledby="quick-start-title">
-  <div class="quick-start-heading">
-    <span class="quick-start-kicker">从这里开始</span>
-    <h2 id="quick-start-title">先选一个入口，不必把整本书搬进今天</h2>
-    <p>第一次来，选一个与你此刻最接近的入口，做完一件小事，让结果替你指出下一页。</p>
-  </div>
-  <div class="quick-start-actions">
-    <a class="quick-start-action" href="./docs/threads/part-0/prologue.md"><strong>先读序章：从一次坠落写起</strong><span>2022 年的火锅店、冻住的银行卡和回老家之后的那间房，是这本书真正的起点。</span></a>
-    <a class="quick-start-action" href="./docs/threads/part-2/my-story.md"><strong>先读我的故事</strong><span>公司倒闭、身体失控、关系受损，以及回家之后如何重新开始。</span></a>
-    <a class="quick-start-action" href="./docs/reference/reading-map.md"><strong>按眼前的问题进入</strong><span>七个入口：重新开始、练一项英语能力、海外岗位、资料没有作品、记录没有变化、帮助孩子、容量很小。</span></a>
-  </div>
-  <p class="quick-start-cycle">想走完一个周期？从 <a href="./docs/templates/90-day-cycle.md">九十日行动总表</a>开始，把一次练习带进真实项目和生活。</p>
-</div>
+    从这里开始
+    先选一个入口，不必把整本书搬进今天
+    第一次来，选一个与你此刻最接近的入口，做完一件小事，让结果替你指出下一页。
+
+    先读序章：从一次坠落写起2022 年的火锅店、冻住的银行卡和回老家之后的那间房，是这本书真正的起点。
+    先读我的故事公司倒闭、身体失控、关系受损，以及回家之后如何重新开始。
+    按眼前的问题进入七个入口：重新开始、练一项英语能力、海外岗位、资料没有作品、记录没有变化、帮助孩子、容量很小。
+
+  想走完一个周期？从 九十日行动总表开始，把一次练习带进真实项目和生活。
 
 ## 这本书适合谁
 
@@ -101,25 +93,15 @@
 
 参与的产品、公司参访与现实项目统一放在[作者项目与现实实践](docs/projects.md)，页面会标明作者关联、用途、更新时间和非赞助关系。第三方入口集中放在[资源目录](docs/resources.md)，那里说明它们只是可选资源，不等于本书或作者对其安全、质量与合规性的背书。
 
-<div class="latest-updates">
-  <figure class="latest-update">
-    <img src="./docs/assets/latest/fourth-marriage.webp" alt="韩先凯与伴侣在第四次婚礼上的合影" width="1320" height="1642" loading="lazy" decoding="async" fetchpriority="low" />
-    <figcaption><strong>四婚婚礼合影</strong>这张照片记录了韩先凯的第四次婚礼。爱情与婚姻的感悟：爱不只是一时的心动，也是在日常里持续选择、尊重、承担与共同成长。</figcaption>
-  </figure>
-  <figure class="latest-update">
-    <img class="latest-update-visit-photo" src="./docs/assets/latest/current-qwen.jpg" alt="韩先凯在阿里巴巴参观千问大模型展示" width="1706" height="1279" loading="lazy" decoding="async" fetchpriority="low" />
-    <figcaption><strong>走进阿里巴巴</strong>我到阿里巴巴参观考察，在现场了解千问大模型的展示。</figcaption>
-  </figure>
-</div>
+    四婚婚礼合影这张照片记录了韩先凯的第四次婚礼。爱情与婚姻的感悟：爱不只是一时的心动，也是在日常里持续选择、尊重、承担与共同成长。
+
+    走进阿里巴巴我到阿里巴巴参观考察，在现场了解千问大模型的展示。
 
 ### 在抖音继续看
 
 扫码关注抖音账号 **法海韩先凯（抖音号：72581209403）**，获取英语训练、AI 协作、真实项目和人生进阶的短内容。二维码只提供公开账号关注入口；本站不接入广告、分析脚本或追踪器，也不会因为关注二维码收集站点访问数据。无法扫码时，可在抖音搜索“法海韩先凯”或抖音号 `72581209403`。
 
-<figure class="author-social-card">
-  <img src="./docs/assets/creator-douyin.jpg" alt="抖音账号二维码：扫码关注法海韩先凯，获取英语、AI 与成长实践分享" width="360" height="538" loading="lazy" decoding="async" />
-  <figcaption>作者提供的公开账号二维码；图片元数据已清理。</figcaption>
-</figure>
+  作者提供的公开账号二维码；图片元数据已清理。
 
 ## 阅读、下载与共同修订
 

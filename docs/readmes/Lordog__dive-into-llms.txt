@@ -1,36 +1,8 @@
-<p align="center">
-<h1 align="center">《动手学大模型》系列编程实践教程</h1>
-</p>
-<p align="center">
-  	<a href="https://img.shields.io/badge/version-v0.1.0-blue">
-      <img alt="version" src="https://img.shields.io/badge/version-v0.1.0-blue?color=FF8000?color=009922" />
-    </a>
-  <a >
-       <img alt="Status-building" src="https://img.shields.io/badge/Status-building-blue" />
-  	</a>
-  <a >
-       <img alt="PRs-Welcome" src="https://img.shields.io/badge/PRs-Welcome-red" />
-  	</a>
-   	<a href="https://github.com/Lordog/dive-into-llms/stargazers">
-       <img alt="stars" src="https://img.shields.io/github/stars/Lordog/dive-into-llms" />
-  	</a>
-  	<a href="https://github.com/Lordog/dive-into-llms/network/members">
-       <img alt="FORK" src="https://img.shields.io/github/forks/Lordog/dive-into-llms?color=FF8000" />
-  	</a>
-    <a href="https://github.com/Lordog/dive-into-llms/issues">
-      <img alt="Issues" src="https://img.shields.io/github/issues/Lordog/dive-into-llms?color=0088ff"/>
-    </a>
-    <br />
-</p>
+《动手学大模型》系列编程实践教程
 
-
-<div align="center">
-<p align="center">
-  <a href="#项目动机">项目动机</a>/
-  <a href="#教程目录">教程目录</a>/
-  <a href="#贡献者列表">贡献者列表</a>
-</p>
-</div>
+  项目动机/
+  教程目录/
+  贡献者列表
 
 ## 💡 Updates
 
@@ -59,31 +31,17 @@
 | 智能体安全       | 大模型智能体迈向了未来操作系统之旅。然而，大模型在开放智能体场景中能意识到风险威胁吗？ | [[课件](https://github.com/Lordog/dive-into-llms/blob/main/documents/chapter10/dive-into-safety.pdf)] [[教程](https://github.com/Lordog/dive-into-llms/tree/main/documents/chapter10/README.md)] [[脚本](https://github.com/Lordog/dive-into-llms/tree/main/documents/chapter10/agent.ipynb)] |
 | RLHF安全对齐     | 基于PPO的RLHF实验指南：本教程”十分危险“，阅读后请检查你的大模型是否在冷笑。 | [[课件](https://github.com/Lordog/dive-into-llms/blob/main/documents/chapter11/RLHF.pdf)] [[教程](https://github.com/Lordog/dive-into-llms/tree/main/documents/chapter11/README.md)] [[脚本](https://github.com/Lordog/dive-into-llms/tree/main/documents/chapter11/RLHF.ipynb)] |
 
-
-
 ## 🔥 新上线：国产化《大模型开发全流程》
 
-- **✨ 我们联合华为昇腾推出的《大模型开发全流程》公益教程正式上线！前沿技术+代码实践，手把手带你玩转AI大模型 ✨**: 
+- **✨ 我们联合华为昇腾推出的《大模型开发全流程》公益教程正式上线！前沿技术+代码实践，手把手带你玩转AI大模型 ✨**:
 
   在《动手学大模型》原系列教程的基础上，我们联合华为开发了《大模型开发全流程》系列课程。本系列教程基于昇腾基础软硬件开发，覆盖PPT、实验手册、视频等教程形式。该教程分为初级、中级、高级系列，面向不同的大模型实践需求，旨在将前沿技术通过代码实践的方式，为相关研究者、开发者由浅入深地提供快速上手、应用昇腾已支持模型和全新模型迁移调优的全流程开发指南。
-  
-- **🚀 前往昇腾社区探索《大模型开发全流程》系列课程**： 
-  
-  👉《[大模型开发学习专区](https://www.hiascend.com/edu/growth/lm-development#classification-floor-1)》@ 昇腾社区 👈 
-  
+
+- **🚀 前往昇腾社区探索《大模型开发全流程》系列课程**：
+
+  👉《[大模型开发学习专区](https://www.hiascend.com/edu/growth/lm-development#classification-floor-1)》@ 昇腾社区 👈
+
 - **✨ 课程内容展示 ✨**
-
-  <!-- <img src="./pics/icon/title.jpg" width="300"/>
-  <img src="./pics/icon/cover.png" width="300"/>
-  <img src="./pics/icon/team.png" width="300"/>
-  <img src="./pics/icon/agent.png" width="300"/> -->
-
-<p align = "center">
-  <img src="./pics/icon/title.jpg" width="48%"/>
-  <img src="./pics/icon/cover.png" width="48%"/>
-  <img src="./pics/icon/team.png" width="48%"/>
-  <img src="./pics/icon/agent.png" width="48%"/>
-</p>
 
 ## 🙏 免责声明
 
@@ -110,5 +68,3 @@
 - 华为昇腾社区：ZOMI、谢乾、程黎明、楼梨华、焦泽昱
 
 ## 🌟 Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=Lordog/dive-into-llms&type=Date)](https://star-history.com/#Lordog/dive-into-llms&Date)

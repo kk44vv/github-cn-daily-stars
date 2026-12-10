@@ -1,32 +1,14 @@
-
-<p align="center">
-	<a><img width="100px" src="https://raw.githubusercontent.com/huiyadanli/RevokeMsgPatcher/master/Images/logo.png"/></a>
-</p>
-<p align="center">
-	<a href="https://www.microsoft.com/download/details.aspx?id=30653">
-		<img src="https://img.shields.io/badge/platform-windows-lightgrey.svg?style=flat-square"/>
-	</a>
-	<a href="https://github.com/huiyadanli/RevokeMsgPatcher/releases">
-		<img src="https://img.shields.io/github/downloads/huiyadanli/RevokeMsgPatcher/total.svg?style=flat-square"/>
-	</a>
-	<a href="https://ci.appveyor.com/project/huiyadanli/RevokeMsgPatcher">
-		<img src="https://img.shields.io/appveyor/ci/huiyadanli/RevokeMsgPatcher.svg?style=flat-square"/>
-	</a>
-</p>
-
 # 👀微信/QQ/TIM防撤回补丁
 适用于 Windows 下 PC 版微信/QQ/TIM的防撤回补丁。**支持微信/QQ/TIM**，其中微信能够选择安装多开功能。
 
-<img width="180px" src="https://raw.githubusercontent.com/huiyadanli/RevokeMsgPatcher/master/Images/revoke.jpg"/>
-
 下载地址：
 **[⚡️点我下载最新版本](https://github.com/huiyadanli/RevokeMsgPatcher/releases/download/2.2/RevokeMsgPatcher.v2.2.zip)** |
-[☁备用下载-蓝奏云](https://wwmy.lanzouq.com/b0fot7dpe)  密码:coco| 
-[☁备用下载-百度云](https://pan.baidu.com/s/15ilr78t8F1-VW8eUZSkr_Q?pwd=3rrj) 
+[☁备用下载-蓝奏云](https://wwmy.lanzouq.com/b0fot7dpe)  密码:coco|
+[☁备用下载-百度云](https://pan.baidu.com/s/15ilr78t8F1-VW8eUZSkr_Q?pwd=3rrj)
 
 相关文档：
-**[✔支持哪些版本](https://github.com/huiyadanli/RevokeMsgPatcher/wiki/%E7%89%88%E6%9C%AC%E6%94%AF%E6%8C%81)** | 
-[❓常见问题](https://github.com/huiyadanli/RevokeMsgPatcher/wiki#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98) | 
+**[✔支持哪些版本](https://github.com/huiyadanli/RevokeMsgPatcher/wiki/%E7%89%88%E6%9C%AC%E6%94%AF%E6%8C%81)** |
+[❓常见问题](https://github.com/huiyadanli/RevokeMsgPatcher/wiki#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98) |
 [📖查看完整文档](https://github.com/huiyadanli/RevokeMsgPatcher/wiki)
 
 原理与方法：
@@ -38,7 +20,6 @@
 附带产物：[一个通用的微信多开工具](https://github.com/huiyadanli/RevokeMsgPatcher/tree/master/RevokeMsgPatcher.MultiInstance)
 
 ## 📷截图
-![Screenshot](https://raw.githubusercontent.com/huiyadanli/RevokeMsgPatcher/master/Images/screenshot.png)
 
 ## 🔨使用方法
 
@@ -67,11 +48,9 @@
 
 ## ❤️投喂
 
-觉的好用的话，可以支持作者哟ヾ(･ω･`｡) 
+觉的好用的话，可以支持作者哟ヾ(･ω･`｡)
 * [⚡爱发电](https://afdian.com/@huiyadanli)
 * [🍚微信赞赏](https://github.com/huiyadanli/huiyadanli/blob/master/DONATE.md)
 
 ## 📄License
 [GPLv3](https://github.com/huiyadanli/RevokeMsgPatcher/blob/master/LICENSE)
-
-![](https://raw.githubusercontent.com/huiyadanli/RevokeMsgPatcher/master/Images/give_a_star.png)

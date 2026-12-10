@@ -1,32 +1,17 @@
-<div align="center">
-  <img src="assets/logo.svg" width="72" height="72" alt="Agy Powertools Logo" />
-  <h1>Agy Powertools</h1>
-  <p><strong>Antigravity 2.0 本地增强插件</strong></p>
-  <p>13 种界面语言、上下文与用量统计、多账号切换、额度估算、免 TUN 代理、多设备同步、SSH 与 WSL2 支持、第三方模型子代理</p>
-  <!-- plugin-badges:start -->
-  <p>
-    <a href="https://github.com/WhiteBr1ck/agy-powertools/releases"><img src="https://img.shields.io/github/v/release/WhiteBr1ck/agy-powertools?label=Release&color=2563eb" height="20" alt="Release" /></a>
-    <a href="https://github.com/WhiteBr1ck/agy-powertools/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/WhiteBr1ck/agy-powertools/ci.yml?label=CI" height="20" alt="CI" /></a>
-    <a href="LICENSE"><img src="https://img.shields.io/github/license/WhiteBr1ck/agy-powertools?label=License&color=16a34a" height="20" alt="MIT License" /></a>
-    <img src="https://img.shields.io/badge/Antigravity-2.33--2.39%2B-0f172a" height="20" alt="Antigravity 2.33-2.39+" />
-    <img src="https://img.shields.io/badge/Node.js-%3E%3D22.13-339933" height="20" alt="Node.js >= 22.13" />
-    <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20WSL2-475569" height="20" alt="Platform" />
-  </p>
-  <!-- plugin-badges:end -->
-  <p><strong>简体中文</strong> | <a href="docs/README_ZH_TW.md">繁體中文</a> | <a href="README_EN.md">English</a> | <a href="docs/README_FR.md">Français</a> | <a href="docs/README_JA.md">日本語</a> | <a href="docs/README_KO.md">한국어</a> | <a href="docs/README_DE.md">Deutsch</a> | <a href="docs/README_ES.md">Español</a> | <a href="docs/README_RU.md">Русский</a> | <a href="docs/README_VI.md">Tiếng Việt</a> | <a href="docs/README_PT_BR.md">Português (BR)</a> | <a href="docs/README_TR.md">Türkçe</a> | <a href="docs/README_TH.md">ไทย</a></p>
-  <p>
-    <a href="#界面预览">界面预览</a> |
-    <a href="#主要功能">主要功能</a> |
-    <a href="#稳定版与测试版">稳定版与测试版</a> |
-    <a href="#安装与卸载">安装与卸载</a> |
-    <a href="#配置说明">配置说明</a> |
-    <a href="#更新日志">更新日志</a>
-  </p>
-</div>
+Agy Powertools
+  Antigravity 2.0 本地增强插件
+  13 种界面语言、上下文与用量统计、多账号切换、额度估算、免 TUN 代理、多设备同步、SSH 与 WSL2 支持、第三方模型子代理
 
-<p align="center">
-  <img src="docs/images/hero-workspace.png" alt="Agy Powertools 使用界面" width="100%" />
-</p>
+    = 22.13" />
+
+  简体中文 | 繁體中文 | English | Français | 日本語 | 한국어 | Deutsch | Español | Русский | Tiếng Việt | Português (BR) | Türkçe | ไทย
+
+    界面预览 |
+    主要功能 |
+    稳定版与测试版 |
+    安装与卸载 |
+    配置说明 |
+    更新日志
 
 > 通过本机调试接口挂载在 Antigravity 2.0 内部，只读解析本地会话数据库与日志文件，不修改客户端安装文件，也不打开外部网页。
 
@@ -34,78 +19,40 @@
 
 ## 界面预览
 
-<table>
-  <tr>
-    <th width="50%">输入框指标、双环额度与 Git 栏</th>
-    <th width="50%">右侧任务进度、当前额度与子智能体</th>
-  </tr>
-  <tr>
-    <td>
-      <img src="docs/images/card-composer.png" alt="输入框上下文、会话统计、双环额度浮窗与 Git 分支栏" width="100%" />
-      <p>在输入框旁查看上下文分类拆解、近期速度与缓存命中双曲线、5 小时与周限额状态（含 7 天匀速参考刻度，Beta），顶部可选显示当前项目与 Git 分支栏（Beta）。</p>
-    </td>
-    <td>
-      <img src="docs/images/card-overview-panel.png" alt="右侧任务进度、当前额度与子智能体" width="100%" />
-      <p>在右侧概览中实时展示步骤进度条、完成清单、工具调用统计、当前账号额度以及关联子智能体列表，支持窄窗固定。</p>
-    </td>
-  </tr>
-  <tr>
-    <th>用量概览（浅色）</th>
-    <th>用量概览（深色）</th>
-  </tr>
-  <tr>
-    <td>
-      <img src="docs/images/card-dashboard-light.png" alt="用量概览浅色主题" width="100%" />
-      <p>默认按本轮周限额周期汇总请求次数、Token、缓存命中率、参考费用、活动热力图与模型健康状态，支持按来源与账号筛选。</p>
-    </td>
-    <td>
-      <img src="docs/images/card-dashboard-dark.png" alt="用量概览深色主题" width="100%" />
-      <p>跟随客户端自动切换浅色与深色主题，查看各模型的 Token 占比、费用占比、缓存命中率与首字响应耗时。</p>
-    </td>
-  </tr>
-  <tr>
-    <th>请求记录与来源筛选</th>
-    <th>多账号切换、倒计时与消耗曲线（默认关闭）</th>
-  </tr>
-  <tr>
-    <td>
-      <img src="docs/images/card-requests.png" alt="请求记录与来源筛选" width="100%" />
-      <p>按账号、来源、模型、会话和结果筛选单次请求，标出短间隔掉缓存、上下文压缩与实际返回模型变化（Beta）。</p>
-    </td>
-    <td>
-      <img src="docs/images/card-accounts.png" alt="多账号切换与额度消耗曲线" width="100%" />
-      <p>通过系统凭据管理器本地保存并切换多个 Google 账号，集中查看 5 小时与周限额、重置倒计时和本地消耗曲线（Beta）。</p>
-    </td>
-  </tr>
-  <tr>
-    <th>分层设置、13 种语言与自定义主题</th>
-    <th>账号选项、免 TUN 独立代理与更新设置</th>
-  </tr>
-  <tr>
-    <td>
-      <img src="docs/images/card-settings.png" alt="分层设置与自定义主题" width="100%" />
-      <p>设置项按 6 个分类整理并支持跨组搜索，提供 13 种界面语言、本地字体字重、紧凑排版、用户气泡着色与多主题自定义 CSS。</p>
-    </td>
-    <td>
-      <img src="docs/images/card-proxy.png" alt="账号开关与免 TUN 代理设置" width="100%" />
-      <p>单独为 Antigravity 配置 HTTP 或 SOCKS5 代理（无需全局 TUN），支持自动检测本机代理、连通性测试以及 Windows 桌面直启快捷方式。</p>
-    </td>
-  </tr>
-  <tr>
-    <th>高级功能与外部子智能体（Beta，默认关闭）</th>
-    <th>多设备同步、WebDAV 与更新渠道切换</th>
-  </tr>
-  <tr>
-    <td>
-      <img src="docs/images/card-ai-assist.png" alt="高级功能与多列模型选择器" width="100%" />
-      <p>提供思维过程翻译、标题自动翻译、输入框意图预测、提示词增强，以及基于官方 MCP 的本机 Codex、Claude Code CLI 与自定义模型子智能体。</p>
-    </td>
-    <td>
-      <img src="docs/images/card-channels.png" alt="系统同步与更新渠道切换" width="100%" />
-      <p>支持通过共享目录或 SSH 汇总多设备统计，测试版新增 WebDAV 非敏感配置同步；在「关于」栏随时切换稳定版与测试版更新渠道。</p>
-    </td>
-  </tr>
-</table>
+    输入框指标、双环额度与 Git 栏
+    右侧任务进度、当前额度与子智能体
+
+      在输入框旁查看上下文分类拆解、近期速度与缓存命中双曲线、5 小时与周限额状态（含 7 天匀速参考刻度，Beta），顶部可选显示当前项目与 Git 分支栏（Beta）。
+
+      在右侧概览中实时展示步骤进度条、完成清单、工具调用统计、当前账号额度以及关联子智能体列表，支持窄窗固定。
+
+    用量概览（浅色）
+    用量概览（深色）
+
+      默认按本轮周限额周期汇总请求次数、Token、缓存命中率、参考费用、活动热力图与模型健康状态，支持按来源与账号筛选。
+
+      跟随客户端自动切换浅色与深色主题，查看各模型的 Token 占比、费用占比、缓存命中率与首字响应耗时。
+
+    请求记录与来源筛选
+    多账号切换、倒计时与消耗曲线（默认关闭）
+
+      按账号、来源、模型、会话和结果筛选单次请求，标出短间隔掉缓存、上下文压缩与实际返回模型变化（Beta）。
+
+      通过系统凭据管理器本地保存并切换多个 Google 账号，集中查看 5 小时与周限额、重置倒计时和本地消耗曲线（Beta）。
+
+    分层设置、13 种语言与自定义主题
+    账号选项、免 TUN 独立代理与更新设置
+
+      设置项按 6 个分类整理并支持跨组搜索，提供 13 种界面语言、本地字体字重、紧凑排版、用户气泡着色与多主题自定义 CSS。
+
+      单独为 Antigravity 配置 HTTP 或 SOCKS5 代理（无需全局 TUN），支持自动检测本机代理、连通性测试以及 Windows 桌面直启快捷方式。
+
+    高级功能与外部子智能体（Beta，默认关闭）
+    多设备同步、WebDAV 与更新渠道切换
+
+      提供思维过程翻译、标题自动翻译、输入框意图预测、提示词增强，以及基于官方 MCP 的本机 Codex、Claude Code CLI 与自定义模型子智能体。
+
+      支持通过共享目录或 SSH 汇总多设备统计，测试版新增 WebDAV 非敏感配置同步；在「关于」栏随时切换稳定版与测试版更新渠道。
 
 ---
 
@@ -152,18 +99,6 @@ Powertools 提供 **稳定版（Stable）** 与 **测试版（Beta）** 两条�
 
 ## 没什么用的功能（但很帅）
 
-<p align="center">
-  <img src="docs/images/card-border-beam.webp" alt="工作时输入框流光预览" width="100%" />
-</p>
-
-<p align="center">
-  <img src="docs/images/card-sidebar-beam.webp" alt="侧栏运行中会话流光预览" width="100%" />
-</p>
-
-<p align="center">
-  <img src="docs/images/card-progress-orb.webp" alt="右侧任务进度 3D 粒子球形态预览" width="100%" />
-</p>
-
 - **工作时输入框流光（默认关闭）**：基于轻量 WebGL 着色器，在 Agent 执行任务时沿输入框边框旋转显示，空闲后自动淡出并停止渲染；提供 6 套配色与 `0.25x - 2.0x` 速度调节。
 - **侧栏运行中会话流光（默认关闭）**：围绕侧栏正在运行的会话显示边框动效，支持「底部扫光」「内发光脉冲」「外光晕脉冲」3 种样式，等待审批时切换为琥珀色。
 - **3D 任务进度粒子球（可单独关闭）**：在右侧概览「任务进度」中按执行阶段实时变形切换 5 种 3D 粒子形态（思考推演、检索查阅、工具执行、生成回复、协作连接），窗口失焦或隐藏时自动暂停以减少资源占用；可在设置页「统计与增强」单独关闭 3D 状态球，仅保留文字清单与点阵进度条。
@@ -209,8 +144,7 @@ sh ./install.sh
 
 所有选项在 **Powertools -> 设置** 的 6 个分类页签中实时生效，支持跨组搜索、按分组恢复默认、导出或导入配置。
 
-<details>
-<summary><strong>展开查看全部设置项、环境变量与数据目录</strong></summary>
+展开查看全部设置项、环境变量与数据目录
 
 ### 常规与外观
 
@@ -299,8 +233,6 @@ sh ./install.sh
 | `~/.gemini/config/plugins/agy-powertools/` | 插件程序与运行脚本安装目录 |
 | `~/.gemini/antigravity/plugin_data/agy-powertools/` | 个人设置、账号元数据、配额记录与单价缓存目录 |
 
-</details>
-
 ---
 
 ## 社区伴生扩展
@@ -312,7 +244,7 @@ sh ./install.sh
 - **[agy-powertools-mods-windows-tray](https://github.com/Arcueid77/agy-powertools-mods-windows-tray)**（作者 [`@Arcueid77`](https://github.com/Arcueid77)，[Releases](https://github.com/Arcueid77/agy-powertools-mods-windows-tray/releases)）：Windows x64 托盘助手，按需将最小化的 Antigravity 窗口隐藏到系统托盘并一键恢复原窗口。
 - **[agy-powertools-mods-agent-commander](https://github.com/buguoshixc/agent-commander)**（作者 [`@buguoshixc`](https://github.com/buguoshixc)，[Releases](https://github.com/buguoshixc/agent-commander/releases)）：通过标准 ACP/CLI 协议将本机 DSH、Qoder Desktop/CLI、OpenCode、Gemini CLI 等编码 Agent 接入 Powertools 子智能体与官方 MCP。
 
-**开发自己的伴生扩展**：详见 [社区伴生插件开发指南](docs/COMPANION_PLUGINS.md)。新插件需遵循 `agy-powertools-mods-<slug>` 目录与 ID 命名规范，与 `agy-powertools` 平级并排安装在 `~/.gemini/config/plugins/` 下（不修改本体文件），为自定义注入根节点添加 `data-agy-ext-root` 标记并只读复用主题 CSS 变量与供应商元数据；完成后可通过 Pull Request 在 `plugins/registry.json` 提交收录申请。
+**开发自己的伴生扩展**：详见 [社区伴生插件开发指南](docs/COMPANION_PLUGINS.md)。新插件需遵循 `agy-powertools-mods-` 目录与 ID 命名规范，与 `agy-powertools` 平级并排安装在 `~/.gemini/config/plugins/` 下（不修改本体文件），为自定义注入根节点添加 `data-agy-ext-root` 标记并只读复用主题 CSS 变量与供应商元数据；完成后可通过 Pull Request 在 `plugins/registry.json` 提交收录申请。
 
 ---
 
@@ -335,8 +267,7 @@ sh ./install.sh
 - **sidecar** 状态日志补齐时间戳（#453）；停用插件时不再自动改写启动器，并为自动切号补充官方 FAQ 风险说明（#444）
 - **ssh** 远端免密认证失败时延长重试间隔至 5 分钟并给出更明确的密钥配置提示（#463）
 
-<details>
-<summary>查看 v2.20.0 测试版记录（v2.20.0-beta.1 - v2.20.0-beta.23）</summary>
+查看 v2.20.0 测试版记录（v2.20.0-beta.1 - v2.20.0-beta.23）
 
 - **v2.20.0-beta.22 - beta.23**：适配 Antigravity 2.39.0 兼容与额度同步；补齐 v2.38+ 起始页 13 语翻译（#443）；新增隐藏输入框语音模式按钮开关（#447）；修复新建置顶会话标题未自动翻译（#420、#449）。
 - **v2.20.0-beta.20 - beta.21**：子智能体接入官方原生自动唤醒（#437）与默认锁定模型/挡位（#422）；外部 Antigravity ACP 自动发现合并统计与账号额度归属；新增账号隐私打码（PR #433）与更新限流回退（#430）；优化界面性能、文件定位与 macOS 切号重启（#427、#432、#442）。
@@ -357,10 +288,7 @@ sh ./install.sh
 - **v2.20.0-beta.2**：请求统计区分 `App` 与 `CLI` 来源（#208）；添加账号新增手动授权码兜底入口（#195）；新增输入框提示词增强（PR #196）与离线 Office 文档预览（PR #164）。
 - **v2.20.0-beta.1**：推出多主题自定义 CSS 管理器，内置默认、暖纸书卷与莫兰迪矿物三套预设，支持独立 `.css` 文件与还原预设。
 
-</details>
-
-<details>
-<summary>查看历史稳定版本（v2.10.0 - v2.19.5）</summary>
+查看历史稳定版本（v2.10.0 - v2.19.5）
 
 - **v2.19.3 - v2.19.5**：新增泰语至 13 种界面语言并支持 16 种全球币种实时汇率（PR #232）；收紧后台额度轮询策略（#231）；修复 Windows PowerShell 受限模式安装与热更新校验（#210、PR #213）；优化子智能体异步派发与未定价模型统计（#182、#183）。
 - **v2.19.0 - v2.19.2**：新增稳定版 / 测试版更新渠道切换、自定义样式编辑器（#184）、新会话标题自动翻译（PR #175）、按项目用量分布、Linux SSH 远端多账号切换（#170）、侧栏「进行中」置顶监控分组与 Windows 桌面直启快捷方式（#168）。
@@ -368,8 +296,6 @@ sh ./install.sh
 - **v2.17.0 - v2.17.3**：新增思维过程翻译、输入框意图预测与四协议自定义供应商；新增多设备用量同步、代理自动检测、长文本粘贴转附件、双环额度指示器、3D 任务状态球及上下文压缩计价。
 - **v2.15.0 - v2.16.14**：重构分层设置页与跨组搜索；合并 `agy` CLI 用量；新增工作时输入框流光、侧栏运行流光、标题栏快捷浮窗、原生搜索全文检索、文件右键动态「打开方式 >」及法/日/韩/德/西/俄/越/葡/土多语言支持。
 - **v2.10.0 - v2.14.3**：适配 Antigravity 2.32 - 2.35，陆续加入多账号切换、免 TUN 代理、SSH 远端统计、WSL2 支持、应用内校验更新、会话分支与原位编辑。
-
-</details>
 
 ---
 

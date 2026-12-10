@@ -3,16 +3,6 @@
 > 用动画把 LeetCode 题解过程拆开看：指针怎么移动、状态怎么转移、递归怎么展开、边界为什么成立。
 > GitHub 这份是公开索引与历史素材；**完整的单步、回看、变速、语音讲解在网站版**。
 
-<!-- 转化层：徽章组（人手维护）。题目数徽章读 docs/data/stats.json，数字由脚本接管，勿手改。 -->
-[![GitHub stars](https://img.shields.io/github/stars/MisterBooo/LeetCodeAnimation?style=social)](https://github.com/MisterBooo/LeetCodeAnimation)
-[![last commit](https://img.shields.io/github/last-commit/MisterBooo/LeetCodeAnimation?color=7c3aed)](https://github.com/MisterBooo/LeetCodeAnimation/commits/master)
-[![LeetCode 动画题数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FMisterBooo%2FLeetCodeAnimation%2Fmaster%2Fdocs%2Fdata%2Fstats.json&query=%24.count&label=LeetCode%20%E5%8A%A8%E7%94%BB&suffix=%20%E9%81%93&color=7c3aed)](docs/leetcode-animation-index.md)
-
-<!-- 三个转化主按钮：全部带 utm_source=github。链接清单见 docs/readme-revamp/utm-links.md -->
-[![🎬 在线交互版](https://img.shields.io/badge/🎬_在线交互版-可单步·变速·语音-7c3aed?style=for-the-badge)](https://www.algomooc.com/leetcode-animation?utm_source=github&utm_medium=readme&utm_campaign=lca_revamp&utm_content=hero_interactive)
-[![📚 按专题刷](https://img.shields.io/badge/📚_按专题刷-数组·链表·DP·图论…-1f6feb?style=for-the-badge)](https://www.algomooc.com/topics?utm_source=github&utm_medium=readme&utm_campaign=lca_revamp&utm_content=hero_topics)
-[![🤖 AI 私教小欧](https://img.shields.io/badge/🤖_AI_私教小欧-不会就问-16a34a?style=for-the-badge)](https://www.algomooc.com/ai-tutor?utm_source=github&utm_medium=readme&utm_campaign=lca_revamp&utm_content=hero_ai_xiaoou)
-
 如果这个项目帮到你，欢迎 **Star** 支持持续更新。
 
 ---
@@ -34,48 +24,21 @@
 
 下面四张 GIF 取自网站播放器的关键帧，**点图直达对应题目页**（完整步骤播放、三语言代码、语音讲解都在网站版）。
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://www.algomooc.com/leetcode-animation/two-sum?utm_source=github&utm_medium=readme&utm_campaign=lca_revamp&utm_content=preview_two_sum">
-        <img src="docs/assets/previews/two-sum.gif" alt="两数之和动画预览" width="420">
-      </a>
-      <br>
-      <strong>两数之和</strong>
-      <br>
+      两数之和
+
       边扫数组边维护哈希表，看清 complement 是怎么被找到的。
-    </td>
-    <td width="50%">
-      <a href="https://www.algomooc.com/leetcode-animation/trapping-rain-water?utm_source=github&utm_medium=readme&utm_campaign=lca_revamp&utm_content=preview_trapping_rain_water">
-        <img src="docs/assets/previews/trapping-rain-water.gif" alt="接雨水动画预览" width="420">
-      </a>
-      <br>
-      <strong>接雨水</strong>
-      <br>
+
+      接雨水
+
       用柱状图把左右边界和蓄水过程拆开，直观看懂为什么能接住水。
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://www.algomooc.com/leetcode-animation/number-of-islands?utm_source=github&utm_medium=readme&utm_campaign=lca_revamp&utm_content=preview_number_of_islands">
-        <img src="docs/assets/previews/number-of-islands.gif" alt="岛屿数量动画预览" width="420">
-      </a>
-      <br>
-      <strong>岛屿数量</strong>
-      <br>
+
+      岛屿数量
+
       DFS 染色过程一格一格展开，连通块边界会更容易看清。
-    </td>
-    <td width="50%">
-      <a href="https://www.algomooc.com/leetcode-animation/linked-list-cycle?utm_source=github&utm_medium=readme&utm_campaign=lca_revamp&utm_content=preview_linked_list_cycle">
-        <img src="docs/assets/previews/linked-list-cycle.gif" alt="环形链表动画预览" width="420">
-      </a>
-      <br>
-      <strong>环形链表</strong>
-      <br>
+
+      环形链表
+
       快慢指针在链表上同步移动，什么时候相遇一眼能看到。
-    </td>
-  </tr>
-</table>
 
 **↑ 网站版还能单步、回看、变速、听讲解** —— [打开在线交互版 →](https://www.algomooc.com/leetcode-animation?utm_source=github&utm_medium=readme&utm_campaign=lca_revamp&utm_content=preview_cta)
 
@@ -88,7 +51,6 @@
 - **结构化数据**：[`docs/data/manifest.json`](docs/data/manifest.json) 可被脚本读取，用于生成索引、检查链接或二次整理。
 - **持续同步**：网站侧新增或调整动画后，通过脚本同步回 GitHub —— 仓库不是静态归档。
 
-<!-- LCA-AUTOGEN:STATS START — 勿手改，数字由 tools/scripts/build-readme.js 注入 -->
 ## 当前索引
 
 > 下表数字由 `tools/scripts/build-readme.js` 据 `docs/data/manifest.json` 实算注入，**请勿手改**。
@@ -102,9 +64,7 @@
 | 数据文件 | [`docs/data/manifest.json`](docs/data/manifest.json) |
 | 按题号索引 | [`docs/leetcode-animation-index.md`](docs/leetcode-animation-index.md) |
 | 按专题索引 | [`docs/index-by-topic.md`](docs/index-by-topic.md) |
-| 网站路径 | <https://www.algomooc.com/leetcode-animation> |
-
-<!-- LCA-AUTOGEN:STATS END -->
+| 网站路径 |  |
 
 > **数字口径**：上表 **256** 指**已同步到本仓库的 LeetCode 题动画数**（脚本据网站侧 `study_index.js` → `manifest.json` 实算）。
 > 近况区提到的 **299** 指 **algomooc.com 全站动画内容总数**（含进阶题与专题，口径来自站内 `content-stats` 单一数据源），范围比本仓库已同步的 LeetCode 子集更大。
@@ -125,8 +85,7 @@
 
 ---
 
-<details>
-<summary><strong>🛠 维护者：同步与数据说明</strong>（点击展开 —— 普通读者可略过）</summary>
+🛠 维护者：同步与数据说明（点击展开 —— 普通读者可略过）
 
 ### 仓库和网站的关系
 
@@ -175,13 +134,9 @@ node tools/scripts/build-readme.js --write   # 把 README 数字段 + stats.json
 | `docs/assets/previews/` | README 使用的网站版动画预览 GIF |
 | `docs/notes/` · `problems/` | 早期题解文章、代码与动画素材 |
 
-</details>
-
 ---
 
 ## ⭐ Star 一下，陪它持续更新
-
-[![Star History Chart](https://api.star-history.com/svg?repos=MisterBooo/LeetCodeAnimation&type=Date)](https://star-history.com/#MisterBooo/LeetCodeAnimation&Date)
 
 这个项目从一张张手画动画走到今天，靠的是每一个 Star 的鼓励。
 如果它让你把某道题真正看懂了，**点个 Star** 就是对持续更新最实在的支持。

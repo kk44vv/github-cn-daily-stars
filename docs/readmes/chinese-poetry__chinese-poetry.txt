@@ -1,26 +1,4 @@
-<p align="center">
-  <a href="https://github.com/chinese-poetry/chinese-poetry">
-      <img src="https://avatars3.githubusercontent.com/u/30764933?s=200&v=4" alt="chinese-poetry">
-  </a>
-</p>
-
-<h2 align="center">chinese-poetry: 最全中文诗歌古典文集数据库</h2>
-
-<p align="center">
-  <a href="https://travis-ci.com/chinese-poetry/chinese-poetry" rel="nofollow">
-    <img height="28px" alt="Build Status" src="https://img.shields.io/travis/chinese-poetry/chinese-poetry?style=for-the-badge" style="max-width:100%;">
-  </a>
-  <a href="https://github.com/chinese-poetry/chinese-poetry/blob/master/LICENSE">
-    <img height="28px" alt="License" src="http://img.shields.io/badge/license-mit-blue.svg?style=for-the-badge" style="max-width:100%;">
-  </a>
-  <a href="https://github.com/chinese-poetry/chinese-poetry/graphs/contributors">
-    <img height="28px" alt="Contributors" src="https://img.shields.io/github/contributors/chinese-poetry/chinese-poetry.svg?style=for-the-badge" style="max-width:100%;">
-  </a>
-  <a href="https://www.patreon.com/jackeygao" rel="nofollow">
-    <img height="28px" alt="Patreon" src="https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3Djackeygao%26type%3Dpledges&style=for-the-badge" style="max-width:100%;">
-  </a>
-</p>
-
+chinese-poetry: 最全中文诗歌古典文集数据库
 
 最全的中华古典文集数据库，包含 5.5 万首唐诗、26 万首宋诗、2.1 万首宋词和其他古典文集。诗人包括唐宋两朝近 1.4 万古诗人，和两宋时期 1.5 千古词人。数据来源于互联网。
 
@@ -30,43 +8,19 @@
 
 ## 高频词分析图
 
-<details open>
-  <summary><b>宋词受欢迎的词牌名</b></summary>
+  宋词受欢迎的词牌名
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/jackeygao/chinese-poetry/master/images/ci_rhythmic_topK.png" alt="两宋喜欢的词牌名">
-</div>
-</details>
+  宋词高频词
 
-<details>
-  <summary><b>宋词高频词</b></summary>
-  <img src="https://raw.githubusercontent.com/jackeygao/chinese-poetry/master/images/ci_words_topK.png" alt="宋词高频词" style="max-width:100%;">
-</details>
+  宋词作者作品榜
 
-<details>
-  <summary><b>宋词作者作品榜</b></summary>
-  <img src="https://raw.githubusercontent.com/jackeygao/chinese-poetry/master/images/ci_author_topK.png" alt="宋词作者作品榜" style="max-width:100%;">
-</details>
+  唐诗高频词
 
-<details>
-  <summary><b>唐诗高频词</b></summary>
-  <img src="https://raw.githubusercontent.com/jackeygao/chinese-poetry/master/images/tang_text_topK.png" alt="唐诗高频词" style="max-width:100%;">
-</details>
+  唐诗作者作品榜
 
-<details>
-  <summary><b>唐诗作者作品榜</b></summary>
-  <img src="https://raw.githubusercontent.com/jackeygao/chinese-poetry/master/images/tang_author_topK.png" alt="唐诗作者作品榜" style="max-width:100%;">
-</details>
+  宋诗高频词
 
-<details>
-  <summary><b>宋诗高频词</b></summary>
-  <img src="https://raw.githubusercontent.com/jackeygao/chinese-poetry/master/images/song_text_topK.png" alt="宋诗高频词" style="max-width:100%;">
-</details>
-
-<details>
-  <summary><b>宋诗作者作品榜</b></summary>
-  <img src="https://raw.githubusercontent.com/jackeygao/chinese-poetry/master/images/song_author_topK.png" alt="宋诗作者作品榜" style="max-width:100%;">
-</details>
+  宋诗作者作品榜
 
 ## 数据集
 
@@ -81,7 +35,6 @@
 - [蒙学](./蒙学)
 - [纳兰性德诗集](./纳兰性德)
 - [御定全唐詩](./御定全唐詩)
-
 
 ## 贡献
 
@@ -101,15 +54,10 @@
 
 ### 贡献者
 
-<p align="center">
-<img src="https://opencollective.com/chinese-poetry/contributors.svg?width=890&button=false" alt="Contributors">
-</p>
-
 ## 案例展示
 
-<details>
-  <summary>案例展示</summary>
-  
+  案例展示
+
 - [中文诗歌主页](https://chinese-poetry.github.io)是一个基于浏览器的诗词网站，包含唐诗三百首、宋词三百首等文集。
 - [animalize](https://github.com/animalize) **/** [QuanTangshi](https://github.com/animalize/QuanTangshi)  *离线全唐诗 Android*
 - [justdark](https://github.com/justdark) **/** [pytorch-poetry-gen](https://github.com/justdark/pytorch-poetry-gen)  *a char-RNN based on pytorch*
@@ -121,12 +69,8 @@
 - [汉字之美](https://hz.xusenlin.com/) *汉字之美是一个方便查询的诗词网站，简洁干净，方便使用。*
 - [PaddlePaddle](https://github.com/PaddlePaddle) **/** [PaddleNLP](https://github.com/PaddlePaddle/PaddleNLP#%E4%BA%A4%E4%BA%92%E5%BC%8Fnotebook%E6%95%99%E7%A8%8B) *基于ERNIE-GEN(Transformer)的深度学习诗词生成，可自行修改逻辑来生成多种诗词风格。*
 - [Harold-y](https://github.com/Harold-y) **/** [chinese-poetry-db-web](https://github.com/Harold-y/chinese-poetry-db-web) *基于本仓库的MySQL DB整合 + 诗词Web端展示与检索*
-  
-</details>
 
 ## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=chinese-poetry/chinese-poetry&type=Date)](https://star-history.com/#chinese-poetry/chinese-poetry&Date)
 
 ## License
 

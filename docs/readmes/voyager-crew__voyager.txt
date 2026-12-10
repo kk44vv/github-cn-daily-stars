@@ -1,0 +1,217 @@
+Voyager
+  Make every AI chat yours.
+  Folders, a timeline, export and formula copy on Gemini, AI Studio, ChatGPT, Claude, DeepSeek and Kimi,each one a plugin. Yours can be one too: a few lines of JSON, no code.
+
+    Documentation ·
+    Install ·
+    Create mode ·
+    Discord
+
+    简体中文 •
+    繁體中文 •
+    日本語 •
+    Français •
+    Español •
+    Português •
+    Русский •
+    العربية •
+    한국어
+
+## How it works
+
+Voyager keeps three things apart.
+
+- **Sites.** One small file per site says where things are on its page: the sidebar, a message, the composer.
+- **Primitives.** Abilities Voyager ships once and runs anywhere: a timeline, folders, formula copy, diagrams, export.
+- **Plugins.** Plain JSON that points primitives and CSS at those places. Nothing in a plugin runs as code, and every change it makes comes off when you turn it off.
+
+So a site that redesigns its page needs one file fixed, and on ChatGPT, Claude, DeepSeek and Kimi that fix arrives from the plugin catalog without an extension update. A new site is one more file. And a plugin written once runs on every site it names.
+
+This is the core of a plugin that blurs the sidebar before you take a screenshot, on four sites:
+
+```json
+{
+  "matches": [
+    "https://gemini.google.com/*",
+    "https://chatgpt.com/*",
+    "https://claude.ai/*",
+    "https://chat.deepseek.com/*"
+  ],
+  "contributes": {
+    "styles": [{ "css": ".gv-shot-blur { filter: blur(6px) }" }],
+    "domOps": [
+      {
+        "op": "addClass",
+        "className": "gv-shot-blur",
+        "target": { "kind": "semantic", "key": "sidebar" }
+      }
+  }
+}
+```
+
+`sidebar` is a name, not a selector. Each site's file says what it means there.
+
+Voyager's own features are built the same way. The timeline, formula copy, quote reply, reading width and nearly everything else ship as official plugins on top of the same primitives. Folders on Gemini and AI Studio are the last piece still running as built-in code, and they are moving over too.
+
+## What you get
+
+| Feature                                                        | Gemini | AI Studio | ChatGPT | Claude | DeepSeek | Kimi |
+| -------------------------------------------------------------- | :----: | :-------: | :-----: | :----: | :------: | :--: |
+| [Folders](https://voyager.nagi.fun/en/guide/folders)           |   ✓    |     ✓     |    ✓    |   ✓    |    ✓     |  ✓   |
+| [Send key](https://voyager.nagi.fun/en/guide/send-behavior)    |   ✓    |     ✓     |    ✓    |   ✓    |    ✓     |  ✓   |
+| Visual effects (snow, rain, sakura)                            |   ✓    |     ✓     |    ✓    |   ✓    |    ✓     |  ✓   |
+| [Export](https://voyager.nagi.fun/en/guide/export)             |   ✓    |           |    ✓    |   ✓    |    ✓     |  ✓   |
+| [Quote reply](https://voyager.nagi.fun/en/guide/quote-reply)   |   ✓    |           |    ✓    |   ✓    |    ✓     |  ✓   |
+| Reading width and typography                                   |   ✓    |           |    ✓    |   ✓    |    ✓     |  ✓   |
+| [Formula copy](https://voyager.nagi.fun/en/guide/formula-copy) |   ✓    |     ✓     |    ✓    |   ✓    |    ✓     |      |
+| [Timeline](https://voyager.nagi.fun/en/guide/timeline)         |   ✓    |           |    ✓    |   ✓    |    ✓     |      |
+| Vim keys in the input box                                      |   ✓    |           |    ✓    |   ✓    |    ✓     |      |
+| Draft auto-save                                                |   ✓    |           |         |   ✓    |    ✓     |  ✓   |
+| [Diagrams](https://voyager.nagi.fun/en/guide/mermaid)          |   ✓    |           |    ✓    |        |          |      |
+| [Batch delete](https://voyager.nagi.fun/en/guide/batch-delete) |   ✓    |     ✓     |         |        |          |      |
+
+On every site, and on any other site you add, `localhost` included:
+
+- **[Prompt library](https://voyager.nagi.fun/en/guide/prompts)**: one library that follows you, here inside [DeepSeek Harness](https://voyager.nagi.fun/en/guide/deepseek-harness).
+- **[Cloud sync](https://voyager.nagi.fun/en/guide/cloud-sync)**: folders and prompts through Google Drive, or iCloud on Safari.
+
+Gemini also gets [Deep Research export](https://voyager.nagi.fun/en/guide/deep-research), [watermark-free images](https://voyager.nagi.fun/en/guide/nanobanana), [forks](https://voyager.nagi.fun/en/guide/fork), [context sync](https://voyager.nagi.fun/en/guide/context-sync), a [default model](https://voyager.nagi.fun/en/guide/default-model) and a [Markdown fix](https://voyager.nagi.fun/en/guide/markdown-fix). The full table, with every plugin, is on the [plugins page](https://voyager.nagi.fun/en/guide/plugins).
+
+> During the February 18 Gemini incident, when some users could no longer open their past chats, Voyager users still had them in their folders.
+
+## Make it yours
+
+A plugin you write lives only in your browser and needs no pull request.
+
+- **Say it on the page.** In the Voyager panel's **Create** tab, write one sentence and choose **Create on this page**. The site's AI writes the plugin, and Voyager offers **Preview and install** under its reply. [Create mode](https://voyager.nagi.fun/en/guide/create-mode)
+- **Ask the AI you are chatting with.** In the popup's **My creations** card, write one sentence and choose **Copy for this chat**. Paste it into the chat; Voyager checks the reply and shows what it changes before you import it.
+- **Hand it to a coding agent.** **Copy for a local agent** gives Claude Code, Codex or Cursor your request and the skill at `https://voyager.nagi.fun/skills/write-voyager-plugin/SKILL.md`.
+- **Write it by hand.** `npx create-voyager-plugin@latest init my-plugin --site claude`, then `check` runs the same checks as the import.
+
+A plugin cannot run scripts, load anything from the network or read what your messages say. [What a plugin can do](https://voyager.nagi.fun/en/guide/write-a-plugin#what-a-plugin-can-do)
+
+---
+
+## Privacy
+
+No server receives your chats, and there are no analytics. The requests Voyager makes on its own:
+
+- **Online updates**: page-matching data for the current site from `voyager.nagi.fun`, sent without cookies, account or page content. Has its own switch in the popup.
+- **Remote announcements**: public notices from this repository on GitHub, with their own switch.
+- **Tools you turn on**: cloud sync talks to your own Google Drive or iCloud; Context Sync and the CLI bridge talk only to `127.0.0.1`, your own computer.
+
+The [privacy policy](https://voyager.nagi.fun/en/privacy) lists each request in full.
+
+## Install
+
+> [!NOTE]
+> On Gemini for Enterprise, only the prompt library runs.
+
+  Edge users: Voyager is still maintained on Edge Add-ons for users who need Edge on mobile or tablet. If review is delayed, Chrome Web Store and GitHub manual packages remain available.
+
+For **manual installation** or **development builds**, please refer to the [Installation Guide](https://voyager.nagi.fun/en/guide/installation).
+
+---
+
+## Support this project
+
+If Voyager makes your life easier, consider buying me a coffee. It helps keep the updates coming! Sponsors will be featured in our Special Thanks section. ❤️
+
+  Or support via WeChat / Alipay / Afdian:
+
+        WeChat Pay
+
+        Alipay
+
+        Afdian
+
+---
+
+## Community
+
+      Follow for Updates
+      Get the latest updates.
+
+      Join the Community
+      Chat with other users, share prompts, and get help.
+
+---
+
+## Contributing
+
+We welcome contributions! Whether you want to report bugs, suggest features, improve documentation, or submit code:
+
+- **Issues**: Reproducible bugs only — use the [bug report](https://github.com/voyager-crew/voyager/issues/new?template=bug_report.yml) template
+- **Discussions**: [Feature requests, ideas, and questions](https://github.com/voyager-crew/voyager/discussions) — not Issues
+- **Pull Requests**: Check out [CONTRIBUTING.md](./.github/CONTRIBUTING.md) for guidelines
+
+Development Setup
+
+```bash
+# Install dependencies (the scripts run on Bun; CI uses Bun 1.3.12)
+bun i
+
+# Development mode (with auto-reload)
+bun run dev:chrome   # Chrome & Chromium browsers
+bun run dev:firefox  # Firefox
+bun run dev:safari   # Safari (requires macOS)
+
+# Production builds
+bun run build:chrome   # Chrome
+bun run build:edge     # Edge package (separate)
+bun run build:firefox  # Firefox
+bun run build:safari   # Safari
+bun run build:all      # Chrome + Firefox + Safari
+```
+
+**Safari Development**: Run `bun run build:safari`, then open the tracked Xcode project under `Voyager/`.
+
+Thank you for helping make Voyager better! ❤️
+
+### Thanks
+
+Special thanks to all contributors for their contributions to Voyager ❤️
+
+---
+
+## Credits
+
+> Voyager is a small side project. I'd rather spend time building things that help people than building migration paths designed to pull users away from other extensions.
+
+- **[ChatGPT Conversation Timeline](https://github.com/Reborn14/chatgpt-conversation-timeline)** - The original timeline navigation extension for ChatGPT that inspired this project.
+
+- **[gemini-watermark-remover](https://github.com/journey-ad/gemini-watermark-remover) / [GeminiWatermarkTool](https://github.com/allenk/GeminiWatermarkTool)** - Image Refinement is adapted from these projects. Third-party MIT notices are retained in [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
+
+- **[Gemini Helper](https://greasyfork.org/scripts/558318-gemini-helper)** - The default-model locking logic includes interaction ideas adapted from Gemini Helper, credited in its source.
+
+- **[cordis](https://github.com/cordiverse/cordis)** - The plugin runtime's side-effect ledger (`PluginScope`) borrows its effect/disposal lifecycle design from cordis's fiber model.
+
+## Ecosystem
+
+Projects inspired by Voyager:
+
+If your project is inspired by Voyager, forked from it, or built on top of it, share it in [Discussions](https://github.com/voyager-crew/voyager/discussions) and we'll add it here.
+
+- **[DeepSeek Voyager](https://github.com/Azurboy/deepseek-voyager)** - A fork of Voyager adapted for DeepSeek, bringing timeline navigation and chat management to DeepSeek users!
+
+- **[claude-nexus](https://github.com/Qiuner/claude-nexus)** - A Claude.ai enhancement extension inspired by Voyager, featuring timeline navigation, folder management, prompt library and more, with full prompt import/export compatibility with Voyager!
+
+- **[Better_Doubao](https://github.com/Rex16200513/Better_Doubao)** - An advanced browser extension supercharging Doubao with enhanced navigation, organization, and productivity features.
+
+- **[DeepSeek Enhancer](https://github.com/dlshuangchenyue1210/DeepSeek-Enhancer)** - A Voyager-inspired enhancement extension for the DeepSeek web app, offering multi-level folders, chat export, formula copy, data backup, and more.
+
+- **[Voyager Lite](https://github.com/Carleo10032/voyager-lite)** - A lightweight, unofficial derivative of Voyager focused on timeline navigation and background effects for ChatGPT, Claude, Gemini, and Grok.
+
+---
+
+## License
+
+Voyager is licensed under **GPL-3.0**.
+Third-party MIT notices for Image Refinement-related code and assets are retained in [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
+
+Gemini is a trademark of Google LLC. Claude is a trademark of Anthropic, PBC. ChatGPT is a trademark of OpenAI, Inc. Kimi is a trademark of Moonshot AI. Voyager is an independent project and is not affiliated with, endorsed by, or sponsored by any of these companies.
+
+---
+
+  Made with ❤️ by Jesse Zhang
+  GPLv3 License © 2026

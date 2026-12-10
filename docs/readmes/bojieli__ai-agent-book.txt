@@ -1,8 +1,5 @@
 # 深入理解 AI Agent：设计原理与工程实践
 
-[![PDF](https://img.shields.io/badge/PDF-%E4%B8%8B%E8%BD%BD-success.svg)](#-电子书) [![在线阅读](https://img.shields.io/badge/🌐_在线阅读-bojieli.github.io-success?style=flat-square)](https://bojieli.github.io/ai-agent-book/astro/) [![Stars](https://img.shields.io/github/stars/bojieli/ai-agent-book?style=social)](https://github.com/bojieli/ai-agent-book) [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE) [![Languages](https://img.shields.io/badge/翻译-16%20种%20语言-informational.svg)](#-电子书)
-[![Trending GitHub Project of the Day](https://img.shields.io/badge/GitHub%20Trending-Project%20of%20the%20Day-orange?logo=github)](https://github.com/trending)
-
 **中文** ← 当前 · [English](docs/en/README.md) · [Español](docs/es/README.md) · [Bahasa Indonesia](docs/id/README.md) · [العربية](docs/ar/README.md) · [繁體中文（台灣）](docs/zh-TW/README.md) · [Русский](docs/ru/README.md) · [Tiếng Việt](docs/vi/README.md) · [தமிழ்](docs/ta/README.md) · [日本語](docs/ja/README.md) · [Türkçe](docs/tr/README.md) · [한국어](docs/ko/README.md) · [Magyar](docs/hu/README.md) · [עברית](README.he.md) · [Português (Brasil)](README.ptbr.md) · [Монгол](book-mn/README.md)
 
 > 📥 **[下载 PDF / EPUB](#-电子书)**（推荐）— 推荐使用 PDF / EPUB 离线阅读，排版最佳；也可[在线阅读](https://bojieli.github.io/ai-agent-book/astro/)（支持多语言切换、章节折叠、高亮与笔记，每次推送自动更新）。
@@ -47,8 +44,7 @@
 
 中文正文源码位于 [`book/`](book/)；英文/西班牙语/印度尼西亚语/阿拉伯语/繁體中文（台灣）/俄语/泰米尔/越南语/日语/土耳其语/韩语/匈牙利语/希伯来语/葡萄牙语（巴西）/蒙古语版本为社区贡献（可能滞后于中文原版），分别位于 [`book-en/`](book-en/)、[`book-es/`](book-es/)、[`book-id/`](book-id/)、[`book-ar/`](book-ar/)、[`book-zhtw/`](book-zhtw/)、[`book-ru/`](book-ru/)、[`book-ta/`](book-ta/)、[`book-vi/`](book-vi/)、[`book-ja/`](book-ja/)、[`book-tr/`](book-tr/)、[`book-ko/`](book-ko/)、[`book-hu/`](book-hu/)、[`book-he/`](book-he/)、[`book-ptbr/`](book-ptbr/)、[`book-mn/`](book-mn/)。
 
-<details>
-<summary><b>🔧 想自行编译 PDF / EPUB？</b>（PDF 需 pandoc / xelatex / ElegantBook）</summary>
+🔧 想自行编译 PDF / EPUB？（PDF 需 pandoc / xelatex / ElegantBook）
 
 - **EPUB**：使用统一的构建脚本，详情请参阅 [EPUB 构建说明](EPUB.md)
 - **正文源码**：`book/introduction.md`（引言）、`book/chapter1.md` ~ `book/chapter10.md`（第一至第十章）、`book/afterword.md`（后记）
@@ -59,8 +55,6 @@
   ```
 
   图表以 SVG 文件存于 `book/images/`，编译时直接使用；排版细节见 `book/preamble.tex` 与 `book/*.lua`。
-
-</details>
 
 ## 📑 内容速览（第 1–10 章）
 
@@ -124,27 +118,27 @@ uv run python chapter1/context/main.py
 
 | 平台 | 链接 | 特色 | 访问节点 |
 | --- | --- | --- | --- |
-| **Kimi**（月之暗面） | <https://platform.moonshot.cn/> | Kimi 系列，Coding、Agent 能力强 | 中国大陆 |
-| **智谱 GLM** | <https://open.bigmodel.cn/> | GLM-5.2 等，Coding、Agent 能力强 | 中国大陆 |
-| **Siliconflow** | <https://siliconflow.cn/> | 各种开源模型（DeepSeek、Qwen 等），中国大陆访问速度快 | 中国大陆 |
-| **DeepSeek** | <https://platform.deepseek.com/> | DeepSeek 官方 API | 全球 + 中国大陆 |
-| **API Route** | <https://www.api-route.com/> | 通过 OpenAI 兼容接口访问多种模型；使用 `--provider api_route` 和 `API_ROUTE_API_KEY`，模型 ID 以[当前目录](https://www.api-route.com/pricing)为准 | 全球 |
-| **Atlas Cloud** | <https://www.atlascloud.ai/> | 通过 OpenAI 兼容接口访问多个厂商的模型 | 全球 |
-| **Runcrate** | <https://runcrate.ai/> | 通过 OpenAI 兼容接口访问开源权重模型（DeepSeek、Qwen、GLM、Kimi 等） | 全球 |
-| **Opper** | <https://opper.ai/> | 欧盟托管的 AI 网关，通过一个 OpenAI 兼容接口访问 50+ 厂商的 700+ 模型 | 全球 |
-| **MartLLM** | <https://martllm.com/> | 一个 Key 通过 OpenAI 兼容接口访问多个厂商的模型（DeepSeek、Qwen、GPT、Claude、Gemini 等），按量预付 | 全球 |
-| **Cheaper Inference** | <https://cheaperinference.com/> | 通过 OpenAI 兼容接口访问 GPT、Claude、Gemini、DeepSeek、GLM 等模型。 | 全球 |
-| **WorldRouter** | <https://www.worldrouter.ai/> | 一个 Key 通过 OpenAI 兼容接口访问 Claude、GPT、Gemini、DeepSeek、Kimi、GLM 等模型，按量计费 | 全球 |
-| **onomeo** | <https://onomeo.com/> | 一个 Key 通过 OpenAI 兼容接口访问 Claude、GPT、Gemini、DeepSeek 等模型，另有免费模型，按量计费 | 全球 |
-| **TeamoRouter** | <https://teamorouter.com/> | 一个 Key 通过 OpenAI 兼容接口访问 Claude、GPT、Gemini、DeepSeek、GLM、Kimi、Qwen 等模型，按量预付，支持银行卡、微信、支付宝和 USDT | 全球 |
-| **Straitly** | <https://straitly.ai/> | 一个 Key 通过 OpenAI 兼容接口访问 100+ 模型（Claude、GPT、Gemini、Grok、DeepSeek 等），按 token 预付费，无订阅 | 全球 |
-| **LLMTR** | <https://llmtr.com/> | 一个 Key 通过 OpenAI 兼容接口访问多个厂商的模型（Qwen、Mistral 等），按 token 预付费 | 全球 |
-| **Morse** | <https://trymorse.ai/inference> | 一个 Key 通过 OpenAI 兼容接口访问 DeepSeek、GLM、Qwen、Kimi、Gemma 等开源权重模型 | 全球 |
-| **Impact Relay** | <https://impact-relay.com/> | 一个 Key 通过 OpenAI 兼容接口访问 GPT、Claude、Gemini、Grok 等模型，另有免费模型，按 token 预付费 | 全球 |
-| **TopxAI** | <https://api.topxai.xyz/> | 一个 Key 通过 OpenAI 兼容接口访问 TopxAI 的模型（topx-pip、topx-arc、topx-orb），预付余额或月度套餐 | 全球 |
-| **Lunomi** | <https://lunomi.io/> | 通过 OpenAI 兼容接口访问开源权重模型（DeepSeek V4.1 Flash、Qwen4 35B-A3B 的无审查版本），按量预付费 | 全球 |
+| **Kimi**（月之暗面） |  | Kimi 系列，Coding、Agent 能力强 | 中国大陆 |
+| **智谱 GLM** |  | GLM-5.2 等，Coding、Agent 能力强 | 中国大陆 |
+| **Siliconflow** |  | 各种开源模型（DeepSeek、Qwen 等），中国大陆访问速度快 | 中国大陆 |
+| **DeepSeek** |  | DeepSeek 官方 API | 全球 + 中国大陆 |
+| **API Route** |  | 通过 OpenAI 兼容接口访问多种模型；使用 `--provider api_route` 和 `API_ROUTE_API_KEY`，模型 ID 以[当前目录](https://www.api-route.com/pricing)为准 | 全球 |
+| **Atlas Cloud** |  | 通过 OpenAI 兼容接口访问多个厂商的模型 | 全球 |
+| **Runcrate** |  | 通过 OpenAI 兼容接口访问开源权重模型（DeepSeek、Qwen、GLM、Kimi 等） | 全球 |
+| **Opper** |  | 欧盟托管的 AI 网关，通过一个 OpenAI 兼容接口访问 50+ 厂商的 700+ 模型 | 全球 |
+| **MartLLM** |  | 一个 Key 通过 OpenAI 兼容接口访问多个厂商的模型（DeepSeek、Qwen、GPT、Claude、Gemini 等），按量预付 | 全球 |
+| **Cheaper Inference** |  | 通过 OpenAI 兼容接口访问 GPT、Claude、Gemini、DeepSeek、GLM 等模型。 | 全球 |
+| **WorldRouter** |  | 一个 Key 通过 OpenAI 兼容接口访问 Claude、GPT、Gemini、DeepSeek、Kimi、GLM 等模型，按量计费 | 全球 |
+| **onomeo** |  | 一个 Key 通过 OpenAI 兼容接口访问 Claude、GPT、Gemini、DeepSeek 等模型，另有免费模型，按量计费 | 全球 |
+| **TeamoRouter** |  | 一个 Key 通过 OpenAI 兼容接口访问 Claude、GPT、Gemini、DeepSeek、GLM、Kimi、Qwen 等模型，按量预付，支持银行卡、微信、支付宝和 USDT | 全球 |
+| **Straitly** |  | 一个 Key 通过 OpenAI 兼容接口访问 100+ 模型（Claude、GPT、Gemini、Grok、DeepSeek 等），按 token 预付费，无订阅 | 全球 |
+| **LLMTR** |  | 一个 Key 通过 OpenAI 兼容接口访问多个厂商的模型（Qwen、Mistral 等），按 token 预付费 | 全球 |
+| **Morse** |  | 一个 Key 通过 OpenAI 兼容接口访问 DeepSeek、GLM、Qwen、Kimi、Gemma 等开源权重模型 | 全球 |
+| **Impact Relay** |  | 一个 Key 通过 OpenAI 兼容接口访问 GPT、Claude、Gemini、Grok 等模型，另有免费模型，按 token 预付费 | 全球 |
+| **TopxAI** |  | 一个 Key 通过 OpenAI 兼容接口访问 TopxAI 的模型（topx-pip、topx-arc、topx-orb），预付余额或月度套餐 | 全球 |
+| **Lunomi** |  | 通过 OpenAI 兼容接口访问开源权重模型（DeepSeek V4.1 Flash、Qwen4 35B-A3B 的无审查版本），按量预付费 | 全球 |
 | **Krill AI** | [www.krill-code.com](https://www.krill-code.com/register?invite=Q8D3L35725) | 一站式访问全球及国内主流模型（OpenAI、Claude、Gemini、Grok、Kimi、GLM、DeepSeek、Qwen、Minimax） | 全球 + 中国大陆 |
-| **OpenRouter** | <https://openrouter.ai/> | 一站式访问全球及国内主流模型（GPT、Claude、Gemini、Kimi、GLM、DeepSeek、Qwen 等） | 全球 |
+| **OpenRouter** |  | 一站式访问全球及国内主流模型（GPT、Claude、Gemini、Kimi、GLM、DeepSeek、Qwen 等） | 全球 |
 
 ## ❓ 常见问题
 
@@ -187,8 +181,7 @@ Krill 为本书读者提供特别优惠：使用[此链接](https://www.krill-co
 
 ### 一键克隆脚本
 
-<details>
-<summary><b>🔧 展开克隆命令</b>（共 23 个 checkout：22 个实验映射 + 1 个辅助 cookbook）</summary>
+🔧 展开克隆命令（共 23 个 checkout：22 个实验映射 + 1 个辅助 cookbook）
 
 ```bash
 # 第 6 章 · GUI 与机器人外部复现轨道
@@ -225,8 +218,6 @@ git clone https://github.com/joonspk-research/generative_agents.git chapter10/ge
 
 > 上述九个当前缺失的 checkout（8-3、8-4、8-16、8-14 的 SandboxFusion、6-11/6-13 共用的 XLeRobot、6-12/6-13 的 RoboCrew、6-15 的 `lerobot-sim2real`、第 10 章固定并发基线、10-5）也已固定到不可变 SHA；命令会 detached checkout 并用 `rev-parse HEAD` 做相等性校验。第 10 章 `use-computer-while-calling` 已发展为独立维护的 [19PINE-AI/TalkAct](https://github.com/19PINE-AI/TalkAct)。源码存在或安装成功都不是实验完成声明。
 
-</details>
-
 ## 🤝 贡献
 
 本书与配套代码全部开源，非常欢迎社区通过 Pull Request 参与共建：
@@ -245,46 +236,12 @@ git clone https://github.com/joonspk-research/generative_agents.git chapter10/ge
 
 感谢所有为本书贡献内容、代码、翻译和修正的贡献者！点击头像即可访问他们的 GitHub 主页，也欢迎你加入。
 
-<!-- CONTRIBUTORS: GitHub contributors for bojieli/ai-agent-book, plus translators credited above. -->
-<p>
-  <a href="https://github.com/bojieli"><img src="https://avatars.githubusercontent.com/u/1421793?v=4&amp;s=128" width="64" height="64" alt="@bojieli" title="@bojieli" /></a>
-  <a href="https://github.com/santhreal"><img src="https://avatars.githubusercontent.com/u/64453045?v=4&amp;s=128" width="64" height="64" alt="@santhreal" title="@santhreal" /></a>
-  <a href="https://github.com/whanyu1212"><img src="https://avatars.githubusercontent.com/u/107110503?v=4&amp;s=128" width="64" height="64" alt="@whanyu1212" title="@whanyu1212" /></a>
-  <a href="https://github.com/thejesh23"><img src="https://avatars.githubusercontent.com/u/35212698?v=4&amp;s=128" width="64" height="64" alt="@thejesh23" title="@thejesh23" /></a>
-  <a href="https://github.com/apps/github-actions"><img src="https://avatars.githubusercontent.com/in/15368?v=4&amp;s=128" width="64" height="64" alt="@github-actions[bot]" title="@github-actions[bot]" /></a>
-  <a href="https://github.com/jojixyz666"><img src="https://avatars.githubusercontent.com/u/45513573?v=4&amp;s=128" width="64" height="64" alt="@jojixyz666" title="@jojixyz666" /></a>
-  <a href="https://github.com/ranxi2001"><img src="https://avatars.githubusercontent.com/u/77790009?v=4&amp;s=128" width="64" height="64" alt="@ranxi2001" title="@ranxi2001" /></a>
-  <a href="https://github.com/JeongJaeSoon"><img src="https://avatars.githubusercontent.com/u/53788601?v=4&amp;s=128" width="64" height="64" alt="@JeongJaeSoon" title="@JeongJaeSoon" /></a>
-  <a href="https://github.com/phaethix"><img src="https://avatars.githubusercontent.com/u/53891741?v=4&amp;s=128" width="64" height="64" alt="@phaethix" title="@phaethix" /></a>
-  <a href="https://github.com/tanapok"><img src="https://avatars.githubusercontent.com/u/25226381?v=4&amp;s=128" width="64" height="64" alt="@tanapok" title="@tanapok" /></a>
-  <a href="https://github.com/ady-ai"><img src="https://avatars.githubusercontent.com/u/270399566?v=4&amp;s=128" width="64" height="64" alt="@ady-ai" title="@ady-ai" /></a>
-  <a href="https://github.com/WeZZard"><img src="https://avatars.githubusercontent.com/u/960509?v=4&amp;s=128" width="64" height="64" alt="@WeZZard" title="@WeZZard" /></a>
-  <a href="https://github.com/Cyan95"><img src="https://avatars.githubusercontent.com/u/25197295?v=4&amp;s=128" width="64" height="64" alt="@Cyan95" title="@Cyan95" /></a>
-  <a href="https://github.com/RichieMccaw"><img src="https://avatars.githubusercontent.com/u/15827631?v=4&amp;s=128" width="64" height="64" alt="@RichieMccaw" title="@RichieMccaw" /></a>
-  <a href="https://github.com/xiaoaozz"><img src="https://avatars.githubusercontent.com/u/104616274?v=4&amp;s=128" width="64" height="64" alt="@xiaoaozz" title="@xiaoaozz" /></a>
-  <a href="https://github.com/mackt"><img src="https://avatars.githubusercontent.com/u/103027852?v=4&amp;s=128" width="64" height="64" alt="@mackt" title="@mackt" /></a>
-  <a href="https://github.com/HiAsh02"><img src="https://avatars.githubusercontent.com/u/195555098?v=4&amp;s=128" width="64" height="64" alt="@HiAsh02" title="@HiAsh02" /></a>
-  <a href="https://github.com/shao-shuai"><img src="https://avatars.githubusercontent.com/u/28980017?v=4&amp;s=128" width="64" height="64" alt="@shao-shuai" title="@shao-shuai" /></a>
-  <a href="https://github.com/jackiesre721"><img src="https://avatars.githubusercontent.com/u/8868514?v=4&amp;s=128" width="64" height="64" alt="@jackiesre721" title="@jackiesre721" /></a>
-  <a href="https://github.com/jinzcdev"><img src="https://avatars.githubusercontent.com/u/33695160?v=4&amp;s=128" width="64" height="64" alt="@jinzcdev" title="@jinzcdev" /></a>
-  <a href="https://github.com/toanalien"><img src="https://avatars.githubusercontent.com/u/5405744?v=4&amp;s=128" width="64" height="64" alt="@toanalien" title="@toanalien" /></a>
-  <a href="https://github.com/memisemre"><img src="https://avatars.githubusercontent.com/u/113227617?v=4&amp;s=128" width="64" height="64" alt="@memisemre" title="@memisemre" /></a>
-  <a href="https://github.com/FourWindff"><img src="https://avatars.githubusercontent.com/u/143734617?v=4&amp;s=128" width="64" height="64" alt="@FourWindff" title="@FourWindff" /></a>
-  <a href="https://github.com/a00012025"><img src="https://avatars.githubusercontent.com/u/12824216?v=4&amp;s=128" width="64" height="64" alt="@a00012025" title="@a00012025" /></a>
-  <a href="https://github.com/xhhhz"><img src="https://avatars.githubusercontent.com/u/148038281?v=4&amp;s=128" width="64" height="64" alt="@xhhhz" title="@xhhhz" /></a>
-  <a href="https://github.com/Rainbow-prince"><img src="https://avatars.githubusercontent.com/u/114672227?v=4&amp;s=128" width="64" height="64" alt="@Rainbow-prince" title="@Rainbow-prince" /></a>
-  <a href="https://github.com/tigercosmos"><img src="https://avatars.githubusercontent.com/u/18013815?v=4&amp;s=128" width="64" height="64" alt="@tigercosmos" title="@tigercosmos" /></a>
-  <a href="https://github.com/zimo-xiao-zheng"><img src="https://avatars.githubusercontent.com/u/294220494?v=4&amp;s=128" width="64" height="64" alt="@zimo-xiao-zheng" title="@zimo-xiao-zheng" /></a>
-  <a href="https://github.com/tortrixx"><img src="https://avatars.githubusercontent.com/u/182950992?v=4&amp;s=128" width="64" height="64" alt="@tortrixx" title="@tortrixx" /></a>
-  <a href="https://github.com/ui99ru"><img src="https://avatars.githubusercontent.com/u/216850424?v=4&amp;s=128" width="64" height="64" alt="@ui99ru" title="@ui99ru" /></a>
-  <a href="https://github.com/ilkruglov"><img src="https://avatars.githubusercontent.com/u/231545904?v=4&amp;s=128" width="64" height="64" alt="@ilkruglov" title="@ilkruglov" /></a>
-  <a href="https://github.com/MarvinSunnnn"><img src="https://avatars.githubusercontent.com/u/136772096?v=4&amp;s=128" width="64" height="64" alt="@MarvinSunnnn" title="@MarvinSunnnn" /></a>
-  <a href="https://github.com/khalilurrrahmanridoykhan"><img src="https://avatars.githubusercontent.com/u/114473324?v=4&amp;s=128" width="64" height="64" alt="@khalilurrrahmanridoykhan" title="@khalilurrrahmanridoykhan" /></a>
-  <a href="https://github.com/joonion"><img src="https://avatars.githubusercontent.com/u/312419?v=4&amp;s=128" width="64" height="64" alt="@joonion" title="@joonion" /></a>
-  <a href="https://github.com/leofn"><img src="https://avatars.githubusercontent.com/u/10790532?v=4&amp;s=128" width="64" height="64" alt="@leofn" title="@leofn" /></a>
-  <a href="https://github.com/TommyHuang2025"><img src="https://avatars.githubusercontent.com/u/219638197?v=4&amp;s=128" width="64" height="64" alt="@TommyHuang2025" title="@TommyHuang2025" /></a>
-  <a href="https://github.com/devpowerpro"><img src="https://avatars.githubusercontent.com/u/13460009?v=4&amp;s=128" width="64" height="64" alt="@devpowerpro" title="@devpowerpro" /></a>
-  <a href="https://github.com/xiezhidao"><img src="https://avatars.githubusercontent.com/u/12536489?v=4&amp;s=128" width="64" height="64" alt="@xiezhidao" title="@xiezhidao" /></a>
-  <a href="https://github.com/umutc"><img src="https://avatars.github
+[查看 GitHub 上的全部贡献记录 →](https://github.com/bojieli/ai-agent-book/graphs/contributors)
 
-<!-- README_TRUNCATED -->
+## 📄 许可证
+
+本项目采用 [Apache License 2.0](LICENSE) 开源许可证，详见 [`LICENSE`](LICENSE) 文件。部分子项目可能包含各自的许可证信息，请以子项目中的说明为准。
+
+## ⭐ Star History
+
+由 [`scripts/gen_star_history.py`](scripts/gen_star_history.py) 生成，[GitHub Actions](.github/workflows/star-history.yml) 每日自动更新 · 点击图片查看实时数据

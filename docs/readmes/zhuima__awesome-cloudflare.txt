@@ -1,0 +1,167 @@
+Awesome Cloudflare
+
+本仓库只收录基于Cloudflare的开源工具，为独立开发者早期摸索期提供一个省心省时的工具集，持续整理中……
+
+[中文](./README.md) / [English](./README-EN.md) / [Español](./README-ES.md) / [Deutsch](./README-DE.md)
+
+#
+
+>
+
+被称为赛博菩萨的 Cloudflare 提供内容交付网络 （CDN） 服务、DDoS 缓解、互联网安全和分布式域名服务器 （DNS） 服务，位于访问者和 Cloudflare 用户的托管提供商之间，充当网站的反向代理。
+
+**收录标准：**
+
+- 帮助但不限于独立开发者提升开发效率
+- 帮助但不限于独立开发者降低成本
+- 足够简单便捷
+
+欢迎提 pr 和 issues 更新。 部署或操作过程中有任何问题可以提issue或者私信咨询～
+
+## 在线版本
+
+[Awesome Cloudflare 在线导航](https://cloudflare.chuhai.tools)
+
+## 群组
+
+[一个群](https://t.me/indiehackertools)
+
+## Contents
+
+- [在线版本](#在线版本)
+- [群组](#群组)
+- [Contents](#contents)
+- [图床](#图床)
+- [邮箱](#邮箱)
+- [博客](#博客)
+- [脚手架](#脚手架)
+- [短链](#短链)
+- [网站分析](#网站分析)
+- [隧道](#隧道)
+- [加速](#加速)
+- [文件分享](#文件分享)
+- [对象存储](#对象存储)
+- [测速](#测速)
+- [监控](#监控)
+- [开发者工具](#开发者工具)
+- [文章](#文章)
+- [其他](#其他)
+- [教程](#教程)
+- [Contributors](#contributors)
+- [Star History](#star-history)
+
+## 图床
+
+| 名称                                                                                | 特性                                                                                                                                                                                          | 在线地址                      | 状态     |
+| ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- | -------- |
+| [Telegraph-Image-Hosting](https://github.com/missuo/Telegraph-Image-Hosting)        | 使用 Telegraph 构建免费图像托管                                                                                                                                                               |                               | 不再维护 |
+| [cf-image-hosting](https://github.com/ifyour/cf-image-hosting)                      | 在 Telegraph 上免费无限制地托管图像，部署在 Cloudflare 上。                                                                                                                                   |  | 维护中   |
+| [img-mom](https://github.com/beilunyang/img-mom)                                    | 基于 Cloudflare Workers 运行时构建, 轻量使用完全免费，支持多种图床（Telegram/Cloudfalre R2/Backblaze B2, 更多图床正在支持中），快速部署。使用 Wrangler 可快速实现自部署                       |                               | 维护中   |
+| [workers-image-hosting](https://github.com/iiop123/workers-image-hosting)           | 基于cloudflare workers数据存储于KV的图床                                                                                                                                                      |                               | 维护中   |
+| [Telegraph-Image](https://github.com/cf-pages/Telegraph-Image)                      | 免费图片托管解决方案，Flickr/imgur 替代品。使用 Cloudflare Pages 和 Telegraph。                                                                                                               |      | 维护中   |
+| [cloudflare-worker-image](https://github.com/ccbikai/cloudflare-worker-image)       | 使用 Cloudflare Worker 处理图片, 依赖 Photon，支持缩放、剪裁、水印、滤镜等功能。                                                                                                              |                               | 维护中   |
+| [tgState](https://github.com/csznet/tgState)                                        | 使用Telegram作为存储的外链系统，不限制大小和格式。                                                                                                                                            |   | 维护中   |
+| [telegraph-Image](https://github.com/x-dr/telegraph-Image)                          | 一个图床。                                                                                                                                                                                    |      | 维护中   |
+| [roim-picx](https://github.com/roimdev/roim-picx)                                   | 基于CloudFlare Pages和R2实现的免费图床。                                                                                                                                                      |                               | 维护中   |
+| [CloudFlare-ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed)                | 基于Cloudflare Worker技术栈的免费图床，具有美观、易用的现代化前端，支持Cloudflare, Docker等部署方式，支持Telegram, Discord, S3, R2, Huggingface, Webdav等多个存储渠道，不限制文件格式和大小。 |   | 维护中   |
+| [imgUU](https://github.com/yestool/imgUU)                                           | 一个基于Cloudflare D1和R2构建的免费图片上传应用Github登陆管理。                                                                                                                               |           | 维护中   |
+| [cloudflare-r2-telegram-bot](https://github.com/xinycai/cloudflare-r2-telegram-bot) | 基于cloudflare worker与R2存储桶的图床机器人。                                                                                                                                                 |                               | 维护中   |
+| [PixR2](https://github.com/WangQueXL/PixR2)                                         | 基于 Cloudflare Workers + R2 的多入口图床与图片管理平台                                                                                                                                       |                               | 维护中   |
+
+## 邮箱
+
+| 名称                                                                              | 特性                                                                                                                                                                                                                                                                               | 在线地址                | 状态   |
+| --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- | ------ |
+| [vmail](https://github.com/oiov/vmail)                                            | 📫 Open source temporary email tool. 开源临时邮箱工具，支持收发邮件。                                                                                                                                                                                                               |     | 维护中 |
+| [smail](https://github.com/akazwz/smail)                                          | 临时邮箱服务                                                                                                                                                                                                                                                                       |      | 维护中 |
+| [Email.ML](https://email.ml/)                                                     | 一个运行在 Cloudflare 网络中的临时邮箱                                                                                                                                                                                                                                             |                         | 未开源 |
+| [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | 使用 cloudflare 免费服务，搭建临时邮箱，D1 作为数据库，带有前端及后端，支持多国语言及自动回复功能，支持附件 IMAP SMTP                                                                                                                                                              |  | 维护中 |
+| [mail2telegram](https://github.com/TBXark/mail2telegram)                          | 这是一个基于 Cloudflare Email Routing Worker 的 Telegram Bot，可以将电子邮件转换为 Telegram 消息。您可以将任何前缀的收件人的电子邮件转发到 Bot，然后将创建一个具有无限地址的临时邮箱 Bot。                                                                                         |                         | 维护中 |
+| [AuthInbox](https://github.com/TooonyChen/AuthInbox)                              | 一个自建的开源多邮箱验证码的接码平台，基于 Cloudflare 的免费服务。它可以自动处理收到的邮件，提取验证码或链接，并将其存储在数据库中。管理员可以通过一个用户友好的网页界面轻松查看提取的信息。AuthInbox 还支持通过 Bark 进行实时通知，使其成为一个全面且省心的邮件认证管理解决方案。 |                         | 维护中 |
+| [moemail](https://github.com/beilunyang/moemail)                                  | MoeMail - 基于 NextJS + Cloudflare 技术栈构建的可爱临时邮箱服务 。                                                                                                                                                                                                                 |    | 维护中 |
+| [zmail](https://github.com/zaunist/zmail)                                         | Z-Mail - 基于 CloudFlare 的 pages、worker 以及 D1 SQL 搭建的极简临时邮箱服务，支持接收附件。                                                                                                                                                                                       |  | 维护中 |
+| [cloud-mail](https://github.com/LaziestRen/cloud-mail)                            | 用Vue3开发的响应式简约邮箱服务，支持邮件发送附件收发，可以部署到Cloudflare云平台。                                                                                                                                                                                                 |    | 维护中 |
+| [Alle](https://github.com/bestruirui/Alle)                                        | AI识别的邮件聚合客户端，支持验证码提取、链接分类、临时邮箱服务。基于Cloudflare Workers + Next.js构建，无需服务器，仅需一个域名即可部署。                                                                                                                                           |                         | 维护中 |
+| [FreeTempMail](https://github.com/PennyJoly/FreeTempMail)                         | 清爽简约风的永久免费临时邮件服务。保护用户隐私数据，支持i18n国际化，即用即走。基于NuxtPro模板和CF开发。                                                                                                                                                                            |  | 维护中 |
+| [Agent Post Office](https://github.com/Agent-Post-Office/agentpostoffice-cloudflare) | 面向 AI 智能体的自托管自定义域名邮件基础设施，基于 Cloudflare Workers，提供 REST、CLI、MCP、会话和附件支持（开发者预览版）。                                                                                                                                            |  | 维护中 |
+| [Flowmails](https://github.com/wms-why/flowmails-email-worker)                    | 托管邮件 API 服务，Workers + D1 + R2 + Email Routing 全部跑在用户自己的 Cloudflare 账号里。Base 计划永久免费（2 个自定义域名起步），Pro 仅 $9.9/月。提供邮件路由、收件箱 / 发件箱、自定义域名绑定、REST + Webhook 自动化；Cloudflare Email Services 由 Cloudflare 直接计费（无平台加价），无需 SMTP、无第三方锁定。AI 草稿与回复规划中（Q3 2026）。                                                                                                                              |    | 维护中 |
+| [MailySend](https://github.com/GagnDeep/mailysend) | 自托管的邮件平台，API 兼容 Resend：事务邮件、营销群发、自动化、收件箱与送达率分析。基于 Workers、D1、R2、KV、Queues、Durable Objects 和 Email Routing，数据都在你自己的账号里。 |  | 维护中 |
+| [Ownlist](https://github.com/pfstr/ownlist)                                       | 部署在自己 Cloudflare 账户上的无服务器 Newsletter 系统：订阅表单与嵌入式表单、一键退订、队列群发、RSS 自动发信，订阅者数据保存在自己的 D1 中，发信可接入任意邮件 API。 | | 维护中 |
+| [awesome-cloudflare-email](https://github.com/hikerell/awesome-cloudflare-email) | Cloudflare 邮件相关开源项目清单：团队网页邮箱、发信 API、Newsletter、AI Agent 邮箱、客服收件箱、临时邮箱和开发库。 | | 维护中 |
+| [AliasMail](https://aliasmail.space/)                                            | 基于 Cloudflare 基础设施构建的零日志邮件别名与转发服务，提供即时临时邮箱与 HMAC-SHA256 签名 Webhook 实时投递。                                                                                                    |  | 维护中 |
+
+## 博客
+
+| 名称                                                                               | 特性                                                                                                                                                                                                                                                                             | 在线地址                                   | 状态           |
+| ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ | -------------- |
+| [cloudflare-workers-blog](https://github.com/gdtool/cloudflare-workers-blog)       | 这是一个运行在cloudflare workers 上的博客程序,使用 cloudflare KV作为数据库,无其他依赖. 兼容静态博客的速度,以及动态博客的灵活性,方便搭建不折腾.                                                                                                                                   |                 | 维护中         |
+| [cloudflare-workers-blog](https://github.com/kasuganosoras/cloudflare-worker-blog) | Cloudflare workers + Github 实现的动态博客系统，使用边缘计算，无需服务器                                                                                                                                                                                                         |                                            | 好像是不维护了 |
+| [microfeed](https://github.com/microfeed/microfeed)                                | 一个在 Cloudflare 上自托管的轻量级内容管理系统 (CMS)。通过 microfeed，您可以轻松地将各种内容（例如音频、视频、照片、文档、博客文章和外部 URL）以 Web、RSS 和 JSON 的形式发布到 feed。对于想要自行托管自己的 CMS 而无需运行自己的服务器的精通技术的个人来说，这是完美的解决方案。 |                | 维护中         |
+| [emaction.frontend](https://github.com/emaction/emaction.frontend)                 | 基于Cloudflare D1实现的 GitHub 风格的 Reactions 点赞功能， 本项目是前端。                                                                                                                                                                                                        |                    | 维护中         |
+| [emaction.backend](https://github.com/emaction/emaction.backend)                   | 基于Cloudflare D1实现的 GitHub 风格的 Reactions 点赞功能， 本项目是后端。                                                                                                                                                                                                        |                    | 维护中         |
+| [serverless-cloud-notepad](https://github.com/s0urcelab/serverless-cloud-notepad)  | 基于 Cloudflare Worker 实现的Serverless Cloud Notepad 云笔记。                                                                                                                                                                                                                   |                  | 维护中         |
+| [Rin](https://github.com/openRin/Rin/)                                             | Rin 是一个基于 Cloudflare Pages + Workers + D1 + R2 全家桶的博客，无需服务器无需备案，只需要一个解析到 Cloudflare 的域名即可部署。                                                                                                                                               |                 | 维护中         |
+| [cf-comment](https://github.com/joyance-professional/cf-comment)                   | 一个基于 Cloudflare Workers 运行的简单评论系统，支持回复、点赞、举报以及管理员后台管理功能；同时提供中英双语切换，方便更广泛地使用。                                                                                                                                             |  | 维护中         |
+| [Gins-Blog](https://github.com/IchimaruGin728/Gins-Blog)                           | 一个高性能、Agentic-First 的博客平台。完全基于 Cloudflare 生态 (Workers, Pages, D1, KV, R2, Vectorize)。内置 MCP 协议，支持通过 OpenClaw 零人工自动部署。                                                                                                                        |           | 维护中         |
+| [讀角獸](https://ducorn.com)                                                       | 使用 Cloudflare Pages + Workers + D1 + KV + R2 全家桶構建的繁體中文深度分析出版物。Astro 4 hybrid SSR，零外部服務依賴。                                                                                                                                                          |                       | 维护中         |
+| [One Stroke Fan](https://github.com/lson-lee/one-stroke)                           | 基于 Astro 构建并部署在 Cloudflare Pages 的多语言粉丝站。支持 9 种语言、100+ 页面、sitemap / hreflang / JSON-LD / llms.txt，纯静态零成本运行。                                                                                                                                   |        | 维护中         |
+| [华夏音画 (China Culture Media)](https://history.walkingchina.com)                   | 基于 Next.js 15 SSG + Cloudflare Pages 边缘托管的华夏先贤有声时空漫步画卷。纯静态预渲染 160+ 页面，结合 Leaflet 东方水墨地图交互与双语学者原声解说，零服务器成本。                                                                                                                |          | 维护中         |
+| [Waline On Worker](https://github.com/wuyilingwei/Waline_On_Worker) | Waline 评论系统的 Cloudflare Workers 服务端实现，数据存 D1，无需独立服务器。兼容 @waline/client 前端与 @waline/admin 管理面板，支持社交登录、两步验证、Akismet 与 LLM 两档反垃圾、RSS 与数据导入导出。 |  | 维护中 |
+| [HostlessWP](https://github.com/hostlesswp/hostlesswp) | 将现有 WordPress 站点迁移到 Cloudflare Workers：PHP 8.3 编译为 WebAssembly，原有 MySQL 经 Hyperdrive 连接，媒体存入 R2/S3 兼容存储，保留核心、主题和插件。GPL-2.0。 |  | 维护中 |
+| [AueXUE](https://github.com/AIOVTUE/AueXUE) | 以 Cloudflare D1 和 R2 为数据源的动态博客，支持后台编辑文章、相册、友链和页面内容，并提供 Obsidian 插件管理文章及一键分享。 |  | 维护中 |
+
+## 脚手架
+
+| 名称                                                                                                                         | 特性                                                                                                                       | 在线地址                                | 状态   |
+| ---------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ------ |
+| [nextflare](https://github.com/ccbikai/nextflare)                                                                            | Next.js App running with Lemon Squeezy on Cloudflare.                                                                      |  | 维护中 |
+| [create-microservices-app](https://github.com/microservices-sh/microservices-sh/tree/main/packages/create-microservices-app) | Scaffold a Cloudflare-native SaaS app — Workers, D1, SvelteKit/Hono, with verified auth, booking, payment & email modules. |               | 维护中 |
+| [FlareStarter](https://github.com/FlareStarter/flarestarter)                                                                 | TanStack Start + Cloudflare Workers 的全栈 SaaS 起步模板。Workers + D1 + KV + R2，内置认证(better-auth)、计费(Stripe)、邮件(Resend)、i18n、SEO、运营后台，无 mock、有测试、优雅降级，fork 即用。 |               | 维护中 |
+| [ShipKit Lite](https://github.com/rice408s/tanstack-start-cloudflare-starter) | 基于 TanStack Start + Cloudflare Workers 的免费 MIT 全栈启动模板：D1 + Drizzle、R2 存储、better-auth 免密码登录（邮箱验证码，可选 Google / GitHub）、Paraglide 中英双语、构建时编译的 MDX 博客和文档，本地开发也跑在 workerd 里，并附带给 Claude Code / Codex / Cursor 用的项目规则。 |  | 维护中 |
+| [Lunora](https://github.com/anolilab/lunora)                                                                                 | 基于 Cloudflare Workers + Durable Objects 的类型安全实时后端框架。定义 schema 并编写 query/mutation/action 函数，客户端即可获得端到端类型安全数据，支持实时订阅、乐观更新与离线队列。Convex 风格开发体验，Vite 优先，部署在你自己的 Cloudflare 账号上。 |                      | 维护中 |
+| [TANSHIP Template](https://tanship.app) | 面向 Cloudflare Workers 的付费 TanStack Start SaaS 模板，集成 Better Auth、Creem/Stripe/PayPal、Drizzle/D1、Resend、Workers AI 和中英文路由；一次付费、永久许可。 |  | 维护中 |
+
+## 短链
+
+| 名称                                                                                    | 特性                                                                                                                                                                                                                                                                                                             | 在线地址                                                         | 状态           |
+| --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- | -------------- |
+| [short](https://github.com/igengdu/short/)                                              | 一个使用 Cloudflare Pages 创建的 URL 缩短器。                                                                                                                                                                                                                                                                    |                                             | 维护中         |
+| [short](https://github.com/x-dr/short)                                                  | 一个使用 Cloudflare Pages 创建的 URL 缩短器。                                                                                                                                                                                                                                                                    |                                           | 维护中         |
+| [linklet](https://github.com/harrisonwang/linklet)                                      | 一个使用 Cloudflare Pages 创建的 URL 缩短器。这个是基于API模式实现，使用场景更多一些                                                                                                                                                                                                                             |                                                 | 维护中         |
+| [Url-Shorten-Worker](https://github.com/crazypeace/Url-Shorten-Worker)                  | 使用秘密路径访问操作页面。支持自定义短链。API 不公开服务。页面缓存设置过的短链。长链接文本框预搜索localStorage。增加删除某条短链的按钮。增加读取KV的按钮。变身网络记事本 Pastebin。变身图床 Image Hosting。A URL Shortener created using Cloudflare worker and KV                                                |  | 维护中         |
+| [duanwangzhi](https://github.com/Closty/duanwangzhi)                                    | 无需服务即可缩短您的链接，因为它基于 Cloudflare 工作人员功能，具有极简风格。                                                                                                                                                                                                                                     |                                                                  | 好像是不维护了 |
+| [Url-Shorten-Worker](https://github.com/horsemail/Url-Shorten-Worker)                   | 这个是fork的crazypeace的Url-Shorten-Worker， 使用秘密路径访问操作页面。支持自定义短链。API 不公开服务。页面缓存设置过的短链。长链接文本框预搜索localStorage。增加删除某条短链的按钮。增加读取KV的按钮。变身网络记事本 Pastebin。变身图床 Image Hosting。A URL Shortener created using Cloudflare worker and KV。 |                    | 维护中         |
+| [CloudFlare-Pages-UrlShorten](https://github.com/Jiaocz/CloudFlare-Pages-UrlShorten)    | 一个多功能的URL短链工具。                                                                                                                                                                                                                                                                                        |                                                                  | 维护中         |
+| [Url-Shorten-Worker](https://github.com/Monopink/Url-Shorten-Worker/)                   | 在原分支和 crazypeace 分支部分功能基础上优化了页面，增加了管理员用户、访客身份，增加正则表达式匹配功能，支持了环境变量配置，以及其他细节性改进。                                                                                                                                                                 |                              | 维护中         |
+| [CloudflareWorker-KV-UrlShort](https://github.com/Ai-Yolo/CloudflareWorker-KV-UrlShort) | 使用Cloudflare Worker创建的URL缩短器, 支持自定义首页, 支持Menu Short, 支持短网址、文本、网页分享 URL。                                                                                                                                                                                                           |                                                                  | 维护中         |
+| [Sink](https://github.com/ccbikai/Sink)                                                 | ccbikai/Sink 是一个在 Cloudflare 上完全运行的简单、快速、安全的链接缩短器，具备分析功能和控制台面板.                                                                                                                                                                                                             |                                              | 维护中         |
+| [short](https://github.com/molikai-work/short)                                          | 基于 x-dr/short 的项目修改，新增了可以设置短链密码和管理短链、使用 Turnstile 人机验证、黑名单域名管理、跳转页面配置、多域名配置使用。                                                                                                                                                                            | [Demo 地址](https://c1n.top/)                                    | 维护中         |
+| [CFWorkerUrls](https://github.com/PIKACHUIM/CFWorkerUrls)                               | 一个基于CF Worker的短链接跳转服务，支持Lucky STUN自动化 。                                                                                                                                                                                                                                                       |                                             | 维护中         |
+
+## 网站分析
+
+| 名称                                                                              | 特性                                                                                                                                                                                                                                                           | 在线地址                            | 状态   |
+| --------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- | ------ |
+| [analytics_with_cloudflare](https://github.com/yestool/analytics_with_cloudflare) | 免费开源网页访客计数器, Webviso 是一个基于Cloudflare worker服务+Cloudflare D1数据库实现的完全免费的在线web访客统计服务。 功能与目前常用的 不蒜子 - 极简网页计数器 相同。Webviso完全开源，你可以实现自定义需求。 基于Cloudflare的微服务架构可快速自行部署上线。 |       | 维护中 |
+| [counterscale](https://github.com/benvinegar/counterscale)                        | Counterscale 是一个简单的 Web 分析跟踪器和仪表板，效果和 umami 类似，您可以在 Cloudflare 上自行托管。它的设计易于部署和维护，即使在高流量的情况下，您的操作成本也应该接近于零（Cloudflare 的免费套餐假设可以支持每天高达 10 万次点击）。                       |          | 维护中 |
+| [HanAnalytics](https://github.com/uxiaohan/HanAnalytics)                          | 一个部署在Cloudflare Pages上的简单的网络分析跟踪器和仪表板，是umami的精简版，它支持设备查看、来源查看、国家地区及设备OS等数据查看分析，支持密码访问，域名白名单等功能。                                                                                        |                                     | 维护中 |
+| [PageGuard](https://github.com/sleepyxpad-jpg/pageguard)                          | 免费网站健康扫描器，基于 Cloudflare Workers + D1 + Workers AI（Llama 3.1）。检查 SEO、性能（Core Web Vitals）、无障碍（WCAG 2.1）、最佳实践，30 秒出 AI 诊断报告，无需注册登录。                                                                               |              | 维护中 |
+| [Beam](https://github.com/scobb/beam)                                             | 轻量级、无 Cookie、GDPR 合规的网页分析服务，基于 Cloudflare Workers + D1 构建。无需 Cookie 即可收集页面浏览数据，隐私友好，可自部署。                                                                                                                          |  | 维护中 |
+| [Dozokit Analytics](https://github.com/dozokit/analytics) | 不使用 Cookie 的网站统计，一个 Worker 加一个 D1 数据库，点击 Deploy to Cloudflare 按钮即可部署到自己的 Cloudflare 账号。不存储 IP，支持目标（goals）、utm 参数，并把来自 ChatGPT、Claude、Perplexity 等 AI 助手的访问单独归类。Workers 免费套餐约可支撑每天 9,000 次页面浏览。AGPL-3.0。 |  | 维护中 |
+| [Replayowl](https://github.com/replayowl/replayowl) | 可自托管的网站会话录制与回放工具。服务端运行于 Cloudflare Workers，会话摘要存 D1/Postgres，录像存 R2/S3，支持浏览器端输入打码。AGPL-3.0。 |  | 维护中 |
+
+## 隧道
+
+| 名称                                                            | 特性                                                                                                              | 在线地址 | 状态   |
+| --------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | -------- | ------ |
+| [Cloudflared-web](https://github.com/WisdomSky/Cloudflared-web) | Cloudflared-web 是一个 docker 镜像，它打包了 cloudflared cli 和简单的 Web UI，以便轻松启动/停止 cloudflare 隧道。 |          | 维护中 |
+| [Cloudflare-Edgetunnel](https://github.com/Royo-Qiao/Cloudflare-Edgetunnel) | 本地 Web 向导，一键把 cmliu/edgetunnel（VLESS+WS+TLS）节点部署到 Cloudflare Pages：自动创建 KV/Pages 项目、绑定自定义域名，TCP 测速优选 CF IP 写入订阅，Clash 导入即用；含自托管管理后台，MIT 许可。 |          | 维护中 |
+| [cfex-cli](https://github.com/muthuishere/cfex-cli)             | 命令行工具，通过 Cloudflare Tunnel 将本地服务用自己的域名暴露到公网，无需端口转发或静态 IP，一条命令即可创建 HTTPS 端点。                                        |          | 维护中 |
+
+## 加速
+
+| 名称                                                                         | 特性                                                                                                                                                                                                                    | 在线地址                                     | 状态         |
+| ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- | ------------ |
+| [gh-proxy](https://github.com/hunshcn/gh-proxy)                              | github release、archive以及项目的加速项目，支持clone，有Cloudflare Workers无服务器版本以及Python版本。                                                                                                                  
+
+<!-- README_TRUNCATED -->

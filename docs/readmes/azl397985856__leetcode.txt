@@ -10,23 +10,15 @@
 
 # LeetCode
 
-[![Travis](https://p.ipic.vip/k4pv1r.jpg)]() [![Travis](https://p.ipic.vip/32nfgh.jpg)]() [![Travis](https://p.ipic.vip/4a36ao.jpg)]() [![Travis](https://p.ipic.vip/fd1f82.jpg)]() [![Travis](https://p.ipic.vip/mhz5uy.jpg)]() [![Travis](https://p.ipic.vip/gp1hvz.jpg)]()
-
-[![](https://img.shields.io/badge/WeChat-微信群-brightgreen)](#哪里能找到我) [![](https://img.shields.io/badge/公众号-力扣加加-blueviolet)](#哪里能找到我) [![](https://img.shields.io/badge/Juejin-掘金-blue)](https://p.ipic.vip/pj4t8y.jpg) [![](https://img.shields.io/badge/Zhihu-知乎-blue)](https://p.ipic.vip/n9co7k.jpg) [![](https://img.shields.io/badge/bilili-哔哩哔哩-ff69b4)](https://p.ipic.vip/m7g3to.jpg)
-
 简体中文 | [English](./README.en.md)
 
 ---
 
 我们的 slogan 是： **只有熟练掌握基础的数据结构与算法，才能对复杂问题迎刃有余。**
 
-[![Star History Chart](https://api.star-history.com/svg?repos=azl397985856/leetcode&type=Date)](https://star-history.com/#azl397985856/leetcode&Date)
-
 ## 🔥🔥🔥 我的《算法通关之路》出版了 🔥🔥🔥
 
 我的新书《算法通关之路》出版了。
-
-<img src="https://p.ipic.vip/zo8cz5.jpg" height="300">
 
 - [实体版购书链接 1](https://union-click.jd.com/jdc?e=618%7Cpc%7C&p=JF8BAN4JK1olXwUFU1xcAUoRA18IGFMXXgQDUG4ZVxNJXF9RXh5UHw0cSgYYXBcIWDoXSQVJQwYBXFxeCkoTHDZNRwYlQ1J3BB0EWEl0QhkIH1xMBXBlDyQ1TkcbM244G1oUXQ4HU1tbDXsnA2g4STXN67Da8e9B3OGY1uefK1olXQEEUFhYCkgSAWwOHmsSXQ8yDwszD0sSUDtbGAlCDVJVAW5tOEgnBG8BD11nHFQWUixtOEsnAF9KdV5AWQcDB1cPDktEAWpfSwhFXwUDUllVDkMVATxbHVwWbQQDVVpUOHs)
 
@@ -36,14 +28,11 @@
 
 ## 图片加载不出来如何解决？
 
-<https://github.com/fe-lucifer/fanqiang>
 ## 力扣专属折扣
 
 力扣免费题目已经有了很多经典的了，也覆盖了所有的题型，只是很多公司的真题都是锁定的。个人觉得如果你准备找工作的时候，可以买一个会员。另外会员很多leetbook 也可以看，结合学习计划，效率还是蛮高的。
 
 现在力扣在每日一题基础上还搞了一个 plus 会员挑战，每天刷题可以获得积分，积分可以兑换力扣周边。
-
-<img src="https://p.ipic.vip/ha134p.png" alt="plus 会员挑战" height="200">
 
 如果你要买力扣会员的话，这里有我的专属力扣折扣：**https://leetcode.cn/premium/?promoChannel=lucifer** (年度会员**多送两个月**会员，季度会员**多送两周**会员)
 ## :calendar:《91 天学算法》限时活动
@@ -63,7 +52,6 @@
 ## 1V1 辅导
 
 如果大家觉得上面的集体活动效率比较低，我目前也接受 1v1 算法辅导，价格根据你的算法基础以及想要学习的内容而定感兴趣的可以加我微信，备注“算法辅导”，微信号 DevelopeEngineer。
-
 
 ## :octocat: 仓库介绍
 
@@ -91,8 +79,6 @@ leetcode 题解，记录自己的 leetcode 解题之路。
 
 可以去我的公众号《力扣加加》后台回复电子书获取！
 
-<img src="https://p.ipic.vip/h9nm77.jpg" height="200">
-
 > epub 还是有动图的
 
 另外有些内容只在公众号发布，因此大家觉得内容不错的话，可以关注一下。如果再给 ➕ 个星标就更棒啦！
@@ -100,8 +86,6 @@ leetcode 题解，记录自己的 leetcode 解题之路。
 ## :meat_on_bone: 仓库食用指南
 
 - 这里有一张互联网公司面试中经常考察的问题类型总结的思维导图，我们可以结合图片中的信息分析一下。
-
-![leetcode-zhihu](https://p.ipic.vip/a20o3x.jpg)
 
 （图片来自 leetcode)
 
@@ -144,8 +128,6 @@ leetcode 题解，记录自己的 leetcode 解题之路。
 - [二分专题（上）](./thinkings/binary-search-1.md)
 - [二分专题（下）](./thinkings/binary-search-2.md)
 
-<!-- - [基础算法](./thinkings/basic-algorithm.md) -->
-
 - [动态规划（重置版）](./thinkings/dynamic-programming.md)
 - [大话搜索](./thinkings/search.md)
 - [二叉树的遍历](./thinkings/binary-tree-traversal.md)
@@ -175,7 +157,7 @@ leetcode 题解，记录自己的 leetcode 解题之路。
 
 或许是一个可以改变你刷题效率的浏览器扩展插件。
 
-插件地址：<https://chrome.google.com/webstore/detail/leetcode-cheatsheet/fniccleejlofifaakbgppmbbcdfjonle?hl=en-US>。
+插件地址：。
 
 > 不能访问谷歌商店的朋友可以去我的公众号回复插件获取离线版。强烈推荐大家使用谷歌商店安装， 这样如果有更新可以自动安装，毕竟咱们的插件更新还是蛮快的。
 
@@ -255,7 +237,6 @@ leetcode 题解，记录自己的 leetcode 解题之路。
 - [1260. 二维网格迁移](./problems/1260.shift-2d-grid.md)
 - [1332. 删除回文子序列](./problems/1332.remove-palindromic-subsequences.md)
 - [2591. 将钱分给最多的儿童](./problems/2591.distribute-money-to-maximum-children.md)
-
 
 ### 中等难度题目合集
 
@@ -440,7 +421,7 @@ leetcode 题解，记录自己的 leetcode 解题之路。
 - [1697. 检查边长度限制的路径是否存在](./problems/1697.checking-existence-of-edge-length-limited-paths.md)
 - [1737. 满足三条件之一需改变的最少字符数](./problems/1737.change-minimum-characters-to-satisfy-one-of-three-conditions.md) 👍
 - [1770. 执行乘法运算的最大分数](./problems/1770.maximum-score-from-performing-multiplication-operations.md) 👍 91
-- [1793. 好子数组的最大分数](./problems/1793.maximum-score-of-a-good-subarray.md) 
+- [1793. 好子数组的最大分数](./problems/1793.maximum-score-of-a-good-subarray.md)
 - [1834. 单线程 CPU](./problems/1834.single-threaded-cpu.md)
 - [1899. 合并若干三元组以形成目标三元组](./problems/1899.merge-triplets-to-form-target-triplet.md) 👍
 - [1904. 你完成的完整对局数](./problems/1904.the-number-of-full-rounds-you-have-played.md)
@@ -466,7 +447,7 @@ leetcode 题解，记录自己的 leetcode 解题之路。
 
 困难难度题目从类型上说多是：
 
-- 图 
+- 图
 - 设计题
 - 游戏场景题目
 - 中等题目的 follow up
@@ -582,6 +563,40 @@ leetcode 题解，记录自己的 leetcode 解题之路。
 - [2842. 统计一个字符串的 k 子序列美丽值最大的数目](./problems/2842.count-k-subsequences-of-a-string-with-maximum-beauty.md)
 - [2972. 统计移除递增子数组的数目 II](./problems/2972.count-the-number-of-incremovable-subarrays-ii.md)
 - [3027. 人员站位的方案数 II](./problems/3027.find-the-number-of-ways-to-place-people-ii.md)
-- [3041. 修改数组后最大化数组中的连续元素数目 ](./problems/3041.m
+- [3041. 修改数组后最大化数组中的连续元素数目 ](./problems/3041.maximize-consecutive-elements-in-an-array-after-modification.md)
+- [3082. 求出所有子序列的能量和 ](./problems/3082.find-the-sum-of-the-power-of-all-subsequences.md)
+- [3108. 带权图里旅途的最小代价](./problems/3108.minimum-cost-walk-in-weighted-graph.md)
+- [3347. 执行操作后元素的最高频率 II](./problems/3347.maximum-frequency-of-an-element-after-performing-operations-ii.md)
+- [3336. 最大公约数相等的子序列数量](./problems/3336.find-the-number-of-subsequences-with-equal-gcd.md)
+- [3410. 删除所有值为某个元素后的最大子数组和](./problems/3410.maximize-subarray-sum-after-removing-all-occurrences-of-one-element.md)
+
+## :trident:  anki 卡片
+
+Anki 主要分为两个部分：一部分是关键点到题目的映射，另一部分是题目到思路，关键点，代码的映射。
+
+全部卡片都在 [anki-card](./assets/anki/leetcode.apkg)
+
+使用方法：
+
+anki - 文件 - 导入 - 下拉格式选择“打包的 anki 集合”，然后选中你下载好的文件，确定即可。
+
+更多关于 anki 使用方法的请查看 [anki 官网](https://apps.ankiweb.net/)
+
+## 关于我
+
+大家也可以加我微信好友进行交流！
+
+## :chart_with_upwards_trend: 大事件
+
+- 2019-07-10 ：[纪念项目 Star 突破 1W 的一个短文](./thanksGiving.md)， 记录了项目的"兴起"之路，大家有兴趣可以看一下，如果对这个项目感兴趣，请**点击一下 Star**， 项目会**持续更新**，感谢大家的支持。
+
+- 2019-10-08: [纪念 LeetCode 项目 Star 突破 2W](./thanksGiving2.md)，并且 Github 搜索“LeetCode”，排名第一。
+
+- 2020-04-12: [项目突破三万 Star](./thanksGiving3.md)。
+- 2020-04-14: 官网`力扣加加`上线啦 💐💐💐💐💐，有专题讲解，每日一题，下载区和视频题解，后续会增加更多内容，还不赶紧收藏起来？地址：
+
+- 2021-02-23: star 破四万
+
+## :gift_heart:
 
 <!-- README_TRUNCATED -->

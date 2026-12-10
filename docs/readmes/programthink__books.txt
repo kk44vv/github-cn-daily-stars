@@ -1,0 +1,381 @@
+电子书总目录 (频繁更新)
+
+----
+
+= 下载须知 及 格式说明 =
+
+更新通知
+
+这里汇总了俺收藏的各类电子书（不断增加中）。俺每隔几个月会在博客上通知大伙儿，近期更新了哪些书。俺博客的网址是：[https://program-think.blogspot.com/]
+
+因为俺博客在【墙外】，并且长期遭到 GFW 封锁，建议用博客阅读器（比如 Feedly）进行订阅，以获取电子书更新的通知。博客的订阅地址是：[https://feeds2.feedburner.com/programthink]
+
+下载说明
+
+目前俺使用两种方式提供电子书的下载，分别是：
+
+* 用 BT Sync 自动同步（该软件如今改名叫“Resilio Sync”）
+* 微软网盘（也叫做“OneDrive”）
+
+俺强烈推荐大伙儿使用【BT Sync 方式】。它的好处至少包括如下：
+
+* 它可以【自动同步】电子书，省得你一个一个去下载
+* 它不依赖任何服务器，没有任何流量限制（相比之下，微软网盘如果同时有很多人在下载，可能会报错）
+* 它不依赖任何服务器，也就没有空间限制（相比之下，俺的微软网盘帐号，容量限制是 25GB）
+* 它不依赖任何服务器，也就没有任何审查
+* 它支持【免翻墙】进行同步（具体如何操作，参见下面的说明）
+
+关于“BT Sync / Resilio Sync”的补充说明
+
+首选，你需要安装 BTSync（ResilioSync）软件。它的【官网】下载链接是：[https://www.getsync.com/]
+
+要使用 BT Sync（Resilio Sync）同步电子书，你需要在主界面上添加相应的密钥（密钥写在本页面【每个大类】的标题下方）。关于 BT Sync 的扫盲教程，请参见“[https://program-think.blogspot.com/2015/01/BitTorrent-Sync.html 这篇博文]”。
+
+BT Sync 从“1.4 版本”一直到“目前最新版本”，都可以用来同步俺的电子书。早期的 1.4.x 版本支持【DHT 功能】，可以在墙内【免翻墙】使用。2.0 之后的版本【不】再支持 DHT，无法享受这一好处。
+
+（关于 DHT 功能如何开启，请翻墙打开“[https://program-think.blogspot.com/2017/08/GFW-Resilio-Sync.html 这篇博文]”）
+
+关于“微软网盘”的补充说明
+
+* 微软网盘支持批量下载，可以把某个目录的电子书压缩成 zip 格式一起下载。具体操作请仔细看网盘界面。
+* 微软网盘的 Web 页面需要依赖 Java Script 脚本，如果你的浏览器禁用了 JavaScript 会导致无法下载。
+* 微软网盘的服务器在【墙外】，有时候可能会被 GFW 封杀。如果你无法打开微软网盘的页面，请尝试【翻墙】。
+
+其它和“下载”相关问题
+
+下载或阅读过程中，如果还碰到其它问题搞不定，可以使用 GitHub 的 issue 给俺反馈。
+
+使用 issue 的规范参见[https://github.com/programthink/books/issues/1 这里]。
+
+电子书格式说明
+
+PDF 格式
+
+俺共享的 PDF 格式电子书， '''无需密码''' 即可阅读。如果你无法打开 PDF 文件或者打开过程中提示输入密码，那应该是你的 PDF 阅读器 '''版本不够新''' 。
+
+用如下几款软件可以正常阅读：
+
+* [https://en.wikipedia.org/wiki/Sumatra_PDF Sumatra PDF] 2.0 或者更高版本（绿色软件，除了支持 PDF，还支持其它格式，强烈推荐使用）
+* [https://en.wikipedia.org/wiki/Foxit_Reader Foxit Reader] 3.1.0 或者更高的版本（绿色软件，推荐使用）
+* [https://en.wikipedia.org/wiki/PDF-XChange_Viewer PDF-XChange Viewer] 2.0 或者更高版本（绿色软件，推荐使用）
+* [https://en.wikipedia.org/wiki/Adobe_Acrobat Acrobat Reader] 7.0 或者更高版本（Acrobat Reader 太臃肿，不推荐）
+* 如果你使用 Chrome 浏览器，把 PDF 文件直接拖到 Chrome 窗口里，就可以看
+* 如果你使用 Firefox 浏览器（19.0 或者更高版本），把 PDF 文件直接拖到 Firefox 窗口里，就可以看
+
+EPUB 格式
+
+这种格式主要是面向移动设备（手机、平板），不过也可以在 PC 上阅读。
+
+EPUB 的阅读软件很多，而且各个平台（Windows、Linux、Mac OS）都有。维基百科的[https://zh.wikipedia.org/wiki/EPUB 这个页面]列出了常用的 EPUB 格式阅读软件。
+
+MOBI ＆ AZW 格式
+
+这几种格式主要面向亚马逊的 Kindle 平板，不过也可以在 PC 上阅读。前面提到的 Sumatra PDF 支持这些格式。
+
+CHM 格式
+
+如果你用 Windows 系统无法正常查看 CHM 电子书，请按照如下步骤设置，就可以正常打开了。
+
+# 在资源管理器中，选中该 CHM 文件
+# 点右键，在右键菜单里选“属性”
+# 弹出“属性对话框”
+# 在属性对话框中，点“解除锁定”钮
+
+用 Mac OS 的同学，可以考虑用 Chmox 或 iCHM 打开 CHM 电子书；
+
+用 Linux 系统的同学，可以考虑用 CHM Viewer 打开 CHM 电子书。
+
+HTML 格式
+
+HTML 格式的电子书会有多个文件，为了方便下载，压缩打包成一个 ZIP 文件。下载后请先用压缩软件解开 ZIP 压缩包，即可直接浏览 HTML 文件。
+
+TXT 格式
+
+网盘上的 TXT 格式电子书均使用 '''UTF-8''' 编码保存。用 Windows 自带的记事本（Notepad）可以直接打开。如果用其它阅读软件打开出现乱码，需要在该软件的界面上切换“字符集”或“编码”，切换为 '''UTF-8'''
+
+杀毒软件误报
+
+如果你的杀毒软件报告某本书有病毒，很大可能是【误报】。为了判断到底是不是误报，可以把这本书上传到在线查毒引擎 [https://www.virustotal.com/ VirusTotal] 进行扫描。
+
+VirusTotal 隶属 Google 旗下，是全球最大的在线查毒引擎，也最权威。俺写过一篇[https://program-think.blogspot.com/2020/03/VirusTotal-Tricks.html 扫盲教程]，介绍该网站的使用。
+
+其它与“格式”相关问题
+
+如果碰到其它跟“格式”有关的问题，你搞不定（比如某本书无法打开），可以使用 GitHub 的 issue 给俺反馈。使用 issue 的规范参见[https://github.com/programthink/books/issues/1 这里]。
+
+如何阅读书籍
+
+考虑到很多网友不善于阅读书籍， '''俺强烈推荐大伙儿看一下《如何阅读一本书》''' （[https://program-think.blogspot.com/2013/04/how-to-read-book.html 书评＆内容纲要]、[https://onedrive.live.com/redir?resid=F5B0090663FEEADA!1250 下载地址]）。此书传授了【阅读书籍的技巧】，非常有价值。
+
+----
+
+= 0 俺博客的离线浏览 =
+
+从2015年3月，俺开始用 BT Sync 提供博客上【全部内容】的离线浏览，而且是【免翻墙】哦。你可以通过如下 BT Sync 密钥，进行自动同步。
+
+B7P64IMWOCXWEYOXIMBX6HN5MHEULFS4V
+
+（BT Sync 上的内容，大约1到2星期更新一次）
+
+----
+
+= 1 政治 =
+
+'''【网盘】'''
+
+[https://onedrive.live.com/redir?resid=F5B0090663FEEADA!742 微软网盘]
+
+BT Sync 密钥：BRSSYZTSAC6UGYTUOJ22L4GCO7QESPPBD （此密钥的使用方法，参见页面开头的“网盘下载须知”）
+
+== 1.1 政治理论 ==
+
+=== 1.1.1 民主与宪政 ===
+
+{|
+! 中文书名 !! 英文书名 !! 作者 !! 文件类型 !! 上传日期 !! 备注
+|-
+| 论民主 || On Democracy || (美) [https://zh.wikipedia.org/wiki/%E7%BE%85%E4%BC%AF%C2%B7%E9%81%93%E7%88%BE 罗伯特·道尔] || 简体PDF(第1版 扫描版)英文PDF(第1版 扫描版) || 2014-06-222020-01-25 || [https://docs.google.com/document/d/1XObNi7yZ86vXO193IdGmkBgCIQwHNFamTK6FUbJYZZ4/ 简介]
+|-
+| 第三波——20世纪后期民主化浪潮 || The Third Wave——Democratization in the Late Twentieth Century || (美) [https://zh.wikipedia.org/wiki/%E5%A1%9E%E7%B9%86%E7%88%BE%C2%B7P%C2%B7%E4%BA%A8%E5%BB%B7%E9%A0%93 塞缪尔·亨廷顿] || 简体PDF(修订版)简体PDF简体EPUB简体MOBI英文EPUB || 2018-09-062013-05-302019-01-042015-11-142020-01-16 || [https://docs.google.com/document/d/1RyDwqzxQJMz1j6sCVF9_egnkZIKjnCkNuA_AvgbeTJE/ 简介]
+|-
+| 民主''其它中文名：''民主、民主化、去民主化及其相互依赖关系 || Democracy || (美) [https://en.wikipedia.org/wiki/Charles_Tilly 查尔斯·蒂利] || 简体PDF(扫描版)英文PDF || 2015-02-092020-01-25 || [https://docs.google.com/document/d/1VHHYAeS2s-X8ZCYH8OXv4of3DmpnRLBL7bl9Lj1D9Ns/ 简介]
+|-
+| 牛津通识读本：民主 || Democracy——A Very Short Introduction || (英) [https://en.wikipedia.org/wiki/Bernard_Crick 伯纳德·克里克] || 简体EPUB简体MOBI英文PDF英文MOBI || 2021-02-152021-02-152015-12-112020-12-07 || [https://docs.google.com/document/d/1aOzzp1_w4E2H2Y7l5SMJz1Jo1uNV3ejU-yJ2DqhyVQg/ 简介]
+|-
+| 牛津通识读本：公民 || Citizenship——A Very Short Introduction || (英) 理查德·贝拉米 || 英文PDF || 2020-03-16 || [https://docs.google.com/document/d/1A1vhaIPXDWlmHAN_0tMI9d0Bq5fpsBG8_23IuIFf_Dg/ 简介]
+|-
+| 代议制政府 || Considerations on Representative Government || (英) [https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E6%96%AF%E5%9B%BE%E5%B0%94%E7%89%B9%C2%B7%E5%AF%86%E5%B0%94 约翰·密尔] || 简体PDF简体PDF(扫描版)英文PDF || 2013-08-222019-10-262020-01-25 || [https://docs.google.com/document/d/11KFvZs1DHqiPdDvG3V8AjvZKu0HoUR2oRD-35AUwF_4/ 简介]
+|-
+| 社会契约论''其它中文名：''民约论 || The Social Contract || (法) [https://zh.wikipedia.org/wiki/%E8%AE%A9-%E9%9B%85%E5%85%8B%C2%B7%E5%8D%A2%E6%A2%AD 让-雅克·卢梭] || 简体PDF简体PDF(扫描版)简体EPUB简体MOBI || 2014-01-092019-10-272017-05-062015-05-11 || [https://docs.google.com/document/d/1Sao10yvWHwmjgEpjlLf8fTM3HMlh6Xil00TMmeV5Otw/ 简介]
+|-
+| 论法的精神''其它中文名：''法意 || The Spirit of the Laws || (法) [https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%BE%B7%E6%96%AF%E9%B8%A0 孟德斯鸠] || 简体PDF简体PDF(大字版)简体PDF(共2册 扫描版)简体EPUB简体MOBI英文PDF || 2014-01-092017-03-242018-12-032015-05-112015-05-112020-01-25 || [https://docs.google.com/document/d/1X9sXgpIqLeJ75JiQTurt6E2bhd4JbwWc2r4nP3c9rxA/ 简介]
+|-
+| 联邦党人文集''其它中文名：''联邦主义者文集美国宪法原理 || The Federalist Papers || (美) [https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7%C2%B7%E6%B1%89%E5%AF%86%E5%B0%94%E9%A1%BF 亚历山大·汉密尔顿](美) [https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E9%BA%A6%E8%BF%AA%E9%80%8A 詹姆斯·麦迪逊](美) [https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E6%9D%B0%E4%BC%8A 约翰·杰伊] || 简体PDF(扫描版)简体EPUB简体MOBI英文PDF || 2013-11-272014-01-092015-05-112020-01-20 || [https://docs.google.com/document/d/1oQO7eAn0NDESpug4TkKYck5gfGHEFxKEE-01wQ-np34/ 简介]
+|-
+| 控制国家——西方宪政的历史 || Controlling the State——Constitutionalism from Ancient Athens to Today || (美) 斯科特·戈登 || 简体PDF(扫描版)英文PDF || 2017-08-132020-01-20 || [https://docs.google.com/document/d/1PxJayhqBxwEJJCx3n3W9LpXNU7ARiQDY86DytmbVwhc/ 简介]
+|-
+| 历史的终结及最后之人 || The End of History and the Last Man || (美) [https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E6%96%AF%C2%B7%E7%A6%8F%E5%B1%B1 弗朗西斯·福山] || 简体PDF简体EPUB英文PDF || 2013-01-012013-09-132020-01-20 || [https://docs.google.com/document/d/1aVTuQ5_85pkeLzwRXu_V2lJbDcg8UrWOmDbLIjOr-1Y/ 简介]
+|-
+| 民主的历程——公元前508年~1993年''其它中文名：''民主——未竟之旅，公元前508年至公元1993年 || Democracy——The Unfinished Journey, 508 BC to AD 1993 || (英) [https://en.wikipedia.org/wiki/John_Dunn_%28political_theorist%29 约翰·邓恩] (主编) || 简体PDF(扫描版) || 2014-06-22 || [https://docs.google.com/document/d/1FfmKtjOMRnQ51xLgtGs6-3WuFN97vnv6lGHKj4NawAk/ 简介]
+|-
+| 欧洲民主史——从孟德斯鸠到凯尔森 || A History of Democracy in Europe——From Montesquieu to 1989 || (意) 萨尔沃·马斯泰罗 || 简体PDF(扫描版) || 2014-07-27 || [https://docs.google.com/document/d/1n_GEtA7CSTQ84iJ-U2Bryh6ZPacjrcn7mloh8K3xXrQ/ 简介]
+|-
+| 论李维''其它中文名：''李维史论罗马史论论李维罗马史 || Discourses on Livy || (意) [https://zh.wikipedia.org/wiki/%E9%A6%AC%E5%9F%BA%E7%B6%AD%E5%88%A9 尼可罗·马基亚维利] || 简体PDF(3卷本 扫描版)英文PDF(3卷本) || 2020-03-252018-12-04 || [https://docs.google.com/document/d/1gQX2zJTMeiMgYxsCRrL41ZAYnaLKurwEqaedmEpKZ98/ 简介]
+|-
+| 平民政治的基本原理 || The Fundamental Principles of Government || (美) [https://zh.wikipedia.org/wiki/%E8%8A%AE%E6%81%A9%E6%96%BD 保罗·芮恩施] || 简体PDF(扫描版) || 2013-01-14 || [https://docs.google.com/document/d/1iBH7-ShrIOhtymZ4qDDAnFaZ0JcnqT6tglmfvt8IwuI/ 简介]
+|-
+| 宪政与权利 || N/A || (多人) || 简体PDF || 2013-04-13 || [https://docs.google.com/document/d/1VLob9Ks1MQlHSIL4tWfByz5qpbx79Mo8XCzFXl9Q5y0/ 简介]
+|-
+| 宪政主义——观念与制度的转捩 || N/A || [https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%80%A1 王怡] || 简体PDF(扫描版) || 2013-05-19 || [https://docs.google.com/document/d/1InZKdJ2itdZzAoYO1V13uW_6PCPs8AxIygdvkTvTNfU/ 简介]
+|-
+| 各国民权运动史 || N/A || 董之学 || 繁體PDF(竪排掃描版) || 2016-07-15 || [https://docs.google.com/document/d/1uFuOmfaIau_PkdkeRgM4DOBUCOgDmSWAjHlXU3zSHNs/ 简介]
+|-
+| 罗伯特议事规则 || Robert's Rules of Order || (美) [https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%C2%B7%E9%A6%AC%E4%B8%81%C2%B7%E7%BE%85%E4%BC%AF%E7%89%B9 亨利·马丁·罗伯特]等 || 简体MOBI(第10版)英文EPUB(第11版) || 2015-05-122020-01-20 || [https://docs.google.com/document/d/1IcpE6gLKVX1qQqTdFiQfZeS_NSfu27s4EAdrnnYh170/ 简介]
+|-
+| 可操作的民主——罗伯特议事规则下乡全纪录 || N/A || 寇延丁袁天鹏 || 简体EPUB简体MOBI简体PDF(扫描版) || 2015-11-142020-11-222015-05-12 || [https://docs.google.com/document/d/14lrDDRRIb9zk0mxOpfP97rEOVgvnDC8cdvF-Jt5dcnE/ 简介]
+|}
+
+=== 1.1.2 自由主义 ===
+
+（本类别的“自由主义”主要指“[https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%85%B8%E8%87%AA%E7%94%B1%E4%B8%BB%E4%B9%89 古典自由主义]”和“[https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E6%84%8F%E5%BF%97%E4%B8%BB%E7%BE%A9 自由意志主义]”）
+
+{|
+! 中文书名 !! 英文书名 !! 作者 !! 文件类型 !! 上传日期 !! 备注
+|-
+| 论自由 || On Liberty || (英) [https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E6%96%AF%E5%9B%BE%E5%B0%94%E7%89%B9%C2%B7%E5%AF%86%E5%B0%94 约翰·密尔] || 简体PDF简体EPUB简体MOBI英文PDF || 2013-04-142013-09-132018-11-102019-11-03 || [https://docs.google.com/document/d/1tt8VQ063v_CcOqUHB5T_c6YGhfqIiVbZmq9RXe8nEdA/ 简介]
+|-
+| 政府论 || Two Treatises of Government''其它英文名：''Two Treatises of Government and A Letter Concerning Toleration || (英) [https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E6%B4%9B%E5%85%8B 约翰·洛克] || 简体PDF简体EPUB简体MOBI简体TXT英文PDF || 2013-04-142013-09-132018-11-102016-05-142020-01-17 || [https://docs.google.com/document/d/1y0-LP5oyWdGfXPqWDP5W88rENbYIOFt-6xwoTPbVOwo/ 简介]
+|-
+| 自由论''其它中文名：''《自由四论》扩充版 || Four Essays on Liberty || (俄/英) [https://zh.wikipedia.org/wiki/%E4%BB%A5%E8%B5%9B%E4%BA%9A%C2%B7%E4%BC%AF%E6%9E%97 以赛亚·伯林] || 简体PDF(扫描版)英文PDF || 2013-08-222013-12-15 || [https://docs.google.com/document/d/1UjpbcOXKFf8PHyRDZRYzD77Tt6fHdm5FJxc2eeYdqRU/ 简介]
+|-
+| 自由及其背叛——人类自由的六个敌人 || Freedom and Its Betrayal——Six Enemies of Human Liberty || (俄/英) [https://zh.wikipedia.org/wiki/%E4%BB%A5%E8%B5%9B%E4%BA%9A%C2%B7%E4%BC%AF%E6%9E%97 以赛亚·伯林] || 简体PDF(扫描版)英文EPUB || 2014-05-232019-11-03 || [https://docs.google.com/document/d/1CCqB3BxnsETCtB2psPosGGeZ3g6AD-M17dTRFFcfQQk/ 简介]
+|-
+| 自由与繁荣的国度 || The Free and Prosperous Commonwealth——An Exposition of the Ideas of Classical Liberalism''其它英文名：''Liberalism——The Classical TraditionLiberalism, a Socio-Economic Exposition || (奥/美) [https://zh.wikipedia.org/wiki/%E8%B7%AF%E5%BE%B7%E7%B6%AD%E5%B8%8C%C2%B7%E9%A6%AE%C2%B7%E7%B1%B3%E5%A1%9E%E6%96%AF 路德维希·冯·米塞斯] || 简体PDF(大字版)简体PDF简体PDF(扫描版)简体HTML英文PDF || 2019-08-292016-12-232021-02-132018-12-042020-01-17 || [https://docs.google.com/document/d/14IS1AA8XHZEE6zIQcdfXlZOlNUvbhhdYyP-ijP4wwYo/ 简介]
+|-
+| 正义论 || A Theory of Justice || (美) [https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E7%BD%97%E5%B0%94%E6%96%AF 约翰·罗尔斯] || 简体EPUB简体MOBI简体TXT简体PDF(扫描版)英文PDF(修订版) || 2013-09-132018-11-102016-05-142013-05-232020-01-16 || [https://docs.google.com/document/d/1Z0gSPYoZMpdnsZE9mpHkiKuTWATR9w0WlOdiiu-i9Tc/ 简介]
+|-
+| 政治自由主义 || Political Liberalism || (美) [https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E7%BD%97%E5%B0%94%E6%96%AF 约翰·罗尔斯] || 简体HTML简体MOBI简体PDF(扫描版)英文EPUB(扩充版) || 2013-01-172015-05-112018-12-042020-01-17 || [https://docs.google.com/document/d/1npbNsZpyQNssJz-FTDI55me2Z47BEGYds6ic0qHvVhg/ 简介]
+|-
+| 无政府、国家与乌托邦 || Anarchy, State, and Utopia || (美) [https://zh.wikipedia.org/wiki/%E7%BE%85%E4%BC%AF%E7%89%B9%C2%B7%E8%AB%BE%E9%BD%8A%E5%85%8B 罗伯特·诺齐克] || 简体PDF(扫描版)英文EPUB || 2013-07-302014-03-29 || [https://docs.google.com/document/d/1uxnAbtQtzvLmhPIqG89HDgcXay5jwjHGiC_925oJjFo/ 简介]
+|-
+| 自由主义与正义的局限 || Liberalism and the Limits of Justice || (美) [https://zh.wikipedia.org/wiki/%E8%BF%88%E5%85%8B%E5%B0%94%C2%B7%E6%A1%91%E5%BE%B7%E5%B0%94 迈克尔·桑德尔] || 简体PDF(第2版)简体PDF(第2版 扫描版)英文PDF(第2版 扫描版) || 2013-01-012018-12-052020-01-16 || [https://docs.google.com/document/d/1MHTG9z71aXwlJ6-ErDwPWoxmz4Pf7yCYRPHMFQ5VJws/ 简介]
+|-
+| 自由史论 || The History of Freedom and Other Essays || (英) [https://zh.wikipedia.org/wiki/%E9%98%BF%E5%85%8B%E9%A1%BF%E5%8B%8B%E7%88%B5 阿克顿勋爵] || 简体PDF(扫描版)英文PDF || 2014-07-272020-03-30 || [https://docs.google.com/document/d/1H_Q98aR_jRPf9LEWqckCR17KCtUm619djjFsdQXzCD4/ 简介]
+|-
+| 古典自由主义——入门读物 || Libertarianism——A Primer || (美) [https://en.wikipedia.org/wiki/David_Boaz 大卫·鲍兹] || 英文PDF || 2015-07-19 || [https://docs.google.com/document/d/1jveZnK1-tIjDtL731Wzmq0KZpvu-Laz9T2I1LYAhEzc/ 简介]
+|-
+| 利维坦——教会国家和市民国家的实质、形式、权力''其它中文名：''巨灵论 || Leviathan or The Matter, Forme and Power of a Common Wealth Ecclesiastical and Civil || (英) [https://zh.wikipedia.org/wiki/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E9%9C%8D%E5%B8%83%E6%96%AF 托马斯·霍布斯] || 简体PDF简体MOBI英文PDF || 2014-06-222018-12-222019-11-03 || [https://docs.google.com/document/d/1zniBy48ywZXar352j3e_ZOrIrUZaz8kgCZ0ILtd5H30/ 简介]
+|-
+| 古代人的自由与现代人的自由 || The Liberty of the Ancients Compared with that of the Moderns || (法) [https://en.wikipedia.org/wiki/Benjamin_Constant 本杰明·贡斯当] || 简体PDF(扫描版)简体MOBI英文PDF || 2014-06-222015-05-112020-01-17 || [https://docs.google.com/document/d/1HhAHKPUnqpRlefik77n4UrLdemTD_cgfvo8KxurDXsw/ 简介]
+|-
+| 欧洲自由主义史 || The History of European Liberalism || (意) [https://en.wikipedia.org/wiki/Guido_De_Ruggiero 圭多·德·拉吉罗] || 简体PDF(扫描版) || 2015-01-12 || [https://docs.google.com/document/d/17RebblNr8jWWwBjpiP3nzsb48JYCNKXq0k5KUvbz96A/ 简介]
+|-
+| 论出版自由 || Areopagitica——A Speech for the Liberty of Unlicensed Printing || (英) [https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E5%BC%A5%E5%B0%94%E9%A1%BF 约翰·弥尔顿] || 简体PDF简体MOBI英文EPUB || 2014-02-032015-05-112020-01-17 || [https://docs.google.com/document/d/1yHRDBpShEmXE12FTbqxA_Bt6f7LyVzlA3F0rpnUjdng/ 简介]
+|-
+| 给你所爱的人以自由 || N/A || [https://zh.wikipedia.org/wiki/%E8%8C%85%E4%BA%8E%E8%BD%BC 茅于轼] || 简体PDF简体PDF(大字版)简体EPUB简体MOBI || 2013-10-262013-11-262015-11-142015-11-14 || [https://docs.google.com/document/d/1Lyn3S8DSAzLLQtE11W2RCRdarlTM9XjAiDmTys7mISA/ 简介]
+|}
+
+=== 1.1.3 保守主义 ===
+
+（“[https://zh.wikipedia.org/wiki/%E4%BF%9D%E5%AE%88%E4%B8%BB%E4%B9%89 保守主义]”与“古典自由主义”存在相当一部分交集；属于两者重叠部分的书，放置到上述“自由主义”分类目录下）
+
+{|
+! 中文书名 !! 英文书名 !! 作者 !! 文件类型 !! 上传日期 !! 备注
+|-
+| 保守主义思想——从伯克到艾略特''其它中文名：''保守主义的心灵保守主义思想——从伯克到桑塔亚那 || The Conservative Mind——From Burke to Eliot''其它英文名：''The Conservative Mind——From Burke to Santayana || (美) [https://en.wikipedia.org/wiki/Russell_Kirk 拉塞尔·柯克] || 英文EPUB英文PDF(浓缩版) || 2020-01-162019-08-29 || [https://docs.google.com/document/d/1kpzHnb7HgSI9R-_VR3d9CvZMpwFxyE2tGmtgzZvc2Lk/ 简介]
+|-
+| 反思法国大革命''其它中文名：''法国革命论法国革命感想录法国大革命反思录 || Reflections on the Revolution in France || (英) [https://zh.wikipedia.org/wiki/%E5%9F%83%E5%BE%B7%E8%92%99%C2%B7%E4%BC%AF%E5%85%8B 埃德蒙·伯克] || 简体PDF(扫描版)英文EPUB || 2021-02-152020-03-28 || [https://docs.google.com/document/d/11N8ENuwcfDTJuRNlHMGp91-fKZLG9QXJelQXnPbBLC4/ 简介]
+|-
+| 保守主义 || Conservatism || (英) [https://en.wikipedia.org/wiki/Hugh_Cecil,_1st_Baron_Quickswood 休·塞西尔勋爵] || 简体PDF(扫描版) || 2019-08-29 || [https://docs.google.com/document/d/1fmxkx47yJj8KYLVMVb1Vgu7rOS32n1so2bnCfO-LwNg/ 简介]
+|-
+| 保守主义 || Conservatism || [https://zh.wikipedia.org/wiki/%E5%88%98%E5%86%9B%E5%AE%81 刘军宁] || 简体PDF(扫描版) || 2019-11-06 || [https://docs.google.com/document/d/10gz_Kd7PDYxitm352Vo2syyz1ZXa_yYyxQMSATbjKF4/ 简介]
+|}
+
+=== 1.1.4 资本主义 ===
+
+{|
+! 中文书名 !! 英文书名 !! 作者 !! 文件类型 !! 上传日期 !! 备注
+|-
+| 牛津通识读本：资本主义 || Capitalism——A Very Short Introduction || (英) 詹姆斯·富尔彻 || 简体EPUB简体AZW3 || 2015-12-132015-12-13 || [https://docs.google.com/document/d/1N0yg3koUOvRhoCT41FXup0sopPDMtCNDwbI4jkV_TlY/ 简介]
+|-
+| 后资本主义社会 || Post-Capitalist Society || (奥/美) [https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%C2%B7%E5%BE%B7%E9%B2%81%E5%85%8B 彼得·德鲁克] || 简体PDF(扫描版)英文PDF(扫描版) || 2018-09-142020-01-20 || [https://docs.google.com/document/d/1Nxsqf02d5uYu8FGn3K9uNJx_D8Ixh7UCmBvqHnd6LB4/ 简介]
+|-
+| 新教伦理与资本主义精神 || The Protestant Ethic and the Spirit of Capitalism || (德) [https://zh.wikipedia.org/wiki/%E9%A6%AC%E5%85%8B%E6%96%AF%C2%B7%E9%9F%8B%E4%BC%AF 马克斯·韦伯] || 简体HTML简体MOBI英文PDF || 2014-04-142015-05-112020-01-20 || [https://docs.google.com/document/d/1x0ZznHlX_TA2yIhK3oL6QvAGaE-T_x92mD59MRHSYlE/ 简介]
+|}
+
+=== 1.1.5 共产主义 ===
+
+（本类别主要放置“[https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%E6%80%9D%E5%88%97%E5%AE%81%E4%B8%BB%E4%B9%89 马列主义]”相关书籍）
+
+{|
+! 中文书名 !! 英文书名 !! 作者 !! 文件类型 !! 上传日期 !! 备注
+|-
+| 大失败——二十世纪共产主义的兴亡 || The Grand Failure——The Birth and Death of Communism in the Twentieth Century || (波兰/美) [https://zh.wikipedia.org/wiki/%E5%85%B9%E6%AF%94%E6%A0%BC%E6%B6%85%E5%A4%AB%C2%B7%E5%B8%83%E7%83%AD%E6%B4%A5%E6%96%AF%E5%9F%BA 兹比格涅夫·布热津斯基] || 简体PDF(扫描版) || 2012-10-06 || [https://docs.google.com/document/d/1SRsTj2i-zccQcD4Q_4hBppZMzJPzTBkp6EQOUZCFs2Y/ 简介]
+|-
+| 历史决定论的贫困''其它中文名：''历史主义的贫困 || The Poverty of Historicism || (奥/英) [https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%B0%94%C2%B7%E6%B3%A2%E6%99%AE%E5%B0%94 卡尔·波普尔] || 简体PDF简体EPUB简体HTML简体MOBI英文EPUB || 2014-07-272015-02-152012-12-112015-05-112020-01-14 || [https://docs.google.com/document/d/1ZQDSZ2ma1bQjuP_SNs5O8kkaoPEawgm2FN5SSsChLMU/ 简介]
+|-
+| 新阶级——对共产主义制度的分析 || The New Class——An Analysis of the Communist System || (南斯拉夫) [https://zh.wikipedia.org/wiki/%E5%AF%86%E6%B4%9B%E5%87%A1%C2%B7%E5%BE%B7%E7%83%AD%E6%8B%89%E6%96%AF 密洛凡·德热拉斯] || 简体PDF(扫描版)英文PDF(扫描版) || 2012-10-062018-09-06 || [https://docs.google.com/document/d/1SqZUfHRNp1XyfOLKJ0VrWPOfrroOD6GKfEDzauH9JRs/ 简介]
+|-
+| 共产主义实录 || Communism——A History || (美) [https://en.wikipedia.org/wiki/Richard_Pipes 理查德·派普斯] || 简体PDF英文EPUB || 2012-10-052020-01-14 || [https://docs.google.com/document/d/1qQySfLohHdWbKGaKAfO-azkm_Zv6h1Fmcom9uk-6Smw/ 简介]
+|-
+| 恐怖主义与共产主义 || Terrorism and Communism——A Contribution to the Natural History of Revolution || (德) [https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%88%BE%C2%B7%E8%80%83%E8%8C%A8%E5%9F%BA 卡尔·考茨基] || 简体PDF英文PDF(扫描版) || 2013-04-112019-08-29 || [https://docs.google.com/document/d/16RfckBiSxG5v1mmMxrZ3eLtpEUoWRNN_4g2FsZs4zxk/ 简介]
+|-
+| 共产主义黑皮书——罪行、恐怖、镇压 || The Black Book of Communism——Crimes, Terror, Repression || (多人) || 英文PDF(扫描版) || 2015-02-17 || [https://docs.google.com/document/d/1S78JoconEDBPdi31EDDgNQppoD9tQ-d93_2iziMIKcs/ 简介]
+|-
+| 社会主义体制——共产主义政治经济学 || The Socialist System——The Political Economy of Communism || (匈) [https://en.wikipedia.org/wiki/J%C3%A1nos_Kornai 雅诺什·科尔奈] || 简体PDF(扫描版)英文DJVU(扫描版) || 2015-01-112020-03-16 || [https://docs.google.com/document/d/163FI8NOpKSl6Sd-IRhe-phybZd6BAXd8FbnZbN-sM-c/ 简介]
+|}
+
+=== 1.1.6 社会主义 ===
+
+{|
+! 中文书名 !! 英文书名 !! 作者 !! 文件类型 !! 上传日期 !! 备注
+|-
+| 牛津通识读本：社会主义 || Socialism——A Very Short Introduction || (英) 迈克尔·纽曼 || 英文PDF英文MOBI || 2015-12-132020-12-07 || [https://docs.google.com/document/d/16sGEZjHcErdi98gLRhOIcpemi5CGBibxipsdxctHt30/ 简介]
+|-
+| 通往奴役之路 || The Road to Serfdom || (奥/英) [https://zh.wikipedia.org/wiki/%E5%BC%97%E9%87%8C%E5%BE%B7%E9%87%8C%E5%B8%8C%C2%B7%E5%93%88%E8%80%B6%E5%85%8B 弗里德里希·哈耶克] || 简体PDF(台湾版)简体PDF(大字版)简体PDF简体EPUB简体MOBI英文PDF英文EPUB || 2014-05-182018-09-102013-03-242013-09-132015-05-112013-05-302019-01-04 || [https://docs.google.com/document/d/1mmLgc9udwofBGrGD2DHqVq3pZZcaDDqTiw_8EN20wFs/ 简介]
+|-
+| 社会主义——经济与社会学的分析 || Socialism——An Economic and Sociological Analysis || (奥/美) [https://zh.wikipedia.org/wiki/%E8%B7%AF%E5%BE%B7%E7%B6%AD%E5%B8%8C%C2%B7%E9%A6%AE%C2%B7%E7%B1%B3%E5%A1%9E%E6%96%AF 路德维希·冯·米塞斯] || 简体PDF(扫描版)英文PDF(扫描版) || 2013-03-312020-01-20 || [https://docs.google.com/document/d/1we7zyM4YtWndp6HsYAWqDOm-GOOs2RvX6tQU82f1gyI/ 简介]
+|-
+| 致命的自负——社会主义的谬误 || The Fatal Conceit——The Errors of Socialism || (奥/英) [https://zh.wikipedia.org/wiki/%E5%BC%97%E9%87%8C%E5%BE%B7%E9%87%8C%E5%B8%8C%C2%B7%E5%93%88%E8%80%B6%E5%85%8B 弗里德里希·哈耶克] || 简体PDF简体EPUB简体MOBI简体TXT英文EPUB || 2013-03-242013-09-132015-05-112016-05-142020-01-20 || [https://docs.google.com/document/d/1m-lOvfilllJ6I8rjepkM1G1_V9ETelOhjIPtBrTTPhw/ 简介]
+|-
+| 社会主义国家的经济计算 || Economic Calculation in the Socialist Commonwealth || (奥/美) [https://zh.wikipedia.org/wiki/%E8%B7%AF%E5%BE%B7%E7%B6%AD%E5%B8%8C%C2%B7%E9%A6%AE%C2%B7%E7%B1%B3%E5%A1%9E%E6%96%AF 路德维希·冯·米塞斯] || 英文PDF || 2018-09-22 || [https://docs.google.com/document/d/1cHp-HJtF_d8GOwQu42IVnRj1Z53o9RHNdNoAYsHsZg4/ 简介]
+|}
+
+=== 1.1.7 极权主义与威权主义 ===
+
+{|
+! 中文书名 !! 英文书名 !! 作者 !! 文件类型 !! 上传日期 !! 备注
+|-
+| 开放社会及其敌人 || The Open Society and Its Enemies || (奥/英) [https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%B0%94%C2%B7%E6%B3%A2%E6%99%AE%E5%B0%94 卡尔·波普尔] || 简体PDF简体EPUB简体MOBI简体PDF(扫描版)英文PDF || 2012-12-112013-09-142018-11-102017-03-242020-01-15 || [https://docs.google.com/document/d/1W3zcBUg55Mk5Vhzz3ajelXGh1YoOAxX8zzQvd9LniIs/ 简介]
+|-
+| 极权主义的起源 || The Origins of Totalitarianism || (德/美) [https://zh.wikipedia.org/wiki/%E6%B1%89%E5%A8%9C%C2%B7%E9%98%BF%E4%BC%A6%E7%89%B9 汉娜·阿伦特] || 简体PDF简体CHM简体MOBI简体TXT英文PDF(扫描版) || 2012-10-062012-10-142014-02-232016-04-292019-08-29 || [https://docs.google.com/document/d/1NcwkcDn9V5ArRC6TUTFvTdKDB6QZYQeFit_kJPog1RA/ 简介]
+|-
+| 经济人的末日——极权主义的起源 || The End of Economic Man——The Origins of Totalitarianism || (奥/美) [https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%C2%B7%E5%BE%B7%E9%B2%81%E5%85%8B 彼得·德鲁克] || 简体PDF(扫描版) || 2021-02-13 || [https://docs.google.com/document/d/1HIcxmMfnW1Z1hJ0oGL5jyV6gUYoM_sSa_TM2A0dT2-E/ 简介]
+|-
+| 东方专制主义——对于极权力量的比较研究 || Oriental Despotism——A Comparative Study of Total Power || (德/美) [https://en.wikipedia.org/wiki/Karl_August_Wittfogel 卡尔·魏特夫] (中文名：魏复古) || 简体PDF(扫描版)英文PDF(扫描版) || 2019-02-252020-01-15 || [https://docs.google.com/document/d/1huLbyBvVHxXvWS-mChqwLjhU9JUuEY1Lgt1PrcxhJlA/ 简介]
+|-
+| 独裁者手册——为什么恶劣行为总是政治成功的通行证 || The Dictator's Handbook——Why Bad Behavior is Almost Always Good Politics || (美) [https://en.wikipedia.org/wiki/Bruce_Bueno_de_Mesquita 布鲁诺·德·梅斯奎塔](美) 阿拉斯泰尔·史密斯 || 简体MOBI(标注删节部分)英文PDF(无删节)简体EPUB(有删节)简体MOBI(有删节) || 2020-11-202018-11-182019-03-022019-03-02 || [https://docs.google.com/document/d/1W0EDnnhCsbOUavwjDPzd2RgGncR97xFv1kO9tc--nBA/ 简介]
+|-
+| 极权主义民主的起源 || The Origins of Totalitarian Democracy || (波兰/以色列) [https://en.wikipedia.org/wiki/Jacob_Talmon 雅各布·塔尔蒙] || 简体PDF(扫描版) || 2015-07-14 || [https://docs.google.com/document/d/16s1oEuEqGsdhyQalvTYK9zcDumn-Ac_mWkRO9OtfWmg/ 简介]
+|-
+| 威权统治的转型——关于不确定民主的试探性结论 || Transitions from Authoritarian Rule——Tentative Conclusions about Uncertain Democracies || (阿根廷) [https://en.wikipedia.org/wiki/Guillermo_O%27Donnell 吉列尔莫·奥唐奈](美) [https://en.wikipedia.org/wiki/Philippe_C._Schmitter 菲利普·施密特] || 简体PDF(扫描版)英文PDF(扫描版) || 2013-08-212020-01-15 || [https://docs.google.com/document/d/1mDbeZ-JwiZ2hMH1KGtZq7w_N6oJlY-PRoKzvCpBYClM/ 简介]
+|-
+| 新常识——一党专制的性质与后果 || New Common Sense——The Nature and Consequences of One-Party Dictatorship || [https://zh.wikipedia.org/wiki/%E5%BC%A0%E9%9B%AA%E5%BF%A0 张雪忠] || 简体EPUB(精校版)简体PDF简体MOBI || 2015-11-292013-10-192018-11-10 || [https://docs.google.com/document/d/1-K5Qs01xhzhjMheWlznz44xwHjsCGc-mnRk3p9gWlSg/ 简介]
+|}
+
+=== 1.1.8 乌托邦主义 ===
+
+{|
+! 中文书名 !! 英文书名 !! 作者 !! 文件类型 !! 上传日期 !! 备注
+|-
+| 牛津通识读本：乌托邦主义 || Utopianism——A Very Short Introduction || (美) [https://en.wikipedia.org/wiki/Lyman_Tower_Sargent 莱曼·萨金特] || 英文EPUB || 2020-03-29 || [https://docs.google.com/document/d/1lCsJXlU5TDXGX_m3Zvyk8zY4q1hgBudk0TVWvNA1oLo/ 简介]
+|}
+
+=== 1.1.9 无政府主义 ===
+
+{|
+! 中文书名 !! 英文书名 !! 作者 !! 文件类型 !! 上传日期 !! 备注
+|-
+| 牛津通识读本：无政府主义 || Anarchism——A Very Short Introduction || (英) [https://en.wikipedia.org/wiki/Colin_Ward 科林·瓦德] || 英文PDF || 2020-03-16 || [https://docs.google.com/document/d/1LUK0s7hMJ_-Hsan2YPASvy-K5H91dnFUgaROcQWoTFE/ 简介]
+|}
+
+=== 1.1.10 外交与国际关系 ===
+
+{|
+! 中文书名 !! 英文书名 !! 作者 !! 文件类型 !! 上传日期 !! 备注
+|-
+| 牛津通识读本：外交 || Diplomacy——A Very Short Introduction || (美) 约瑟夫·锡拉库扎 || 简体EPUB || 2020-03-28 || [https://docs.google.com/document/d/1-MrOcTQ9D3VxbXX3HnzCleZJlZK8YXig6xgGNQ6FB1w/ 简介]
+|-
+| 文明的冲突与世界秩序的重建 || The Clash of Civilizations and the Remaking of World Order || (美) [https://zh.wikipedia.org/wiki/%E5%A1%9E%E7%B9%86%E7%88%BE%C2%B7P%C2%B7%E4%BA%A8%E5%BB%B7%E9%A0%93 塞缪尔·亨廷顿] || 简体PDF简体PDF(大字版)简体PDF(扫描版)简体EPUB简体MOBI简体TXT英文PDF(扫描版) || 2013-03-312020-03-302017-03-242018-12-082018-11-102016-04-302019-11-05 || [https://docs.google.com/document/d/1PqGZW-NwWLd8zct24Z2xyn1pevVP8OX4TS-HsVEvQv0/ 简介]
+|-
+| 大棋局——美国的首要地位及其地缘战略 || The Grand Chessboard——American Primacy and Its Geostrategic Imperatives || (波兰/美) [https://zh.wikipedia.org/wiki/%E5%85%B9%E6%AF%94%E6%A0%BC%E6%B6%85%E5%A4%AB%C2%B7%E5%B8%83%E7%83%AD%E6%B4%A5%E6%96%AF%E5%9F%BA 兹比格涅夫·布热津斯基] || 简体PDF简体PDF(扫描版)简体TXT简体MOBI英文PDF || 2013-04-142017-02-172016-04-292018-11-102019-08-29 || [https://docs.google.com/document/d/1Yy4W9NtBHIsz1ulb0kb_QOc8FGylBP3QenUmKicQADo/ 简介]
+|-
+| 大外交 || Diplomacy || (美) [https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%C2%B7%E5%9F%BA%E8%BE%9B%E6%A0%BC 亨利·基辛格] || 简体PDF(扫描版)英文PDF(扫描版)英文EPUB || 2014-02-052019-05-302020-01-25 || [https://docs.google.com/document/d/1cEaDdGVNj0r0-g8iOt7f6t8jBZq69hH-weplVQbmUoI/ 简介]
+|-
+| 论中国 || On China || (美) [https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%C2%B7%E5%9F%BA%E8%BE%9B%E6%A0%BC 亨利·基辛格] || 简体EPUB简体MOBI英文EPUB || 2014-02-052018-11-102014-02-05 || [https://docs.google.com/document/d/1mI8wM0PVzTXi4SRFTLUimLAyhvXbJPlG9qkeWtIBTQk/ 简介]
+|-
+| 理解国际冲突——理论与历史''其它中文名：''理解全球冲突与合作——理论与历史 || Understanding International Conflicts——An Introduction to Theory and History''其它英文名：''Understanding Global Conflict and Cooperation——An Introduction to Theory and History || (美) [https://en.wikipedia.org/wiki/Joseph_Nye 小约瑟夫·奈](加) [https://en.wikipedia.org/wiki/David_A._Welch 戴维·韦尔奇] || 简体PDF(第3版 扫描版)英文PDF(第9版) || 2018-12-252020-01-25 || [https://docs.google.com/document/d/1EfcRhW5VchBc91hjRugsU5WdUGTvtai7qpO0d32Pcn4/ 简介]
+|-
+| 牛津通识读本：国际关系 || International Relations——A Very Short Introduction || (英) [https://en.wikipedia.org/wiki/Paul_Wilkinson_(terrorism_expert) 保罗·威尔金森] || 英文PDF英文MOBI || 2015-12-132020-12-07 || [https://docs.google.com/document/d/1wPNvhsvqGIW56i5W-L5PP3i_ar6aqiQQpepp4pz654Q/ 简介]
+|-
+| 牛津通识读本：地缘政治 || Geopolitics——A Very Short Introduction || (英) [https://en.wikipedia.org/wiki/Klaus_Dodds 克劳斯·多兹] || 英文PDF(第1版)英文MOBI || 2015-12-132020-12-07 || [https://docs.google.com/document/d/1h47g36TWm4BiWYhVAcvSt1w9-5jRm5pIN682hTsSgIg/ 简介]
+|}
+
+=== 1.1.11 非暴力抗争 ===
+
+{|
+! 中文书名 !! 英文书名 !! 作者 !! 文件类型 !! 上传日期 !! 备注
+|-
+| 从独裁到民主——解放运动的概念框架 || From Dictatorship to Democracy——A Conceptual Framework for Liberation || (美) [https://zh.wikipedia.org/wiki/%E5%90%89%E6%81%A9%C2%B7%E5%A4%8F%E6%99%AE 吉恩·夏普] || 简体PDF简体EPUB简体MOBI英文PDF英文EPUB英文MOBI || 2012-08-162019-01-042015-02-172012-08-162015-07-252015-07-25 || [https://docs.google.com/document/d/1YqG9hHS34pHjt5U3RofWbjA9jbWECemwKhf-dOjSbVo/ 简介]
+|-
+| 群众性防卫——一种超军事的武器系统 || Civilian-Based Defense——A Post-Military Weapons System || (美) [https://zh.wikipedia.org/wiki/%E5%90%89%E6%81%A9%C2%B7%E5%A4%8F%E6%99%AE 吉恩·夏普] || 简体PDF繁體PDF(掃描版) || 2013-03-162013-02-02 || [https://docs.google.com/document/d/1CerYZTiVPS6chqrI3V7-jhxusl7k0d60UozOBmbEC-o/ 简介]
+|-
+| 一种更强大的力量——非暴力抗争一百年 || A Force More Powerful——A Century of Nonviolent Conflict || (美) [https://en.wikipedia.org/wiki/Peter_Ackerman 彼得·阿克曼](美) [https://en.wikipedia.org/wiki/Jack_DuVall 杰克·杜瓦尔] || 简体PDF(共2册)简体MOBI(共2册)英文EPUB || 2020-11-222013-05-132020-01-16 || [https://docs.google.com/document/d/1yUSLshqbtCIRkqwGQl2AhvmGg0hDA4SeMyyvCSfSSQ4/ 简介]
+|-
+| 和平抗议何以有效——非暴力冲突的策略逻辑 || Why Civil Resistance Works——The Strategic Logic of Nonviolent Conflict || (美) [https://en.wikipedia.org/wiki/Erica_Chenoweth 艾丽卡·切诺韦思](美) 玛丽亚·斯蒂芬 || 英文PDF英文EPUB || 2019-07-282019-07-28 || [https://docs.google.com/document/d/1ZUpDozVWhzJTf9ueTD6ec1nF45POlJBXpEMm_yFrwV8/ 简介]
+|-
+| 非暴力手册——实践指导 || The Nonviolence Handbook——A Guide for Practical Action || (美) [https://en.wikipedia.org/wiki/Michael_N._Nagler 迈克尔·纳格勒] || 简体PDF || 2020-05-30 || [https://docs.google.com/document/d/1m9PstuwkZ9KKRDxwLtV4OCMFOzXCbzn3_5wBqXN2xTs/ 简介]
+|-
+| 论战略性非暴力冲突——关于基本原则的思考 || On Strategic Nonviolent Conflict——Thinking About the Fundamentals || (美) 罗伯特·赫尔维 || 简体PDF简体EPUB英文PDF || 2019-01-022019-05-212019-01-02 || [https://docs.google.com/document/d/1NrCJAiDH3Hw8mQRAfnBz-jL-KPDsjLEjnEGGx9URNSk/ 简介]
+|-
+| 西方公民不服从的传统 || The Tradition of the Civil Disobedience || 何怀宏 (主编) || 简体PDF(扫描版) || 2016-07-18 || [https://docs.google.com/document/d/1-qyH0KvdPSB8uy1dB0oO5KZJCyXeDVi3OfT4tRVr0sc/ 简介]
+|}
+
+=== 1.1.12 女权运动 ===
+
+{|
+! 中文书名 !! 英文书名 !! 作者 !! 文件类型 !! 上传日期 !! 备注
+|-
+| 第二性 || The Second Sex || (法) [https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%92%99%C2%B7%E5%BE%B7%C2%B7%E6%B3%A2%E5%A8%83 西蒙娜·德·波伏娃] || 简体PDF(扫描版)简体HTML简体TXT英文EPUB || 2013-04-102018-12-232016-05-122019-11-04 || [https://docs.google.com/document/d/1SVINZicJeJHIvM0PoT3l-SZtQ8dvH4Q80Xwrv6-QGAY/ 简介]
+|-
+| 女权主义理论——从边缘到中心 || Feminist Theory——From Margin to Center || (美) [https://en.wikipedia.org/wiki/Bell_hooks 贝尔·胡克斯] || 简体PDF(扫描版) || 2015-05-12 || [https://docs.google.com/document/d/1DGRWhYmuKrhrt17JAo5q6gvcH3hexiot81tNxcYjhv8/ 简介]
+|-
+| 女权辩护——关于政治和道德问题的批评 || A Vindication of the Rights of Woman——with Strictures on Political and Moral Subjects || (英) [https://zh.wikipedia.org/wiki/%E7%8E%9B%E4%B8%BD%C2%B7%E6%B2%83%E6%96%AF%E9%80%9A%E5%85%8B%E6%8B%89%E5%A4%AB%E7%89%B9 玛丽·沃斯通克拉夫特] || 简体PDF英文PDF || 2013-04-102020-03-01 || [https://docs.google.com/document/d/1Xx_cjj3KM6QrcSZIgiGYPbGnc7JwctIOL6eU6A_a7yY/ 简介]
+|-
+| 女性的奥秘 || The Feminine Mystique || (美) [https://zh.wikipedia.org/wiki/%E8%B4%9D%E8%92%82%C2%B7%E5%BC%97%E9%87%8C%E4%B8%B9 贝蒂·弗里丹] || 简体PDF(扫描版)英文EPUB || 2013-04-102020-03-01 || [https://docs.google.com/document/d/1Ve6cHd_Hkq7dUoFicJl9vfLhYRN-LQgE7WG8pci1iNY/ 简介]
+|-
+| 女权主义 || Feminism || (英) [https://en.wikipedia.org/wiki/Jane_Freedman 简·弗里德曼] || 简体PDF(扫描版) || 2014-02-03 || [https://docs.google.com/document/d/1S7ezK9AxxQdk6j8yi1qMbq2lKHfCGu42kifo74eX1zU/ 简介]
+|-
+| 妇女——最漫长的革命 || N/A || [https://zh.wikipedia.org/wiki/%E6%9D%8E%
+
+<!-- README_TRUNCATED -->

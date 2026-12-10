@@ -1,12 +1,5 @@
 **简体中文 | [English](./README_en-us.md)**
 
-[![Badge](https://img.shields.io/badge/link-996.icu-%23FF4D5B.svg?style=flat-square)](https://996.icu/#/en_US)
-[![LICENSE](https://img.shields.io/badge/license-Anti%20996-blue.svg?style=flat-square)](https://github.com/996icu/996.ICU/blob/master/LICENSE)
-[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/zhongyang219/TrafficMonitor/main.yml?branch=master&label=Release%20CI&logo=github&style=flat-square)](https://github.com/zhongyang219/TrafficMonitor/actions?query=workflow:"Release+CI")
-[![GitHub release](https://img.shields.io/github/release/zhongyang219/TrafficMonitor.svg?style=flat-square)](https://github.com/zhongyang219/TrafficMonitor/releases/latest)
-
-<a href="https://hellogithub.com/repository/5ef48af2b2794d4798b17d6539ec7305" target="_blank"><img src="https://api.hellogithub.com/v1/widgets/recommend.svg?rid=5ef48af2b2794d4798b17d6539ec7305&claim_uid=CeVqou2T1dIvfQP" alt="Featured｜HelloGitHub" style="width: 250px; height: 54px;" width="250" height="54" /></a>
-
 # TrafficMonitor 简介
 
 Traffic Monitor是一款用于Windows平台的网速监控悬浮窗软件，可以显示当前网速、CPU及内存利用率，支持嵌入到任务栏显示，支持更换皮肤、历史流量统计等功能。
@@ -69,17 +62,12 @@ TrafficMonitor提供了标准版和Lite版两种版本可用。标准版包含�
 # 截图
 
 主悬浮窗：
-![](./Screenshots/main1.png)
 
 右键菜单：
-![](./Screenshots/main.png)
 
 任务栏窗口：
 
-![](./Screenshots/taskbar.PNG)
-
 多彩皮肤：
-<img src="./Screenshots/skins.PNG" style="zoom:80%;" />
 
 # 如何使用
 程序启动后在会在屏幕中显示一个显示网速的悬浮窗。在悬浮窗上点击鼠标右键可以弹出右键菜单。
@@ -88,10 +76,7 @@ TrafficMonitor支持将信息显示到任务栏。但是TrafficMonitor默认只�
 
 任务栏窗口支持自定义显示项目，默认情况下只显示网速，如果需要显示CPU和内存利用率等其他信息，请在任务栏窗口右键菜单中选择“显示设置”，在弹出的“显示设置”对话框中勾选需要显示的项目，如下图所示：
 
-<img src="./Screenshots/taskbar_item_settings.png" style="zoom:80%;" />
-
 # 自定义皮肤
-<img src="./Screenshots/selecte_skin.png" style="zoom:80%;" />
 
 在主窗口或通知区图标右键菜单上选择“其他功能”——“更换皮肤”可以打开更换皮肤界面。[点击此处](https://github.com/zhongyang219/TrafficMonitorSkin/blob/master/皮肤下载.md)可以下载更多皮肤。用户还可以根据自己的需要编辑自己的皮肤。
 
@@ -108,7 +93,6 @@ TrafficMonitor支持将信息显示到任务栏。但是TrafficMonitor默认只�
 [皮肤制作教程 · zhongyang219/TrafficMonitor Wiki (github.com)](https://github.com/zhongyang219/TrafficMonitor/wiki/皮肤制作教程)
 
 # 选项设置
-<img src="./Screenshots/option.jpg" style="zoom:80%;" />
 
 在右键菜单选择“选项...”可以进入选项设置。在选项设置对话框中，可以单独设置主窗口和任务栏窗口的文本颜色、字体、背景颜色、网速单位、显示的文本等。
 
@@ -143,4 +127,3 @@ TrafficMonitor支持将信息显示到任务栏。但是TrafficMonitor默认只�
 * [GitHub页面（github.com/zhongyang219/TrafficMonitor）](https://github.com/zhongyang219/TrafficMonitor)
 * [Gitee页面（gitee.com/zhongyang219/TrafficMonitor）](https://gitee.com/zhongyang219/TrafficMonitor)
 * [作者本人的百度网盘共享链接](https://pan.baidu.com/s/15PMt7s-ASpyDwtS__4cUhg) 提取码：`ou0m`
-

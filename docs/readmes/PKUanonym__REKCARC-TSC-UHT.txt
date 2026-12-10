@@ -1,12 +1,5 @@
 # 清华大学计算机系课程攻略
 
-[![](https://img.shields.io/github/watchers/PKUanonym/REKCARC-TSC-UHT.svg?style=flat)](https://github.com/PKUanonym/REKCARC-TSC-UHT/watchers)
-[![](https://img.shields.io/github/stars/PKUanonym/REKCARC-TSC-UHT.svg?style=flat)](https://github.com/PKUanonym/REKCARC-TSC-UHT/stargazers)
-[![](https://img.shields.io/github/forks/PKUanonym/REKCARC-TSC-UHT.svg?style=flat)](https://github.com/PKUanonym/REKCARC-TSC-UHT/network/members)
-[![](https://img.shields.io/github/issues-pr-closed-raw/PKUanonym/REKCARC-TSC-UHT.svg?style=flat)](https://github.com/PKUanonym/REKCARC-TSC-UHT/issues)
-![](https://img.shields.io/github/repo-size/PKUanonym/REKCARC-TSC-UHT.svg?style=flat)
-[![Documentation Status](https://readthedocs.org/projects/rekcarc-tsc-uht/badge/?version=latest)](https://rekcarc-tsc-uht.readthedocs.io/en/latest/?badge=latest)
-
 Web page: [REKCARC-TSC-UHT.readthedocs.io](https://REKCARC-TSC-UHT.readthedocs.io)
 
 受[浙江大学相关项目](https://github.com/QSCTech/zju-icicles)启发，创立了本项目。

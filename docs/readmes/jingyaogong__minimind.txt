@@ -1,35 +1,6 @@
-<div align="center">
-
-![logo](./images/logo.png)
-
-</div>
-
-<div align="center">
-
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=jingyaogong/minimind)
-[![GitHub Repo stars](https://img.shields.io/github/stars/jingyaogong/minimind?style=social)](https://github.com/jingyaogong/minimind/stargazers)
-[![GitHub Code License](https://img.shields.io/github/license/jingyaogong/minimind)](LICENSE)
-[![GitHub last commit](https://img.shields.io/github/last-commit/jingyaogong/minimind)](https://github.com/jingyaogong/minimind/commits/master)
-[![GitHub pull request](https://img.shields.io/badge/PRs-welcome-blue)](https://github.com/jingyaogong/minimind/pulls)
-[![Collection](https://img.shields.io/badge/🤗-MiniMind%20%20Collection-blue)](https://huggingface.co/collections/jingyaogong/minimind-66caf8d999f5c7fa64f399e5)
-
-</div>
-
-<div align="center">
-
-![GitHub Trend](https://trendshift.io/api/badge/repositories/12586)
-
-</div>
-
-<div align="center">
-  <h3>"大道至简"</h3>
-</div>
-
-<div align="center">
+"大道至简"
 
 中文 | [English](./README_en.md)
-
-</div>
 
 * 此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。
 * MiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。
@@ -43,65 +14,21 @@
 
 ---
 
-<div align="center">
-
-![minimind-3](./images/minimind-3.gif)
-
 [🔗 在线体验](https://www.modelscope.cn/studios/gongjy/MiniMind) | [🔗 视频介绍](https://www.bilibili.com/video/BV12dHPeqE72)
-
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://huggingface.co/collections/jingyaogong/minimind" style="text-decoration: none;">
-          <img src="./images/with_huggingface.png" alt="Hugging Face Logo" style="vertical-align: middle; width: auto; max-width: 100%;" />
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://www.modelscope.cn/profile/gongjy" style="text-decoration: none;">
-          <img src="./images/with_modelscope.png" alt="ModelScope Logo" style="vertical-align: middle; width: auto; max-width: 100%;" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
-
-
-</div>
 
 ---
 
 ## ❤️ 赞助
 
-<div align="center">
+      MiniMind × Infistar.cc：Claude、GPT、Gemini、DeepSeek等200+模型一个Key搞定，低至官方0.1折（省99%），100%官方纯血可验真，千条线路自动切换。通过专属链接注册即送¥5。
 
-<table>
-  <tr>
-    <td align="center" width="76">
-      <a href="https://www.infistar.cc/register?aff=VCHAAHCH&ref_source=link">
-        <img src="https://infistar.cc/logo.png" width="48" alt="无限星河AI" />
-      </a>
-    </td>
-    <td>
-      <b>MiniMind × <a href="https://www.infistar.cc/register?aff=VCHAAHCH&ref_source=link">Infistar.cc</a></b>：Claude、GPT、Gemini、DeepSeek等200+模型一个Key搞定，低至官方0.1折（省99%），100%官方纯血可验真，千条线路自动切换。通过<a href="https://www.infistar.cc/register?aff=VCHAAHCH&ref_source=link"><b>专属链接</b></a>注册即送¥5。
-    </td>
-  </tr>
-</table>
-
-</div>
-
-<details>
-<summary>关于赞助与合作</summary>
-<br>
+关于赞助与合作
 
 MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿，不换取任何特权，也不影响项目使用。感谢每一位支持者，让这个业余时间维护的项目得以持续。
 
 赞助方式包括按月占位，或直接赞助 GPU 服务器（算力可能用于项目相关或不相关的研究性探索）。
 
 如有意向，欢迎通过 [邮件](mailto:gongjy.cs@foxmail.com) 联系。
-
-</details>
 
 ---
 
@@ -118,7 +45,7 @@ MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿�
 #### 🎉 本项目包含以下内容
 
 - 提供完整的 MiniMind-LLM 结构代码（Dense + MoE），当前主线结构对齐 `Qwen3 / Qwen3-MoE` 生态。
-- 提供 Tokenizer 与分词器训练代码，支持 `<tool_call>`、`<tool_response>`、`<think>` 等模板标记。
+- 提供 Tokenizer 与分词器训练代码，支持 ``、``、`` 等模板标记。
 - 覆盖 Pretrain、SFT、LoRA、RLHF-DPO、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等完整训练流程。
 - 提供全阶段开源数据，覆盖收集、蒸馏、清洗与去重后的高质量数据集。
 - 关键训练算法与核心模块均从 0 实现，不依赖第三方框架封装。
@@ -142,18 +69,16 @@ MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿�
 | minimind-v1-moe | 4×26M | 2024.09.17 |
 | minimind-v1 | 108M | 2024.09.01 |
 
-
 ---
 
 #### 📝 更新日志
 
-<details> 
-<summary> <b>🔥 2026-04-01</b> </summary>
+ 🔥 2026-04-01
 
  - 发布 `minimind-3` / `minimind-3-moe`：结构、Tokenizer、训练链路、推理接口与默认配置全面更新
 - 结构主线对齐 `Qwen3 / Qwen3-MoE` 生态：Dense 约 `64M`，MoE 约 `198M-A64M`，并移除了 shared expert 设计
 - 默认训练数据切换为 `pretrain_t2t(_mini).jsonl`、`sft_t2t(_mini).jsonl`、`rlaif.jsonl`、`agent_rl.jsonl` 与 `agent_rl_math.jsonl`
-- 移除独立 `train_reason.py`；思考能力统一由 `chat_template + <think>` 与 `open_thinking` 自适应开关控制
+- 移除独立 `train_reason.py`；思考能力统一由 `chat_template + ` 与 `open_thinking` 自适应开关控制
 - `toolcall` 能力已混入 `sft_t2t / sft_t2t_mini` 主线数据，默认 `full_sft` 即具备基础 Tool Call 能力；同时新增 `scripts/chat_api.py` 等推理示例
 - 新增原生 `Agentic RL` 训练脚本 `train_agent.py`，支持多轮 Tool-Use 场景下的 `GRPO / CISPO`
 - RLAIF / Agentic RL 训练流程完成 `rollout engine` 解耦，支持更灵活地切换生成后端
@@ -162,25 +87,19 @@ MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿�
 - 新增 LoRA 权重合并导出流程，可通过 `scripts/convert_model.py` 将基础模型与 LoRA 权重合并为新的完整模型权重
 - 结构图资源更新，README 大面积更新
 
-</details>
-
-<details> 
-<summary> <b>2025-10-24</b> </summary>
+ 2025-10-24
 
 - 🔥 新增RLAIF训练算法：PPO、GRPO、SPO（从0原生实现）
 - 新增断点续训功能：支持训练自动恢复、跨GPU数量恢复、wandb记录连续性
 - 新增RLAIF数据集：rlaif-mini.jsonl（从SFT数据随机采样1万条）；简化DPO数据集，加入中文数据
 - 新增YaRN算法：支持RoPE长文本外推，提升长序列处理能力
 - Adaptive Thinking：Reason模型可选是否启用思考链
-- chat_template全面支持Tool Calling和Reasoning标签（`<tool_call>`、`<think>`等）
+- chat_template全面支持Tool Calling和Reasoning标签（``、``等）
 - 新增RLAIF完整章节、训练曲线对比、算法原理折叠说明
 - [SwanLab](https://swanlab.cn/)替代WandB（国内访问友好，API完全兼容）
 - 规范化所有代码 & 修复一些已知bugs
 
-</details>
-
-<details> 
-<summary> <b>2025-04-26</b> </summary>
+ 2025-04-26
 
 - 重要更新
 - 如有兼容性需要，可访问[🔗旧仓库内容🔗](https://github.com/jingyaogong/minimind/tree/7da201a944a90ed49daef8a0265c959288dff83a)。
@@ -188,7 +107,7 @@ MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿�
 - generate方式重构，继承自GenerationMixin类。
 - 🔥支持llama.cpp、vllm、ollama等热门三方生态。
 - 规范代码和目录结构。
-- 改动词表`<s></s>`->`<|im_start|><|im_end|>`
+- 改动词表``->``
 
 ```text
 为兼容第三方推理框架llama.cpp、vllm，本次更新需付出一些可观代价。
@@ -198,10 +117,7 @@ minimind2系列旧模型均经过权重映射+（微调训练）QKVO线性层校
 本次更新后将放弃对`minimind-v1`全系列的维护，并在仓库中下线。
 ```
 
-</details>
-
-<details>
-<summary> <b>More...</b> </summary>
+ More...
 
 **2025-02-09**
 - 迎来发布以来重大更新，Release minimind2 Series。
@@ -238,14 +154,11 @@ minimind2系列旧模型均经过权重映射+（微调训练）QKVO线性层校
 **2024-08-27**
 - 项目首次开源
 
-</details>
-
 ---
 
 # 📌 快速开始
 
-<details>
-<summary>本人的软硬件配置（供参考）</summary>
+本人的软硬件配置（供参考）
 
 * CPU: Intel(R) Core(TM) i9-10980XE CPU @ 3.00GHz
 * RAM: 128 GB
@@ -254,8 +167,6 @@ minimind2系列旧模型均经过权重映射+（微调训练）QKVO线性层校
 * CUDA==12.2
 * Python==3.10.16
 * [requirements.txt](./requirements.txt)
-
-</details>
 
 ## 第0步
 
@@ -305,19 +216,16 @@ vllm serve /path/to/model --served-model-name "minimind"
 
 ## Ⅱ 🛠️ 模型训练
 
-<details>
-<summary>注：提前确认 Torch 的可用后端</summary>
+注：提前确认 Torch 的可用后端
 
 ```python
 import torch
 print(torch.cuda.is_available())
 ```
 
-若你计划使用 CUDA 训练，建议先确认当前环境是否已正确识别 GPU。  
-若 `cuda` 不可用，也仍可根据自身设备选择 `CPU` 或 `MPS` 运行，但训练速度与兼容性会有非常大的差异。  
+若你计划使用 CUDA 训练，建议先确认当前环境是否已正确识别 GPU。
+若 `cuda` 不可用，也仍可根据自身设备选择 `CPU` 或 `MPS` 运行，但训练速度与兼容性会有非常大的差异。
 如需安装或更换 PyTorch 版本，可参考 [torch_stable](https://download.pytorch.org/whl/torch_stable.html) 与[链接](https://blog.csdn.net/weixin_45456738/article/details/141029610?ops_request_misc=&request_id=&biz_id=102&utm_term=%E5%AE%89%E8%A3%85torch&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduweb~default-2-141029610.nonecase&spm=1018.2226.3001.4187)
-
-</details>
 
 ### 1' 下载数据
 
@@ -328,8 +236,7 @@ print(torch.cuda.is_available())
 
 ### 2' 开始训练
 
-<details>
-<summary>💡 检查点暂停续训</summary>
+💡 检查点暂停续训
 
 所有训练脚本均支持检查点保存。添加 `--from_resume 1` 参数后，即可自动检测并恢复训练进度：
 
@@ -341,13 +248,11 @@ python train_full_sft.py --from_resume 1
 
 **断点续训说明：**
 - 训练过程会自动在 `./checkpoints/` 目录保存完整检查点（模型、优化器、训练进度等）
-- 检查点文件命名：`<权重名>_<维度>_resume.pth`（如：`full_sft_512_resume.pth`）
+- 检查点文件命名：`__resume.pth`（如：`full_sft_512_resume.pth`）
 - 支持跨不同 GPU 数量恢复（自动调整 step）
 - 支持 wandb 训练记录连续性（自动恢复同一个 run）
 
 > 适合长时间训练或不稳定环境，无需担心训练中断导致进度丢失
-
-</details>
 
 #### 2.1 预训练（必须）
 
@@ -375,8 +280,7 @@ python eval_llm.py --weight full_sft
 
 > `--weight` 用于指定权重名称前缀，例如 `pretrain`、`full_sft` 等；更多参数可直接参考 `eval_llm.py`
 
-<details>
-<summary>注：其它须知</summary>
+注：其它须知
 
 1、所有训练脚本均基于 PyTorch 原生实现，并支持多卡加速。
 
@@ -393,8 +297,6 @@ torchrun --nproc_per_node N train_xxx.py
 ```
 `2025` 年 `6` 月后，国内网络环境通常无法直连 WandB。MiniMind 当前默认转为使用 [SwanLab](https://swanlab.cn/) 作为训练可视化工具，其接口与 WandB 基本兼容；通常只需将 `import wandb` 替换为 `import swanlab as wandb`，其余调用方式基本无需改动。
 
-</details>
-
 ---
 
 # 📌 数据介绍
@@ -404,31 +306,26 @@ torchrun --nproc_per_node N train_xxx.py
 分词器可以粗略理解成 LLM 使用的一本“词典”，负责把自然语言映射成 token id，再把 token id 解码回文本；项目中也提供了`train_tokenizer.py`作为词表训练示例。不建议重新训练 tokenizer，因为词表和切分规则一旦变化，模型权重、数据格式、推理接口与社区生态的兼容性都会下降，也会削弱模型的传播性。同时，tokenizer 还会影响 PPL 这类按 token 统计的指标，因此跨 tokenizer 比较时，BPB（Bits Per Byte）往往更有参考价值，可参考[这篇](https://skeptric.com/perplexity/)。
 对 MiniMind 这类小模型来说，词表大小还会直接影响 embedding 层和输出层的参数占比，因此保持词表精简通常是更合适的取舍。
 
-<details>
-<summary>Tokenizer介绍</summary>
+Tokenizer介绍
 
 第三方强大的开源模型例如 Yi、Qwen2、ChatGLM、Mistral、Llama 3 的 tokenizer 词表长度如下：
 
-<table>
-  <tr><th>Tokenizer模型</th><th>词表大小</th><th>来源</th></tr>
-  <tr><td>Yi</td><td>64,000</td><td>01万物（中国）</td></tr>
-  <tr><td>Qwen2</td><td>151,643</td><td>阿里云（中国）</td></tr>
-  <tr><td>ChatGLM</td><td>151,329</td><td>智谱AI（中国）</td></tr>
-  <tr><td>Mistral</td><td>32,000</td><td>Mistral AI（法国）</td></tr>
-  <tr><td>Llama 3</td><td>128,000</td><td>Meta（美国）</td></tr>
-  <tr><td>MiniMind</td><td>6,400</td><td>自定义</td></tr>
-</table>
+  Tokenizer模型词表大小来源
+  Yi64,00001万物（中国）
+  Qwen2151,643阿里云（中国）
+  ChatGLM151,329智谱AI（中国）
+  Mistral32,000Mistral AI（法国）
+  Llama 3128,000Meta（美国）
+  MiniMind6,400自定义
 
 > 当前主线为避免历史版本歧义并控制整体体积，统一使用 `minimind_tokenizer`，不再维护 `mistral_tokenizer` 版本。
 
 尽管 `minimind_tokenizer` 的词表只有 `6400`，编解码效率弱于 `qwen2`、`glm` 等更偏中文友好的 tokenizer，但它能显著压缩 embedding 层和输出层的参数占比，更适合 MiniMind 这类小模型的体积约束。
 从实际使用效果看，这套 tokenizer 并没有明显带来生僻词解码失败的问题，整体仍然足够稳定可用；因此当前主线训练也统一沿用这套词表，而不再额外分叉维护其他 tokenizer 版本。
 
-</details>
-
 ## Ⅱ Pretrain数据
 
-`MiniMind-3` 当前主线预训练数据为 `pretrain_t2t.jsonl` / `pretrain_t2t_mini.jsonl`。  
+`MiniMind-3` 当前主线预训练数据为 `pretrain_t2t.jsonl` / `pretrain_t2t_mini.jsonl`。
 这两份数据已经整理成统一的 `text -> next token prediction` 训练格式，目标是在较小算力下兼顾：
 
 - 文本质量；
@@ -476,7 +373,6 @@ torchrun --nproc_per_node N train_xxx.py
         {"role": "assistant", "content": "你好！"},
         {"role": "user", "content": "再见"},
         {"role": "assistant", "content": "再见！"}
-    ]
 }
 {
     "conversations": [
@@ -485,7 +381,6 @@ torchrun --nproc_per_node N train_xxx.py
         {"role": "assistant", "content": "", "tool_calls": "[{\"name\":\"translate_text\",\"arguments\":{\"text\":\"你好世界\",\"target_language\":\"english\"}}]"},
         {"role": "tool", "content": "{\"translated_text\":\"Hello World\"}"},
         {"role": "assistant", "content": "Hello World"}
-    ]
 }
 ```
 
@@ -500,13 +395,12 @@ torchrun --nproc_per_node N train_xxx.py
 ```json
 {
   "chosen": [
-    {"content": "Q", "role": "user"}, 
+    {"content": "Q", "role": "user"},
     {"content": "good answer", "role": "assistant"}
-  ], 
+  ],
   "rejected": [
-    {"content": "Q", "role": "user"}, 
+    {"content": "Q", "role": "user"},
     {"content": "bad answer", "role": "assistant"}
-  ]
 }
 ```
 
@@ -535,8 +429,7 @@ MiniMind训练数据集下载地址： [ModelScope](https://www.modelscope.cn/da
 └── sft_t2t.jsonl (14GB)
 ```
 
-<details>
-<summary>注：各数据集简介</summary>
+注：各数据集简介
 
 * `agent_rl.jsonl` --Agentic RL 主线训练数据，用于 `train_agent.py` 的多轮 Tool-Use / CISPO / GRPO 训练
 * `agent_rl_math.jsonl` --Agentic RL 纯数学补充数据，适合带最终校验目标的多轮推理/工具使用场景（用于RLVR）
@@ -546,7 +439,6 @@ MiniMind训练数据集下载地址： [ModelScope](https://www.modelscope.cn/da
 * `rlaif.jsonl`✨ --RLAIF训练数据集，用于PPO/GRPO/CISPO等强化学习算法训练
 * `sft_t2t_mini.jsonl`✨ --`minimind-3` 轻量SFT数据（用于快速训练Zero模型），推荐设置`max_seq_len≈768`，其中已混入一部分 Tool Call 样本
 * `sft_t2t.jsonl` --`minimind-3` 主线SFT数据，适合完整复现，其中同样已混入 Tool Call 样本
-
 
 训练参数 `max_seq_len` 目前指的是 tokens 长度，而非绝对字符数。
 本项目tokenizer在中文文本上大约`1.5~1.7 字符/token`，纯英文的压缩比在`4~5 字符/token`，不同数据分布会有波动。
@@ -562,15 +454,9 @@ MiniMind训练数据集下载地址： [ModelScope](https://www.modelscope.cn/da
 
 在算力效率与语义完整性之间找到平衡点即可
 
-</details>
-
-
-![dataset](./images/dataset.jpg)
-
 > MiniMind 主线训练数据组成与推荐组合示意图
 
-<details>
-<summary>说明 & 推荐训练方案</summary>
+说明 & 推荐训练方案
 
 * `minimind-3` 主线推荐采用 `pretrain_t2t` + `sft_t2t` + `rlaif/agent_rl` 的阶段式训练组合。
 
@@ -579,8 +465,6 @@ MiniMind训练数据集下载地址： [ModelScope](https://www.modelscope.cn/da
 * 推荐具备一定算力资源或更在意效果的朋友完整复现 `minimind-3`；仅有单卡GPU或更在意快速复现的朋友强烈推荐 mini 组合。
 
 * 当前 `sft_t2t / sft_t2t_mini` 已经混入 Tool Call 数据，因此通常不需要再额外做一轮独立的 Tool Calling 监督微调。
-
-</details>
 
 # 📌 模型
 
@@ -600,9 +484,6 @@ MiniMind训练数据集下载地址： [ModelScope](https://www.modelscope.cn/da
 
 `minimind-3` 系列结构如下图：
 
-![structure](./images/LLM-structure.jpg)
-![structure-moe](./images/LLM-structure-moe.jpg)
-
 修改模型配置见[./model/model_minimind.py](./model/model_minimind.py)，参考模型参数版本见下表：
 
 | Model Name | params | len_vocab | max_pos | rope_theta | n_layers | d_model | kv_heads | q_heads | note |
@@ -613,15 +494,13 @@ MiniMind训练数据集下载地址： [ModelScope](https://www.modelscope.cn/da
 | minimind2-moe | 145M | 6400 | 32768 | 1e6 | 8 | 640 | 2 | 8 | 历史版本 |
 | minimind2 | 104M | 6400 | 32768 | 1e6 | 16 | 768 | 2 | 8 | 历史版本 |
 
-
 ## 模型配置
 
 关于 LLM 的参数配置，[MobileLLM](https://arxiv.org/pdf/2402.14905) 对小模型做过一组很有代表性的系统研究。对 MiniMind 这类百M级模型而言，`d_model` 与 `n_layers` 的取舍不只是参数分配问题，也会直接影响训练稳定性与最终效果。
 
 当前 `minimind-3` 主线选择 `dim=768, n_layers=8`，本质上是一种工程取舍：更浅的网络训练更快，同时 `dim` 也不至于过小而导致模式崩溃，因此能在训练效率、稳定性与最终效果之间取得相对均衡。
 
-<details>
-<summary>查看详细说明</summary>
+查看详细说明
 
 Scaling Law 在小模型上往往会呈现出一些不同于大模型的现象。决定 Transformer 参数规模变化的核心参数，通常主要就是 `d_model` 和 `n_layers`：
 
@@ -632,13 +511,9 @@ Scaling Law 在小模型上往往会呈现出一些不同于大模型的现象�
 MobileLLM 的一个核心观察是：在参数量固定时，深度往往比宽度更重要。也就是说，相比“宽而浅”的结构，“深而窄”的模型更容易学到抽象概念。
 例如当模型参数量固定在 `125M` 或 `350M` 时，`30~42` 层的狭长结构通常会优于 `12` 层左右的矮胖结构，在常识推理、问答、阅读理解等多个基准上都呈现出相近趋势。
 
-这和 MiniMind 在训练过程中围绕 `d_model` 与 `n_layers` 做参数分配实验时观察到的现象是一致的。不过“深而窄”里的“窄”也有下限：当 `d_model < 512` 时，词嵌入维度过窄带来的劣势会明显放大，额外增加 layers 往往不足以完全弥补固定 `q_head` 下 `d_head` 偏小的问题。
-相对地，当 `d_model > 1536` 时，继续增加层数往往比单纯继续加宽更划算，更容易带来更高的参数-效果收益。
+这和 MiniMind 在训练过程中围绕 `d_model` 与 `n_layers` 做参数分配实验时观察到的现象是一致的。不过“深而窄”里的“窄”也有下限：当 `d_model  1536` 时，继续增加层数往往比单纯继续加宽更划算，更容易带来更高的参数-效果收益。
 
 作为参考，GPT-3 的参数设定如下：
-![gpt3_config.png](./images/gpt3_config.png)
-
-</details>
 
 ---
 
@@ -653,27 +528,24 @@ MobileLLM 的一个核心观察是：在参数量固定时，深度往往比宽�
 
 | Model Name | params | pretrain_t2t_mini | sft_t2t_mini | toolcall | RLAIF |
 |------------|--------|-------------------|--------------|----------|-------|
-| minimind-3 | 64M | ≈1.21h<br/>≈1.57￥ | ≈1.10h<br/>≈1.43￥ | ≈0.9h<br/>≈1.17￥ | ≈1.1h<br/>≈1.43￥ |
-| minimind-3-moe | 198M-A64M | ≈1.69h<br/>≈2.20￥ | ≈1.54h<br/>≈2.00￥ | ≈1.26h<br/>≈1.64￥ | ≈1.54h<br/>≈2.00￥ |
+| minimind-3 | 64M | ≈1.21h≈1.57￥ | ≈1.10h≈1.43￥ | ≈0.9h≈1.17￥ | ≈1.1h≈1.43￥ |
+| minimind-3-moe | 198M-A64M | ≈1.69h≈2.20￥ | ≈1.54h≈2.00￥ | ≈1.26h≈1.64￥ | ≈1.54h≈2.00￥ |
 
 ---
 
-<details>
-<summary>训练开销总结&预测</summary>
+训练开销总结&预测
 
 > `minimind-3`
 >> `pretrain_t2t_mini` + `sft_t2t_mini`
-<br/>单卡 `3090`，`1 epoch` 预计约 `2.31` 小时，成本约 `3.0` 元人民币
-<br/>可从 0 训练出 `minimind-3 Zero` 对话模型。
+单卡 `3090`，`1 epoch` 预计约 `2.31` 小时，成本约 `3.0` 元人民币
+可从 0 训练出 `minimind-3 Zero` 对话模型。
 
 > `minimind-3-moe`
 >> `pretrain_t2t_mini` + `sft_t2t_mini`
-<br/>单卡 `3090`，`1 epoch` 预计约 `3.23` 小时，成本约 `4.2` 元人民币
-<br/>可快速得到 `minimind-3-moe` 的基础对话版本。
+单卡 `3090`，`1 epoch` 预计约 `3.23` 小时，成本约 `4.2` 元人民币
+可快速得到 `minimind-3-moe` 的基础对话版本。
 
 > 以上均为估算值，仅用于快速感知训练门槛。
-
-</details>
 
 基于单卡 `NVIDIA 3090`，`minimind zero` 从 0 训练依然可以控制在约 `2` 小时量级，个人开发者也能较低门槛地快速上手。
 
@@ -696,7 +568,6 @@ MobileLLM 的一个核心观察是：在参数量固定时，深度往往比宽�
 尽管该版本已经具备基础对话能力，但事实知识与泛化效果仍较有限；它更适合作为 Zero 训练路线可行性的早期参考。
 Zero 模型权重保存为 `full_sft_zero_768.pth`（见下文 MiniMind 模型文件链接），如有兴趣可下载体验其对话效果。
 
-
 ---
 
 ## Ⅱ 主要训练（必须）
@@ -717,7 +588,6 @@ python train_pretrain.py
 
 > 训练后的模型权重文件默认每隔`save_interval步`保存为:`pretrain_*.pth`（*为模型具体dimension，每次保存时新文件会覆盖旧文件）
 
-![pretrain_loss](./images/pretrain_loss.jpg)
 > `768dim` 配置在预训练阶段的 loss 曲线
 
 ```bash
@@ -747,7 +617,6 @@ python train_full_sft.py
 
 > 训练后的模型权重文件默认每隔`save_interval步`保存为: `full_sft_*.pth`（*为模型具体dimension，每次保存时新文件会覆盖旧文件）
 
-![sft_loss](./images/sft_loss.jpg)
 > `768dim` 配置在 SFT 阶段的 loss 曲线
 
 ```bash
@@ -805,7 +674,6 @@ cd trainer && python train_lora.py
 
 > 训练后的模型权重文件默认每隔`save_interval步`保存为: `lora_xxx_*.pth`（*为模型具体dimension，每次保存时新文件会覆盖旧文件）
 
-
 LoRA 很适合处理“如何在尽量保留通用能力的前提下，让模型快速适应私有领域或垂直场景”这类问题。例如基础模型医学知识不足时，就可以在原有模型之上叠加一层面向医疗场景的 LoRA 权重，以较小代价获得更好的领域表现。
 通常只需要准备同样的多轮对话格式数据，放置到 `lora_xxx.jsonl`，再从仓库根目录执行 `cd trainer && python train_lora.py`，即可得到新的 `LoRA` 模型权重。
 
@@ -840,7 +708,6 @@ python eval_llm.py  --weight full_sft --lora_weight lora_identity
 
 PS：如果有更充足的数据，也可以直接做 `full_sft` 全参微调；不过这通常需要更谨慎地混合通用数据与领域数据，否则很容易因为过拟合垂域样本而损失模型原有的通用性。
 
-
 > `LoRA` 权重可合并回基础模型并导出为新的完整模型权重，可使用 `scripts/convert_model.py` 中的 `convert_merge_base_lora`：
 
 ```bash
@@ -849,8 +716,8 @@ cd scripts && python convert_model.py
 
 ### **5' 工具调用 & 自适应思考**
 
-`2026-03` 起，仓库移除了独立的 `train_reason.py`。  
-当前版本不再单独维护 `reason_*.pth` 权重，而是统一通过 `chat_template`、`<think>` 标签、`open_thinking` 开关以及后续 SFT / RLAIF 流程来建模“是否显式输出思考过程”。
+`2026-03` 起，仓库移除了独立的 `train_reason.py`。
+当前版本不再单独维护 `reason_*.pth` 权重，而是统一通过 `chat_template`、`` 标签、`open_thinking` 开关以及后续 SFT / RLAIF 流程来建模“是否显式输出思考过程”。
 
 #### 5.1 Tool Calling
 
@@ -864,17 +731,16 @@ cd scripts && python convert_model.py
     {"role": "assistant", "content": "", "tool_calls": "[{\"name\":\"calculate_math\",\"arguments\":{\"expression\":\"256 * 37\"}}]"},
     {"role": "tool", "content": "{\"result\":\"9472\"}"},
     {"role": "assistant", "content": "256 乘以 37 等于 9472。"}
-  ]
 }
 ```
 
-其中 `tools` 挂在 `system` 消息上，`tool_calls` 挂在 `assistant` 消息上；训练时再由 `chat_template` 自动展开为 `<tool_call>...</tool_call>` 与 `<tool_response>...</tool_response>` 片段，因此现在可以直接学习原生 tool call 格式。
+其中 `tools` 挂在 `system` 消息上，`tool_calls` 挂在 `assistant` 消息上；训练时再由 `chat_template` 自动展开为 `...` 与 `...` 片段，因此现在可以直接学习原生 tool call 格式。
 
 Tool Calling 的 chat template 已统一支持解析为：
 
 ```text
-<tool_call>{"name": "...", "arguments": {...}}</tool_call>
-<tool_response>{...tool result...}</tool_response>
+{"name": "...", "arguments": {...}}
+{...tool result...}
 ```
 
 也可以直接通过 `eval_toolcall.py` 做简单测试：
@@ -883,7 +749,7 @@ Tool Calling 的 chat template 已统一支持解析为：
 python eval_toolcall.py --weight full_sft
 
 💬: 现在几点了？
-🧠: <tool_call>{"name": "get_current_time", "arguments": {"timezone": "Asia/Shanghai"}}</tool_call>
+🧠: {"name": "get_current_time", "arguments": {"timezone": "Asia/Shanghai"}}
 📞 [Tool Calling]: get_current_time
 ✅ [Tool Called]: {"datetime": "2026-03-15 17:18:22", "timezone": "Asia/Shanghai"}
 🧠: 现在是2026年3月15日17时18分22秒。
@@ -893,13 +759,126 @@ python eval_toolcall.py --weight full_sft
 
 `minimind` 将显式思考能力统一到了模板层，这也和当前很多主流大模型的模板设计保持一致：
 
-- `open_thinking=0`：默认注入空的 `<think>\n\n</think>`，模型更倾向于直接回答；
-- `open_thinking=1`：模板会预先注入 `<think>` 起始标签，模型再继续输出显式思考过程与最终回答；
+- `open_thinking=0`：默认注入空的 `\n\n`，模型更倾向于直接回答；
+- `open_thinking=1`：模板会预先注入 `` 起始标签，模型再继续输出显式思考过程与最终回答；
 - CLI、OpenAI-API、WebUI 三个入口均支持该开关。
 
-更准确地说，目前不再“单独训一个思考模型”，而是把“是否显式思考”下沉到 `chat_template`。模板层会先预留 `<think></think>` 这一结构，同一个模型在推理时再通过 `open_thinking` 动态切换；在训练时，则通过混合空 `think`、显式 `reasoning_content` 与 `thinking_ratio` 采样，让模型逐步见过“该想时想、该直答时直答”的混合模式。
+更准确地说，目前不再“单独训一个思考模型”，而是把“是否显式思考”下沉到 `chat_template`。模板层会先预留 `` 这一结构，同一个模型在推理时再通过 `open_thinking` 动态切换；在训练时，则通过混合空 `think`、显式 `reasoning_content` 与 `thinking_ratio` 采样，让模型逐步见过“该想时想、该直答时直答”的混合模式。
 
 ```bash
-# 测试回
+# 测试回答
+python eval_llm.py --load_from ./minimind-3 --open_thinking 1
+```
+
+OpenAI-API-SDK 用法：
+
+```python
+response = client.chat.completions.create(
+    model="minimind",
+    messages=[{"role": "user", "content": "你是谁？"}],
+    # ...
+    extra_body={"chat_template_kwargs": {"open_thinking": True}} # 思考开关
+```
+
+注：当前同时开启 Tool Call 与显式思考时，模型通常并不太会稳定地输出思考过程。原因在于现阶段训练数据里还缺少“reasoning 与 tool call 同时存在”的联合蒸馏样本，因此模型尚未充分学会这两种能力的协同表达。
+
+## Ⅳ 强化学习（可选）
+
+在 LLM 的后训练实践中，常见的强化学习路径主要有两条：
+
+1. **基于人类反馈的强化学习 (Reinforcement Learning from Human Feedback, RLHF)**
+
+- 通过**人类**对模型输出的偏好进行评价来训练模型，使其生成更符合人类价值观和偏好的内容。
+
+2. **基于AI反馈的强化学习 (Reinforcement Learning from AI Feedback, RLAIF)**
+
+- 使用**AI模型**或其他可自动验证的机制来提供反馈，而不直接依赖人类标注。
+- 这里的“AI feedback”在广义上也可以扩展到规则奖励、Ground Truth 校验、代码解释器、环境反馈等自动化信号。
+
+| 类型    | 裁判 | 优点        | 缺点         |
+|-------|----|-----------|------------|
+| RLHF  | 人类 | 更贴近真实人类偏好 | 成本高、效率低    |
+| RLAIF | 模型 | 自动化、可扩展性强 | 可能偏离人类真实偏好 |
+
+二者本质上都属于利用某种形式的"**反馈**"来优化模型行为的强化学习范式。
+
+不过在具体实践里，它们并不只是反馈来源不同：奖励是否可验证、是否连续、是否依赖环境交互、是否延迟到整轮结算，都会直接影响训练形态与工程实现。
+
+### 👀 PO算法的统一视角
+
+在介绍实现具体算法之前，我先以个人理解的极简视角，阐述所有Policy Optimization (PO)算法的统一共性。
+
+说到底，这里讨论的 PO 算法都只是在优化一个期望：
+
+$$\mathcal{J}_{PO} = \mathbb{E}_{q \sim P(Q),\, o \sim \pi_\theta(\cdot \mid q)} \left[ \underbrace{\Phi(r_t, A_t)}_{\text{策略目标}} - \underbrace{h(\text{KL}_t)}_{\text{正则项}} \right]$$
+
+训练时，只需**最小化负目标函数**，即：
+
+$$\mathcal{L}_{PO} = -\mathcal{J}_{PO}$$
+
+这个框架只包含三个核心组件：
+* **策略项** $\Phi(r_t, A_t)$: 如何结合概率比 $r_t$ 和优势 $A_t$ 更新策略
+* **优势项** $A_t$: 如何计算优势，这很重要！大模型算对定积分也不足为奇，小模型回答对加减法优势通常都是正的
+* **正则项** $h(\text{KL}_t)$: 如何约束变化幅度 $\text{KL}_t$, 既防止跑偏又防止管的太死
+
+（展开）符号说明
+
+| 符号 | 含义 | 说明 | 值域 |
+|------|------|------|------|
+| $q$ | 问题/提示词 | 从数据集 $P(Q)$ 中采样 | - |
+| $o$ | 模型输出序列 | 由策略 $\pi$ 生成 | - |
+| $r_t$ | 概率比 | $r_t = \frac{\pi_\theta(o_t \mid q, o_{
+
+不同的**xxPO算法**本质上只是对这三个组件的不同设计的实例化！
+
+---
+
+### **6' 基于人类反馈的强化学习 (Reinforcement Learning from Human Feedback, RLHF)**
+
+在前面的训练步骤中，模型已经具备了基本的对话能力，但是这样的能力完全基于单词接龙，缺少正反样例的激励。
+模型此时尚未知什么回答是好的，什么是差的。希望它能够更符合人的偏好，降低让人类不满意答案的产生概率。
+这个过程就像是让模型参加新的培训，从优秀员工的作为例子，消极员工作为反例，学习如何更好地回复。
+
+#### 6.1 Direct Preference Optimization
+直接偏好优化（DPO）算法，损失为：
+
+$$\mathcal{L}_{DPO} = -\mathbb{E}\left[\log \sigma\left(\beta \left[\log \frac{\pi_\theta(y_w|x)}{\pi_{ref}(y_w|x)} - \log \frac{\pi_\theta(y_l|x)}{\pi_{ref}(y_l|x)}\right]\right)\right]$$
+
+其中：
+- **策略项**: $f(r_t) = \log r_w - \log r_l$ (对比chosen vs rejected的概率比)
+- **优势项**: $g(A_t)$ = 无显式优势项（通过偏好对比隐式体现）
+- **正则项**: $h(\text{KL}_t)$ = 隐含在 $\beta$ 中 (控制偏离参考模型程度)
+
+特别地，
+- DPO从PPO带KL约束的目标推导出对偏好对的解析训练目标，直接最大化"chosen优于rejected"的对数几率；无需同步训练Reward/Value模型。DPO只需跑`actor`与`ref`两个模型，显存占用低、收敛稳定、实现简单。
+- 训练范式：off‑policy，使用静态偏好数据集，可反复多轮epoch；Ref模型固定（预先缓存输出）。
+- DPO的局限在于不做在线探索，更多用于"偏好/安全"的人类价值对齐；对"能不能做对题"的智力能力提升有限（当然这也取决于数据集，大规模收集正反样本并人类评估很困难）。
+
+```bash
+# 方式1
+torchrun --nproc_per_node 1 train_dpo.py
+# 方式2
+python train_dpo.py
+```
+
+> 训练后的模型权重文件默认每隔`save_interval步`保存为: `dpo_*.pth`（*为模型具体dimension，每次保存时新文件会覆盖旧文件）
+
+### 7' 基于 AI 反馈的强化学习 (Reinforcement Learning from AI Feedback, RLAIF)
+
+稍微花篇幅解释一下，我还是更想把这一节叫作 `RLAIF`，虽然严格来说，这个命名并不完全准确。像 RLVR 这类依赖可验证奖励的路线，本身有相对独立的脉络，很难被简单并进狭义的 AI feedback 里。
+但如果把“AI”理解得稍微宽一点，我又觉得这个名字并非完全说不通：奖励既可以来自奖励模型、judge model 这类显式的智能体，也可以来自规则函数、Ground Truth校验、工具调用结果、环境返回状态这类可自动获得的信号。规则足够复杂、符号系统足够丰富时，它们和“智能反馈”之间的边界，本来就未必那么泾渭分明。
+因此这一章更想讨论的，其实是 LLM 在 SFT 之后，借助各种**非人工、可自动获得的反馈信号**继续做强化学习优化的方法。比如数学题答案是否正确、工具调用执行代码能否通过测试用例、推理过程是否符合格式...都可以自动化判断。
+对于单轮可验证任务，这类反馈往往更接近“即时打分”；而在 Agentic RL 场景中，奖励则更常表现为多步交互后的延迟结算，甚至直接来自环境本身。
+它们共同的特点通常都是**On-Policy**与**可扩展性强**——不需要昂贵的人工标注，可以生成海量训练样本，让模型在在线大量试错中快速进化。
+
+MiniMind 着手实现**2+N**种基本+前沿的RLAIF方法：
+* **PPO**、**GRPO** 被大规模验证的经典RL算法
+* N种前沿RL算法（不定期以Exp性质更新）
+
+**1️⃣ 数据集准备 (必须)**
+
+当前主线使用 `rlaif.jsonl` 作为 RLAIF 训练数据，体量约 `20MB`，比早期 `rlaif-mini.jsonl` 更完整，更适合直接验证 PPO / GRPO / CISPO 的训练效果。
+
+数据格式与 SFT 一致，但 assistant 字段不需
 
 <!-- README_TRUNCATED -->

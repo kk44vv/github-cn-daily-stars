@@ -1,0 +1,46 @@
+WeFlow
+
+  面向 Windows x64 的全本地微信聊天记录导出与年度报告的桌面应用
+
+## 简介
+
+WeFlow（WeFlow-Lite）是一款全本地微信聊天记录浏览、导出与年度/双人统计分析桌面工具。所有数据解析、检索、统计与导出均在本地完成，不上传你的聊天数据与隐私信息。
+
+## 主要功能
+
+- **多格式聊天与媒体导出**：支持聊天记录导出，以及图片、语音、视频、表情和文件等媒体内容的本地整理与导出。
+- **年度报告与双人报告**：生成个人年度聊天统计报告与双人互动统计报告。
+- **全本地隐私保护**：数据解析与存储均留在本机，无需把聊天内容传给外部服务。
+
+## 下载与使用
+
+1. 前往 [GitHub Releases](https://github.com/hicccc77/WeFlow/releases) 下载最新的 `WeFlow-Lite-*-x64.zip`。
+2. 解压到本地目录后运行 `WeFlow-Lite.exe`。
+3. 首次使用时，保持电脑版微信处于登录状态，按界面引导连接账号并完成图片密钥获取。
+4. **系统要求**：Windows 10 / Windows 11（64 位 / x64）。
+
+## 本地开发
+
+环境要求：Node.js 24、仓库固定的 `pnpm` 版本，以及安装了 `grpcio-tools` 的 Python。
+
+```powershell
+corepack pnpm install --frozen-lockfile
+python -m pip install grpcio-tools==1.80.0
+npm run contracts:ts
+npm test
+npm run dev
+```
+
+表情图像是可选的本地资源，详情参见 [表情资源说明](apps/desktop/src/renderer/public/wxemoji/NOTICE.md)。
+
+## 开源协议
+
+本项目基于 **CC BY-NC-SA 4.0** 协议发布，详情见 [LICENSE](LICENSE)。
+
+## Star History
+
+---
+
+**请负责任地使用本工具，遵守相关法律法规**
+
+**本软件永久免费，严禁二次售卖，任何来自非官方渠道的使用者将不受支持，后果自负**

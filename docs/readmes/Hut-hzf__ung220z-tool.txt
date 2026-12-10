@@ -60,7 +60,7 @@ python3 ung220z.py
 | 识别结果 | 走的引擎 | 需要输入 |
 |---|---|---|
 | `zte` | `telnet.gch` → Telnet → `sidbg` 解密 | 用户名 + 密码 |
-| `fiberhome` | `telnetenable.cgi?key=<MAC>` → `admin/Fh@<MAC后6位>` | MAC |
+| `fiberhome` | `telnetenable.cgi?key=` → `admin/Fh@` | MAC |
 | `huawei` | 探测 `/cu.html` 与 `/` → 登录 | 可选，不填走默认口令表 |
 | `hsan` | HSAN webcmcc 引擎（DH 会话密钥） | 无 |
 | `unknown` | **不处理** | — |
@@ -78,7 +78,7 @@ python3 ung220z.py
 ```
 用户输入账号密码
    ↓
-拼出 http://<ip>/usr=<user>&psw=<pass>&cmd=1&telnet.gch 并打开浏览器（同时脚本直连兜底）
+拼出 http:///usr=&psw=&cmd=1&telnet.gch 并打开浏览器（同时脚本直连兜底）
    ↓
 Telnet 登录 → root shell
    ↓
@@ -142,7 +142,7 @@ python3 ung220z.py -i 192.168.1.1 -u user -p '你的密码' --no-browser
 [22:15:04] CRACK  MATCH: ******  (/etc/shadow)
 ```
 
-最后输出凭据汇总表，并写入 `ung220z_<时间戳>.log`。
+最后输出凭据汇总表，并写入 `ung220z_.log`。
 
 ## 依赖
 
@@ -154,7 +154,7 @@ python3 ung220z.py -i 192.168.1.1 -u user -p '你的密码' --no-browser
 
 | 环节 | 说明 |
 |---|---|
-| 开 Telnet | `GET /usr=<user>&psw=<pass>&cmd=1&telnet.gch`，返回 `TelnetSet Success!` 即成功 |
+| 开 Telnet | `GET /usr=&psw=&cmd=1&telnet.gch`，返回 `TelnetSet Success!` 即成功 |
 | Web 登录 | 密码前端只做 base64，`Frm_Logintoken` 每次响应递增，必须回填实时值 |
 | 配置解密 | `sidbg 1 DB decry` 无口令即可解密，得到明文 XML |
 | root 口令 | `/etc/shadow` 中为 SHA-256 crypt，工具会用常见出厂口令比对 |
@@ -215,7 +215,7 @@ Telnet 与 Web 是**两套账号库**。脚本会依次尝试：
 也可以手动在浏览器（已登录状态）打开：
 
 ```
-http://<光猫IP>/getpage.gch?pid=1002&nextpage=tele_sec_tserver_t.gch
+http:///getpage.gch?pid=1002&nextpage=tele_sec_tserver_t.gch
 ```
 
 页面源码里 `TS_UName` / `TS_UPwd` 就是 Telnet 账号密码。
@@ -251,8 +251,8 @@ issue #18 对联通 WO-27s（EchoLife HG8321R，V3R016C10S138）的实测结论�
 
 ```
 sendcmd 1 DB set TelnetCfg 0 Lan_Enable 1
-sendcmd 1 DB set TelnetCfg 0 TSLan_UName <用户>
-sendcmd 1 DB set TelnetCfg 0 TSLan_UPwd  <口令>
+sendcmd 1 DB set TelnetCfg 0 TSLan_UName
+sendcmd 1 DB set TelnetCfg 0 TSLan_UPwd
 sendcmd 1 DB set TelnetCfg 0 Max_Con_Num 99
 sendcmd 1 DB set TelnetCfg 0 ExitTime 999999
 sendcmd 1 DB set TelnetCfg 0 CloseServerTime 9999999
@@ -305,7 +305,7 @@ python3 models/g7611v2.py -H 192.168.1.1 --mode factory --set-admin 'CMCCAdmin:a
 | 问题 | 影响 | 修复 |
 |---|---|---|
 | `ls` 的 stderr 也落在 pty 上 | 解密失败被判成功，最后打印一张空凭据表 | 改用 `test -s && echo __OK__` 判定 |
-| `sed` 区间在单行 XML 上失效 | 所有表混在一起，PPPoE/WiFi 被当成 Web 账号 | 新增 `Cfg` 类，整份 `cat` 一次后本地按 `<Tbl>` 切表（顺带把 6 次往返压成 1 次） |
+| `sed` 区间在单行 XML 上失效 | 所有表混在一起，PPPoE/WiFi 被当成 Web 账号 | 新增 `Cfg` 类，整份 `cat` 一次后本地按 `` 切表（顺带把 6 次往返压成 1 次） |
 | Web 页为 GBK 时解码失败 | `其他用户` 匹配不到，`--unlock` 形同虚设 | `_decode` 优先取响应头 charset，再 utf-8→gbk→gb18030 回退 |
 | 无 try/finally | 断线时裸 traceback，设备上残留明文配置 | `finally` 中 `rm -f /tmp/debug-decry-cfg`、关闭 Telnet 与日志；日志文件 0600 |
 | 口令 `.strip()` | 首尾空格是口令一部分时被改坏 | 改为 `rstrip("\r\n")` |
@@ -353,7 +353,7 @@ python3 models/g7611v2.py -H 192.168.1.1 --mode factory --set-admin 'CMCCAdmin:a
 |---|---|---|---|
 | UNG220Z | ✅ 真机验证 | `telnet.gch` → 越权读账号 → `sidbg` 解密 | 本项目实测 |
 | UNG953h1-S | 📄 公开案例 | Telnet 默认 `useradmin/useradmin`；配置解密用 `lastgood.xml` | [cnblogs](https://www.cnblogs.com/Prego/p/22631311) |
-| HG6042A1 | 📄 公开案例 | **烽火**：`/cgi-bin/telnetenable.cgi?telnetenable=1&key=<MAC>`，登录 `admin/Fh@<MAC后6位>`，`load_cli factory` → `show admin_pwd` | [阿凡博客](https://blog.iafan.com/post-6.html) |
+| HG6042A1 | 📄 公开案例 | **烽火**：`/cgi-bin/telnetenable.cgi?telnetenable=1&key=`，登录 `admin/Fh@`，`load_cli factory` → `show admin_pwd` | [阿凡博客](https://blog.iafan.com/post-6.html) |
 | GM232 | 📄 公开案例 | `telnet.gch` **必须把 `%` 编码成 `%25`**；Telnet 口令在 `config.bin` 备份里（RouterPassView 搜 `TS_UPwd`） | [萝卜头论坛](https://bbs.luobotou.org/forum.php?mod=viewthread&tid=49623) |
 | UNP720Z | ⚠️ 未验证 | 仅知 `telnet.gch` 成功但 Telnet 账号不同 | issue 反馈 |
 | ZXHN F7615UV3b | ⚠️ 未验证 | 中兴，联通定制 | `models/f7615uv3b.py` |
@@ -361,7 +361,7 @@ python3 models/g7611v2.py -H 192.168.1.1 --mode factory --set-admin 'CMCCAdmin:a
 | ZXHN F650 | ⚠️ 未验证 | 中兴，天翼网关（80 LuCI / 8080 原生） | `models/f650.py` |
 | ZXHN G7611V2 | ⚠️ 未验证 | 中兴 FTTR | `models/g7611v2.py` |
 | GS3202 | ⚠️ 未验证 | 中兴 + 吉比特（移动） | `models/gs3202.py` |
-| 烽火 HG6543C1 | 📄 公开案例 | 烽火，`telnetenable.cgi?key=<MAC>` | `models/hg6543c1.py` |
+| 烽火 HG6543C1 | 📄 公开案例 | 烽火，`telnetenable.cgi?key=` | `models/hg6543c1.py` |
 | 九联 UNG953H-S | 📄 公开案例 | HSAN webcmcc，DH 会话密钥 | `models/ung953h_s.py` |
 | 创维 DT741-csf | ❌ 未知 | 家族未确认，先 probe | `models/dt741_csf.py` |
 | 联通 SG631V | ❌ 未知 | 无公开资料，先 probe | `models/sg631v.py` |
@@ -384,7 +384,7 @@ python3 -m ontkit fiberhome -H 192.168.1.1 -m AA:BB:CC:DD:EE:FF
 python3 models/hg6042a1.py -H 192.168.1.1 -m AA:BB:CC:DD:EE:FF
 ```
 
-流程：用 MAC 开 Telnet → `admin/Fh@<MAC后6位>` 登录 → `load_cli factory` → `show admin_pwd`。
+流程：用 MAC 开 Telnet → `admin/Fh@` 登录 → `load_cli factory` → `show admin_pwd`。
 
 ### GM232 这类「Telnet 选项时有时无」的机型
 

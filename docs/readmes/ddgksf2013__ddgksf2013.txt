@@ -1,0 +1,246 @@
+## 墨魚手記 [Update on 2026-10-31](https://github.com/ddgksf2013/Rewrite)
+### Tg 通知頻道 👉🏻[Cuttlefishの自留地](https://t.me/ddgksf2021)👈🏻
+
+> [!IMPORTANT]
+> [***本库内容禁止公众号、自媒体进行任何形式的转载或发布***](https://github.com/ddgksf2013/ddgksf2013/issues)
+
+## 1️⃣QuantumultX 小白2.0配置：
+* 配置更新时间：2026-10-11
+* 墨鱼自用QX配置 [***Cuttlefish.conf***](https://ddgksf2013.top/Profile/QuantumultX.conf)
+* 上述配置支持QuantumultX商店最新版，包括图标库订阅、超级VIP、旧版应用推荐、IOS更新屏蔽、智能分流、墨鱼去开屏2.0、各种APP净化、Boxjs订阅、流媒体解锁查询、高德地图知乎去广告...
+* 可借助 idayer 为 GitHub 加速：在 ```https://raw.githubusercontent.com/``` 前添加 ```https://gh.idayer.com/```
+* 更多懒人配置请狠狠的 [***Click me***](https://github.com/ddgksf2013/Profile)
+> 详细的带图指南请参考 [*@Shawn*](https://t.me/QuanX_API) 提供的 [***Quantumult X 不完全指南***](https://www.notion.so/Quantumult-X-1d32ddc6e61c4892ad2ec5ea47f00917#bb2dce7c01114955bbdbbd222f2a5fcf)
+
+## 2️⃣QuantumultX 分流：
+* 网易云音乐分流 [*NeteaseMusic.list*](https://github.com/ddgksf2013/Filter/raw/master/NeteaseMusic.list)
+* 自用 ChatGPT 分流 [*OpenAi.list*](https://ddgksf2013.top/filter/Ai.yaml)
+* IP隐藏の分流[不建议使用] [*Anti-ip.list*](https://github.com/ddgksf2013/Filter/raw/master/anti-ip-attribution.list)
+* Emby分流 [*Emby.list*](https://github.com/ddgksf2013/Filter/blob/master/Emby.list)
+* 苹果手机Apple Intelligence 分流[*AppleIntelligence.list*](https://raw.githubusercontent.com/ddgksf2013/Filter/refs/heads/master/AppleIntelligence.list)
+> 更多的分流请参考 [*@blackmatrix7*](https://github.com/blackmatrix7) 提供的 [***Quantumult X 分流***](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX)
+
+## 3️⃣QuantumultX 复写：
+
+      类别   序号   功能   链接   作者
+
+		会员解锁
+		 1  哔哩哔哩广告净化 BilibiliVip.confddgksf2013
+
+		 2   Spotify会员  SpotifyPro.confapp2smile
+
+		 3  墨鱼专属VIP  ForOwnUse.confddgksf2013
+
+		 4  酷我SVIP+净化  kuwomusic.vip.jsddgksf2013
+
+		 5   财新周刊VIP官方停止运营  CXZK.vip.jsddgksf2013
+
+		 6   Nicegram高级版  Nicegram.pro.jsddgksf2013
+
+		 7   RevenueCat多合一  revenuecat.jsddgksf2013
+
+		 8   BuyiTunes多合一  buyitunes.jsddgksf2013
+
+		 9   Emby解锁  EmbyPlugin.confrartv
+
+		 10   端传媒VIP[已失效]  duan.vip.jsddgksf2013
+
+		 11   Goodbility会员  goodbility.vip.jsddgksf2013
+
+		广告屏蔽
+		 1   微信小程序去广告  Applet.confddgksf2013
+
+		 2   墨鱼去开屏2.0  StartUpAds.confddgksf2013
+
+		 3   油管广告屏蔽视频自动PIP+背景播放  YoutubeAds.confdivineEngineMaasea
+
+		 4    公众号图文去广告 无法去除朋友圈AD   WeChatAdBlock.conf ddgksf2013
+
+		 5   知乎去广告  Zhihu_Plus.confblackmatrix7
+
+		 6   百度贴吧去广告  Tieba_Ads.confapp2smile
+
+		 7   百度网盘去广告  bdpan.ads.jsddgksf2013
+
+		 8   喜马拉雅去广告  XmlyAdBlock.confddgksf2013
+
+		 9   小红书去水印 XiaoHongShu.confddgksf2013
+
+		 10   Keep超级净化 KeepAds.confddgksf2013
+
+		 11   Pixiv去广告  PixivAds.jsddgksf2013
+
+		 12   酷安去广告 coolapk.jsddgksf2013
+
+		 13   12306去广告 12306.jsddgksf2013
+
+		 14  [未适配新版]  多多视频去广告    DuoduoVideoAds.js ddgksf2013
+
+		 15   微博(轻享版)去广告  WeiboAds.confddgksf2013
+
+		 16   高德地图去广告[卸载重装]  AmapAds.confddgksf2013
+
+		 17   网易云去广告  Netease.confddgksf2013
+
+		 18   菜鸟裹裹去广告  CainiaoAds.confddgksf2013
+
+		 19   起点去广告[卸载重装]  qidian.confapp2smile
+
+		 20   随手记去广告  SuiShouJi.confddgksf2013
+
+		 21   Bing首页简化  BingSimplify.confddgksf2013
+
+		 22  [新版失效] 优酷净化[卸载重装]   youku.adblock.js ddgksf2013
+
+		 23   百度地图净化[卸载重装]  baidumap.confddgksf2013
+
+		 24   皮皮虾净化及去水印  pipixia.adblock.jsLiquor030
+
+		 25   什么值得买  smzdmAds.confblackmatrix7ddgksf2013
+
+		 26   微信阅读精简  WeRead.sgmoduleMaasea
+
+		 27   滴滴出行  Didichuxing.snippetZenmoFeiShi
+
+		 28   黑木耳去广告  cmsAdblock.jsYswagddgksf2013
+
+		 29   彩云天气净化  CaiYunAds.confddgksf2013
+
+		 30   知乎去广告[墨鱼自用版]  Zhihu.Adblock.jsddgksf2013blackmatrix7
+
+		 31   贴吧去广告[JQ版]  Tieba_Ads.confddgksf2013app2smile
+
+		 32   Reddit去广告  RedditAds.confddgksf2013
+
+		 33   网易邮箱大师净化[JQ版]  MailAds.confddgksf2013
+
+		 34   闲鱼净化[JQ版]  GoofishAds.confddgksf2013
+
+		 35   汽水音乐净化[JQ版]卸载重装  QiShuiMusicAds.confddgksf2013
+
+		 36   小宇宙FM去广告  XiaoYuZhouAds.confddgksf2013
+
+		 37   车来了净化  CheLaiLeAds.cofddgksf2013
+
+		 38   墨迹天气去广告  MoJiWeatherAds.confddgksf2013
+
+		 39   搜图神器净化  soutushenqi.vip.jsddgksf2013
+
+		 40   淘票票净化  TaoPiaoPiaoAds.confddgksf2013
+
+		 41   中国联通去广告  ChinaUnicomAds.confddgksf2013
+
+		 42   更多应用去广告  https://ddgksf2013.topddgksf2013
+
+		应用增强
+		 1   B站自动换区[不适用新版]  BilibiliAutoRegion.confNobyda
+
+		 2   B站CC繁体字幕转简体  Bilibili_CC.confddgksf2013
+
+		 3   Youtube无中文字幕机翻方案  Youtube_CC.confid77
+
+		 4   各种流媒体字幕翻译  Dualsub.confNeurogram-R
+
+		 5   微信110解锁被屏蔽的URL  WeChat110.confzZPiglet
+
+		 6   指南针解锁经纬度  Location.confVirgilClyne
+
+		 7   Testflight共享+解锁区域限制  TestFlightAccount.confNobyDa
+
+		 8   UposRedirect  UposRedirect.confddgksf2013
+
+		 9   阿里云盘倍速  alicloud.jsddgksf2013
+
+		 10   Spotify歌词翻译  spotify-lyric.jsapp2smile
+
+		 11   VVebo修复用户时间线  vvebo.jssuiyuran
+
+		 12   IOS解锁天气服务  WeatherKit.snippetVirgilClyne
+
+		 13   京东历史比价  jd_price.jswf021325小白脸
+
+		网页优化
+		 1    自用影视网站去广告 [停止维护]  WebAdBlock.confddgksf2013
+
+		 2   Google自动翻页  EndlessGoogle.conflangkhach
+
+		 3   Safari超级搜索V2.0翻译·社区·购物·换区·视频·引擎   Q-Search.confddgksf2013
+
+		 4   豆瓣电影网页优化+快捷观影   Douban.confddgksf2013
+
+		 5   解锁NewBing搜索  NewBing.confNobydaddgksf2013
+
+		 6   百度搜索去广告  Adblock4limbo.conflimbopro
+
+		 7   解决Google搜索人机验证  CAPTCHA.snippetNobyDa
+
+		 8   123盘网页去广告  123pan.ads.jsddgksf2013
+
+> 更多的重写请参考 [*@ddgksf2013*](https://github.com/ddgksf2013) 提供的 [***Quantumult X 重写配置***](https://github.com/ddgksf2013/Rewrite/tree/master)
+
+## 4️⃣QuantumultX 脚本Task：
+- [x] QX每日色图脚本 [*setu.js*](https://github.com/ddgksf2013/Scripts/raw/master/setu.js)
+- [x] 得宝小程序签到 [*db.js*](https://github.com/ddgksf2013/Scripts/raw/master/debao.js)
+- [x] 同程旅行小程序签到 [*tclx.js*](https://github.com/ddgksf2013/Scripts/raw/master/tclx.js)
+- [x] 书香门第网页签到 [*sxmd.js*](https://github.com/ddgksf2013/Scripts/raw/master/shuxiangmendi.js)
+- [x] 每天60s读懂世界 [*60s.js*](https://github.com/ddgksf2013/Scripts/raw/master/60s.js)
+- [x] Glados签到 [*glados.js*](https://gist.githubusercontent.com/ddgksf2013/32b3d37d78433a34370cbfb69780160d/raw/glados.js)
+- [x] 携程旅行自动签到 [*ctrip.js*](https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/ctrip.js)
+> 更多的签到脚本请参考 [*@Chavyleung*](https://github.com/chavyleung) 提供的 [***Quantumult X 签到脚本***](https://github.com/chavyleung/scripts/blob/master/QuantumultX_Remote_Task.conf)
+
+## 5️⃣QuantumultX 图标库
+
+| 序号 | 点击名称快捷添加图标订阅 | 作者 |
+| :----: | :---- | :----: |
+| 1  | [Qure图标库（彩色1）](https://quantumult.app/x/open-app/ui?module=gallery&type=icon&action=add&content=%5B%0A%20%20%20%20%22https%3A%2F%2Fgithub.com%2FKoolson%2FQure%2Fraw%2Fmaster%2FOther%2FQureColor-All.json%22%0A%5D) | Koolson |
+| 2  | [Qure图标库（彩色2）](https://quantumult.app/x/open-app/ui?module=gallery&type=icon&action=add&content=%5B%0A%20%20%20%20%22https%3A%2F%2Fraw.githubusercontent.com%2FKoolson%2FQure%2Fmaster%2FOther%2FQureColor.json%22%0A%5D) | Koolson |
+| 3  | [Qure图标库（mini）](https://quantumult.app/x/open-app/ui?module=gallery&type=icon&action=add&content=%5B%0A%20%20%20%20%22https%3A%2F%2Fraw.githubusercontent.com%2FKoolson%2FQure%2Fmaster%2FOther%2FQuremini.json%22%0A%5D) |  Koolson |
+| 4  | [Orz-3图标库（mini style）](https://quantumult.app/x/open-app/ui?module=gallery&type=icon&action=add&content=%5B%0A%20%20%20%20%22https%3A%2F%2Fgithub.com%2FOrz-3%2Fmini%2Fraw%2Fmaster%2Fmini.json%22%0A%5D) | Orz-3 |
+| 5  | [Orz-3图标库（mini color）](https://quantumult.app/x/open-app/ui?module=gallery&type=icon&action=add&content=%5B%0A%20%20%20%20%22https%3A%2F%2Fraw.githubusercontent.com%2FOrz-3%2Fmini%2Fmaster%2FminiColor.json%22%0A%5D) | Orz-3 |
+| 6  | [泡泡图标库 ](https://quantumult.app/x/open-app/ui?module=gallery&type=icon&action=add&content=%5B%0A%20%20%20%20%22https%3A%2F%2Fraw.githubusercontent.com%2Ftugepaopao%2FImage-Storage%2Fmaster%2Fother%2FCute.json%22%0A%5D) | tugepaopao |
+| 7 | [小猫咪库](https://quantumult.app/x/open-app/ui?module=gallery&type=icon&action=add&content=%5B%0A%20%20%20%20%22https%3A%2F%2Fraw.githubusercontent.com%2FYuanxsxs%2FQtumultX%2Fmaster%2FIcon%2FCatcat.json%22%0A%5D) | Yuanxsxs |
+| 8 | [姿势图标库](https://quantumult.app/x/open-app/ui?module=gallery&type=icon&action=add&content=%5B%0A%20%20%20%20%22https%3A%2F%2Fraw.githubusercontent.com%2FLovedGM%2FQuantumult-X-TuBiao%2Fmain%2Fzishi-cs.json%22%0A%5D) | LovedGM |
+| 9 | [Semporia库 ](https://quantumult.app/x/open-app/ui?module=gallery&type=icon&action=add&content=%5B%0A%20%20%20%20%22https%3A%2F%2Fraw.githubusercontent.com%2FSemporia%2FHand-Painted-icon%2Fmaster%2FSemporia.json%22%0A%5D) | Semporia |
+
+> 更多的图标订阅请参考 [*@ddgksf2013*](https://github.com/ddgksf2013) 集合的 [***Quantumult X 图标库***](https://github.com/ddgksf2013/Icon/blob/master/README.md)
+
+## 6️⃣Awesome Resource：
+* QuantumultX测试版[***更新日志***](https://github.com/ddgksf2013/Profile/raw/master/QX_TestFlight_Update.log)
+* 屏蔽IOS更新2024.11 [***点我***](https://d-updater.i4.cn/web/mobileconfig/iOS18.mobileconfig)
+* 自用Clash配置 [*ClashforWindows.yaml*](https://github.com/ddgksf2013/Profile/blob/master/ClashVergeforWindows.yaml)
+* 自用机场推荐，[***点我直达***](https://webinv02.sc-aff.cc/auth/register?code=AeyhVB1R) ，建议月付，勿年付
+* 1080P超清IPTV国内[***直播源***](https://live.zbds.top/tv/iptv4.m3u)
+* Clash详细教程 [*Documents.md*](https://docs.cfw.lbyczf.com/contents/quickstart.html)
+* 墨鱼网盘资源 [*Tg.md*](https://t.me/ddgksf2023): TrollStore、Windows、Cracker.ipa、Android.apk...
+* [***自用优秀Web网站合集***](https://github.com/ddgksf2013/WebSite)：影视、工具、下载、阅读、Porn...
+* IOS手机端应用推荐[*Appraven.net*](https://appraven.net/collection/37743082)
+* 自用小火箭最简配置[*Shadowrocket.conf*](https://github.com/ddgksf2013/Profile/raw/master/Shadowrocket.conf)
+* 微信屏蔽朋友圈广告[可开启青少年模式] ~~[*WeChat.web*](https://mp.weixin.qq.com/s/f_miMTmLOTDnk4C0OanHyw)~~
+* IOS、Android[TV]、Web、AppleTV观影方案[***Notion.md***](https://ddgksf2013.notion.site/IOS-Android-TV-Web-AppleTV-737275e3de2c4def86196d8c982ef86e?pvs=4)
+* 如何有效减少Android、IOS端应用开屏广告的打扰？~~[*WeChat.web*](https://mp.weixin.qq.com/s/DOwEQs4Z7eFpGWOVAO-2QA)~~
+* 一些自用优质安卓APPS [***Awesome-Android-Apps***](https://github.com/ddgksf2013/Awesome-Android-Apps)
+* 小火箭、Surge用户如何使用脚本 [***How-to-Use***](https://t.me/ddgksf2021/7347)
+* 捷径去IOS应用开屏广告 [***Shoutcut.md***](https://t.me/ddgksf2021/6454)
+* DNS去广告多端适用类似分流去广告 [*18bitNDS*](https://go.18bit.cn/help-docs/help-docs-index.html)
+* EmbyToolBox大全 [*EmbyToolbox*](https://github.com/ddgksf2013/EmbyToolbox)
+* Shadowrocket [小白使用手册](https://lowertop.github.io/Shadowrocket/)
+* 发电[***@ddgksf2013***](https://t.me/ddgksf2013) 获取财新数据通Pro全文订阅
+* 分享那些能提高生活品质的好物 [***ddgksf2013.top/goods***](https://ddgksf2013.top/goods/)
+
+## 7️⃣Telegram 通知频道：
+* 加入[***Cuttlefishの自留地***](https://t.me/ddgksf2021)，第一时间获取最新消息
+* 若有需要去除开屏广告的APP可在[***Google文档***](https://docs.google.com/spreadsheets/d/1HDDSd5uadmqyd0UuBsIJltuRzLdME0P6LuaWPbURgWM) 中反馈
+* 如果你不懂编程或不想折腾，又有相对复杂的功能需求，可以考虑找[***ddgksf2013***](https://t.me/ddgksf2013)`付费定制`
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## 8️⃣特别感谢：
+
+以下排名不分先后，如有遗漏可联系[*@ddgksf2013*](https://t.me/ddgksf2013_bot)
+
+[*@Blackmatrix7*](https://github.com/blackmatrix7/ios_rule_script) [*@DivineEngine*](https://github.com/DivineEngine) [*@App2smile*](https://github.com/app2smile/rules)  [*@Peng-YM*](https://github.com/Peng-YM) [*@Nick-workflow*](https://github.com/Nick-workflow) [*@KOP-XIAO*](https://github.com/KOP-XIAO) [*@NobyDa*](https://github.com/NobyDa) [*@Neurogram-R*](https://github.com/Neurogram-R) [*@yjqiang*](https://github.com/yjqiang) [*@O7Y0*](https://github.com/O7Y0) [*@Choler*](https://github.com/Choler) [*@id77*](https://github.com/id77) [*@zmqcherish*](https://github.com/zmqcherish) [*@Qure*](https://github.com/Koolson/Qure) [*@Orz-3*](https://github.com/Orz-3) [*@kyle*](https://github.com/Xirou) [*@HotKids*](https://github.com/hotKids) [*@langkach*](https://github.com/langkhach270389) [*@lxk0301*](https://github.com/lxk0301) [*@zqzess*](https://github.com/zqzess/rule_for_quantumultX) [*@Anti-AD*](https://github.com/privacy-protection-tools/anti-AD) [*@VirgilClyne*](https://github.com/VirgilClyne/iRingo#iringo) [*@zZPiglet*](https://github.com/zZPiglet/Task/tree/master) [*@Chavyleung*](https://github.com/chavyleung) [*@tugepaopao*](https://github.com/tugepaopao/Image-Storage) [*@Yuanxsxs*](https://github.com/Yuanxsxs) [*@LovedGM*](https://github.com/LovedGM/Quantumult-X-TuBiao) [*@Semporia*](https://github.com/Semporia) [*@Koolson*](https://github.com/Koolson)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+## 9️⃣Star 历史
+
+### [回到顶部](https://github.com/ddgksf2013/ddgksf2013?tab=readme-ov-file#readme)

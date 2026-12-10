@@ -4,12 +4,6 @@
 
 TelemetryCleaner 可以检测国行 Android 固件预置的运营商组件，查看各空间的安装状态和权限，并管理卸载与恢复。下载： [GitHub Releases](https://github.com/Eynnzerr/TelemetryCleaner/releases/latest)
 
-<p>
-  <img src="docs/screenshots/home.png" alt="主页展示 Shizuku 连接状态和运营商组件" width="235">
-  <img src="docs/screenshots/permissions.png" alt="SystemHelper 权限页展示权限声明及主空间的授权状态" width="235">
-  <img src="docs/screenshots/catalogue.png" alt="组件检查清单按厂商展示包名" width="235">
-</p>
-
 您可通过不限于以下方式参与贡献，欢迎 PR：
 1. 提供清单未覆盖的厂商+运营商+包名线索，在 README.md 中补充即可；
 2. 提供针对某模块的实测与分析报告，不限制是否为 AI 生成，但需保证真实性。放于 docs 目录中即可；
@@ -65,7 +59,6 @@ ADB 启动的 Shizuku 以 shell 身份代理 Binder 调用。App 直接请求系
 
 各厂商社区实测机型与已知问题整理见 [机型实测与使用反馈](docs/user-feedback.md)。欢迎在 [Discussions](https://github.com/Eynnzerr/TelemetryCleaner/discussions) 分享机型实测结果、使用提问或功能讨论；如遇到 Bug 或有未收录的新组件包名线索，请在 [Issues](https://github.com/Eynnzerr/TelemetryCleaner/issues) 提交。反馈时请尽量附上机型、系统版本、包名和实际结果，便于复核。
 
-
 ### 待验证组件线索
 
 下列包名暂未加入 App 的检测、卸载或自动清理清单。
@@ -78,8 +71,8 @@ ADB 启动的 Shizuku 以 shell 身份代理 Binder 调用。App 直接请求系
 
 ## WIP
 
-- [ ] 努比亚、国行三星、魅族运营商遥测组件包名收集
-- [ ] 扩充更多组件检测（包括厂商自己的敏感数据收集组件）作为可选项
+- 努比亚、国行三星、魅族运营商遥测组件包名收集
+- 扩充更多组件检测（包括厂商自己的敏感数据收集组件）作为可选项
 - [x] 为受 ROM 保护的组件增加可选的 Dhizuku（设备所有者）免 Root 增强通道
 
 ## 致谢
@@ -88,10 +81,3 @@ ADB 启动的 Shizuku 以 shell 身份代理 Binder 调用。App 直接请求系
 
 - **[Shizuku](https://github.com/RikkaApps/Shizuku)**（[下载 Releases](https://github.com/RikkaApps/Shizuku/releases/latest) · [Shizuku-API](https://github.com/RikkaApps/Shizuku-API) · [启动指南](https://shizuku.rikka.app/guide/setup/)）—— 提供免 Root 的 ADB / 无线调试 Binder 代理能力。
 - **[Dhizuku](https://github.com/iamr0s/Dhizuku)**（[下载 Releases](https://github.com/iamr0s/Dhizuku/releases/latest) · [Dhizuku-API](https://github.com/iamr0s/Dhizuku-API)）—— 提供 Device Owner 权限共享能力，用于增强处理受 ROM 保护的主空间组件。
-
-<a href="https://www.star-history.com/?repos=Eynnzerr%2FTelemetryCleaner&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eynnzerr%2Ftelemetrycleaner&amp;type=date&amp;theme=dark">
-    <img src="https://api.star-history.com/chart?repos=eynnzerr%2Ftelemetrycleaner&amp;type=date" alt="TelemetryCleaner 的 GitHub Star 趋势图">
-  </picture>
-</a>

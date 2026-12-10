@@ -1,0 +1,151 @@
+# 最新公益免费节点订阅地址每日更新  更新时间 2026-12-10 10:39:43
+## 免费节点及订阅地址：
+
+> 优质节点每天实时测速更新，6小时更新一次
+
+### 免费节点列表：(这里最多只显示20个节点，其他免费节点请扫描永久订阅地址)
+
+```
+ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@47.254.148.169:443#DE%20SS-01%20%7C%20free-nodes
+vless://4001213f-540e-42b3-8b70-b812a6ae981f@9.205.153.93:443?security=reality&type=tcp&packetEncoding=none&sni=www.msftconnecttest.com&fp=chrome&flow=xtls-rprx-vision&sid=3e58f1cd0d95a553&pbk=2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg#%E6%9C%AA%E7%9F%A5%20VLESS-02%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#%E6%9C%AA%E7%9F%A5%20SS-03%20%7C%20free-nodes
+vless://9a14a0b0-fe92-4d5e-aeb6-2367c8440207@ru1.meowcat.me:443?security=tls&type=xhttp&path=%2F3d1dff6cb6b2&host=ru1.meowcat.me&packetEncoding=none&alpn=h2&sni=ru1.meowcat.me&fp=chrome&mode=auto#RU%20VLESS-04%20%7C%20free-nodes
+vless://fdf5c52a-eee3-4944-8fe6-57f5b6ab413e@176.126.122.121:443?security=reality&type=tcp&packetEncoding=none&sni=worldoftanks.com&fp=chrome&flow=xtls-rprx-vision&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4#US%20VLESS-05%20%7C%20free-nodes
+vless://2150219e-b4fa-461e-8d78-ff1db3f05184@f8.w-2.de5.net:443?security=tls&type=xhttp&path=%2FaGiFDmqbm6w6hZ50KkyGk0aBZ4iC&host=f8.w-2.de5.net&packetEncoding=none&alpn=http%2F1.1&sni=f8.w-2.de5.net&fp=android&mode=auto#US%20VLESS-06%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#%E6%9C%AA%E7%9F%A5%20SS-07%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#%E6%9C%AA%E7%9F%A5%20SS-08%20%7C%20free-nodes
+vless://b59b6535-5309-4646-b2ee-b57ed5519c56@yydsnwhgwlsgxjp.jiedddym.com:37363?security=reality&type=tcp&packetEncoding=none&sni=fastcdn.hoyoverse.com&fp=ios&flow=xtls-rprx-vision&sid=d0dc35bffc929a&pbk=7ZoIIHoMoH_hhPIOQcHC9hwYc7S_m5caK-rpDXmhY2g#US%20VLESS-09%20%7C%20free-nodes
+ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@15.237.186.144:443#DE%20SS-10%20%7C%20free-nodes
+ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@34.245.102.218:443#DE%20SS-11%20%7C%20free-nodes
+ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@54.247.235.173:443#DE%20SS-12%20%7C%20free-nodes
+ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@54.75.87.213:443#DE%20SS-13%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#%E6%9C%AA%E7%9F%A5%20SS-14%20%7C%20free-nodes
+vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?security=tls&type=xhttp&path=%2F&packetEncoding=xudp&alpn=h2&sni=0a6d793d.ferrin.uk&fp=chrome&mode=auto&encryption=none#%E6%9C%AA%E7%9F%A5%20VLESS-15%20%7C%20free-nodes
+vless://385773c5-dcda-436f-a271-7226ec6da178@172.213.240.54:443?security=reality&type=tcp&packetEncoding=xudp&sni=dl.google.com&fp=chrome&flow=xtls-rprx-vision&sid=8d068b86dc62227f&pbk=NQNGpXmYPxeXuLlEQhWppsXRqCiv1MT2M5ry7gmVSAE&encryption=none#%E6%9C%AA%E7%9F%A5%20VLESS-16%20%7C%20free-nodes
+vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@177.1.187.187:443?security=reality&type=tcp&packetEncoding=xudp&sni=mcde.67resserv67.info&fp=chrome&flow=xtls-rprx-vision&sid=29455a3a790acbd0&pbk=4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE&encryption=none#DE%20VLESS-17%20%7C%20free-nodes
+vless://63ec2a82-e47c-4782-a89e-9aca2baf17ef@188.114.97.6:443?security=tls&type=ws&path=%2Fid-pusat&host=quiz.int.vidio.com.ex33r.eu.cc&packetEncoding=xudp&sni=quiz.int.vidio.com.ex33r.eu.cc&fp=chrome&encryption=none#%E6%9C%AA%E7%9F%A5%20VLESS-18%20%7C%20free-nodes
+vless://c5ab62e5-da02-4342-a0e8-53f1759950f8@homestead-walloping.sports-streams.org:443?security=reality&type=xhttp&path=%2F&host=game.worldoftanks.com&packetEncoding=xudp&sni=game.worldoftanks.com&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&mode=auto&encryption=none#US%20VLESS-19%20%7C%20free-nodes
+vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@172.64.229.177:2083?security=tls&type=ws&path=%2F&host=1-5l3.pages.dev&packetEncoding=xudp&sni=1-5l3.pages.dev&fp=chrome#JP%20VLESS-20%20%7C%20free-nodes
+```
+
+### 永久订阅地址
+
+- https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub
+
+- 上方订阅地址二维码
+
+## 高速机场推荐:【 ORYMI 】
+
+免费套餐
+
+- 套餐流量：20 GB
+- 带宽限制：5 Mbps
+- 优质隧道专线
+- 全平台客户端支持
+- 同时在线设备：1 台
+- 解锁流媒体及ChatGPT等AI
+- 免费观看netflix、disney+、primevideo、hbomax
+
+网站注册地址：【 [ORYMI（点击注册）](https://www.orymi.net/#/register?code=rDsEp8Hf)】  九折优惠码：LxwSsaay
+
+注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用下面不稳定免费订阅后，再尝试点击链接
+
+## 高速机场推荐2：【星辰加速】
+
+轻量型 9元/月
+
+- 流量：150 GB
+- 速度限制：∞ Gbps
+- 同时在线设备：不限制 台
+- 流量按月重置
+- 支持多平台使用
+- 解锁流媒体及ChatGPT等AI
+- 免账号观看disney+
+
+网站地址：【[星辰加速（点击注册）](https://www.starlinkboost.com/#/register?code=9kfk8enH)】 九折优惠码：3UJuVnqS
+
+注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用下面不稳定免费订阅后，再尝试点击链接
+
+**👉[免费、实用的在线工具](https://tools12345.com/zh)**
+
+## Windows、Android、IOS、macOS 全平台客户端
+
+### Windows 客户端
+
+| ICO                                                          | 客户端              | 版本号(Latest)                                               | 下载地址                                                     | 配置教程                                                     | 更新日期                                                     |
+| ------------------------------------------------------------ | ------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+|  | **V2rayN**          |  | [GitHub 下载](https://github.com/2dust/v2rayN/releases)      | [配置教程](https://github.com/clashbk/clash/wiki/v2rayn)     |  |
+|  | **sing-box**        |  | [GitHub 下载](https://github.com/SagerNet/sing-box/releases) | 配置教程                                                     |  |
+|  | **Clash Verge Rev** |  | [GitHub 下载](https://github.com/clash-verge-rev/clash-verge-rev/releases) | [配置教程](https://github.com/clashbk/clash/wiki/clash-verge-rev) |  |
+|  | **Hiddify**         |  | [GitHub 下载](https://github.com/hiddify/hiddify-app/releases) | [配置教程](https://github.com/clashbk/clash/wiki/hiddify-next) |  |
+|  | **Mihome Party**    |  | [GitHub 下载](https://github.com/mihomo-party-org/mihomo-party/releases) | [配置教程](https://github.com/clashbk/clash/wiki/clash-party) |  |
+|  | **Netch**           |  | [GitHub 下载](https://github.com/netchx/netch/releases/)     | 配置教程                                                     |  |
+|  | **Qv2ray**          |  | [GitHub 下载](https://github.com/Qv2ray/Qv2ray/releases)     | [配置教程](https://github.com/free-nodes/fanqiang/blob/main/doc/qv2ray.md) |  |
+|  | **WinXray**         |  | [GitHub 下载](https://github.com/TheMRLL/WinXray/releases)   | [配置教程](https://github.com/free-nodes/fanqiang/blob/main/docs.winxray.md) |  |
+|  | **Clash**           |  | [GitHub下载](https://github.com/clashbk/clash_for_windows/releases/tag/0.20.39) | [配置教程](https://github.com/clashbk/clash/wiki/clash-for-windows) |  |
+
+### Android 安卓客户端
+
+| ICO                                                          | 客户端           | 版本号(Latest)                                               | 下载地址                                                     | 配置教程                                                     | 更新日期                                                     |
+| ------------------------------------------------------------ | ---------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+|  | **v2rayNG**      |  | [GitHub 下载](https://github.com/2dust/v2rayNG/releases)     | [配置教程](https://github.com/free-nodes/fanqiang/blob/main/docs/v2rayng.md) |  |
+|  | **sing-box**     |  | [GitHub 下载](https://github.com/SagerNet/sing-box/releases) | [配置教程](https://github.com/free-nodes/fanqiang/blob/main/docs/sing-box.md) |  |
+|  | **NekoBox**      |  | [GitHub 下载](https://github.com/Matsuridayo/NekoBoxForAndroid/releases) | 配置教程                                                     |  |
+|  | **Surfboard**    |  | [GitHub 下载](https://github.com/getsurfboard/surfboard/releases/) | [配置教程](https://github.com/free-nodes/fanqiang/blob/main/docs/sufboard.md) |  |
+|  | **Hiddify**      |  | [GitHub 下载](https://github.com/hiddify/hiddify-app/releases) | [配置教程](https://github.com/free-nodes/fanqiang/blob/main/docs/hiddify.md) |  |
+|  | **ShadowsocksR** |  | [GitHub 下载](https://github.com/xxf098/shadowsocksr-v2ray-trojan-android/releases) | [配置教程](https://github.com/free-nodes/fanqiang/blob/main/docs/shadowsocksr.md) |  |
+|  | **Clash**        |  | [GitHub 下载](https://github.com/clashbk/clash_for_android/releases/tag/2.5.12) | [配置教程](https://github.com/clashbk/clash/wiki/clash-for-android) |  |
+
+### iOS 客户端
+
+注：iOS客户端均为收费软件，显示为美元价格，**需在AppStore美国区下载并需美区Apple ID**，可找代购或自行注册购买。
+
+| ICO                                                          | 客户端                      | 价格       | 版本号(App Store)                                            | 下载地址                                                     | 配置教程                                                     |
+| ------------------------------------------------------------ | --------------------------- | ---------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+|  | **Shadowrocket** （小火箭） | $2.99      |  | [App Store 下载](https://apps.apple.com/us/app/shadowrocket/id932747118) | [配置教程](https://github.com/clashbk/clash/wiki/shadowrocket) |
+|  | **Stash**                   | $3.99      |  | [App Store 下载](https://apps.apple.com/us/app/stash/id1596063349) | [配置教程](https://github.com/free-nodes/fanqiang/blob/main/docs/stash.md) |
+|  | **sing-box**                | Free!      |  | [App Store 下载](https://apps.apple.com/us/app/stash/id6673731168) | 配置教程                                                     |
+|  | **Surge 5**                 | Free!+内购 |  | [App Store 下载](https://apps.apple.com/us/app/stash/id1442620678) | [配置教程](https://github.com/clashbk/clash/wiki/surge)      |
+|  | **Potatso**                 | Free!      |  | [App Store 下载](https://apps.apple.com/us/app/stash/id1239860606) | [配置教程](https://github.com/free-nodes/fanqiang/blob/main/docs/potatso.md) |
+|  | **Loon**                    | $7.99      |  | [App Store 下载](https://apps.apple.com/us/app/stash/id1373567447) | 配置教程                                                     |
+|  | **Streisand**               | Free!      |  | [App Store 下载](https://apps.apple.com/us/app/stash/id6450534064) | 配置教程                                                     |
+|  | **Quantumult X**            | $7.99      |  | [App Store 下载](https://apps.apple.com/us/app/stash/id1443988620) | [配置教程](https://clashgithub.com/quantumultx.html)         |
+|  | **Egern**                   | $3.99      |  | [App Store 下载](https://apps.apple.com/us/app/stash/id1616105820) | 配置教程                                                     |
+
+### MacOS 客户端
+
+| ICO                                                          | 客户端              | 版本号                                                       | 下载地址                                                     | 配置教程                                                     | 更新日期                                                     |
+| ------------------------------------------------------------ | ------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+|  | **V2rayN**          |  | [GitHub 下载](https://github.com/2dust/v2rayN/releases)      | [配置教程](https://github.com/clashbk/clash/wiki/v2rayn)     |  |
+|  | **Surge Mac**       |  | [官网下载](https://nssurge.com/)                             | 配置教程                                                     | [发布版本](https://www.nssurge.com/mac/v5/appcast-signed.xml) / [测试版本](https://www.nssurge.com/mac/v5/appcast-signed-beta.xml) |
+|  | **Clash Verge Rev** |  | [GitHub 下载](https://github.com/clash-verge-rev/clash-verge-rev/releases) | [配置教程](https://github.com/clashbk/clash/wiki/clash-verge-rev) |  |
+|  | **Mihome Party**    |  | [GitHub 下载](https://github.com/mihomo-party-org/mihomo-party/releases) | [配置教程](https://github.com/clashbk/clash/wiki/clash-party) |  |
+|  | **Hiddify**         |  | [GitHub 下载](https://github.com/hiddify/hiddify-app/releases) | [配置教程](https://github.com/clashbk/clash/wiki/hiddify-next) |  |
+|  | **V2rayU**          |  | [GitHub 下载](https://github.com/yanue/V2rayU/releases)      | 配置教程                                                     |  |
+|  | **Qv2ray**          |  | [GitHub 下载](https://github.com/Qv2ray/Qv2ray/releases)     | [配置教程](https://github.com/free-nodes/fanqiang/blob/main/doc/qv2ray.md) |  |
+|  | **Clash X**         |  | [备份下载](https://github.com/clashbk/clashx/releases)       | [配置教程](https://github.com/clashbk/clash/wiki/clashx)     |  |
+
+### Linux 客户端
+
+| ICO                                                          | 客户端              | 版本号                                                       | 下载地址                                                     | 配置教程                                                     | 更新日期                                                     |
+| ------------------------------------------------------------ | ------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+|  | **Clash Verge Rev** |  | [GitHub 下载](https://github.com/clash-verge-rev/clash-verge-rev/releases) | [配置教程](https://github.com/clashbk/clash/wiki/clash-verge-rev) |  |
+|  | **Mihome Party**    |  | [GitHub 下载](https://github.com/mihomo-party-org/mihomo-party/releases) | [配置教程](https://github.com/clashbk/clash/wiki/clash-party) |  |
+|  | **Hiddify**         |  | [GitHub 下载](https://github.com/hiddify/hiddify-app/releases) | [配置教程](https://github.com/clashbk/clash/wiki/hiddify-next) |  |
+|  | **Qv2ray**          |  | [GitHub 下载](https://github.com/Qv2ray/Qv2ray/releases)     | [配置教程](https://github.com/free-nodes/fanqiang/blob/main/doc/qv2ray.md) |  |
+|  | **Clash X**         |  | [备份下载](https://github.com/clashbk/clashx/releases)       | [配置教程](https://github.com/clashbk/clash/wiki/clashx)     |  |
+|  | **dae**             |  | [GitHub 下载](https://github.com/daeuniverse/dae/releases)   | [配置教程](https://www.iyio.net/2022/11/061917.html)         |  |
+
+### 软路由 插件
+
+| 插件                          | 适用平台 | 版本号                                                       | 官方网址                                                     | 配置教程                                                     | 更新日期                                                     |
+| ----------------------------- | -------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| **PassWall**                  | OpenWrt  |  | [GitHub](https://github.com/xiaorouji/openwrt-passwall/release) | [配置教程](https://github.com/free-nodes/fanqiang/blob/main/docs/passwall.md) |  |
+| **OpenClash**                 | OpenWrt  |  | [GitHub](https://github.com/vernesong/OpenClash)             | [配置教程](https://github.com/clashbk/clash/wiki/openclash)  |  |
+| **PassWall 2**                | OpenWrt  |  | [GitHub](https://github.com/xiaorouji/openwrt-passwall2)     | [配置教程](https://github.com/clashbk/clash/wiki/PassWall2)  |  |
+| **Nikki** (原名:MihomoTProxy) | OpenWrt  |  | [GitHub](https://github.com/nikkinikki-org/OpenWrt-nikki)    | 配置教程                                                     |  |
+| **Clash**                     | OpenWrt  |  | [GitHub](https://github.com/frainzy1477/luci-app-clash)      | 配置教程                                                     |  |
+| **FancySS_arm**               | Merlin   |  | [GitHub](https://github.com/hq450/fancyss)                   | 配置教程                                                     |  |
+| **Merlin Clash**              | Merlin   |  | [官方文档](https://mcreadme.gitbook.io/mc)                   | 配置教程                                                     |  |
+
+**👉[Shadowrocket 共享账号](https://shareid.tools12345.com)**

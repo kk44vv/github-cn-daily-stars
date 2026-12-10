@@ -1,0 +1,278 @@
+# 设计数据密集型应用（第二版） - 中文翻译版
+
+**作者**：[Martin Kleppmann](https://martin.kleppmann.com) 与 Chris Riccomini 合著[《Designing Data-Intensive Applications 2nd Edition》](https://learning.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/ch01.html)。Martin Kleppmann 是英国剑桥大学分布式系统研究员，演讲者，博主和开源贡献者，软件工程师和企业家，曾在 LinkedIn 和 Rapportive 负责数据基础架构。
+
+**译者**：[冯若航](https://vonng.com) / [Vonng](https://github.com/Vonng) (rh@vonng.com) [Pigsty](https://pgsty.com) 创始人，[活跃](https://committers.top/china)[开源贡献者](https://gitstar-ranking.com/Vonng)，PostgreSQL Hacker。开源 RDS PG 发行版 [Pigsty](https://pigsty.cc/zh/) 与公众号《[老冯云数](https://mp.weixin.qq.com/s/p4Ys10ZdEDAuqNAiRmcnIQ)》作者，[数据库老司机](https://pigsty.cc/zh/blog/db)，[云计算泥石流](https://pigsty.cc/zh/blog/cloud)，曾于阿里，苹果，探探担任架构师与DBA。
+
+**校订**： [@yingang](https://github.com/yingang) ｜ [**繁體中文**](content/v2/tw/_index.md) by [@afunTW](https://github.com/afunTW) ｜ [完整贡献者列表](https://ddia.vonng.com/contrib/)
+
+**阅读**：访问 [https://ddia.vonng.com](https://ddia.vonng.com) 阅读本书在线版本，或使用 [Hugo](https://gohugo.io/documentation/) / [OINK 1.9.0](https://oink.pgsty.com/) 主题自行构建。在线版支持稳定图表编号与交叉引用、顺序阅读、整书打印、Markdown / `llms.txt` 输出和 EPUB 导出。
+
+> [!NOTE]
+> [**DDIA 第二版**](https://ddia.vonng.com) 十四章译文均已上线并持续校订，欢迎阅览并提出宝贵意见！[点击此处阅览第一版](https://ddia.vonng.com/v1)。
+
+---------
+
+## 在线阅读
+
+| 版次 | 简体中文 | 繁體中文 | English |
+| --- | --- | --- | --- |
+| 第二版（14 章） | [正文](https://ddia.vonng.com/) | [正文](https://ddia.vonng.com/tw/) | [英文节选](https://ddia.vonng.com/en/) |
+| 第一版（12 章） | [正文](https://ddia.vonng.com/v1/) | [正文](https://ddia.vonng.com/v1/tw/) | [英文节选](https://ddia.vonng.com/v1/en/) |
+
+简繁两种中文均可阅读全文。英文逐章收录开头、摘要、章末小结与参考文献，并链接到 O’Reilly 原书。版本菜单按主题切换，例如第一版第 5 章《复制》对应第二版第 6 章。第一版末章在第二版分写为两章，两版目录均有对照链接。旧书签 `/v1_tw/` 及其章节地址继续可用。
+
+## 本地开发
+
+本书使用 Hugo Extended 0.171 和 OINK 1.9.0，一次构建发布两个版次、三种语言。出版稿放在 `content/{v1,v2}/{zh,tw,en}/`。同一主题共用文件名，各版通过 `slug` 保留原章号网址。第二版英文校译底稿单独保存在 `reference/v2/en/`。
+
+`make dev` 使用 `~/pgsty/oink` 的当前工作树，与发布构建一样使用支持原生版本的 Hugo。
+
+可用 `make dev OINK_LOCAL=/path/to/oink PORT=1314` 指定主题目录和端口。
+开发入口禁用 Go/Hugo workspace，并绕过 OINK 的 vendor 副本；`make build`、
+`make check` 和已有的生产预览入口使用 `go.mod` 中固定的版本。
+
+`make check-local` 对当前主题执行严格检查。
+
+`make translate` 用 OpenCC 和已校订的词条规则从简体稿生成第二版繁体稿。`make translate-check` 逐文件比对生成结果。第一版繁体沿用独立校订的归档稿。
+
+`bin/doc` 在 3001 端口预览仓库固定版本的 Hugo 主题。Cloudflare Pages 从 `main` 构建，生产与预览环境均设置 `HUGO_VERSION=0.171.0`，构建命令为 `hugo --gc --minify`。
+
+## 译序
+
+> 不懂数据库的全栈工程师不是好架构师
+>
+> —— 冯若航 / Vonng
+
+现今，尤其是在互联网领域，大多数应用都属于数据密集型应用。本书从底层数据结构到顶层架构设计，将数据系统设计中的精髓娓娓道来。其中的宝贵经验无论是对架构师、DBA、还是后端工程师、甚至产品经理都会有帮助。
+
+这是一本理论结合实践的书，书中很多问题，译者在实际场景中都曾遇到过，读来让人击节扼腕。如果能早点读到这本书，该少走多少弯路啊！
+
+这也是一本深入浅出的书，讲述概念的来龙去脉而不是卖弄定义，介绍事物发展演化历程而不是事实堆砌，将复杂的概念讲述的浅显易懂，但又直击本质不失深度。每章最后的引用质量非常好，是深入学习各个主题的绝佳索引。
+
+本书为数据系统的设计、实现、与评价提供了很好的概念框架。读完并理解本书内容后，读者可以轻松看破大多数的技术忽悠，与技术砖家撕起来虎虎生风🤣。
+
+这是 2017 年译者读过最好的一本技术类书籍，这么好的书没有中文翻译，实在是遗憾。某不才，愿为先进技术文化的传播贡献一份力量。既可以深入学习有趣的技术主题，又可以锻炼中英文语言文字功底，何乐而不为？
+
+---------
+
+## 前言
+
+> 在我们的社会中，技术是一种强大的力量。数据、软件、通信可以用于坏的方面：不公平的阶级固化，损害公民权利，保护既得利益集团。但也可以用于好的方面：让底层人民发出自己的声音，让每个人都拥有机会，避免灾难。本书献给所有将技术用于善途的人们。
+
+---------
+
+> 计算是一种流行文化，流行文化鄙视历史。流行文化关乎个体身份和参与感，但与合作无关。流行文化活在当下，也与过去和未来无关。我认为大部分（为了钱）编写代码的人就是这样的，他们不知道自己的文化来自哪里。
+>
+>  —— 阿兰・凯接受 Dobb 博士的杂志采访时（2012 年）
+
+---------
+
+## 目录
+
+* [序言](https://ddia.vonng.com/preface)
+* [第一部分：数据系统基础](https://ddia.vonng.com/part-i)
+  - [1. 数据系统架构中的权衡](https://ddia.vonng.com/ch1)
+  - [2. 定义非功能性需求](https://ddia.vonng.com/ch2)
+  - [3. 数据模型与查询语言](https://ddia.vonng.com/ch3)
+  - [4. 存储与检索](https://ddia.vonng.com/ch4)
+  - [5. 编码与演化](https://ddia.vonng.com/ch5)
+* [第二部分：分布式数据](https://ddia.vonng.com/part-ii)
+  - [6. 复制](https://ddia.vonng.com/ch6)
+  - [7. 分片](https://ddia.vonng.com/ch7)
+  - [8. 事务](https://ddia.vonng.com/ch8)
+  - [9. 分布式系统的麻烦](https://ddia.vonng.com/ch9)
+  - [10.一致性与共识](https://ddia.vonng.com/ch10)
+* [第三部分：衍生数据](https://ddia.vonng.com/part-iii)
+  - [11. 批处理](https://ddia.vonng.com/ch11)
+  - [12. 流处理](https://ddia.vonng.com/ch12)
+  - [13. 流式系统的哲学](https://ddia.vonng.com/ch13)
+  - [14. 做正确的事情](https://ddia.vonng.com/ch14)
+* [术语表](https://ddia.vonng.com/glossary)
+* [后记](https://ddia.vonng.com/colophon)
+
+---------
+
+## 法律声明
+
+从原作者处得知，已经有简体中文的翻译计划，将于 2018 年末完成。[购买地址](https://search.jd.com/Search?keyword=设计数据密集型应用)
+
+译者纯粹出于 **学习目的** 与 **个人兴趣** 翻译本书，不追求任何经济利益。
+
+译者保留对此版本译文的署名权，其他权利以原作者和出版社的主张为准。
+
+本译文只供学习研究参考之用，不得公开发行或用于商业用途，有能力阅读英文书籍者请购买正版支持，本书英文原版在 [O'REILLY](https://learning.oreilly.com/api/v1/continue/9781098119058/) 平台上提供在线免费试预览。
+
+---------
+
+## 贡献
+
+0. 全文校订 by [@yingang](https://github.com/Vonng/ddia/commits?author=yingang)
+1. [序言初翻修正](https://github.com/Vonng/ddia/commit/afb5edab55c62ed23474149f229677e3b42dfc2c) by [@seagullbird](https://github.com/Vonng/ddia/commits?author=seagullbird)
+2. [第一章语法标点校正](https://github.com/Vonng/ddia/commit/973b12cd8f8fcdf4852f1eb1649ddd9d187e3644) by [@nevertiree](https://github.com/Vonng/ddia/commits?author=nevertiree)
+3. [第六章部分校正](https://github.com/Vonng/ddia/commit/d4eb0852c0ec1e93c8aacc496c80b915bb1e6d48) 与[第十章的初翻](https://github.com/Vonng/ddia/commit/9de8dbd1bfe6fbb03b3bf6c1a1aa2291aed2490e) by [@MuAlex](https://github.com/Vonng/ddia/commits?author=MuAlex)
+4. 第一部分前言，ch2 校正 by [@jiajiadebug](https://github.com/Vonng/ddia/commits?author=jiajiadebug)
+5. 词汇表、后记关于野猪的部分 by [@cg-zhou](https://github.com/Vonng/ddia/commits?author=cg-zhou)
+6. 繁體中文版本与转换脚本 by [@afunTW](https://github.com/afunTW)
+7. 多处翻译修正 by [@songzhibin97](https://github.com/Vonng/ddia/commits?author=songzhibin97) [@MamaShip](https://github.com/Vonng/ddia/commits?author=MamaShip) [@FangYuan33](https://github.com/Vonng/ddia/commits?author=FangYuan33)
+8. 感谢所有提交 Issue 或 PR 的朋友；无论是否采纳、合并或关闭，反馈本身即是贡献。完整名单见[贡献者页面](https://ddia.vonng.com/contrib/)：
+
+212 位贡献者
+
+[@Vonng](https://github.com/Vonng) · [@yingang](https://github.com/yingang) · [@afunTW](https://github.com/afunTW) · [@117503445](https://github.com/117503445) · [@1ess](https://github.com/1ess) · [@1stcoderXiaoLin](https://github.com/1stcoderXiaoLin)
+[@2997ms](https://github.com/2997ms) · [@2w1nd](https://github.com/2w1nd) · [@674019130](https://github.com/674019130) · [@abbychau](https://github.com/abbychau) · [@afredlyj](https://github.com/afredlyj) · [@aha-jansen](https://github.com/aha-jansen)
+[@akxxsb](https://github.com/akxxsb) · [@AldenWangExis](https://github.com/AldenWangExis) · [@AlexZFX](https://github.com/AlexZFX) · [@AlphaWang](https://github.com/AlphaWang) · [@amber-moe](https://github.com/amber-moe) · [@anaer](https://github.com/anaer)
+[@artiship](https://github.com/artiship) · [@atlas927](https://github.com/atlas927) · [@auula](https://github.com/auula) · [@avenarius-argus](https://github.com/avenarius-argus) · [@Axlgrep](https://github.com/Axlgrep) · [@b7woreo](https://github.com/b7woreo)
+[@baijinping](https://github.com/baijinping) · [@bbwang-gl](https://github.com/bbwang-gl) · [@bearomorphism](https://github.com/bearomorphism) · [@BeBraveBeCurious](https://github.com/BeBraveBeCurious) · [@bestgrc](https://github.com/bestgrc) · [@blindpirate](https://github.com/blindpirate)
+[@bluebear4](https://github.com/bluebear4) · [@Bowser1704](https://github.com/Bowser1704) · [@bp4m4h94](https://github.com/bp4m4h94) · [@brucevoin](https://github.com/brucevoin) · [@brynne8](https://github.com/brynne8) · [@ButcherV](https://github.com/ButcherV)
+[@c25423](https://github.com/c25423) · [@c2j](https://github.com/c2j) · [@cch123](https://github.com/cch123) · [@cclauss](https://github.com/cclauss) · [@ccxhwmy](https://github.com/ccxhwmy) · [@cg-zhou](https://github.com/cg-zhou)
+[@chesha1](https://github.com/chesha1) · [@chlch](https://github.com/chlch) · [@chroming](https://github.com/chroming) · [@codexvn](https://github.com/codexvn) · [@cuprumz](https://github.com/cuprumz) · [@cwr31](https://github.com/cwr31)
+[@daihaowxg](https://github.com/daihaowxg) · [@DavidZhiXing](https://github.com/DavidZhiXing) · [@dch1228](https://github.com/dch1228) · [@demo-zexuan](https://github.com/demo-zexuan) · [@demonkit](https://github.com/demonkit) · [@derekwu0101](https://github.com/derekwu0101)
+[@duroey](https://github.com/duroey) · [@elsonLee](https://github.com/elsonLee) · [@enochii](https://github.com/enochii) · [@ethan-tan-stori](https://github.com/ethan-tan-stori) · [@EvanMu96](https://github.com/EvanMu96) · [@exzhawk](https://github.com/exzhawk)
+[@FangYuan33](https://github.com/FangYuan33) · [@fantasyczl](https://github.com/fantasyczl) · [@feeeei](https://github.com/feeeei) · [@Flyraty](https://github.com/Flyraty) · [@fuxuemingzhu](https://github.com/fuxuemingzhu) · [@ganler](https://github.com/ganler)
+[@Gezi-lzq](https://github.com/Gezi-lzq) · [@Gilbert1024](https://github.com/Gilbert1024) · [@goace](https://github.com/goace) · [@guaidaokakaxi](https://github.com/guaidaokakaxi) · [@haifeiWu](https://github.com/haifeiWu) · [@hanyu2](https://github.com/hanyu2)
+[@hecenjie](https://github.com/hecenjie) · [@hezhengdong](https://github.com/hezhengdong) · [@hli988](https://github.com/hli988) · [@huang06](https://github.com/huang06) · [@huiscool](https://github.com/huiscool) · [@ibyte2011](https://github.com/ibyte2011)
+[@Ice-pumpkin](https://github.com/Ice-pumpkin) · [@imcheney](https://github.com/imcheney) · [@jacklightChen](https://github.com/jacklightChen) · [@jasonlei-chn](https://github.com/jasonlei-chn) · [@JCYoky](https://github.com/JCYoky) · [@jenac](https://github.com/jenac)
+[@jiajiadebug](https://github.com/jiajiadebug) · [@jiong-han](https://github.com/jiong-han) · [@justlorain](https://github.com/justlorain) · [@Juude](https://github.com/Juude) · [@JYu1999](https://github.com/JYu1999) · [@KAKXA](https://github.com/KAKXA)
+[@kangni](https://github.com/kangni) · [@kehao-chen](https://github.com/kehao-chen) · [@kemingy](https://github.com/kemingy) · [@KevinZhangt](https://github.com/KevinZhangt) · [@kimi0230](https://github.com/kimi0230) · [@Klu5ure](https://github.com/Klu5ure)
+[@krisjin](https://github.com/krisjin) · [@l1t1](https://github.com/l1t1) · [@leo-987](https://github.com/leo-987) · [@lewiszlw](https://github.com/lewiszlw) · [@LHRchina](https://github.com/LHRchina) · [@liangGTY](https://github.com/liangGTY)
+[@LiminCode](https://github.com/LiminCode) · [@lis186](https://github.com/lis186) · [@lllliuliu](https://github.com/lllliuliu) · [@llmmddCoder](https://github.com/llmmddCoder) · [@longjiquan](https://github.com/longjiquan) · [@lpxxn](https://github.com/lpxxn)
+[@lqbilbo](https://github.com/lqbilbo) · [@lroolle](https://github.com/lroolle) · [@luchao2424631502](https://github.com/luchao2424631502) · [@Lyianu](https://github.com/Lyianu) · [@lynkeib](https://github.com/lynkeib) · [@lyuxi99](https://github.com/lyuxi99)
+[@lzwill](https://github.com/lzwill) · [@Makonike](https://github.com/Makonike) · [@MamaShip](https://github.com/MamaShip) · [@marvin263](https://github.com/marvin263) · [@mawenqi](https://github.com/mawenqi) · [@Max-Tortoise](https://github.com/Max-Tortoise)
+[@meijies](https://github.com/meijies) · [@meilin96](https://github.com/meilin96) · [@MintBlue](https://github.com/MintBlue) · [@mrdrivingduck](https://github.com/mrdrivingduck) · [@msxfXF](https://github.com/msxfXF) · [@MuAlex](https://github.com/MuAlex)
+[@mxdljwxx](https://github.com/mxdljwxx) · [@NageNalock](https://github.com/NageNalock) · [@narojay](https://github.com/narojay) · [@nevertiree](https://github.com/nevertiree) · [@NIL-zhuang](https://github.com/NIL-zhuang) · [@northmorn](https://github.com/northmorn)
+[@omegaatt36](https://github.com/omegaatt36) · [@OneSizeFitsQuorum](https://github.com/OneSizeFitsQuorum) · [@Ozarklake](https://github.com/Ozarklake) · [@PanggNOTlovebean](https://github.com/PanggNOTlovebean) · [@Panmax](https://github.com/Panmax) · [@patricksuo](https://github.com/patricksuo)
+[@Pcrab](https://github.com/Pcrab) · [@PragmaTwice](https://github.com/PragmaTwice) · [@q00218426](https://github.com/q00218426) · [@qig243](https://github.com/qig243) · [@quwang123](https://github.com/quwang123) · [@rabomen](https://github.com/rabomen)
+[@rentiansheng](https://github.com/rentiansheng) · [@rovernerd](https://github.com/rovernerd) · [@saintube](https://github.com/saintube) · [@samwu4166](https://github.com/samwu4166) · [@scaugrated](https://github.com/scaugrated) · [@seagullbird](https://github.com/seagullbird)
+[@secret4233](https://github.com/secret4233) · [@shiyiwan](https://github.com/shiyiwan) · [@shukebeta](https://github.com/shukebeta) · [@skyran1278](https://github.com/skyran1278) · [@smallyard](https://github.com/smallyard) · [@songzhibin97](https://github.com/songzhibin97)
+[@soulrrrrr](https://github.com/soulrrrrr) · [@spike014](https://github.com/spike014) · [@SpikeWong](https://github.com/SpikeWong) · [@starsea](https://github.com/starsea) · [@Stephan14](https://github.com/Stephan14) · [@Style980102](https://github.com/Style980102)
+[@sunbuhui](https://github.com/sunbuhui) · [@Sunt-ing](https://github.com/Sunt-ing) · [@SunVdong](https://github.com/SunVdong) · [@sunyiwei24601](https://github.com/sunyiwei24601) · [@sunzeren](https://github.com/sunzeren) · [@SXP-Simon](https://github.com/SXP-Simon)
+[@taco-wang](https://github.com/taco-wang) · [@tankilo](https://github.com/tankilo) · [@tigerinus](https://github.com/tigerinus) · [@tisonkun](https://github.com/tisonkun) · [@tooloudwind](https://github.com/tooloudwind) · [@TrafalgarRicardoLu](https://github.com/TrafalgarRicardoLu)
+[@TronYY](https://github.com/TronYY) · [@truenorth-lj](https://github.com/truenorth-lj) · [@ui-HookeyChiang](https://github.com/ui-HookeyChiang) · [@uncle-lv](https://github.com/uncle-lv) · [@undeflife](https://github.com/undeflife) · [@Valerie-space](https://github.com/Valerie-space)
+[@Vermouth1995](https://github.com/Vermouth1995) · [@vult137](https://github.com/vult137) · [@WAangzE](https://github.com/WAangzE) · [@wafer-li](https://github.com/wafer-li) · [@walshzhang](https://github.com/walshzhang) · [@wangqiim](https://github.com/wangqiim)
+[@wayne87140](https://github.com/wayne87140) · [@Waynting](https://github.com/Waynting) · [@woodpenker](https://github.com/woodpenker) · [@wwek](https://github.com/wwek) · [@wynn5a](https://github.com/wynn5a) · [@xianlaioy](https://github.com/xianlaioy)
+[@xiekeyi98](https://github.com/xiekeyi98) · [@XIJINIAN](https://github.com/XIJINIAN) · [@xiyihan0](https://github.com/xiyihan0) · [@xyohn](https://github.com/xyohn) · [@yangshangde](https://github.com/yangshangde) · [@ych](https://github.com/ych)
+[@yhao3](https://github.com/yhao3) · [@yhm138](https://github.com/yhm138) · [@yjhmelody](https://github.com/yjhmelody) · [@YKIsTheBest](https://github.com/YKIsTheBest) · [@Ynjxsjmh](https://github.com/Ynjxsjmh) · [@YunfengGao](https://github.com/YunfengGao)
+[@z-soulx](https://github.com/z-soulx) · [@zenuo](https://github.com/zenuo) · [@zhangnew](https://github.com/zhangnew) · [@Zhayhp](https://github.com/Zhayhp) · [@zhtisi](https://github.com/zhtisi) · [@Zombo1296](https://github.com/Zombo1296)
+[@ZvanYang](https://github.com/ZvanYang) · [@zydmayday](https://github.com/zydmayday)
+
+Pull Requests & Issues
+
+截至 2026-10-03（UTC），共收录 212 位贡献者。以下记录保留实际状态，未合并的提议同样计入贡献。
+
+| Issue / PR | 贡献者 | 标题 | 状态 |
+|---|---|---|---|
+| [PR #422](https://github.com/Vonng/ddia/pull/422) | [@JYu1999](https://github.com/JYu1999) | fix(ch2): 修正清單符號後缺少空格 | 已合并 |
+| [Issue #420](https://github.com/Vonng/ddia/issues/420) | [@Ice-pumpkin](https://github.com/Ice-pumpkin) | 图 10-2 的描述错误 | 已关闭 |
+| [PR #419](https://github.com/Vonng/ddia/pull/419) | [@JYu1999](https://github.com/JYu1999) | fix(tw): scalability 譯名由「可伸縮」改為「可擴展」 | 未合并 |
+| [PR #418](https://github.com/Vonng/ddia/pull/418) | [@JYu1999](https://github.com/JYu1999) | fix(tw): 修正雲端相關詞彙中誤留簡體「云」的問題 | 已合并 |
+| [PR #417](https://github.com/Vonng/ddia/pull/417) | [@JYu1999](https://github.com/JYu1999) | chore: replace early release cover with final 2nd edition cover | 已合并 |
+| [PR #415](https://github.com/Vonng/ddia/pull/415) | [@Waynting](https://github.com/Waynting) | Fix \[...\] bracket escaping parsed as math passthrough (en source + zh/tw footnote) | 已合并 |
+| [Issue #414](https://github.com/Vonng/ddia/issues/414) | [@Valerie-space](https://github.com/Valerie-space) | 字体选项建议 | 已关闭 |
+| [PR #413](https://github.com/Vonng/ddia/pull/413) | [@luchao2424631502](https://github.com/luchao2424631502) | fix(ch1): 修改错别字 | 已合并 |
+| [Issue #412](https://github.com/Vonng/ddia/issues/412) | [@chesha1](https://github.com/chesha1) | 近期网站重构后的两点使用体验反馈 | 已关闭 |
+| [PR #411](https://github.com/Vonng/ddia/pull/411) | [@Waynting](https://github.com/Waynting) | Fix bracket escaping in GDPR quote rendered as LaTeX math | 未合并 |
+| [PR #410](https://github.com/Vonng/ddia/pull/410) | [@aha-jansen](https://github.com/aha-jansen) | fix(epub): 修复 EPUB 导出的封面、目录与导航链接 | 未合并 |
+| [PR #409](https://github.com/Vonng/ddia/pull/409) | [@Klu5ure](https://github.com/Klu5ure) | 修复 README 中翻译进度描述的笔误 | 未合并 |
+| [PR #408](https://github.com/Vonng/ddia/pull/408) | [@hezhengdong](https://github.com/hezhengdong) | fix(ch8): 删除多余空行，修复有序列表显示问题 | 已合并 |
+| [PR #407](https://github.com/Vonng/ddia/pull/407) | [@AldenWangExis](https://github.com/AldenWangExis) | fix(ch): normalize zh/tw emphasis formatting | 已合并 |
+| [Issue #406](https://github.com/Vonng/ddia/issues/406) | [@AldenWangExis](https://github.com/AldenWangExis) | Inconsistent bold/italic emphasis in zh translation | 已关闭 |
+| [PR #405](https://github.com/Vonng/ddia/pull/405) | [@AldenWangExis](https://github.com/AldenWangExis) | fix(ch1): clarify abbreviation expansions in zh and tw | 未合并 |
+| [Issue #404](https://github.com/Vonng/ddia/issues/404) | [@AldenWangExis](https://github.com/AldenWangExis) | Some zh-only wording fixes may have drifted from tw | 已关闭 |
+| [Issue #403](https://github.com/Vonng/ddia/issues/403) | [@AldenWangExis](https://github.com/AldenWangExis) | Some zh-only wording fixes may have drifted from tw | 已关闭 |
+| [PR #402](https://github.com/Vonng/ddia/pull/402) | [@AldenWangExis](https://github.com/AldenWangExis) | fix(ch1): improve wording in zh and tw | 未合并 |
+| [PR #401](https://github.com/Vonng/ddia/pull/401) | [@AldenWangExis](https://github.com/AldenWangExis) | fix(epub): 修复生成 EPUB 后目录跳转错误 | 未合并 |
+| [PR #400](https://github.com/Vonng/ddia/pull/400) | [@SXP-Simon](https://github.com/SXP-Simon) | fix(zh): fix untranslated headings in ch13.md | 未合并 |
+| [Issue #399](https://github.com/Vonng/ddia/issues/399) | [@1stcoderXiaoLin](https://github.com/1stcoderXiaoLin) | 线上网站是不是挂了：http://ddia.vonng.com/ | 已关闭 |
+| [PR #398](https://github.com/Vonng/ddia/pull/398) | [@c2j](https://github.com/c2j) | 支持自动生成一整本PDF 电子书 | 未合并 |
+| [PR #397](https://github.com/Vonng/ddia/pull/397) | [@daihaowxg](https://github.com/daihaowxg) | fix(ch2): 修正文案中的“观察记录果”笔误 | 已合并 |
+| [Issue #395](https://github.com/Vonng/ddia/issues/395) | [@ethan-tan-stori](https://github.com/ethan-tan-stori) | 第六章节复制篇翻译问题 | 已关闭 |
+| [Issue #394](https://github.com/Vonng/ddia/issues/394) | [@wayne87140](https://github.com/wayne87140) | 專有名詞在括號後面加入原文 | 已关闭 |
+| [PR #393](https://github.com/Vonng/ddia/pull/393) | [@cg-zhou](https://github.com/cg-zhou) | 更新贡献者 GitHub 链接：按 PR 作者映射修复失效链接，并同步 README/_index/contrib | 已合并 |
+| [Issue #391](https://github.com/Vonng/ddia/issues/391) | [@demonkit](https://github.com/demonkit) | 机翻阅读不通顺 | 已关闭 |
+| [PR #390](https://github.com/Vonng/ddia/pull/390) | [@bearomorphism](https://github.com/bearomorphism) | Fix typographical errors in chapter 1 | 已合并 |
+| [PR #389](https://github.com/Vonng/ddia/pull/389) | [@demo-zexuan](https://github.com/demo-zexuan) | 恢复 EPUB 导出功能并修复图片显示问题 | 已合并 |
+| [Issue #388](https://github.com/Vonng/ddia/issues/388) | [@MintBlue](https://github.com/MintBlue) | main 分支现在还支持 导出 epub 这个特性吗 | 已关闭 |
+| [PR #387](https://github.com/Vonng/ddia/pull/387) | [@ButcherV](https://github.com/ButcherV) | Update part-i.md | 已合并 |
+| [PR #386](https://github.com/Vonng/ddia/pull/386) | [@uncle-lv](https://github.com/uncle-lv) | improve ch2 translation | 已合并 |
+| [PR #384](https://github.com/Vonng/ddia/pull/384) | [@PanggNOTlovebean](https://github.com/PanggNOTlovebean) | docs: 优化中文文档的措辞和表达 | 已合并 |
+| [PR #383](https://github.com/Vonng/ddia/pull/383) | [@PanggNOTlovebean](https://github.com/PanggNOTlovebean) | docs: 修正ch4中的术语和表达错误 | 已合并 |
+| [PR #382](https://github.com/Vonng/ddia/pull/382) | [@uncle-lv](https://github.com/uncle-lv) | Improve ch1 translation | 已合并 |
+| [PR #381](https://github.com/Vonng/ddia/pull/381) | [@Max-Tortoise](https://github.com/Max-Tortoise) | fix incomplete term in chapter 4 | 已合并 |
+| [PR #377](https://github.com/Vonng/ddia/pull/377) | [@huang06](https://github.com/huang06) | Refine translation terms | 已合并 |
+| [Issue #375](https://github.com/Vonng/ddia/issues/375) | [@z-soulx](https://github.com/z-soulx) | 对于是否100%全中文翻译的必要性讨论？个人-没必要100%，特别是“名词”，有原单词更加适合it人员 | 已关闭 |
+| [PR #371](https://github.com/Vonng/ddia/pull/371) | [@lewiszlw](https://github.com/lewiszlw) | CPU core -> CPU 核心 | 已合并 |
+| [PR #369](https://github.com/Vonng/ddia/pull/369) | [@bbwang-gl](https://github.com/bbwang-gl) | Update ch7.md 可串行化快照隔离检测一个事务何时修改另一个事务的读取 | 已合并 |
+| [PR #368](https://github.com/Vonng/ddia/pull/368) | [@yhao3](https://github.com/yhao3) | update zh-tw.py and zh-tw content | 已合并 |
+| [PR #367](https://github.com/Vonng/ddia/pull/367) | [@yhao3](https://github.com/yhao3) | Fix typo, formatting and punctuation | 已合并 |
+| [PR #366](https://github.com/Vonng/ddia/pull/366) | [@yangshangde](https://github.com/yangshangde) | Update ch8.md，电源失败改为电源失效 | 已合并 |
+| [PR #365](https://github.com/Vonng/ddia/pull/365) | [@xyohn](https://github.com/xyohn) | #364 ch1 - optimize translation about Separation of storage and compute | 已合并 |
+| [Issue #364](https://github.com/Vonng/ddia/issues/364) | [@xyohn](https://github.com/xyohn) | ch1 - optimize translation about Separation of storage and compute | 已关闭 |
+| [PR #363](https://github.com/Vonng/ddia/pull/363) | [@xyohn](https://github.com/xyohn) | #362 optimize translation | 已合并 |
+| [Issue #362](https://github.com/Vonng/ddia/issues/362) | [@xyohn](https://github.com/xyohn) | ch1 - optimize translation | 已关闭 |
+| [PR #359](https://github.com/Vonng/ddia/pull/359) | [@c25423](https://github.com/c25423) | fix: Correct "Usage-Agent" to "User-Agent" in Chapter 10 | 已合并 |
+| [PR #358](https://github.com/Vonng/ddia/pull/358) | [@lewiszlw](https://github.com/lewiszlw) | Fix a typo in chapter4 | 已合并 |
+| [PR #357](https://github.com/Vonng/ddia/pull/357) | [@Gezi-lzq](https://github.com/Gezi-lzq) | feat: add Generate GitBook eBooks action | 未合并 |
+| [PR #356](https://github.com/Vonng/ddia/pull/356) | [@lewiszlw](https://github.com/lewiszlw) | Fix chapter2 comma typo | 已合并 |
+| [PR #355](https://github.com/Vonng/ddia/pull/355) | [@duroey](https://github.com/duroey) | fix: 缺少一个括号 | 已合并 |
+| [PR #354](https://github.com/Vonng/ddia/pull/354) | [@justlorain](https://github.com/justlorain) | fix: ch7 ref51 broken link | 已合并 |
+| [PR #353](https://github.com/Vonng/ddia/pull/353) | [@fantasyczl](https://github.com/fantasyczl) | fix: 修复错误的引用 | 已合并 |
+| [PR #352](https://github.com/Vonng/ddia/pull/352) | [@fantasyczl](https://github.com/fantasyczl) | Feature: Convert Markdown to EPUB | 已合并 |
+| [PR #351](https://github.com/Vonng/ddia/pull/351) | [@fantasyczl](https://github.com/fantasyczl) | fix: correct list numbering | 未合并 |
+| [Issue #350](https://github.com/Vonng/ddia/issues/350) | [@674019130](https://github.com/674019130) | ch1 - Transaction Processing versus Analytics | 已关闭 |
+| [PR #349](https://github.com/Vonng/ddia/pull/349) | [@xiyihan0](https://github.com/xiyihan0) | Fix typo on ch1.md | 已合并 |
+| [PR #348](https://github.com/Vonng/ddia/pull/348) | [@omegaatt36](https://github.com/omegaatt36) | fix: wrong img src of fig3-12.png | 已合并 |
+| [PR #347](https://github.com/Vonng/ddia/pull/347) | [@hli988](https://github.com/hli988) | Updated ch1.md: Refined translation of 'interfaces' | 已合并 |
+| [Issue #346](https://github.com/Vonng/ddia/issues/346) | [@Vermouth1995](https://github.com/Vermouth1995) | 第二版第一章有一处翻译不太妥当 | 已关闭 |
+| [Issue #345](https://github.com/Vonng/ddia/issues/345) | [@Vonng](https://github.com/Vonng) | DDIA 第二版翻译 | 已关闭 |
+| [PR #343](https://github.com/Vonng/ddia/pull/343) | [@kehao-chen](https://github.com/kehao-chen) | 修正不精確的表達方式 | 已合并 |
+| [PR #342](https://github.com/Vonng/ddia/pull/342) | [@guaidaokakaxi](https://github.com/guaidaokakaxi) | Update ch9.md | 未合并 |
+| [PR #341](https://github.com/Vonng/ddia/pull/341) | [@YKIsTheBest](https://github.com/YKIsTheBest) | Refine sentences | 已合并 |
+| [PR #340](https://github.com/Vonng/ddia/pull/340) | [@YKIsTheBest](https://github.com/YKIsTheBest) | Refine the chapter 2 sentences | 已合并 |
+| [Issue #339](https://github.com/Vonng/ddia/issues/339) | [@tigerinus](https://github.com/tigerinus) | 关于图9-4的解释 | 已关闭 |
+| [PR #338](https://github.com/Vonng/ddia/pull/338) | [@YKIsTheBest](https://github.com/YKIsTheBest) | Refine sentences for more comprehensible in Chinese | 已合并 |
+| [PR #337](https://github.com/Vonng/ddia/pull/337) | [@YKIsTheBest](https://github.com/YKIsTheBest) | Refine setences in ch1.md | 未合并 |
+| [Issue #336](https://github.com/Vonng/ddia/issues/336) | [@msxfXF](https://github.com/msxfXF) | 目录好像有点问题 | 已关闭 |
+| [PR #335](https://github.com/Vonng/ddia/pull/335) | [@kimi0230](https://github.com/kimi0230) | fix: zh-tw 日志 to 日誌 | 已合并 |
+| [PR #334](https://github.com/Vonng/ddia/pull/334) | [@soulrrrrr](https://github.com/soulrrrrr) | fix zh-tw/ch2 typo | 未合并 |
+| [Issue #333](https://github.com/Vonng/ddia/issues/333) | [@TronYY](https://github.com/TronYY) | 这个翻译和[中国电力出版社]赵军平 吕三平翻译的有什么不同 | 已关闭 |
+| [PR #332](https://github.com/Vonng/ddia/pull/332) | [@justlorain](https://github.com/justlorain) | fix: ch5 inconsistent translation | 已合并 |
+| [PR #331](https://github.com/Vonng/ddia/pull/331) | [@Lyianu](https://github.com/Lyianu) | fix typo in ch9 | 已合并 |
+| [PR #330](https://github.com/Vonng/ddia/pull/330) | [@Lyianu](https://github.com/Lyianu) | fix ch7 translation | 已合并 |
+| [Issue #329](https://github.com/Vonng/ddia/issues/329) | [@Lyianu](https://github.com/Lyianu) | 第六章似乎存在一处翻译错误 | 已关闭 |
+| [PR #328](https://github.com/Vonng/ddia/pull/328) | [@justlorain](https://github.com/justlorain) | fix: ch4 missing translation | 已合并 |
+| [Issue #327](https://github.com/Vonng/ddia/issues/327) | [@avenarius-argus](https://github.com/avenarius-argus) | 关于英语版本文字缺失 | 已关闭 |
+| [PR #326](https://github.com/Vonng/ddia/pull/326) | [@liangGTY](https://github.com/liangGTY) | Resilient: 韧性 -> 回弹性 | 已合并 |
+| [PR #325](https://github.com/Vonng/ddia/pull/325) | [@SunVdong](https://github.com/SunVdong) | 修改 第四章 Field tags and schema evolution 移除字段翻译的问题 | 未合并 |
+| [Issue #324](https://github.com/Vonng/ddia/issues/324) | [@starsea](https://github.com/starsea) | 为什么英文原版丢失了很多章节 | 已关闭 |
+| [PR #323](https://github.com/Vonng/ddia/pull/323) | [@marvin263](https://github.com/marvin263) | 明确表达：需要如何处理的是“老主库尚未复制的写入” | 已合并 |
+| [PR #322](https://github.com/Vonng/ddia/pull/322) | [@marvin263](https://github.com/marvin263) | 经验-->从业经历 | 已合并 |
+| [Issue #321](https://github.com/Vonng/ddia/issues/321) | [@chlch](https://github.com/chlch) | 第三章存储与检索，散列索引这章最后一段翻译是不是有问题 | 已关闭 |
+| [PR #320](https://github.com/Vonng/ddia/pull/320) | [@FangYuan33](https://github.com/FangYuan33) | 修正错别字 | 未合并 |
+| [PR #319](https://github.com/Vonng/ddia/pull/319) | [@FangYuan33](https://github.com/FangYuan33) | 修正标点符号 | 已合并 |
+| [PR #318](https://github.com/Vonng/ddia/pull/318) | [@FangYuan33](https://github.com/FangYuan33) | 去掉多余的”在“ | 已合并 |
+| [PR #317](https://github.com/Vonng/ddia/pull/317) | [@FangYuan33](https://github.com/FangYuan33) | 去掉多余的空格 | 已合并 |
+| [PR #316](https://github.com/Vonng/ddia/pull/316) | [@FangYuan33](https://github.com/FangYuan33) | 更正右引号 | 已合并 |
+| [PR #315](https://github.com/Vonng/ddia/pull/315) | [@FangYuan33](https://github.com/FangYuan33) | 成为 -> 称为 | 未合并 |
+| [PR #314](https://github.com/Vonng/ddia/pull/314) | [@FangYuan33](https://github.com/FangYuan33) | 更正右引号 | 已合并 |
+| [PR #313](https://github.com/Vonng/ddia/pull/313) | [@FangYuan33](https://github.com/FangYuan33) | 更正标点符号 | 已合并 |
+| [PR #312](https://github.com/Vonng/ddia/pull/312) | [@FangYuan33](https://github.com/FangYuan33) | 统一上下文名词 | 已合并 |
+| [PR #311](https://github.com/Vonng/ddia/pull/311) | [@FangYuan33](https://github.com/FangYuan33) | 补充谓语 | 已合并 |
+| [PR #310](https://github.com/Vonng/ddia/pull/310) | [@FangYuan33](https://github.com/FangYuan33) | 确定地 -> 确切地 | 已合并 |
+| [PR #309](https://github.com/Vonng/ddia/pull/309) | [@FangYuan33](https://github.com/FangYuan33) | 优化中文表述 | 已合并 |
+| [PR #308](https://github.com/Vonng/ddia/pull/308) | [@FangYuan33](https://github.com/FangYuan33) | 去掉多余的“最” | 已合并 |
+| [PR #307](https://github.com/Vonng/ddia/pull/307) | [@FangYuan33](https://github.com/FangYuan33) | 优化表述 | 已合并 |
+| [PR #306](https://github.com/Vonng/ddia/pull/306) | [@FangYuan33](https://github.com/FangYuan33) | 更正右引号 | 已合并 |
+| [PR #305](https://github.com/Vonng/ddia/pull/305) | [@FangYuan33](https://github.com/FangYuan33) | 更改时间r的位置以增强可读性 | 已合并 |
+| [PR #304](https://github.com/Vonng/ddia/pull/304) | [@spike014](https://github.com/spike014) | refactor(ch11): update #变更数据捕获的实现 | 已合并 |
+| [Issue #303](https://github.com/Vonng/ddia/issues/303) | [@rabomen](https://github.com/rabomen) | 生成epub无法正确显示公式 | 已关闭 |
+| [PR #302](https://github.com/Vonng/ddia/pull/302) | [@FangYuan33](https://github.com/FangYuan33) | 页面展示加粗失效 | 已合并 |
+| [PR #301](https://github.com/Vonng/ddia/pull/301) | [@FangYuan33](https://github.com/FangYuan33) | 补充省略的宾语以更容易理解 | 已合并 |
+| [PR #300](https://github.com/Vonng/ddia/pull/300) | [@FangYuan33](https://github.com/FangYuan33) | 补充谓语 | 已合并 |
+| [PR #299](https://github.com/Vonng/ddia/pull/299) | [@FangYuan33](https://github.com/FangYuan33) | 去掉多余的句号 | 已合并 |
+| [PR #298](https://github.com/Vonng/ddia/pull/298) | [@Makonike](https://github.com/Makonike) | docs: fix typo | 已合并 |
+| [PR #297](https://github.com/Vonng/ddia/pull/297) | [@FangYuan33](https://github.com/FangYuan33) | 更正右引号 | 已合并 |
+| [PR #296](https://github.com/Vonng/ddia/pull/296) | [@FangYuan33](https://github.com/FangYuan33) | 优化翻译 | 已合并 |
+| [PR #295](https://github.com/Vonng/ddia/pull/295) | [@FangYuan33](https://github.com/FangYu
+
+<!-- README_TRUNCATED -->

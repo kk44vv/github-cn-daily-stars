@@ -1,44 +1,10 @@
-<div align="center">
-
-<p>
-  <img src="docs/douyin-icon.png" width="56" height="56" alt="MyDouyin 抖音图标">
-  &nbsp;
-  <img src="docs/hongguo-icon.png" width="56" height="56" alt="MyHongguo 红果短剧图标">
-  &nbsp;
-  <img src="docs/tiktok-icon.png" width="56" height="56" alt="MyTikTok 图标">
-  &nbsp;
-  <img src="docs/bilibili-icon.png" width="56" height="56" alt="MyBili 哔哩哔哩图标">
-  &nbsp;
-  <img src="docs/youtube-icon.png" width="56" height="56" alt="MyYouTube 图标">
-  &nbsp;
-  <img src="docs/renren-icon.png" width="56" height="56" alt="MyRenren 人人视频图标">
-  &nbsp;
-  <img src="docs/tvbox-icon.png" width="56" height="56" alt="MyTV 影视图标">
-  &nbsp;
-  <img src="docs/fanqie-icon.png" width="56" height="56" alt="MyFanqie 番茄小说图标">
-  &nbsp;
-  <img src="docs/live-icon.png" width="56" height="56" alt="MyLive 聚合直播图标">
-  &nbsp;
-  <img src="docs/ximalaya-icon.png" width="56" height="56" alt="MyXimalaya 喜马拉雅图标">
-</p>
-
 # MyDouyin
 
 **开源原生十合一视频、直播、小说与有声书多端客户端（macOS / Windows / Linux / Android / Android TV / Docker 伴侣）**
 
 **简体中文** · [English](README.en.md)
 
-[![最新版本](https://img.shields.io/github/v/release/margbug01/MyDouyin?style=flat-square&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=fe2c55)](https://github.com/margbug01/MyDouyin/releases/latest) ![macOS 13+ Apple Silicon | Intel](https://img.shields.io/badge/macOS%2013%2B-Apple%20Silicon%20%7C%20Intel-111111?style=flat-square&logo=apple&logoColor=white) ![Windows 10/11 x64 | ARM64](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64%20%7C%20ARM64-0078d4?style=flat-square) ![Android & TV](https://img.shields.io/badge/Android%20%26%20TV-API%2022%2B-3ddc84?style=flat-square&logo=android&logoColor=white) ![Go + MyGo](https://img.shields.io/badge/Go-MyGo%20Native-00add8?style=flat-square&logo=go&logoColor=white) [![Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square)](LICENSE)
-
-[![Listed on Awesome MyGo](https://awesomemygo.dev/badge.svg)](https://awesomemygo.dev/apps/mydouyin)
-
 **[下载最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [端侧兼容矩阵](#端侧与平台兼容矩阵) · [模式目录与详细文档](#内置模式与插件导航目录) · [安装与部署](#快速下载与安装) · [全局特性](#全局能力与快捷键概览) · [性能实测](#性能与资源占用亮点) · [更新日志](CHANGELOG.md) · [路线图](ROADMAP.md)
-
-<br>
-
-<img src="docs/screenshots/hero.webp" width="860" alt="MyDouyin 引力场首页截图，展示极净瓷白浅色与纯黑黑洞深色双主题及左侧悬浮导航栏">
-
-</div>
 
 MyDouyin 基于 Go 与 [MyGo](https://github.com/egoist/mygo) 构建，在一个轻量原生窗口内集成 **抖音、红果短剧、TikTok、哔哩哔哩、YouTube、人人视频、TVBox 影视、番茄小说、四平台聚合直播、喜马拉雅** 十种模式与按需扩展的 **插件市场**。无需 Electron、安卓模拟器、FFmpeg 或 Node / Deno / yt-dlp，视频直走系统硬件解码管线，国内平台直连与海外代理自动隔离。
 
@@ -88,13 +54,13 @@ MyDouyin 基于 Go 与 [MyGo](https://github.com/egoist/mygo) 构建，在一个
 
 ### 1. 桌面端（macOS / Windows / Linux）
 
-- **macOS（需 13 Ventura 及以上）**：下载 `mydouyin-<版本>-arm64.dmg`（Apple Silicon）或 `amd64.dmg`（Intel），拖入 `/Applications`。首次打开未公证包时在「系统设置 › 隐私与安全性」点「仍要打开」，或执行：
+- **macOS（需 13 Ventura 及以上）**：下载 `mydouyin--arm64.dmg`（Apple Silicon）或 `amd64.dmg`（Intel），拖入 `/Applications`。首次打开未公证包时在「系统设置 › 隐私与安全性」点「仍要打开」，或执行：
 
 ```sh
 xattr -dr com.apple.quarantine /Applications/MyDouyin.app
 ```
 
-- **Windows 10 / 11（自动识别 x64 / ARM64）**：下载 `mydouyin-setup-<版本>-amd64.exe` / `arm64.exe`，或在 PowerShell 一行安装：
+- **Windows 10 / 11（自动识别 x64 / ARM64）**：下载 `mydouyin-setup--amd64.exe` / `arm64.exe`，或在 PowerShell 一行安装：
 
 ```powershell
 irm https://dl.imclawd.tech/mydouyin/install.ps1 | iex
@@ -110,8 +76,8 @@ curl -fsSL https://dl.imclawd.tech/mydouyin/install.sh | sh
 
 ### 2. Android 手机 / 平板与 Android TV
 
-- 标准版（Android 6.0+）：不确定架构装 `mydouyin-tv-<版本>-universal.apk`（也可按系统位数选 `arm64-v8a` 或 `armeabi-v7a`）。
-- Android 5.1（API 22）老电视：装独立包 `mydouyin-tv-api22-<版本>-<架构>.apk`（`dev.margbug.mydouyin.tv.legacy`）。
+- 标准版（Android 6.0+）：不确定架构装 `mydouyin-tv--universal.apk`（也可按系统位数选 `arm64-v8a` 或 `armeabi-v7a`）。
+- Android 5.1（API 22）老电视：装独立包 `mydouyin-tv-api22--.apk`（`dev.margbug.mydouyin.tv.legacy`）。
 - 完整选包、TCL / 雷鸟国行电视安装方法与伴侣配对步骤见 [Android 端与客厅伴侣指南](guides/android-tv-and-companion.md)。
 
 ### 3. 无头 Docker 客厅伴侣服务端（NAS / Linux）
@@ -122,7 +88,7 @@ curl -fsSL https://dl.imclawd.tech/mydouyin/install.sh | sh
 mkdir -p data && chown 10001:10001 data && docker compose up -d --build
 ```
 
-启动后访问 `http://<NAS_IP>:43221`，口令见 `./data/admin-token`（`43221` 仅限局域网，异地连接电视只转发 `43220/tcp`）。
+启动后访问 `http://:43221`，口令见 `./data/admin-token`（`43221` 仅限局域网，异地连接电视只转发 `43220/tcp`）。
 
 ---
 

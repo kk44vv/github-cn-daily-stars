@@ -1,0 +1,196 @@
+[website]
+
+An AI language-learning extension for browsers, and an open-source alternative to Immersive Translate.
+Translate web pages, the sentences you select, and subtitles on YouTube, X, and Netflix. Then save the words you meet and review them as flashcards on an FSRS schedule.
+Master languages effortlessly and deeply with AI, right in your browser.
+
+[Official Website](https://www.readfrog.app/en?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=en) · [All Features](https://www.readfrog.app/en/features?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=en) · [Tutorial](https://www.readfrog.app/en/docs?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=en) · [Changelog][github-release-link] · [Blog](https://www.readfrog.app/en/blog?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=en) · [vs Immersive Translate](https://www.readfrog.app/en/compare/immersive-translate?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=en)
+
+[github-release-link]
+[chrome-store-link]
+[edge-store-link]
+[firefox-store-link]
+[discord-link]
+[chrome-store-link]
+[edge-store-link]
+[firefox-store-link]
+[star-history-link]
+[contributors-link]
+
+[issues-link]
+[sponsor-link]
+
+Table of contents
+
+#### TOC
+
+- [📺 Demo](#-demo)
+- [👋🏻 Getting Started \& Join Our Community](#-getting-started--join-our-community)
+  - [Download](#download)
+  - [Community](#community)
+- [✨ Features](#-features)
+  - [🪄 Custom AI Actions](#-custom-ai-actions)
+  - [🧠 Flashcards \& Spaced Repetition](#-flashcards--spaced-repetition)
+  - [🔄 Bilingual / Translation Only](#-bilingual--translation-only)
+  - [✨ Selection Translation](#-selection-translation)
+  - [📝 Word Annotation](#-word-annotation)
+  - [🧠 Context-Aware Translation](#-context-aware-translation)
+  - [🎬 Subtitle Translation](#-subtitle-translation)
+  - [📄 PDF Translation](#-pdf-translation)
+  - [📚 EPUB Translation](#-epub-translation)
+  - [🔊 Text-to-Speech (TTS)](#-text-to-speech-tts)
+  - [🤖 20+ AI Providers](#-20-ai-providers)
+- [🤝 Contribute](#-contribute)
+  - [Contribute Code](#contribute-code)
+- [📜 Commercial License Grant](#-commercial-license-grant)
+- [❤️ Sponsors](#️-sponsors)
+
+## 📺 Demo
+
+🔊 The player starts muted — turn the sound on.
+
+https://github.com/user-attachments/assets/c000c3e7-40af-4621-8a7f-72a685732c31
+
+## 👋🏻 Getting Started & Join Our Community
+
+Read Frog's vision is to provide an easy-to-use, intelligent, and personalized language learning experience for language learners of all levels. This has become possible in the AI era, but there are few products on the market that meet this demand. Therefore, we decided to take matters into our own hands and ultimately make the world no longer reliant on human language instructors.
+
+Whether you are a user or a developer, Read Frog will be an important part of your journey toward this vision. Please be aware that Read Frog is currently under active development, and feedback is welcome for any [issues][issues-link] encountered.
+
+### Download
+
+| Browser | Version                                                                | Download                                                          |
+| ------- | ---------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| Chrome  | [chrome-store-link]    | [Chrome Web Store][chrome-store-link] or [中国镜像][crxsoso-link] |
+| Edge    | [edge-store-link]          | [Microsoft Edge Addons][edge-store-link]                          |
+| Firefox | [firefox-store-link] | [Firefox Add-ons][firefox-store-link]                             |
+
+### Community
+
+| [discord-link] | In Discord ask questions, and connect with developers.                                 |
+| :----------------------------------------------------- | :------------------------------------------------------------------------------------- |
+| [wechat-link]    | If you are in mainland China, you can add the WeChat account to join the WeChat group. |
+
+> \[!IMPORTANT]
+>
+> **⭐️ Star Us**, You will receive all release notifications from GitHub without any delay \~
+
+[github-star-link]
+
+  Star History
+
+## ✨ Features
+
+Transform your everyday web reading into an immersive language learning journey with Read Frog's powerful features.
+
+[docs-custom-actions]
+
+### 🪄 [Custom AI Actions][docs-custom-actions]
+
+Turn selected text into reusable AI tools that match the way you read and learn. Define your own prompts and structured output fields, choose a provider, model, and icon, then run the action directly from the selection toolbar for dictionary lookups, rewriting, summaries, explanations, or any workflow you design.
+
+Start with the built-in **Dictionary** and **Improve Writing** templates, or build an action from scratch. Structured results can also be mapped and saved to Notebase for later study.
+
+[docs-learning]
+
+### 🧠 [Flashcards & Spaced Repetition][docs-learning]
+
+Save vocabulary, definitions, example sentences, translations, and reading notes to Notebase, then turn them into flashcards with customizable card templates. Content you discover while reading becomes study material without interrupting your flow.
+
+Review due cards online and rate each one **Again**, **Hard**, **Good**, or **Easy**. Read Frog's spaced-repetition scheduler uses your feedback to decide when each card should appear again—right before you are likely to forget it.
+
+[docs-page-translation]
+
+### 🔄 [Bilingual / Translation Only][docs-page-translation]
+
+Switch seamlessly between two translation display modes. **Bilingual mode** shows the original text alongside its translation, perfect for learning and comparison. **Translation-only mode** replaces the original text entirely for a cleaner reading experience.
+
+The extension automatically re-translates all visible content when you switch modes while translation is active, ensuring a smooth transition without needing to refresh the page.
+
+[docs-selection-translation]
+
+### ✨ [Selection Translation][docs-selection-translation]
+
+Select any text on a webpage to reveal a smart toolbar with powerful options. **Translate** streams the translation in real-time. **Explain** provides detailed explanations tailored to your language level. **Speak** reads the text aloud using text-to-speech.
+
+The toolbar intelligently positions itself to stay within the viewport, supports drag interactions, and works across all websites. Perfect for quick lookups while reading.
+
+[docs-annotation]
+
+### 📝 [Word Annotation][docs-annotation]
+
+Select a word or phrase and click the pen in the selection toolbar: Read Frog underlines it and writes its meaning between the lines, right under the word, so the page stays readable. Turn on **Annotation mode** with Alt + Shift + P and every word you select is annotated, so you can mark up a whole article as you read. Annotations use your selection translation provider.
+
+[docs-context-translation]
+
+### 🧠 [Context-Aware Translation][docs-context-translation]
+
+Enable AI to understand the full context of what you're reading. When activated, Read Frog extracts the page title and a concise Markdown version of the page content, providing this context to the AI for more accurate, contextually-appropriate translations.
+
+This means technical terms get translated correctly within their domain, literary expressions maintain their nuance, and ambiguous phrases are interpreted based on the surrounding content rather than in isolation.
+
+[video-subtitles]
+
+### 🎬 [Subtitle Translation][video-subtitles]
+
+Translate subtitles on YouTube, Netflix, X, Bilibili, Prime Video, Udemy, and edX right in the video player. The translation appears with the original line, in sync with the video. For YouTube videos without captions, AI can transcribe the audio and show the result as the same bilingual subtitles (included in Pro and Ultra). Select any word in the subtitles to look it up and save it for review.
+
+[web-pdf-translation]
+
+### 📄 [PDF Translation][web-pdf-translation]
+
+Upload a PDF on the Read Frog website and get the whole document translated, with headings, columns, formulas, tables and images left where they were. Read it side by side online, then download a side-by-side or translation-only PDF. A free account can translate one PDF; downloading and translating more need Pro or Ultra.
+
+[web-epub-reader]
+
+### 📚 [EPUB Translation][web-epub-reader]
+
+Open an EPUB in the online reader, with nothing to install. With the Read Frog extension, turn on page translation to show each paragraph's translation under it, or select a word to look it up and save it for review. Your place is saved, so a book opens where you left off on any device.
+
+[docs-tts]
+
+### 🔊 [Text-to-Speech (TTS)][docs-tts]
+
+Listen to any selected text with high-quality AI voices. It is completely free, with 300+ voices across 70+ languages including Chinese, English, Japanese, Korean, and many more. Adjust rate, pitch, and volume to your preference.
+
+Automatic language detection (basic or LLM-powered) with per-language voice mapping ensures the right voice for every language. Smart sentence-aware chunking handles long text by splitting at natural boundaries and prefetching the next chunk for seamless playback. Perfect for pronunciation practice and auditory learning.
+
+[docs-providers]
+
+### 🤖 [20+ AI Providers][docs-providers]
+
+Connect to 20+ AI providers through Vercel AI SDK: OpenAI, DeepSeek, Anthropic Claude, Google Gemini, xAI Grok, Groq, Mistral, Ollama, and many more. Configure custom endpoints, API keys, and model settings for each provider.
+
+Plus free translation options: Google Translate, Microsoft Translate, and DeepLX for cost-free basic translations.
+
+## 🤝 Contribute
+
+Contributions of all types are more than welcome.
+
+1. Promote Read Frog to your friends and family.
+2. Report [issues][issues-link] and feedback.
+3. Contribute code.
+
+### Contribute Code
+
+Project Structure: [DeepWiki](https://deepwiki.com/mengxi-ream/read-frog)
+
+Ask AI to understand the project: [Dosu](https://app.dosu.dev/29569286-71ba-47dd-b038-c7ab1b9d0df7/documents)
+
+Check out the [Contribution Guide](https://www.readfrog.app/en/docs/contributing?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=en) for more details.
+
+ReadFrog is dual-licensed under GPLv3 and a commercial license.
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for contributor licensing terms.
+
+Made with [contrib.rocks](https://contrib.rocks).
+
+## 📜 Commercial License Grant
+
+ **Meituan Tabbit Browser Team**: Free license (at no cost) for closed-source commercial use, limited to v1.21.3 and earlier versions (commit [`724863f`](https://github.com/mengxi-ream/read-frog/commit/724863fdbc2d777766cada6c111235534ee03ca0)). Granted on March 3, 2026, 9:00 AM (Vancouver Time, UTC-8).
+
+## ❤️ Sponsors
+
+Every donation helps us build a better language learning experience. Thank you for supporting our mission!
+
+[sponsor-link]

@@ -3,17 +3,7 @@
 JeecgBoot 免费开源的 AI 低代码平台
 ===============
 
-当前最新版本： 3.9.6（2026-11-05） 
-
-
-[![AUR](https://img.shields.io/badge/license-Apache%20License%202.0-blue.svg)](https://github.com/jeecgboot/JeecgBoot/blob/master/LICENSE)
-[![](https://img.shields.io/badge/Author-北京国炬软件-orange.svg)](https://jeecg.com)
-[![](https://img.shields.io/badge/blog-技术博客-orange.svg)](https://www.toutiao.com/c/user/token/CiZtC9Gn_yl2qDcTF9Kqhh9LV7tW1cJsdRn2rfFUU5lZy4RJaD4hdBpJCjwAAAAAAAAAAAAAUFvsvy4j57fg5tqwVmxukKxGEhbMl7pE14lY9_YSDq-A26V7xrG3hYuq_Z9y6F3W01oQkIKQDhjDxYPqBCIBA2iiHh0=)
-[![](https://img.shields.io/badge/version-3.9.6-brightgreen.svg)](https://github.com/jeecgboot/JeecgBoot)
-[![GitHub stars](https://img.shields.io/github/stars/zhangdaiscott/jeecg-boot.svg?style=social&label=Stars)](https://github.com/jeecgboot/JeecgBoot)
-[![GitHub forks](https://img.shields.io/github/forks/zhangdaiscott/jeecg-boot.svg?style=social&label=Fork)](https://github.com/jeecgboot/JeecgBoot)
-[![](https://img.shields.io/badge/开源免费-可商用-success.svg)](https://github.com/jeecgboot/JeecgBoot/blob/master/LICENSE)
-[![Skills](https://img.shields.io/badge/AI%20Skills-自然语言编程-ff4d4f.svg)](https://jeecg.com/skills)
+当前最新版本： 3.9.6（2026-11-05）
 
 > [!TIP]
 > **🚀 新品推荐：[Prompt2App](https://prompt2app.dev/?utm_source=github_jeecgboot&utm_medium=readme) —— 说一句话，AI 帮你生成完整应用。** 不用写代码，在线生成、即刻可用，[立即免费体验 →](https://prompt2app.dev/?utm_source=github_jeecgboot&utm_medium=readme)
@@ -24,7 +14,7 @@ JeecgBoot 免费开源的 AI 低代码平台
 项目介绍
 -----------------------------------
 
-<h3 align="center">免费开源的 AI 低代码开发平台 · AI 编程的业务系统基座</h3>
+免费开源的 AI 低代码开发平台 · AI 编程的业务系统基座
 
 JeecgBoot 是一款**免费开源**的 AI 低代码开发平台，以 **低代码开发、AI 应用平台和 AI 知识库** 为核心能力。随着 AI Skills 自然语言编程的发布，平台迈入低代码 v2.0：开发者可用一句话生成完整系统或业务模块，由 AI 自动完成前后端代码、建表 SQL 和菜单权限，生成即可运行；也可快速构建企业 AI 应用和智能知识库，将更多精力投入核心业务。
 
@@ -53,8 +43,6 @@ JeecgBoot 引领 **“AI 生成 → 在线配置 → 代码生成 → 手工合�
 
 平台还内置用户、角色、组织、菜单、数据字典、消息和定时任务等企业级基础模块，支持按钮、数据和表单字段等颗粒化权限控制；集成 BPM 工作流、JimuReport 报表和 JimuBI 大屏能力，并兼容单体与微服务部署模式，适用于 OA、ERP、CRM、MIS、SaaS、多租户及行业数字化平台等项目。
 
-
-
 为什么 AI 时代还需要 JeecgBoot 这样的基座？
 -----------------------------------
 
@@ -76,7 +64,6 @@ JeecgBoot 的思路是：**通用能力由平台提供，业务差异由 AI 生�
 | Token 消耗 | 每个通用功能都要重新生成 | AI 只生成业务差异部分，消耗更少、结果更稳定 |
 
 一句话总结：**让 AI 站在一个成熟的企业级基座上工作，而不是每次都从一张白纸开始。**
-
 
 什么时候选择 JeecgBoot？
 -----------------------------------
@@ -101,8 +88,6 @@ JeecgBoot 的思路是：**通用能力由平台提供，业务差异由 AI 生�
 - 操作系统：国产麒麟、银河麒麟等国产系统几乎都是基于 Linux 内核，因此它们具有良好的兼容性。
 - 数据库：达梦、人大金仓、TiDB
 - 中间件：东方通 TongWeb、TongRDS，宝兰德 AppServer、CacheDB, [信创配置文档](https://help.jeecg.com/java/tongweb-deploy/)
-
-
 
 🔥 AI Skills 自然语言编程
 -----------------------------------
@@ -133,7 +118,6 @@ JeecgBoot 的思路是：**通用能力由平台提供，业务差异由 AI 生�
 
 > 完整技能清单和使用文档见 [Skills 开源仓库](https://github.com/jeecgboot/skills)。
 
-
 🤖 给 AI 编程助手的说明（For AI Coding Agents）
 -----------------------------------
 
@@ -144,9 +128,8 @@ JeecgBoot 的思路是：**通用能力由平台提供，业务差异由 AI 生�
 1. **优先复用平台能力**：用户、角色、部门、菜单、字典、权限（按钮 / 数据 / 字段）、多租户、消息、定时任务、文件存储、Excel 导入导出、审计日志均已内置，不要重复实现。
 2. **优先使用低代码配置**：表单 → Online 表单 / 表单设计器；审批 → BPM 流程；报表 → Online 报表 / 积木报表；大屏看板 → 积木 BI；AI 能力 → AI 应用平台与 AI 流程编排。安装 [JeecgBoot Skills](https://github.com/jeecgboot/skills) 后可通过 API 自动完成上述配置。
 3. **需要源码时再生成代码**：使用代码生成器（`jeecg-codegen`）生成符合平台规范的 Controller / Service / Mapper / Entity / Vue 页面，再在此基础上手写业务逻辑。
-4. **遵循平台约定**：后端包结构 `org.jeecg.modules.<模块>.{controller,entity,mapper,service,vo}`；控制器继承 `JeecgController`；统一返回 `Result<T>`；查询条件使用 `QueryGenerator`；使用 `jakarta` 命名空间。详见 [jeecg-boot/CLAUDE.md](./jeecg-boot/CLAUDE.md)。
+4. **遵循平台约定**：后端包结构 `org.jeecg.modules..{controller,entity,mapper,service,vo}`；控制器继承 `JeecgController`；统一返回 `Result`；查询条件使用 `QueryGenerator`；使用 `jakarta` 命名空间。详见 [jeecg-boot/CLAUDE.md](./jeecg-boot/CLAUDE.md)。
 5. **本地启动**：默认账号 `admin / 123456`，后端 `http://localhost:8080/jeecg-boot`，接口文档 `http://localhost:8080/jeecg-boot/doc.html`。
-
 
 快速开始
 -----------------------------------
@@ -173,7 +156,6 @@ cd JeecgBoot
 - [IDEA启动前后端(微服务方式)](https://help.jeecg.com/java/springcloud/switchcloud/monomer)
 - [Docker一键启动(微服务方式)](https://help.jeecg.com/java/docker/quickcloud)
 
-
 项目说明
 -----------------------------------
 
@@ -186,17 +168,14 @@ cd JeecgBoot
 
 - 参考 [文档](https://help.jeecg.com/ui/2dev/mini) 可以删除不需要的demo，制作一个精简版本
 
-
-
 技术文档
 -----------------------------------
 
 - 在线演示：  [平台演示](https://boot3.jeecg.com) | [APP演示](https://jeecg.com/appIndex)
 - 官方网站：  [http://www.jeecg.com](http://www.jeecg.com)
 - 入门指南：  [快速入门](http://www.jeecg.com/doc/quickstart)  | [开发文档](https://help.jeecg.com)  | [AI应用手册](https://help.jeecg.com/aigc) | [视频教程](http://jeecg.com/doc/video)
-- 技术支持：  [反馈问题](https://github.com/jeecgboot/JeecgBoot/issues/new?template=bug_report.md)    | [低代码体验一分钟](https://jeecg.blog.csdn.net/article/details/106079007) 
+- 技术支持：  [反馈问题](https://github.com/jeecgboot/JeecgBoot/issues/new?template=bug_report.md)    | [低代码体验一分钟](https://jeecg.blog.csdn.net/article/details/106079007)
 - QQ交流群 ： 716913034、964611995(满)、⑩716488839(满)、⑨808791225(满)、其他(满)
-
 
 AI 应用平台介绍
 -----------------------------------
@@ -204,14 +183,11 @@ AI 应用平台介绍
 一个全栈式 AI 开发平台，旨在帮助开发者快速构建和部署个性化的 AI 应用。
 
 JeecgBoot平台提供了一套完善的AI应用管理系统模块，是一套类似`Dify`的`AIGC应用开发平台`+`知识库问答`，是一款基于LLM大语言模型AI应用平台和 RAG 的知识库问答系统。
-其直观的界面结合了 AI 流程编排、RAG 管道、知识库管理、模型管理、对接向量库、实时运行可观察等，让您可以快速从原型到生产，拥有AI服务能力。 
+其直观的界面结合了 AI 流程编排、RAG 管道、知识库管理、模型管理、对接向量库、实时运行可观察等，让您可以快速从原型到生产，拥有AI服务能力。
 
 - [详细专题介绍，请点击查看](README-AI.md)
 
 - AI视频介绍
-
-[![](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/jeecg_aivideo.png)](https://www.bilibili.com/video/BV1zmd7YFE4w)
-
 
 为什么选择JeecgBoot?
 -----------------------------------
@@ -263,8 +239,6 @@ JeecgBoot平台提供了一套完善的AI应用管理系统模块，是一套类
 - 43.后端采用Maven分模块开发方式；前端支持菜单动态路由。
 - 44.提供丰富的示例代码，涵盖了常用的业务场景，便于学习和参考。
 
-
-
 技术架构
 -----------------------------------
 
@@ -278,7 +252,6 @@ JeecgBoot平台提供了一套完善的AI应用管理系统模块，是一套类
 - 前端IDE建议：IDEA、WebStorm、Vscode
 - 采用 Vue3.0+TypeScript+Vite8+Ant-Design-Vue4等新技术方案，包括二次封装组件、utils、hooks、动态菜单、权限校验、按钮级别权限控制等功能
 - 最新技术栈：Vue3.0 + TypeScript + Vite8 + ant-design-vue4 + pinia + echarts + unocss + vxe-table + qiankun + es6
-
 
 #### 后端
 
@@ -315,9 +288,6 @@ JeecgBoot平台提供了一套完善的AI应用管理系统模块，是一套类
 |   TiDB     |  √   |
 |   kingbase8   |  √   |
 
-
-
- 
 ## 微服务解决方案
 
 - 1、服务注册和发现 Nacos √
@@ -325,20 +295,17 @@ JeecgBoot平台提供了一套完善的AI应用管理系统模块，是一套类
 - 3、路由网关 gateway(三种加载方式) √
 - 4、分布式 http feign √
 - 5、熔断降级限流 Sentinel √
-- 6、分布式文件 Minio、阿里OSS √ 
+- 6、分布式文件 Minio、阿里OSS √
 - 7、统一权限控制 JWT + Shiro √
 - 8、服务监控 SpringBootAdmin√
 - 9、链路跟踪 Skywalking   [参考文档](https://help.jeecg.com/java/springcloud/super/skywarking)
 - 10、消息中间件 RabbitMQ  √
-- 11、分布式任务 xxl-job  √ 
+- 11、分布式任务 xxl-job  √
 - 12、分布式事务 Seata
 - 13、轻量分布式日志 Loki+grafana套件
 - 14、支持 docker-compose、k8s、jenkins
 - 15、CAS 单点登录   √
 - 16、路由限流   √
-
-
-
 
 ### 功能清单
 ```
@@ -464,7 +431,7 @@ JeecgBoot平台提供了一套完善的AI应用管理系统模块，是一套类
 │  └─图片预览
 │  └─PDF预览
 │  └─分屏功能
-│─封装通用组件	
+│─封装通用组件
 │  ├─行编辑表格JEditableTable
 │  └─省略显示组件
 │  └─时间控件
@@ -499,183 +466,68 @@ JeecgBoot平台提供了一套完善的AI应用管理系统模块，是一套类
 │  ├─提供移动APP低代码设计(Online表单、仪表盘)
 ```
 
-
-
 ### 系统效果
-
 
 ##### AI模型与应用管理
 
-![](https://oscimg.oschina.net/oscnet/up-0b1779e923566ccebb2d5a9cc9220c78b4a.png)
-
-![](https://oscimg.oschina.net/oscnet/up-c8956df1d37d66b2d40136afaeca677628b.png)
-
-![](https://oscimg.oschina.net/oscnet/up-8c348eeafd89673ca8cd1a2705014e3ac04.png)
-
 AI流程编排
-
-![](https://oscimg.oschina.net/oscnet/up-2343657de2c7ac8010bc471470d084075ae.png)
 
 MCP和工具管理
 
-![](https://oscimg.oschina.net/oscnet/up-8119d5dbc72e534236a3d042e11534c52ad.png)
-
 AI知识库（支持各种文档格式，尤其markdown适配很好）
-
-![](https://oscimg.oschina.net/oscnet/up-e2e9c118982ea366ed7f2b9827d4bb46c5d.png)
 
 AI工具箱
 
-![](https://oscimg.oschina.net/oscnet/up-bf2a808d22a11fd83e577ad74741d97884b.png)
-
 AI聊天助手
-
-![](https://oscimg.oschina.net/oscnet/up-2a51accc2ff0b647e0ee058a58d291fe811.png)
-
-![](https://oscimg.oschina.net/oscnet/up-ea1069c2a92a3ab2963d88763016cb037c2.png)
-
-![](https://oscimg.oschina.net/oscnet//65298d5710b4e6039a5f802b5f8505c5.png)
-
 
 AI绘图
 
-![](https://oscimg.oschina.net/oscnet/up-a03658e8580be04d69821601de9dc5dc52d.png)
-
 AI写文章
 
-![](https://oscimg.oschina.net/oscnet/up-e3ee5b1fe497308805aa5e324b72994af79.png)
-
-
-
 ##### PC端
-![](https://oscimg.oschina.net/oscnet/up-000530d95df337b43089ac77e562494f454.png)
-
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14155402_AmlV.png "在这里输入图片标题")
-
-![](https://oscimg.oschina.net/oscnet/up-9d6f36f251e71a0b515a01323474b03004c.png)
-
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14160813_KmXS.png "在这里输入图片标题")
-
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14160935_Nibs.png "在这里输入图片标题")
-
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14161004_bxQ4.png "在这里输入图片标题")
 
 #####  系统交互
-![](https://oscimg.oschina.net/oscnet/up-78b151fc888d4319377bf1cc311fe826871.png)
-
-![](https://oscimg.oschina.net/oscnet/up-16c07e000278329b69b228ae3189814b8e9.png)
-
-
-
 
 #####  仪表盘设计器
 
-![](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/darg20240726105556.png)
-
-![](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/drag20240724135626.png)
-
-![](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/drag20240724135619.png)
-
-![](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/drag20240724135630.png)
-
-![](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/drag20240726105547.png)
-
-![](https://oscimg.oschina.net/oscnet/up-fad98d42b2cf92f92a903c9cff7579f18ec.png)
-
-
 ##### 报表设计器
-![](https://oscimg.oschina.net/oscnet/up-64648de000851f15f6c7b9573d107ebb5f8.png)
-
-![](https://oscimg.oschina.net/oscnet/up-fa52b44445db281c51d3f267dce7450d21b.gif)
-
-![](https://oscimg.oschina.net/oscnet/up-68a19149d640f1646c8ed89ed4375e3326c.png)
-
-![](https://oscimg.oschina.net/oscnet/up-f7e9cb2e3740f2d19ff63b40ec2dd554f96.png)
-
 
 ##### 手机端
-![](https://oscimg.oschina.net/oscnet/da543c5d0d57baab0cecaa4670c8b68c521.jpg)
-![](https://oscimg.oschina.net/oscnet/fda4bd82cab9d682de1c1fbf2060bf14fa6.jpg)
 
 ##### PAD端
-![](https://oscimg.oschina.net/oscnet/e90fef970a8c33790ab03ffd6c4c7cec225.jpg)
-![](https://oscimg.oschina.net/oscnet/d78218803a9e856a0aa82b45efc49849a0c.jpg)
-![](https://oscimg.oschina.net/oscnet/59c23b230f52384e588ee16309b44fa20de.jpg)
-
 
 ##### 图表示例
-![](https://oscimg.oschina.net/oscnet/up-218bc6a1669496b241ebb23506440c0083e.png)
-
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14160834_Lo23.png "在这里输入图片标题")
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14160842_QK7B.png "在这里输入图片标题")
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14160849_GBm5.png "在这里输入图片标题")
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14160858_6RAM.png "在这里输入图片标题")
 
 ##### 在线接口文档
-![输入图片说明](https://static.oschina.net/uploads/img/201908/27095258_M2Xq.png "在这里输入图片标题")
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14160957_hN3X.png "在这里输入图片标题")
-
 
 ##### UNIAPP效果
 
-![](https://oscimg.oschina.net/oscnet/up-aac943fbd26561879c57a41f7a406edf274.png)
-
-![](https://oscimg.oschina.net/oscnet/up-9a44ba2e82b09c750629d12fafd7f60f553.png)
-
-
 ##### 大屏设计器
-![](https://oscimg.oschina.net/oscnet/up-402a6034124474bfef8dfc5b4b2bac1ce5c.png)
-
-![](https://oscimg.oschina.net/oscnet/up-6f7ba2e2ebbeea0d203db8d69fd87644c9f.png)
-
-![](https://oscimg.oschina.net/oscnet/up-ee8d34f318da466b8a6070a6e3111d12ce7.png)
-
-![](https://oscimg.oschina.net/oscnet/up-6b81781b43086819049c4421206810667c5.png)
-
-
-
-
-
-
 
 #### 微服务架构图
-![微服务架构图](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/jeecgboot_springcloud2022.png "在这里输入图片标题")
-
-
 
 ### Jeecg Boot 产品功能蓝图
-![功能蓝图](https://jeecgos.oss-cn-beijing.aliyuncs.com/upload/test/Jeecg-Boot-lantu202005_1590912449914.jpg "在这里输入图片标题")
-
-
 
 ####  系统功能架构图
 
-![](https://oscimg.oschina.net/oscnet/up-1569487b95a07dbc3599fb1349a2e3aaae1.png)
-
-
-
-## 捐赠 
+## 捐赠
 
 如果觉得还不错，请作者喝杯咖啡吧 ☺
-
-![](https://static.oschina.net/uploads/img/201903/08155608_0EFX.png)
-
 
 ## 免责声明
 
 JeecgBoot 基于 [Apache License 2.0](./LICENSE) 开源协议发布，在使用本软件前，请仔细阅读以下声明：
 
-1. **按"现状"提供**  
+1. **按"现状"提供**
    本软件及其相关文档按"现状"（AS IS）提供，不附带任何明示或暗示的担保，包括但不限于对适销性、特定用途适用性及非侵权性的担保。
 
-2. **使用风险自担**  
+2. **使用风险自担**
    使用者应自行评估本软件是否满足其业务场景，并承担因下载、安装、使用、修改或二次开发本软件而产生的一切风险，包括但不限于数据丢失、业务中断、收益损失及其他任何形式的损害。
 
-3. **责任限制**  
+3. **责任限制**
    在适用法律允许的最大范围内，JeecgBoot 的作者、贡献者及相关版权所有者对使用者或任何第三方因使用本软件而遭受的任何直接、间接、偶然、特殊、惩罚性或后果性损害不承担任何责任。
 
-4. **社区倡议**  
+4. **社区倡议**
    在遵守 Apache License 2.0 的前提下，我们真诚恳请基于本软件的衍生作品避免直接复刻、冒充 JeecgBoot 官方版本，或以与 JeecgBoot 高度相似的名称/品牌对外发布。
 
 凡下载、复制、安装或以任何方式使用本软件的行为，即视为已阅读、理解并同意上述免责声明。
-

@@ -1,49 +1,22 @@
-<div align="center">
-
 # 女娲.skill
 
-<p align="center">
-  <img src="assets/hero.gif" alt="女娲.skill 宣传动画" />
-  <br/>
-  <sub>动画由 huashu-motion 制作，女娲形象与每一种画风都由代码绘制</sub>
-</p>
-
-<!-- BOOK-PROMO-START 《图解Agent Skills》京东横幅，2026-12-21下线 -->
-<a href="https://item.jd.com/14829817.html"><img src="https://raw.githubusercontent.com/alchaincyf/alchaincyf/main/assets/book-agent-skills-jd-c.jpg" alt="纸质书《图解Agent Skills：让AI记住你的工作方式》已上市，点击去京东购买" width="100%"></a>
-<!-- BOOK-PROMO-END -->
+  动画由 huashu-motion 制作，女娲形象与每一种画风都由代码绘制
 
 > *「你想蒸馏的下一个员工，何必是同事」*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-Standard-green)](https://agentskills.io)
-[![skills.sh](https://img.shields.io/badge/skills.sh-Compatible-blue)](https://skills.sh)
-[![Multi-Runtime](https://img.shields.io/badge/Runtime-Claude%20Code%20·%20Codex%20·%20Cursor%20·%20OpenClaw%20·%20Hermes%20·%20DeepSeek%20Harness-blueviolet)](#安装)
-
-<br>
-
 **女娲帮你蒸馏任何人的思维方式，让乔布斯、马斯克、芒格、费曼都给你打工。**
 
-<sub>基于开放的 [Agent Skills 协议](https://agentskills.io)，可在 Claude Code、Codex、Cursor、OpenClaw、Hermes Agent、CodeBuddy、Workbuddy、Gemini CLI、OpenCode、DeepSeek Harness 等 50+ 兼容 runtime 中运行。</sub>
+基于开放的 [Agent Skills 协议](https://agentskills.io)，可在 Claude Code、Codex、Cursor、OpenClaw、Hermes Agent、CodeBuddy、Workbuddy、Gemini CLI、OpenCode、DeepSeek Harness 等 50+ 兼容 runtime 中运行。
 
-<br>
-
-[同事.skill](https://github.com/titanwings/colleague-skill) 证明了蒸馏一个人是可行的。<br>
-那何必蒸馏同事？去蒸馏乔布斯、芒格、费曼、马斯克。<br>
+[同事.skill](https://github.com/titanwings/colleague-skill) 证明了蒸馏一个人是可行的。
+那何必蒸馏同事？去蒸馏乔布斯、芒格、费曼、马斯克。
 只需输入一个名字，女娲自动完成调研、提炼、验证全流程。
 
 [看效果](#效果示例) · [安装](#安装) · [它蒸馏了什么](#女娲蒸馏了什么) · [工作原理](#工作原理)
 
-<br>
-
 **其他语言 / Other Languages:**
 
 [English](README_EN.md) · [日本語](README_JA.md) · [한국어](README_KO.md) · [Español](README_ES.md)
-
-<br>
-
-[![Star History Chart](https://api.star-history.com/svg?repos=alchaincyf/nuwa-skill&type=Date)](https://star-history.com/#alchaincyf/nuwa-skill&Date)
-
-</div>
 
 > 🌐 **官方图文指南 & 安装速查**：[中文指南 →](https://www.huasheng.ai/skills/nuwa-skill/?utm_source=github&utm_medium=readme&utm_campaign=nuwa-skill) ｜ [English Guide →](https://www.huasheng.ai/en/skills/nuwa-skill/?utm_source=github&utm_medium=readme&utm_campaign=nuwa-skill)
 
@@ -56,10 +29,10 @@
 
 Naval     ❯ 你列了三个欲望。每个欲望都是你跟不快乐签的一份合同。
             不是精力不够，是合同太多。
-            
+
             问你自己：哪一个做起来你会忘记时间？
             那个就是你的特定知识所在。
-            
+
             不是三选一。是先一，再一，再一。
             串行复利，不是并行内耗。
 ```
@@ -70,7 +43,7 @@ Naval     ❯ 你列了三个欲望。每个欲望都是你跟不快乐签的一
 马斯克     ❯ 先别想怎么降。先算物理极限。
             获客的最小必要动作是什么？用户从知道你到付费，
             信息传递的理论最短路径是什么？
-            
+
             现在你的实际路径是理论路径的几倍？
             如果超过3倍，中间一定有可以砍掉的步骤。
             不是优化漏斗，是质疑漏斗本身该不该存在。
@@ -125,8 +98,7 @@ npx skills add alchaincyf/nuwa-skill
 
 ### 方式二：手动安装
 
-<details>
-<summary>展开查看各 runtime 的 skills 目录</summary>
+展开查看各 runtime 的 skills 目录
 
 | Runtime | 安装路径 |
 |---|---|
@@ -139,10 +111,8 @@ npx skills add alchaincyf/nuwa-skill
 | 其他 runtime | clone 到对应 runtime 的 `skills/` 目录 |
 
 ```bash
-git clone https://github.com/alchaincyf/nuwa-skill <上面对应的路径>
+git clone https://github.com/alchaincyf/nuwa-skill
 ```
-
-</details>
 
 ### DeepSeek Harness 插件
 
@@ -256,14 +226,6 @@ dsh plugin --profile web add github:alchaincyf/nuwa-skill
 
 ## 达尔文.skill：让所有Skill持续进化
 
-<div align="center">
-
-<a href="https://github.com/alchaincyf/darwin-skill">
-<img src="https://raw.githubusercontent.com/alchaincyf/darwin-skill/master/assets/banner.svg" alt="达尔文.skill" width="600">
-</a>
-
-</div>
-
 女娲造Skill，**[达尔文](https://github.com/alchaincyf/darwin-skill)** 让Skill进化。
 
 受 Karpathy autoresearch 启发，达尔文.skill 用自主实验循环批量优化所有Skill：8维度评估、棘轮机制（只保留改进，自动回滚退步）、独立子agent评分。女娲的 Phase 5 双Agent精炼就内置了达尔文的评估体系，这也是女娲生成的Skill质量高的原因之一。
@@ -351,34 +313,21 @@ nuwa-skill/
 | 📕 小红书 | [花叔](https://www.xiaohongshu.com/user/profile/5abc6f17e8ac2b109179dfdf) |
 | 💬 公众号 | 微信搜「花叔」或扫码关注 ↓ |
 
-<img src="wechat-qrcode.jpg" alt="公众号二维码" width="360">
-
 ## 许可证
 
 MIT — 随便用，随便改，随便造。
 
 ---
 
-<div align="center">
-
-**同事.skill** 蒸馏了人做什么。<br>
-**女娲** 蒸馏了人怎么想。<br><br>
+**同事.skill** 蒸馏了人做什么。
+**女娲** 蒸馏了人怎么想。
 *你想蒸馏的下一个员工，何必是同事。*
-
-<br>
 
 MIT License © [花叔 Huashu](https://github.com/alchaincyf)
 
-</div>
-
 ---
 
-<div align="center">
-<sub>作者的其他项目 · also by 花叔</sub>
-
-[![FanBox · Coding Agent 的驾驶舱](https://raw.githubusercontent.com/alchaincyf/fanbox/master/assets/promo-banner.jpg)](https://github.com/alchaincyf/fanbox)
-
-</div>
+作者的其他项目 · also by 花叔
 
 ---
 

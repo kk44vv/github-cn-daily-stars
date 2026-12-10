@@ -1,0 +1,379 @@
+# 🚀 Cursor 免费试用重置工具
+
+[🌟 English](README.md) | [🌏 中文](README_CN.md) | [🌏 日本語](README_JP.md)
+
+---
+
+## 📢 Codex 官方 API 套餐说明
+
+> **为编程、自动化和 AI 开发工作流提供高性能额度**
+> ⚡ 更快的构建 | 🧠 更智能的重构 | ⚙️ 自动化工作流
+>
+> ✨ *周卡适合尝鲜。月卡套餐提供最高性价比和更高额度。*
+
+| 套餐 | 总额度 | 价格 | 备注 |
+|:---|:---:|---:|:---|
+| **周卡** (Promo) | 200 | **￥58** | 体验价 |
+| **30天 标准版** | 500 | **￥216** | |
+| **30天 稳定版** | 1000 | **￥396** | 最受欢迎 |
+| **30天 专业版** | 2000 | **￥648** | 最高额度 |
+
+### 宣传文案
+
+- 主打稳定省心，直连 Codex 官方 API，不贵~
+- 一个 Pro 账户对应一个家宽 IP；真金白银购买入手，非低质共享资源。
+- 已自用测试小半个月，整体使用体验稳定极佳（已缓存优化）；全面支持 GPT 系列模型及生图模型（`image-2.5`）！
+- **最适合希望拥有更高编程工作流额度的开发者。**
+
+> [!NOTE]
+> - 一个邮箱只能使用一个周卡！
+> - 勿破甲、涩涩、逆向，后台已经加了审计，AI 会直接拒绝的~
+> - 📢 **PS：如果你有更高额度、按量定制或特殊需求，也可以找我单独沟通～**
+
+📢 **小广告**：需要批量走量 Claude 系列模型（如 opus5.5、fable5.1）？这里都有，**且支持模型蒸馏**！请私信 TG 沟通。
+
+**立即私信我获取！**
+**Telegram:** [@yuaotian](https://t.me/yuaotian)
+
+ [小店主页地址 (更多套餐)](https://pay.ldxp.cn/shop/yuaotian)
+
+---
+
+> ⚠️ **重要提示**
+>
+> 本工具当前支持版本：
+> - ✅ Windows: 最新的 2.x.x 版本（已支持）
+> - ✅ Mac/Linux: 最新的 2.x.x 版本（已支持，欢迎测试并反馈问题）
+
+> 使用前请确认您的 Cursor 版本。
+
+---
+
+### 🚀 系统支持
+
+**Windows** ✅
+
+- x64 & x86
+
+**macOS** ✅
+
+- Intel & M-series
+
+**Linux** ✅
+
+- x64 & ARM64
+
+### 🚀 一键解决方案
+
+国内用户（推荐）
+
+**macOS**
+
+```bash
+curl -fsSL https://wget.la/https://raw.githubusercontent.com/yuaotian/go-cursor-help/refs/heads/master/scripts/run/cursor_mac_id_modifier.sh -o ./cursor_mac_id_modifier.sh && sudo bash ./cursor_mac_id_modifier.sh && rm ./cursor_mac_id_modifier.sh
+```
+
+**Linux**
+
+```bash
+curl -fsSL https://wget.la/https://raw.githubusercontent.com/yuaotian/go-cursor-help/refs/heads/master/scripts/run/cursor_linux_id_modifier.sh | sudo bash
+```
+
+> **Linux 用户请注意：** 该脚本通过检查常用路径（`/usr/bin`, `/usr/local/bin`, `$HOME/.local/bin`, `/opt/cursor`, `/snap/bin`）、使用 `which cursor` 命令以及在 `/usr`、`/opt` 和 `$HOME/.local` 目录内搜索，来尝试定位您的 Cursor 安装。如果 Cursor 安装在其他位置或通过这些方法无法找到，脚本可能会失败。请确保可以通过这些标准位置或方法之一访问到 Cursor。
+
+**Windows**
+
+```powershell
+irm https://wget.la/https://raw.githubusercontent.com/yuaotian/go-cursor-help/refs/heads/master/scripts/run/cursor_win_id_modifier.ps1 | iex
+```
+
+**缓存提示（Windows）：** 如果镜像/代理缓存导致拉到旧脚本，可在 URL 末尾追加时间戳参数绕缓存（推荐 raw + 时间戳）：
+
+```powershell
+irm "https://raw.githubusercontent.com/yuaotian/go-cursor-help/refs/heads/master/scripts/run/cursor_win_id_modifier.ps1?$(Get-Date -Format yyyyMMddHHmmss)" | iex
+```
+
+如果必须继续使用 `wget.la` 镜像，同样可以在镜像 URL 末尾追加时间戳参数：
+
+```powershell
+irm "https://wget.la/https://raw.githubusercontent.com/yuaotian/go-cursor-help/refs/heads/master/scripts/run/cursor_win_id_modifier.ps1?$(Get-Date -Format yyyyMMddHHmmss)" | iex
+```
+
+Windows 管理员终端运行和手动安装
+
+#### Windows 系统打开管理员终端的方法：
+
+##### 方法一：使用 Win + X 快捷键
+```md
+1. 按下 Win + X 组合键
+2. 在弹出的菜单中选择以下任一选项:
+   - "Windows PowerShell (管理员)"
+   - "Windows Terminal (管理员)"
+   - "终端(管理员)"
+   (具体选项因Windows版本而异)
+```
+
+##### 方法二：使用 Win + R 运行命令
+```md
+1. 按下 Win + R 组合键
+2. 在运行框中输入 powershell 或 pwsh
+3. 按 Ctrl + Shift + Enter 以管理员身份运行
+   或在打开的窗口中输入: Start-Process pwsh -Verb RunAs
+4. 在管理员终端中输入以下重置脚本:
+
+irm https://wget.la/https://raw.githubusercontent.com/yuaotian/go-cursor-help/refs/heads/master/scripts/run/cursor_win_id_modifier.ps1 | iex
+```
+
+增强版脚本：
+```powershell
+irm https://wget.la/https://raw.githubusercontent.com/yuaotian/go-cursor-help/refs/heads/master/scripts/run/cursor_win_id_modifier.ps1 | iex
+```
+
+##### 方法三：通过搜索启动
+>
+>
+>在搜索框中输入 pwsh，右键选择"以管理员身份运行"
+>
+
+在管理员终端中输入重置脚本:
+```powershell
+irm https://wget.la/https://raw.githubusercontent.com/yuaotian/go-cursor-help/refs/heads/master/scripts/run/cursor_win_id_modifier.ps1 | iex
+```
+
+增强版脚本：
+```powershell
+irm https://wget.la/https://raw.githubusercontent.com/yuaotian/go-cursor-help/refs/heads/master/scripts/run/cursor_win_id_modifier.ps1 | iex
+```
+
+### 🔧 PowerShell 安装指南
+
+如果您的系统没有安装 PowerShell,可以通过以下方法安装:
+
+#### 方法一：使用 Winget 安装（推荐）
+
+1. 打开命令提示符或 PowerShell
+2. 运行以下命令:
+```powershell
+winget install --id Microsoft.PowerShell --source winget
+```
+
+#### 方法二：手动下载安装
+
+1. 下载对应系统的安装包:
+   - [PowerShell-7.4.6-win-x64.msi](https://github.com/PowerShell/PowerShell/releases/download/v7.4.6/PowerShell-7.4.6-win-x64.msi) (64位系统)
+   - [PowerShell-7.4.6-win-x86.msi](https://github.com/PowerShell/PowerShell/releases/download/v7.4.6/PowerShell-7.4.6-win-x86.msi) (32位系统)
+   - [PowerShell-7.4.6-win-arm64.msi](https://github.com/PowerShell/PowerShell/releases/download/v7.4.6/PowerShell-7.4.6-win-arm64.msi) (ARM64系统)
+
+2. 双击下载的安装包,按提示完成安装
+
+> 💡 如果仍然遇到问题,可以参考 [Microsoft 官方安装指南](https://learn.microsoft.com/zh-cn/powershell/scripting/install/installing-powershell-on-windows)
+
+#### Windows 安装特性:
+
+- 🔍 自动检测并使用 PowerShell 7（如果可用）
+- 🛡️ 通过 UAC 提示请求管理员权限
+- 📝 如果没有 PS7 则使用 Windows PowerShell
+- 💡 如果提权失败会提供手动说明
+
+完成后，脚本将：
+
+1. ✨ 自动安装工具
+2. 🔄 立即重置 Cursor 试用期
+
+### 📦 手动安装
+
+> 从 [releases](https://github.com/yuaotian/go-cursor-help/releases/latest) 下载适合您系统的文件
+
+Windows 安装包
+
+- 64 位: `cursor-id-modifier_windows_x64.exe`
+- 32 位: `cursor-id-modifier_windows_x86.exe`
+
+macOS 安装包
+
+- Intel: `cursor-id-modifier_darwin_x64_intel`
+- M1/M2: `cursor-id-modifier_darwin_arm64_apple_silicon`
+
+Linux 安装包
+
+- 64 位: `cursor-id-modifier_linux_x64`
+- 32 位: `cursor-id-modifier_linux_x86`
+- ARM64: `cursor-id-modifier_linux_arm64`
+
+### 🔧 技术细节
+
+注册表修改说明
+
+> ⚠️ **重要提示：本工具会修改系统注册表**
+
+#### 修改内容
+- 路径：`计算机\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography`
+- 项目：`MachineGuid`
+
+#### 潜在影响
+修改此注册表项可能会影响：
+- Windows 系统对设备的唯一标识
+- 某些软件的设备识别和授权状态
+- 基于硬件标识的系统功能
+
+#### 安全措施
+1. 自动备份
+   - 每次修改前会自动备份原始值
+   - 备份保存在：`%APPDATA%\Cursor\User\globalStorage\backups`
+   - 备份文件格式：`MachineGuid.backup_YYYYMMDD_HHMMSS`
+
+2. 手动恢复方法
+   - 打开注册表编辑器（regedit）
+   - 定位到：`计算机\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography`
+   - 右键点击 `MachineGuid`
+   - 选择"修改"
+   - 粘贴备份文件中的值
+
+#### 注意事项
+- 建议在修改前先确认备份文件的存在
+- 如遇问题可通过备份文件恢复原始值
+- 必须以管理员权限运行才能修改注册表
+
+配置文件
+
+程序修改 Cursor 的`storage.json`配置文件，位于：
+
+- Windows: `%APPDATA%\Cursor\User\globalStorage\`
+- macOS: `~/Library/Application Support/Cursor/User/globalStorage/`
+- Linux: `~/.config/Cursor/User/globalStorage/`
+
+修改字段
+
+工具会生成新的唯一标识符：
+
+- `telemetry.machineId`
+- `telemetry.macMachineId`
+- `telemetry.devDeviceId`
+- `telemetry.sqmId`
+
+手动禁用自动更新
+
+Windows 用户可以手动禁用自动更新功能：
+
+1. 关闭所有 Cursor 进程
+2. 删除目录：`C:\Users\用户名\AppData\Local\cursor-updater`
+3. 创建同名文件：`cursor-updater`（不带扩展名）
+
+Linux用户可以尝试在系统中找到类似的`cursor-updater`目录进行相同操作。
+
+MacOS用户按照以下步骤操作：
+
+```bash
+# 注意：经测试，此方法仅适用于0.45.11及以下版本，不支持0.46.*版本
+# 关闭所有 Cursor 进程
+pkill -f "Cursor"
+
+# 备份app-update.yml并创建空的只读文件代替原文件
+cd /Applications/Cursor.app/Contents/Resources
+mv app-update.yml app-update.yml.bak
+touch app-update.yml
+chmod 444 app-update.yml
+
+# 打开Cursor设置，将更新模式设置为"无"，该步骤必须执行，否则Cursor依然会自动检查更新
+# 步骤：Settings -> Application -> Update, 将Mode设置为none
+
+# 注意: cursor-updater修改方法可能已失效。但为了以防万一，还是删除更新目录并创建阻止文件
+rm -rf ~/Library/Application\ Support/Caches/cursor-updater
+touch ~/Library/Application\ Support/Caches/cursor-updater
+```
+
+安全特性
+
+- ✅ 安全的进程终止
+- ✅ 原子文件操作
+- ✅ 错误处理和恢复
+
+重置 Cursor 免费试用
+
+### 使用 `cursor_free_trial_reset.sh` 脚本
+
+#### macOS
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/yuaotian/go-cursor-help/refs/heads/master/scripts/run/cursor_free_trial_reset.sh -o ./cursor_free_trial_reset.sh && sudo bash ./cursor_free_trial_reset.sh && rm ./cursor_free_trial_reset.sh
+```
+
+#### Linux
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/yuaotian/go-cursor-help/refs/heads/master/scripts/run/cursor_free_trial_reset.sh | sudo bash
+```
+
+#### Windows
+
+```powershell
+irm https://raw.githubusercontent.com/yuaotian/go-cursor-help/refs/heads/master/scripts/run/cursor_free_trial_reset.sh | iex
+```
+
+## 联系方式
+
+个人微信
+
+微信：JavaRookie666
+
+微信交流群
+
+二维码7天内(7月15日前)有效，过期请加微信或者公众号`煎饼果子卷AI`
+
+公众号
+
+获取更多AI开发资源
+
+微信赞赏
+
+要到饭咧？啊咧？啊咧？不给也没事~ 请随意打赏
+
+支付宝赞赏
+
+如果觉得有帮助,来包辣条犒劳一下吧~
+
+### 💳 付款方式（捐赠）
+
+- 🪙 **USDT（泰达币）**
+  - 🔴 TRC-20（波场）：`TFbJnoY5Lep5ZrDwBbT8rV1i8xR4ZhX53k`
+  - 🟡 Polygon / BSC / Arbitrum：`0x44f8925b9f93b3d6da8d5ad26a3516e3e652cc88`
+- 🟦 **莱特币（LTC）**：`LVrigKxtWfPymMRtRqL3z2eZxfncR3dPV7`
+
+---
+
+## 💬 反馈与建议
+
+我们非常重视您对新增强脚本的反馈！如果您已经尝试了 `cursor_win_id_modifier.ps1` 脚本，请分享您的使用体验：
+
+- 🐛 **错误报告**：发现任何问题？请告诉我们！
+- 💡 **功能建议**：有改进想法？
+- ⭐ **成功案例**：分享工具如何帮助到您！
+- 🔧 **技术反馈**：性能、兼容性或易用性方面的见解
+
+您的反馈帮助我们为所有人改进工具。欢迎提交issue或为项目做出贡献！
+
+---
+
+## 赞助商感谢名单
+
+感谢 APIMart 赞助了本项目！APIMart 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 $0.006/张，1 美元可出图 160+ 张。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费，通过此注册链接注册即可开用。
+
+---
+
+## ⭐ 项目统计
+
+## 📄 许可证
+
+MIT 许可证
+
+Copyright (c) 2024
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.

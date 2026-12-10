@@ -1,12 +1,12 @@
-<h1 align="center">☕ <a href="https://buymeacoffee.com/americaslauncher"><b>BUY ME A COFFEE</b></a></h1>
-<p align="center"><b>You can buy me a coffee to support and develop Americas Launcher. Remember, the Launcher is free and will always remain free!</b></p>
-<p align="center"><b><a href="docs/bnb-wallet.txt">BNB Smart Chain wallet (BEP-20)</a></b> (Only for AI membership purchases.)</p>
+☕ BUY ME A COFFEE
+You can buy me a coffee to support and develop Americas Launcher. Remember, the Launcher is free and will always remain free!
+BNB Smart Chain wallet (BEP-20) (Only for AI membership purchases.)
 
 **English** | [Türkçe](readme/README.tr.md) | [Русский](readme/README.ru.md) | [中文](readme/README.zh.md) | [Español](readme/README.es.md) | [Italiano](readme/README.it.md) | [Polski](readme/README.pl.md) | [Português (BR)](readme/README.pt-BR.md) | [हिन्दी](readme/README.hi.md) | [Українська](readme/README.uk.md) | [Français](readme/README.fr.md) | [ไทย](readme/README.th.md)
 
-**Windows Build:** ✅ Working &nbsp;·&nbsp;
+**Windows Build:** ✅ Working  ·
 
-**Linux Build:** 🚧 Work in progress &nbsp;·&nbsp; Source: [AmericasLauncher-linux](https://github.com/isaac-btw/AmericasLauncher-linux), open for pull requests &nbsp;·&nbsp;
+**Linux Build:** 🚧 Work in progress  ·  Source: [AmericasLauncher-linux](https://github.com/isaac-btw/AmericasLauncher-linux), open for pull requests  ·
 
 **Mac Build:** ✅ Supported, maintained by [JzM1ckey](https://github.com/JzM1ckey): [AmericasLauncher-MacOS](https://github.com/JzM1ckey/AmericasLauncher-MacOS)
 
@@ -36,8 +36,6 @@ A modern Windows launcher that sets up, updates, builds and launches the runners
 ## Screenshots
 
 Americas Launcher is a Windows launcher for the game. It sets up and updates the runners for you, starts them with your Game Folder and settings, and keeps your saves and mods in one place. Everything is managed from the sidebar: **Home**, **Launch**, **Save**, **Mods**, **Port Status** and **Settings**.
-
-![Americas Launcher - Home](docs/images/home-view.png)
 
 ## Features
 
@@ -79,8 +77,6 @@ Under **Launch** there are four tabs. Each one has its own page.
 - **CNF:** CNF has three models, described below.
 
 ## CNF: the three models
-
-![Americas Launcher - CNF](docs/images/cnf-view.png)
 
 The CNF page has three cards at the top, from left to right. Click a card to open its steps and log below it. Click the same card again to hide them. Only one model is open at a time.
 
@@ -133,8 +129,6 @@ The Home screen lists the runners recommended for each graphics card:
 The **Port Status** tab fetches live data from **[Portwatch VI](https://portwatch-vi.xyz/)** ([`4lwayz/portwatch-vi`](https://github.com/4lwayz/portwatch-vi)). It shows the overall progress, the milestones and the latest tracked updates.
 
 ## Settings
-
-![Americas Launcher - Settings](docs/images/settings-view.png)
 
 - **Check for Updates:** Checks GitHub Releases for a newer launcher version. **Auto Update** installs new versions when the launcher opens.
 - **Game Folder & Game Executable:** Select your game folder and `.exe` file once. The launcher remembers them.

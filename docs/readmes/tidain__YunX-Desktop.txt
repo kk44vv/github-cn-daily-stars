@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="desktop/src/main/resources/icon.png" width="120" alt="云析 YunX-Desktop" />
-
 # 云析桌面版 · YunX-Desktop
 
 **粘贴分享链接，直接高速下载 —— 云析 YunX 官方 Windows 桌面版**
@@ -10,16 +6,7 @@
 视频：哔哩哔哩 / 小红书 / 抖音 / 微博 / 快手 / AcFun / Pixiv；另支持磁力 / BT 种子 / ed2k 等 P2P 链接。
 Range 分片并发 + 断点续传，B 站高清自动合轨。
 
-[![Release](https://img.shields.io/github/v/release/tidain/YunX-Desktop?style=flat-square\&label=release\&color=4C8BF5)](https://github.com/tidain/YunX-Desktop/releases/latest)
-[![Stars](https://img.shields.io/github/stars/tidain/YunX-Desktop?style=flat-square\&logo=github\&color=4C8BF5)](https://github.com/tidain/YunX-Desktop/stargazers)
-[![License](https://img.shields.io/badge/license-AGPL--3.0-blue?style=flat-square)](./LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D6?style=flat-square\&logo=windows\&logoColor=white)](#构建)
-[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square\&logo=kotlin\&logoColor=white)](https://kotlinlang.org/)
-[![Compose](https://img.shields.io/badge/Compose%20Multiplatform-Desktop-4285F4?style=flat-square\&logo=jetpackcompose\&logoColor=white)](https://www.jetbrains.com/lp/compose-multiplatform/)
-
 [下载最新版](https://github.com/tidain/YunX-Desktop/releases/latest) · [功能](docs/FEATURES.md) · [使用](docs/USAGE.md) · [浏览器插件](#浏览器插件) · [构建](docs/BUILD.md) · [常见问题](#常见问题) · [与安卓版差异](docs/UPSTREAM-DIFF.md)
-
-</div>
 
 ***
 
@@ -40,9 +27,9 @@ Range 分片并发 + 断点续传，B 站高清自动合轨。
 
 |                                                          |                                                            |
 | :------------------------------------------------------: | :--------------------------------------------------------: |
-| <img src="docs/images/主界面.png" width="430" alt="主界面" />   | <img src="docs/images/网盘登录.png" width="430" alt="网盘登录" />   |
+|    |    |
 |                           主界面                           |                           网盘登录                           |
-| <img src="docs/images/设置.png" width="430" alt="设置" />     | <img src="docs/images/关于.png" width="430" alt="关于" />     |
+|      |      |
 |                            设置                            |                            关于                            |
 
 ## 支持平台
@@ -163,39 +150,27 @@ cd YunX-Desktop
 
 ## 常见问题
 
-<details>
-<summary><b>为什么从「第三方移植」变成了「官方桌面版」？</b></summary>
+为什么从「第三方移植」变成了「官方桌面版」？
 
 项目早期确实是社区移植（安卓版 [CYQawa/YunX](https://github.com/CYQawa/YunX) 的 Windows 移植）。
 **2026 年 10 月 2 日上午 8:40**，桌面版作者（tidain）加入安卓版仓库成为协作者，
 桌面版自此与安卓版同属一个项目，作为云析的**官方 Windows 桌面端**维护；
 两端的代码、发布节奏与分发方式仍各自独立。
 
-</details>
-
-<details>
-<summary><b>百度网盘下载 / 转存不了？</b></summary>
+百度网盘下载 / 转存不了？
 
 账号被风控了，详见安卓版 issue #9。
 
-</details>
-
-<details>
-<summary><b>便携版和安装版有什么区别？</b></summary>
+便携版和安装版有什么区别？
 
 便携版是免安装的文件夹，拷到任意位置双击 `YunX-Desktop.exe` 即可运行；
 安装版走安装向导，安装到 `%LOCALAPPDATA%\Programs\YunX-Desktop`，并创建开始菜单 / 桌面快捷方式，可在设置中卸载。
 两者功能完全一致。
 
-</details>
-
-<details>
-<summary><b>下载时看不到 Windows 通知中心的通知？</b></summary>
+下载时看不到 Windows 通知中心的通知？
 
 先确认「设置 → 系统 → 通知」已开启（专注助手 / 免打扰也会拦通知）。应用在检测到通知未送达时，
 会尝试自动创建所需的开始菜单快捷方式兜底，但最终能否弹出仍取决于系统通知设置。
-
-</details>
 
 ## 支持开发
 
@@ -223,29 +198,17 @@ cd YunX-Desktop
 
 ## 更多
 
-- 安卓版仓库：<https://github.com/CYQawa/YunX>
+- 安卓版仓库：
 
-- PC 版仓库：<https://github.com/tidain/YunX-Desktop>
+- PC 版仓库：
 
-- 问题与建议：<https://github.com/tidain/YunX-Desktop/issues>
+- 问题与建议：
 
 ## 友情链接
 - 云析的Docker社区移植版（基于本仓库修改，作为本仓库的下游分支）：[mu-zi-lee/YunX-Docker](https://github.com/mu-zi-lee/YunX-Docker)
 
 ## 贡献者
 
-<sub><sup>Contributors</sup></sub>
-
-<a href="https://github.com/tidain/YunX-Desktop/graphs/contributors">
-  <img alt="contributors" src="https://contrib.rocks/image?repo=tidain/YunX-Desktop" />
-</a>
+Contributors
 
 ## Star History
-
-<a href="https://www.star-history.com/?repos=tidain%2Fyunx-desktop&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tidain/yunx-desktop&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tidain/yunx-desktop&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=tidain/yunx-desktop&type=date&legend=top-left" />
- </picture>
-</a>

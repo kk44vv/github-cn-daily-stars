@@ -1,0 +1,3 @@
+Vim 从入门到精通
+
+文章移至： [https://wsdjeg.net/vim-galore-zh-cn/](https://wsdjeg.net/vim-galore-zh-cn/)

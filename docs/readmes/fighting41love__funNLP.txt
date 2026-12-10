@@ -1,23 +1,4 @@
-<center>
-    <img style="border-radius: 0.3125em;
-    box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08);" 
-    src="./data/.logo图片/.img.jpg"width="180">
-    <br>
-    <div style="color:orange; border-bottom: 1px solid #d9d9d9;
-    display: inline-block;
-    color: #999;
-    padding: 2px;">NLP民工的乐园</div>
-</center>
-<br>
-
-[![](https://img.shields.io/github/stars/fighting41love/funnlp?style=social)](https://github.com/fighting41love/funnlp)
-[![](https://img.shields.io/badge/dynamic/json?color=blue&label=%E7%9F%A5%E4%B9%8E%E5%85%B3%E6%B3%A8&query=%24.data.totalSubs&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dzhihu%26queryKey%3Dmountain-blue-64)](https://www.zhihu.com/people/mountain-blue-64)
-[![](data/.logo图片/.捐赠图片/.Citations-487-red.svg)](https://scholar.google.com/citations?hl=en&user=aqZdfDUAAAAJ)
-
-[![](data/.logo图片/.捐赠图片/.Home-%E4%BA%BA%E7%94%9F%E6%B5%AA%E8%B4%B9%E6%8C%87%E5%8D%97-brightgreen.svg)](http://fighting41love.github.io/archives/)
-[![](data/.logo图片/.捐赠图片/.%E7%8C%8E%E9%80%81%E9%97%A8-CV-orange.svg)](http://fighting41love.github.io/)
-<!-- [![](https://img.shields.io/badge/dynamic/json?color=blueviolet&label=github%20followers&query=%24.data.totalSubs&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dgithub%26queryKey%3Dfighting41love)](https://github.com/fighting41love) -->
-<!-- [![](https://img.shields.io/badge/Homepage-%E4%BA%BA%E7%94%9F%E6%B5%AA%E8%B4%B9%E6%8C%87%E5%8D%97-brightgreen)](http://fighting41love.github.io/archives/) -->
+NLP民工的乐园
 
 ### The Most Powerful NLP-Weapon Arsenal
 ## NLP民工的乐园: 几乎最全的中文NLP资源库
@@ -28,105 +9,17 @@
 
 长期不定时更新，欢迎watch和fork！:heart::heart::heart:
 
-|  :fire::fire::fire::fire::fire::fire::fire::fire::fire::fire:   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
+|  :fire::fire::fire::fire::fire::fire::fire::fire::fire::fire:                     |
 |  ----  |
-| * [类ChatGPT的模型评测对比](#类ChatGPT的模型评测对比)  <br> * [类ChatGPT的资料](#类ChatGPT的资料)  <br>* [类ChatGPT的开源框架](#类ChatGPT的开源框架)  <br>* [LLM的训练_推理_低资源_高效训练](#LLM的训练_推理_低资源_高效训练)   <br>* [提示工程](#提示工程)  <br>* [类ChatGPT的文档问答](#类ChatGPT的文档问答)  <br>* [类ChatGPT的行业应用](#类ChatGPT的行业应用)  <br>* [类ChatGPT的课程资料](#类ChatGPT的课程资料)  <br>* [LLM的安全问题](#LLM的安全问题)  <br>* [多模态LLM](#多模态LLM)  <br>* [LLM的数据集](#LLM的数据集)
+| * [类ChatGPT的模型评测对比](#类ChatGPT的模型评测对比)   * [类ChatGPT的资料](#类ChatGPT的资料)  * [类ChatGPT的开源框架](#类ChatGPT的开源框架)  * [LLM的训练_推理_低资源_高效训练](#LLM的训练_推理_低资源_高效训练)   * [提示工程](#提示工程)  * [类ChatGPT的文档问答](#类ChatGPT的文档问答)  * [类ChatGPT的行业应用](#类ChatGPT的行业应用)  * [类ChatGPT的课程资料](#类ChatGPT的课程资料)  * [LLM的安全问题](#LLM的安全问题)  * [多模态LLM](#多模态LLM)  * [LLM的数据集](#LLM的数据集)
 
- 
-|  :eggplant: :cherries: :pear: :tangerine:   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |  :sunflower: :strawberry:  :melon: :tomato: :pineapple: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|
+|  :eggplant: :cherries: :pear: :tangerine:                      |  :sunflower: :strawberry:  :melon: :tomato: :pineapple:                    |
 |  ----  | ----  |
-| * [语料库](#语料库)  <br> * [词库及词法工具](#词库及词法工具)  <br> * [预训练语言模型](#预训练语言模型)  <br>  * [抽取](#抽取)  <br> * [知识图谱](#知识图谱)  <br>   * [文本生成](#文本生成) <br>   * [文本摘要](#文本摘要)  <br>  * [智能问答](#智能问答) <br>  * [文本纠错](#文本纠错)  | * [文档处理](#文档处理) <br>   * [表格处理](#表格处理) <br>   * [文本匹配](#文本匹配)  <br>   * [文本数据增强](#文本数据增强) <br>   * [文本检索](#文本检索) <br>  * [阅读理解](#阅读理解) <br>  * [情感分析](#情感分析) <br>  * [常用正则表达式](#常用正则表达式) <br>   * [语音处理](#语音处理) |
-| * [常用正则表达式](#常用正则表达式) <br>  * [事件抽取](#事件抽取) <br> * [机器翻译](#机器翻译) <br> * [数字转换](#数字转换) <br>  * [指代消解](#指代消解) <br>  * [文本聚类](#文本聚类) <br>  * [文本分类](#文本分类) <br> * [知识推理](#知识推理) <br> * [可解释NLP](#可解释自然语言处理) <br> * [文本对抗攻击](#文本对抗攻击)  |  * [文本可视化](#文本可视化)  <br>  * [文本标注工具](#文本标注工具) <br>  * [综合工具](#综合工具) <br> * [有趣搞笑工具](#有趣搞笑工具) <br> * [课程报告面试等](#课程报告面试等) <br> * [比赛](#比赛) <br> * [金融NLP](#金融自然语言处理) <br> * [医疗NLP](#医疗自然语言处理) <br> * [法律NLP](#法律自然语言处理) <br> * [文本生成图像](#文本生成图像) <br> * [其他](#其他)  |
-
-<!-- 
-目录（Table of contents）
-=================
-<table border="0">
- <tr>
-    <td><b style="font-size:30px">:star:</b></td>
-    <td><b style="font-size:30px">:star::star:</b></td>
-    <td><b style="font-size:30px">:star::star::star:</b></td>
-    <td><b style="font-size:30px">:star::star::star::star:</b></td>
- </tr>
- <tr>
-    <td>
-
-<!--ts-->
-   <!-- * [语料库](#语料库)
-   * [词库及词法工具](#词库及词法工具)
-   * [预训练语言模型](#预训练语言模型)
-   * [抽取](#抽取)
-   * [知识图谱](#知识图谱)
-   * [文本生成](#文本生成)
-   * [文本摘要](#文本摘要)
-   * [智能问答](#智能问答)
-   * [文本纠错](#文本纠错) -->
-
-
-<!--te-->
-
-  </td>
-
-  <td>
-
-<!--ts-->
-
-   <!-- * [文档处理](#文档处理)
-   * [表格处理](#表格处理)
-   * [文本匹配](#文本匹配)
-   * [文本数据增强](#文本数据增强)
-   * [文本检索](#文本检索)
-   * [阅读理解](#阅读理解)
-   * [情感分析](#情感分析)
-   * [常用正则表达式](#常用正则表达式)
-   * [语音处理](#语音处理) -->
-<!--te-->
-
-  </td>
-
-  <td>
-   
-<!--ts-->
-   <!-- * [常用正则表达式](#常用正则表达式)
-   * [事件抽取](#事件抽取)
-   * [机器翻译](#机器翻译)
-   * [数字转换](#数字转换)
-   * [指代消解](#指代消解)
-   * [文本聚类](#文本聚类)
-   * [文本分类](#文本分类)
-   * [知识推理](#知识推理)
-   * [可解释NLP](#可解释自然语言处理)
-   * [文本对抗攻击](#文本对抗攻击) -->
-
-<!--te-->
-    
-  </td>
-
-  <td>
-   
-<!--ts-->
-<!-- 
-   * [文本可视化](#文本可视化)
-   * [文本标注工具](#文本标注工具)
-   * [综合工具](#综合工具)
-   * [有趣搞笑工具](#有趣搞笑工具)
-   * [课程报告面试等](#课程报告面试等)
-   * [比赛](#比赛)
-   * [金融NLP](#金融自然语言处理)
-   * [医疗NLP](#医疗自然语言处理)
-   * [法律NLP](#法律自然语言处理)
-   * [其他](#其他) -->
-
-<!--te-->
-    
-  <!-- </td>
-
- </tr>
-</table> --> 
+| * [语料库](#语料库)   * [词库及词法工具](#词库及词法工具)   * [预训练语言模型](#预训练语言模型)    * [抽取](#抽取)   * [知识图谱](#知识图谱)     * [文本生成](#文本生成)    * [文本摘要](#文本摘要)    * [智能问答](#智能问答)   * [文本纠错](#文本纠错)  | * [文档处理](#文档处理)    * [表格处理](#表格处理)    * [文本匹配](#文本匹配)     * [文本数据增强](#文本数据增强)    * [文本检索](#文本检索)   * [阅读理解](#阅读理解)   * [情感分析](#情感分析)   * [常用正则表达式](#常用正则表达式)    * [语音处理](#语音处理) |
+| * [常用正则表达式](#常用正则表达式)   * [事件抽取](#事件抽取)  * [机器翻译](#机器翻译)  * [数字转换](#数字转换)   * [指代消解](#指代消解)   * [文本聚类](#文本聚类)   * [文本分类](#文本分类)  * [知识推理](#知识推理)  * [可解释NLP](#可解释自然语言处理)  * [文本对抗攻击](#文本对抗攻击)  |  * [文本可视化](#文本可视化)    * [文本标注工具](#文本标注工具)   * [综合工具](#综合工具)  * [有趣搞笑工具](#有趣搞笑工具)  * [课程报告面试等](#课程报告面试等)  * [比赛](#比赛)  * [金融NLP](#金融自然语言处理)  * [医疗NLP](#医疗自然语言处理)  * [法律NLP](#法律自然语言处理)  * [文本生成图像](#文本生成图像)  * [其他](#其他)  |
 
 ----
 # 类ChatGPT的模型评测对比
-
 
 | 资源名（Name）      | 描述（Description） | 链接     |
 | :---        |    :----   |          :--- |
@@ -249,7 +142,6 @@
 |  OpenPrompt    |  一个开放的共享Prompt社区，大家一起推荐好用的prompt     |  [github](https://github.com/timqian/openprompt.co)     |
 |  GPT-Prompts    |    教你如何用GPT生成Prompts   | [github](https://github.com/jesselau76/GPT-Prompts)      |
 
-
 # 类ChatGPT的文档问答
 
 | 资源名（Name）      | 描述（Description） | 链接     |
@@ -305,7 +197,6 @@
 |  Chatbot Injections & Exploit    | 收集了一些Chatbot注入和漏洞的例子，以帮助人们了解Chatbot的潜在漏洞和脆弱性。注入和攻击的方式包括命令注入、字符编码、社交工程、表情符号、Unicode等。仓库提供了一些示例，其中一些包括可用于攻击Chatbot的表情符号列表      | [github](https://github.com/Cranot/chatbot-injections-exploits)      |
 |   GPTSecurity   |    一个涵盖了前沿学术研究和实践经验分享的社区，集成了生成预训练 Transformer（GPT）、人工智能生成内容（AIGC）以及大型语言模型（LLM）等安全领域应用的知识。在这里，您可以找到关于GPT/AIGC/LLM最新的研究论文、博客文章、实用的工具和预设指令（Prompts）。   |   [github](https://github.com/mo-xiaoxi/GPTSecurity)    |
 
-
 # 多模态LLM
 
 | 资源名（Name）      | 描述（Description） | 链接     |
@@ -320,6 +211,39 @@
 |  OFA-Chinese：中文多模态统一预训练模型    |  transformers结构的中文OFA模型     |    [github](https://github.com/yangjianxin1/OFA-Chinese)   |
 |文生图开源模型试炼场|可根据输入文字同时用stable-diffusion 1.5、stable-diffusion 2.1、DALL-E、kandinsky-2等模型生成图像，方便测试比较|[link](https://zoo.replicate.dev/?id=a-still-life-of-birds-analytical-art-by-ludwig-knaus-wfsbarr)|
 |LLMScore|LLMScore是一种全新的框架，能够提供具有多粒度组合性的评估分数。它使用大语言模型（LLM）来评估文本到图像生成模型。首先，将图像转化为图像级别和对象级别的视觉描述，然后将评估指令输入到LLM中，以衡量合成图像与文本的对齐程度，并最终生成一个评分和解释。我们的大量分析显示，LLMScore在众多数据集上与人类判断的相关性最高，明显优于常用的文本-图像匹配度量指标CLIP和BLIP。|[paper](https://arxiv.org/abs/2305.11116)[github](https://github.com/YujieLu10/LLMScore)|
-|VisualGLM-6B|VisualGLM-6B 是一个开源的，支持图像、中文和
+|VisualGLM-6B|VisualGLM-6B 是一个开源的，支持图像、中文和英文的多模态对话语言模型，语言模型基于 ChatGLM-6B，具有 62 亿参数；图像部分通过训练 BLIP2-Qformer 构建起视觉模型与语言模型的桥梁，整体模型共78亿参数。|[github](https://github.com/THUDM/VisualGLM-6B)|
+
+# LLM的数据集
+| 资源名（Name）      | 描述（Description） | 链接     |
+| :---        |    :----   |          :--- |
+|   歧义数据集   |   能否正确的消除歧义是衡量大语言模型的一个重要指标。不过一直没有一个标准化的衡量方法，这篇论文提出了一个包含1,645个具有不同种类歧义的数据集及对应的评估方法。    |   [github](https://github.com/alisawuffles/ambient) [paper](arxiv.org/abs/2304.14399)   |
+|   thu指令训练数据   |    设计了一套流程来自动产生多样化高质量的多轮指令对话数据UltraChat，并进行了细致的人工后处理。现已将英文数据全部开源，共计150余万条，是开源社区数量最多的高质量指令数据之一   |   [github](https://github.com/thunlp/UltraChat/)    |
+|   多模态数据集MMC4   |    5.8亿图片，1亿文档，400亿token   |   [github](https://github.com/allenai/mmc4)    |
+|  EleutherAI 数据   |   800g的文本语料给你整合好了免费下载，不知道trian出来的model质量如何，打算试试：    |    [pile data](huggingface.co/datasets/EleutherAI/the_pile)    [paper](http://t.cn/A6NqJ2Zl)   |
+|UltraChat|大规模、信息丰富、多样化的多轮对话数据|[github](https://github.com/thunlp/UltraChat)|
+|ConvFinQA金融数据问答||[github](https://robustfin.github.io/2023/shared_task)|
+|   The botbots dataset   |  一个包含对话内容的数据集，对话内容来自于两个ChatGPT实例(gpt-3.5-turbo)，CLT命令和对话提示来自GPT-4，覆盖多种情境和任务，生成成本约为35美元，可用于研究和训练更小的对话模型(如Alpaca)     |   [github](https://github.com/radi-cho/botbots)    |
+|  alpaca_chinese_dataset - 人工精调的中文对话数据集    |       |   [github](https://github.com/hikariming/alpaca_chinese_dataset)    |
+|CodeGPT-data|提高编程能力的关键在于数据。CodeGPT是通过GPT生成的用于GPT的代码对话数据集。现在公开了32K条中文数据，让模型更擅长编程|[github](https://github.com/zxx000728/CodeGPT)|
+
+----
+
+# 语料库
+
+| 资源名（Name）      | 描述（Description） | 链接     |
+| :---        |    :----   |          :--- |
+|   人名语料库    |        |  [wainshine/Chinese-Names-Corpus](https://github.com/wainshine/Chinese-Names-Corpus)  |
+|   Chinese-Word-Vectors    |  各种中文词向量      |  [github repo](https://github.com/Embedding/Chinese-Word-Vectors)  |
+|    中文聊天语料    |   该库搜集了包含豆瓣多轮, PTT八卦语料, 青云语料, 电视剧对白语料, 贴吧论坛回帖语料,微博语料,小黄鸡语料     |  [link](https://github.com/codemayq/chaotbot_corpus_Chinese)  |
+|    中文谣言数据    |     该数据文件中，每一行为一条json格式的谣言数据   |   [github](https://github.com/thunlp/Chinese_Rumor_Dataset)  |
+|     中文问答数据集   |        |  [链接](https://pan.baidu.com/s/1QUsKcFWZ7Tg1dk_AbldZ1A) 提取码 2dva  |
+|    微信公众号语料   |   3G语料，包含部分网络抓取的微信公众号的文章，已经去除HTML，只包含了纯文本。每行一篇，是JSON格式，name是微信公众号名字，account是微信公众号ID，title是题目，content是正文     | [github](https://github.com/nonamestreet/weixin_public_corpus)    |
+|    中文自然语言处理 语料、数据集   |        |  [github](https://github.com/SophonPlus/ChineseNlpCorpus)  |
+|    任务型对话英文数据集    |     【最全任务型对话数据集】主要介绍了一份任务型对话数据集大全，这份数据集大全涵盖了到目前在任务型对话领域的所有常用数据集的主要信息。此外，为了帮助研究者更好的把握领域进展的脉络，我们以Leaderboard的形式给出了几个数据集上的State-of-the-art实验结果。   |   [github](https://github.com/AtmaHou/Task-Oriented-Dialogue-Dataset-Survey)     |
+|    语音识别语料生成工具    |    从具有音频/字幕的在线视频创建自动语音识别(ASR)语料库    |   [github](https://github.com/yc9701/pansori)  |
+|     LitBankNLP数据集   |   支持自然语言处理和计算人文学科任务的100部带标记英文小说语料     |   [github](https://github.com/dbamman/litbank) |
+|    中文ULMFiT  |    情感分析 文本分类 语料及模型    |   [github](https://github.com/bigboNed3/chinese_ulmfit)  |
+|    省市区镇行政区划数据带拼音标注    |        |   [github](https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov)  |
+|    教育行业新闻 自动文摘 语料库    |        |   [git
 
 <!-- README_TRUNCATED -->

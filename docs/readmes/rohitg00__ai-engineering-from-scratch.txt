@@ -1,16 +1,3 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/header-dark.svg">
-    <img src="assets/readme/header-light.svg" alt="AI Engineering from Scratch" width="840">
-  </picture>
-</p>
-
-<p align="center">
- <a href="https://www.star-history.com/rohitg00/ai-engineering-from-scratch">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=rohitg00/ai-engineering-from-scratch&type=rank&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/badge?repo=rohitg00/ai-engineering-from-scratch&type=rank" /><img alt="Star History Rank" src="https://api.star-history.com/badge?repo=rohitg00/ai-engineering-from-scratch&type=rank" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=rohitg00/ai-engineering-from-scratch&type=trending&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/badge?repo=rohitg00/ai-engineering-from-scratch&type=trending" /><img alt="GitHub Trending Repository of the Day" src="https://api.star-history.com/badge?repo=rohitg00/ai-engineering-from-scratch&type=trending" /></picture>
- </a>
-</p>
-
 Implement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code and evaluation results.
 
 **[Start learning](https://aiengineeringfromscratch.com/learn/setup-and-tooling/dev-environment)** · **[Choose a path](#learning-routes)** · **[Try a lab](#interactive-lab)** · **[Build a project](#project-challenges)** · **[Browse the curriculum](#contents)**
@@ -25,91 +12,57 @@ Turn your coding agent into a tutor with one command:
 npx skills add rohitg00/ai-engineering-from-scratch
 ```
 
-<p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square&labelColor=fafaf5" alt="MIT License"></a>
-  <a href="ROADMAP.md"><img src="https://img.shields.io/badge/lessons-542-3553ff?style=flat-square&labelColor=fafaf5" alt="542 lessons"></a>
-  <a href="#contents"><img src="https://img.shields.io/badge/phases-20-3553ff?style=flat-square&labelColor=fafaf5" alt="20 phases"></a>
-  <a href="https://github.com/rohitg00/ai-engineering-from-scratch/stargazers"><img src="https://img.shields.io/github/stars/rohitg00/ai-engineering-from-scratch?style=flat-square&labelColor=fafaf5&color=3553ff" alt="GitHub stars"></a>
-  <a href="https://aiengineeringfromscratch.com"><img src="https://img.shields.io/badge/web-aiengineeringfromscratch.com-3553ff?style=flat-square&labelColor=fafaf5" alt="Website"></a>
-</p>
+Read in your language
 
-<details>
-<summary>Read in your language</summary>
-
-<p align="center">
-  <a href="README.md">🇬🇧 English</a> ·
-  <a href="i18n/zh/README.md">🇨🇳 简体中文</a> ·
-  <a href="i18n/zh-TW/README.md">🇹🇼 繁體中文（台灣）</a> ·
-  <a href="i18n/ja/README.md">🇯🇵 日本語</a> ·
-  <a href="i18n/ko/README.md">🇰🇷 한국어</a> ·
-  <a href="i18n/pt/README.md">🇵🇹 Português</a> ·
-  <a href="i18n/pt-BR/README.md">🇧🇷 Português (Brasil)</a> ·
-  <a href="i18n/es/README.md">🇪🇸 Español</a> ·
-  <a href="i18n/de/README.md">🇩🇪 Deutsch</a> ·
-  <a href="i18n/fr/README.md">🇫🇷 Français</a> ·
-  <a href="i18n/it/README.md">🇮🇹 Italiano</a> ·
-  <a href="i18n/nl/README.md">🇳🇱 Nederlands</a> ·
-  <a href="i18n/pl/README.md">🇵🇱 Polski</a> ·
-  <a href="i18n/cs/README.md">🇨🇿 Čeština</a> ·
-  <a href="i18n/ro/README.md">🇷🇴 Română</a> ·
-  <a href="i18n/hu/README.md">🇭🇺 Magyar</a> ·
-  <a href="i18n/el/README.md">🇬🇷 Ελληνικά</a> ·
-  <a href="i18n/sv/README.md">🇸🇪 Svenska</a> ·
-  <a href="i18n/da/README.md">🇩🇰 Dansk</a> ·
-  <a href="i18n/no/README.md">🇳🇴 Norsk</a> ·
-  <a href="i18n/fi/README.md">🇫🇮 Suomi</a> ·
-  <a href="i18n/ru/README.md">🇷🇺 Русский</a> ·
-  <a href="i18n/uk/README.md">🇺🇦 Українська</a> ·
-  <a href="i18n/tr/README.md">🇹🇷 Türkçe</a> ·
-  <a href="i18n/he/README.md">🇮🇱 עברית</a> ·
-  <a href="i18n/ar/README.md">🇸🇦 العربية</a> ·
-  <a href="i18n/fa/README.md">🇮🇷 فارسی</a> ·
-  <a href="i18n/hi/README.md">🇮🇳 हिन्दी</a> ·
-  <a href="i18n/bn/README.md">🇧🇩 বাংলা</a> ·
-  <a href="i18n/ur/README.md">🇵🇰 اردو</a> ·
-  <a href="i18n/th/README.md">🇹🇭 ไทย</a> ·
-  <a href="i18n/vi/README.md">🇻🇳 Tiếng Việt</a> ·
-  <a href="i18n/id/README.md">🇮🇩 Bahasa Indonesia</a> ·
-  <a href="i18n/tl/README.md">🇵🇭 Tagalog</a>
-</p>
-
-</details>
+  🇬🇧 English ·
+  🇨🇳 简体中文 ·
+  🇹🇼 繁體中文（台灣） ·
+  🇯🇵 日本語 ·
+  🇰🇷 한국어 ·
+  🇵🇹 Português ·
+  🇧🇷 Português (Brasil) ·
+  🇪🇸 Español ·
+  🇩🇪 Deutsch ·
+  🇫🇷 Français ·
+  🇮🇹 Italiano ·
+  🇳🇱 Nederlands ·
+  🇵🇱 Polski ·
+  🇨🇿 Čeština ·
+  🇷🇴 Română ·
+  🇭🇺 Magyar ·
+  🇬🇷 Ελληνικά ·
+  🇸🇪 Svenska ·
+  🇩🇰 Dansk ·
+  🇳🇴 Norsk ·
+  🇫🇮 Suomi ·
+  🇷🇺 Русский ·
+  🇺🇦 Українська ·
+  🇹🇷 Türkçe ·
+  🇮🇱 עברית ·
+  🇸🇦 العربية ·
+  🇮🇷 فارسی ·
+  🇮🇳 हिन्दी ·
+  🇧🇩 বাংলা ·
+  🇵🇰 اردو ·
+  🇹🇭 ไทย ·
+  🇻🇳 Tiếng Việt ·
+  🇮🇩 Bahasa Indonesia ·
+  🇵🇭 Tagalog
 
 ### Sponsors
 
-<p align="center">
-  <a href="https://serpapi.com/ai-engineering-from-scratch"><picture><source media="(min-width: 768px)" srcset="assets/sponsors/serpapi-banner-compact.png" width="48%"><img src="assets/sponsors/serpapi-banner-compact.png" alt="SerpApi. Web Search API for your AI apps. Available in Markdown and JSON for any integration." width="440"></picture></a>
-</p>
-
-<p align="center">
-  <sub><span>Your support keeps every lesson free and open source.</span> <a href="#supporters">See all supporters</a> · <a href="SPONSORS.md">Become a sponsor</a></sub>
-</p>
+  Your support keeps every lesson free and open source. See all supporters · Become a sponsor
 
 ## Why build it from scratch
 
 A framework call hides the part that breaks. When a loss turns into NaN or an agent repeats the same tool call, the person who wrote the small version knows where to look. Most lessons have you write that small version first and run it, then show where production tools do the same work.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/lesson-loop-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="assets/readme/lesson-loop-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/lesson-loop-dark.svg">
-    <img src="assets/readme/lesson-loop-light.svg" alt="One lesson in four steps: the problem, build it from scratch, see where production tools do the same work, and ship an artifact you keep. The example is the agent loop lesson in Phase 14." width="840">
-  </picture>
-</p>
-
-<details>
-<summary>Text version</summary>
+Text version
 
 - **01 · THE PROBLEM**: An LLM returns text. It cannot act.
 - **02 · BUILD IT**: A ReAct loop in stdlib Python.
 - **03 · USE IT**: Where agent SDKs run the same loop.
 - **04 · SHIP IT**: skill-agent-loop.md, ready for your agent.
-
-</details>
-
-<a id="see-what-you-will-build-and-keep"></a>
-<a id="learning-routes"></a>
 
 ## Learning paths
 
@@ -121,37 +74,17 @@ A framework call hides the part that breaks. When a loss turns into NaN or an ag
 
 [Compare career paths](https://aiengineeringfromscratch.com/learning-paths.html) · [Prerequisites and study time](#study-guide)
 
-<a id="interactive-lab"></a>
-
 ### Gradient descent
 
 Twenty starting points follow gradient descent on a quadratic loss. The graph shows their positions and mean loss after each update.
 
-<p align="center">
-  <a href="https://aiengineeringfromscratch.com/learn/math-foundations/optimization#loss-landscape-visualization">
-    <picture>
-      <source media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/readme/101-gradient-mobile-dark.png">
-      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/readme/101-gradient-mobile-light.png">
-      <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/readme/101-gradient-dark.png">
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/101-gradient-light.png">
-      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/101-gradient-mobile-dark.gif">
-      <source media="(max-width: 600px)" srcset="assets/readme/101-gradient-mobile-light.gif">
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/101-gradient-dark.gif">
-      <img src="assets/readme/101-gradient-light.gif" alt="Gradient descent moves scattered starting points toward the loss minimum. The mean loss decreases with each update." width="840">
-    </picture>
-  </a>
-</p>
-
 [Adjust the learning rate in the lesson](https://aiengineeringfromscratch.com/learn/math-foundations/optimization#loss-landscape-visualization) · [Compare GD, momentum, and Adam in code](phases/01-math-foundations/08-optimization/code/optimizers.py)
-
-<a id="project-challenges"></a>
 
 ### Projects
 
 Three projects with staged starters, reference implementations, and local graders. Run commands from the repository root after [setup](#local-setup). Starters fail until you implement the stages.
 
-<details>
-<summary><strong>01 · Retrieval Evaluation Lab</strong> · Python · Ranking metrics and regression checks</summary>
+01 · Retrieval Evaluation Lab · Python · Ranking metrics and regression checks
 
 A candidate improves mean NDCG while one query ranks its most relevant evidence lower. Build a query-by-query comparison that reports the regression and can fail a release check.
 
@@ -170,10 +103,7 @@ python3 scripts/project_test.py retrieval-evaluation-lab \
 
 [Start the project](https://aiengineeringfromscratch.com/project.html?id=retrieval-evaluation-lab) · [Inspect the reference](projects/retrieval-evaluation-lab/solution/) · [Run on your own inputs](projects/retrieval-evaluation-lab/README.md#run-with-your-own-inputs)
 
-</details>
-
-<details>
-<summary><strong>02 · Agent Trace Debugger</strong> · TypeScript · Trace parsing and timing</summary>
+02 · Agent Trace Debugger · TypeScript · Trace parsing and timing
 
 A supplied trace still takes 100 ms, but total token usage rises by 200 and one span starts failing. Separate overlapping child work from parent execution time, then produce a report that exposes the change.
 
@@ -192,10 +122,7 @@ python3 scripts/project_test.py agent-trace-debugger \
 
 [Start the project](https://aiengineeringfromscratch.com/project.html?id=agent-trace-debugger) · [Inspect the reference](projects/agent-trace-debugger/solution/) · [Explore timing interactively](https://aiengineeringfromscratch.com/project.html?id=agent-trace-debugger&stage=03-timing)
 
-</details>
-
-<details>
-<summary><strong>03 · Tool Call Firewall</strong> · Rust · Role checks and approval receipts</summary>
+03 · Tool Call Firewall · Rust · Role checks and approval receipts
 
 A write changes after review, or an approval is replayed. Validate the call envelope, check the caller's role and path, then consume an approval bound to the exact request and content.
 
@@ -213,8 +140,6 @@ python3 scripts/project_test.py tool-call-firewall \
 **Keep:** an audit receipt showing the requested operation and the policy decision. Approvals are single-use within one invocation; this project does not provide persistent authorization or an operating-system sandbox.
 
 [Start the project](https://aiengineeringfromscratch.com/project.html?id=tool-call-firewall) · [Inspect the reference](projects/tool-call-firewall/solution/) · [Explore approval boundaries](https://aiengineeringfromscratch.com/project.html?id=tool-call-firewall&stage=03-consume-a-request-bound-approval-once)
-
-</details>
 
 [Browse all projects](https://aiengineeringfromscratch.com/projects.html) · [Career practice guide](learning-paths/CAREER-PRACTICE.md)
 
@@ -234,8 +159,7 @@ npx skills add rohitg00/ai-engineering-from-scratch
 
 Choose the host and scope when the installer asks. Use `start-learning` in Codex, `/start-learning` in Claude Code, or ask your host to use the skill by name.
 
-<details>
-<summary>Tutor setup and host commands</summary>
+Tutor setup and host commands
 
 Check the local requirements first:
 
@@ -297,11 +221,7 @@ remains pending until the preflight is available. Read the lessons at
 | [`claude-certification`](skills/claude-certification/SKILL.md) | Certification tutor. Chooses CCAO-F, CCDV-F, CCAR-F, or CCAR-P; teaches each lesson; runs labs; reviews artifacts; administers diagnostics and mocks; saves progress. |
 | [`mcpa-certification`](skills/mcpa-certification/SKILL.md) | MCPA tutor. Follows the 34-lesson `mcpa-f` route on the 2026-07-28 protocol; teaches each lesson; runs labs and the wire checker; administers the diagnostic and three mocks; saves progress. |
 | [`find-your-level`](skills/find-your-level/SKILL.md) | Ten-question placement quiz. Maps your knowledge to a starting phase and produces a personalized path with hour estimates. |
-| [`check-understanding <phase>`](skills/check-understanding/SKILL.md) | Per-phase quiz, eight questions, with feedback and specific lessons to review. Use the Codex, Claude Code, or natural-language form in the invocation table above. |
-
-</details>
-
-<a id="local-setup"></a>
+| [`check-understanding `](skills/check-understanding/SKILL.md) | Per-phase quiz, eight questions, with feedback and specific lessons to review. Use the Codex, Claude Code, or natural-language form in the invocation table above. |
 
 ### Run local code
 
@@ -318,8 +238,7 @@ required failure includes the detected reason and a corrective command. The
 times a vector is the operation inside a neural network layer. Save that
 terminal output as your first evidence.
 
-<details>
-<summary>Use every lesson the same way</summary>
+Use every lesson the same way
 
 ### Use every lesson the same way
 
@@ -332,10 +251,6 @@ terminal output as your first evidence.
 Commands in lesson pages are paths from the repository root unless the lesson
 explicitly says to change directories. If a lesson offers several languages,
 run the implementation for the language you are learning.
-
-</details>
-
-<a id="study-guide"></a>
 
 ## Choose a learning path
 
@@ -357,8 +272,7 @@ or the [website prerequisites guide](https://aiengineeringfromscratch.com/prereq
 
 Compare four core domains and six career routes in the [AI Engineering Learning Paths](https://aiengineeringfromscratch.com/learning-paths.html).
 
-<details>
-<summary>Focused MCP, Agent Skills, and Reverse Engineering paths</summary>
+Focused MCP, Agent Skills, and Reverse Engineering paths
 
 | Your goal | Learn on GitHub | Learn on the website |
 |---|---|---|
@@ -366,10 +280,7 @@ Compare four core domains and six career routes in the [AI Engineering Learning 
 | I want to write and ship Agent Skills | [Focused Agent Skills route](phases/13-tools-and-protocols/README.md#agent-skills-fast-path) | [Agent Skills path](https://aiengineeringfromscratch.com/learn/tools-and-protocols/skills-and-agent-sdks?learningPath=agent-skills) |
 | I want to read compiled programs | [Reverse Engineering route](phases/13-tools-and-protocols/README.md#reverse-engineering-path) | [Reverse Engineering path](https://aiengineeringfromscratch.com/learn/tools-and-protocols/program-anatomy-elf-from-scratch?learningPath=reverse-engineering) |
 
-</details>
-
-<details>
-<summary>Prerequisites and study time</summary>
+Prerequisites and study time
 
 ### Prerequisites
 
@@ -389,47 +300,35 @@ Compare four core domains and six career routes in the [AI Engineering Learning 
 | Only want to build production Agent Skills | [Agent Skills Engineering path](learning-paths/agent-skills.json) | ~9.5 hours |
 | Only want to learn reverse engineering | [Reverse Engineering path](learning-paths/reverse-engineering.json) | ~32.5 hours |
 
-</details>
-
 ## The shape of the curriculum
 
 Twenty phases stack on top of each other. Math is the floor. Agents and production are the roof.
 Skip ahead if you already know the lower layers, but don't skip and then wonder why something at
 the top is breaking.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/curriculum-map-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="assets/readme/curriculum-map-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/curriculum-map-dark.svg">
-    <img src="assets/readme/curriculum-map-light.svg" alt="The twenty phases in six volumes, from foundations at the bottom to production at the top. Volume 1, Foundations, phases 0 to 2: vectors, gradients, classic models. Volume 2, Deep Learning, phases 3, 4 and 6: from a perceptron to vision and speech. Volume 3, Language, phases 5 and 7: attention and the transformer, by hand. Volume 4, Large Language Models, phases 8 to 11: pre-train a mini GPT, align it, ship RAG. Volume 5, Agents, phases 12 to 16: the agent loop, tools, MCP servers, swarms. Volume 6, Production, phases 17 to 19: serving, observability, safety, capstones." width="840">
-  </picture>
-</p>
-
-<details>
-<summary>Phase dependency graph</summary>
+Phase dependency graph
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#fafaf5','primaryTextColor':'#1a1a1a','primaryBorderColor':'#3553ff','lineColor':'#3553ff','fontFamily':'JetBrains Mono','fontSize':'12px'}}}%%
 flowchart TB
-  P0["Phase 0 — Setup &amp; Tooling"] --> P1["Phase 1 — Math Foundations"]
+  P0["Phase 0 — Setup & Tooling"] --> P1["Phase 1 — Math Foundations"]
   P1 --> P2["Phase 2 — ML Fundamentals"]
   P2 --> P3["Phase 3 — Deep Learning Core"]
   P3 --> P4["Phase 4 — Vision"]
   P3 --> P5["Phase 5 — NLP"]
-  P3 --> P6["Phase 6 — Speech &amp; Audio"]
+  P3 --> P6["Phase 6 — Speech & Audio"]
   P3 --> P9["Phase 9 — RL"]
   P5 --> P7["Phase 7 — Transformers"]
   P7 --> P8["Phase 8 — GenAI"]
   P7 --> P10["Phase 10 — LLMs from Scratch"]
   P10 --> P11["Phase 11 — LLM Engineering"]
   P10 --> P12["Phase 12 — Multimodal"]
-  P11 --> P13["Phase 13 — Tools &amp; Protocols"]
+  P11 --> P13["Phase 13 — Tools & Protocols"]
   P13 --> P14["Phase 14 — Agent Engineering"]
   P14 --> P15["Phase 15 — Autonomous Systems"]
-  P15 --> P16["Phase 16 — Multi-Agent &amp; Swarms"]
-  P14 --> P17["Phase 17 — Infrastructure &amp; Production"]
-  P15 --> P18["Phase 18 — Ethics &amp; Alignment"]
+  P15 --> P16["Phase 16 — Multi-Agent & Swarms"]
+  P14 --> P17["Phase 17 — Infrastructure & Production"]
+  P15 --> P18["Phase 18 — Ethics & Alignment"]
   P16 --> P19["Phase 19 — Capstone Projects"]
   P17 --> P19
   P18 --> P19
@@ -437,15 +336,10 @@ flowchart TB
   class P0,P1,P2,P3,P4,P5,P6,P7,P8,P9,P10,P11,P12,P13,P14,P15,P16,P17,P18,P19 phase
 ```
 
-</details>
-
-<a id="contents"></a>
-
 ## Contents
 
 Twenty phases. Click any phase to expand its lesson list.
 
-<a id="phase-0"></a>
 ### Phase 0: Setup & Tooling `13 lessons`
 > Get your environment ready for everything that follows.
 
@@ -465,9 +359,7 @@ Twenty phases. Click any phase to expand its lesson list.
 | 12 | [Debugging & Profiling](phases/00-setup-and-tooling/12-debugging-and-profiling/) | Build | Python |
 | 13 | [Python for AI Engineering](phases/00-setup-and-tooling/13-python-for-ai-engineering/) | Build | Python, TypeScript |
 
-<details id="phase-1">
-<summary><b>Phase 1 — Math Foundations</b> &nbsp;<code>22 lessons</code>&nbsp; <em>The intuition behind every AI algorithm, through code.</em></summary>
-<br/>
+Phase 1 — Math Foundations  22 lessons  The intuition behind every AI algorithm, through code.
 
 | # | Lesson | Type | Lang |
 |:---:|--------|:----:|------|
@@ -478,6 +370,79 @@ Twenty phases. Click any phase to expand its lesson list.
 | 05 | [Chain Rule & Automatic Differentiation](phases/01-math-foundations/05-chain-rule-and-autodiff/) | Build | Python, Julia |
 | 06 | [Probability & Distributions](phases/01-math-foundations/06-probability-and-distributions/) | Learn | Python, Julia |
 | 07 | [Bayes' Theorem & Statistical Thinking](phases/01-math-foundations/07-bayes-theorem/) | Build | Python, TypeScript |
-| 08 | [Optimization: Gradient Descent Family](phases/01-math-foundations/08-optimization/) | Build | Pytho
+| 08 | [Optimization: Gradient Descent Family](phases/01-math-foundations/08-optimization/) | Build | Python, Julia |
+| 09 | [Information Theory: Entropy, KL Divergence](phases/01-math-foundations/09-information-theory/) | Learn | Python, TypeScript |
+| 10 | [Dimensionality Reduction: PCA, t-SNE, UMAP](phases/01-math-foundations/10-dimensionality-reduction/) | Build | Python, TypeScript, Julia |
+| 11 | [Singular Value Decomposition](phases/01-math-foundations/11-singular-value-decomposition/) | Build | Python, Julia |
+| 12 | [Tensor Operations](phases/01-math-foundations/12-tensor-operations/) | Build | Python, TypeScript |
+| 13 | [Numerical Stability](phases/01-math-foundations/13-numerical-stability/) | Build | Python, TypeScript, Julia |
+| 14 | [Norms & Distances](phases/01-math-foundations/14-norms-and-distances/) | Build | Python, TypeScript |
+| 15 | [Statistics for ML](phases/01-math-foundations/15-statistics-for-ml/) | Build | Python, TypeScript |
+| 16 | [Sampling Methods](phases/01-math-foundations/16-sampling-methods/) | Build | Python, TypeScript, Julia |
+| 17 | [Linear Systems](phases/01-math-foundations/17-linear-systems/) | Build | Python, TypeScript, Julia |
+| 18 | [Convex Optimization](phases/01-math-foundations/18-convex-optimization/) | Build | Python, TypeScript, Julia |
+| 19 | [Complex Numbers for AI](phases/01-math-foundations/19-complex-numbers/) | Learn | Python, TypeScript |
+| 20 | [The Fourier Transform](phases/01-math-foundations/20-fourier-transform/) | Build | Python, TypeScript, Julia |
+| 21 | [Graph Theory for ML](phases/01-math-foundations/21-graph-theory/) | Build | Python, TypeScript |
+| 22 | [Stochastic Processes](phases/01-math-foundations/22-stochastic-processes/) | Learn | Python, Julia |
+
+Phase 2 — ML Fundamentals  21 lessons  Classical ML — still the backbone of most production AI.
+
+| # | Lesson | Type | Lang |
+|:---:|--------|:----:|------|
+| 01 | [What Is Machine Learning](phases/02-ml-fundamentals/01-what-is-machine-learning/) | Learn | Python |
+| 02 | [Linear Regression from Scratch](phases/02-ml-fundamentals/02-linear-regression/) | Build | Python, Rust, Julia |
+| 03 | [Logistic Regression & Classification](phases/02-ml-fundamentals/03-logistic-regression/) | Build | Python, Rust, Julia |
+| 04 | [Decision Trees & Random Forests](phases/02-ml-fundamentals/04-decision-trees/) | Build | Python, TypeScript |
+| 05 | [Support Vector Machines](phases/02-ml-fundamentals/05-support-vector-machines/) | Build | Python, Julia |
+| 06 | [KNN & Distance Metrics](phases/02-ml-fundamentals/06-knn-and-distances/) | Build | Python, TypeScript |
+| 07 | [Unsupervised Learning: K-Means, DBSCAN](phases/02-ml-fundamentals/07-unsupervised-learning/) | Build | Python, TypeScript |
+| 08 | [Feature Engineering & Selection](phases/02-ml-fundamentals/08-feature-engineering/) | Build | Python, TypeScript |
+| 09 | [Model Evaluation: Metrics, Cross-Validation](phases/02-ml-fundamentals/09-model-evaluation/) | Build | Python, Julia |
+| 10 | [Bias, Variance & the Learning Curve](phases/02-ml-fundamentals/10-bias-variance/) | Learn | Python |
+| 11 | [Ensemble Methods: Boosting, Bagging, Stacking](phases/02-ml-fundamentals/11-ensemble-methods/) | Build | Python |
+| 12 | [Hyperparameter Tuning](phases/02-ml-fundamentals/12-hyperparameter-tuning/) | Build | Python |
+| 13 | [ML Pipelines & Experiment Tracking](phases/02-ml-fundamentals/13-ml-pipelines/) | Build | Python |
+| 14 | [Naive Bayes](phases/02-ml-fundamentals/14-naive-bayes/) | Build | Python |
+| 15 | [Time Series Fundamentals](phases/02-ml-fundamentals/15-time-series/) | Build | Python |
+| 16 | [Anomaly Detection](phases/02-ml-fundamentals/16-anomaly-detection/) | Build | Python |
+| 17 | [Handling Imbalanced Data](phases/02-ml-fundamentals/17-imbalanced-data/) | Build | Python |
+| 18 | [Feature Selection](phases/02-ml-fundamentals/18-feature-selection/) | Build | Python |
+| 19 | [ML System Design — From Problem to Deployed Model](phases/02-ml-fundamentals/19-ml-system-design/) | Build | Python, TypeScript |
+| 20 | [Monitoring Models in Production — Data Drift and Concept Drift](phases/02-ml-fundamentals/20-model-monitoring-and-drift/) | Build | Python, TypeScript |
+| 21 | [Feature Stores and Training-Serving Skew](phases/02-ml-fundamentals/21-feature-stores-and-training-serving-skew/) | Build | Python, TypeScript |
+
+Phase 3 — Deep Learning Core  13 lessons  Neural networks from first principles. No frameworks until you build one.
+
+| # | Lesson | Type | Lang |
+|:---:|--------|:----:|------|
+| 01 | [The Perceptron: Where It All Started](phases/03-deep-learning-core/01-the-perceptron/) | Build | Python, TypeScript, Rust, Julia |
+| 02 | [Multi-Layer Networks & Forward Pass](phases/03-deep-learning-core/02-multi-layer-networks/) | Build | Python, TypeScript, Julia |
+| 03 | [Backpropagation from Scratch](phases/03-deep-learning-core/03-backpropagation/) | Build | Python, TypeScript, Rust, Julia |
+| 04 | [Activation Functions: ReLU, Sigmoid, GELU & Why](phases/03-deep-learning-core/04-activation-functions/) | Build | Python, TypeScript, Julia |
+| 05 | [Loss Functions: MSE, Cross-Entropy, Contrastive](phases/03-deep-learning-core/05-loss-functions/) | Build | Python, TypeScript, Julia |
+| 06 | [Optimizers: SGD, Momentum, Adam, AdamW](phases/03-deep-learning-core/06-optimizers/) | Build | Python, TypeScript, Julia |
+| 07 | [Regularization: Dropout, Weight Decay, BatchNorm](phases/03-deep-learning-core/07-regularization/) | Build | Python, TypeScript, Julia |
+| 08 | [Weight Initialization & Training Stability](phases/03-deep-learning-core/08-weight-initialization/) | Build | Python, TypeScript, Julia |
+| 09 | [Learning Rate Schedules & Warmup](phases/03-deep-learning-core/09-learning-rate-schedules/) | Build | Python, TypeScript, Julia |
+| 10 | [Build Your Own Mini Framework](phases/03-deep-learning-core/10-mini-framework/) | Build | Python, TypeScript, Julia |
+| 11 | [Introduction to PyTorch](phases/03-deep-learning-core/11-intro-to-pytorch/) | Build | Python |
+| 12 | [Introduction to JAX](phases/03-deep-learning-core/12-intro-to-jax/) | Build | Python |
+| 13 | [Debugging Neural Networks](phases/03-deep-learning-core/13-debugging-neural-networks/) | Build | Python |
+
+Phase 4 — Computer Vision  28 lessons  From pixels to understanding — image, video, 3D, VLMs, and world models.
+
+| # | Lesson | Type | Lang |
+|:---:|--------|:----:|------|
+| 01 | [Image Fundamentals: Pixels, Channels, Color Spaces](phases/04-computer-vision/01-image-fundamentals/) | Learn | Python, Julia |
+| 02 | [Convolutions from Scratch](phases/04-computer-vision/02-convolutions-from-scratch/) | Build | Python, Julia |
+| 03 | [CNNs: LeNet to ResNet](phases/04-computer-vision/03-cnns-lenet-to-resnet/) | Build | Python |
+| 04 | [Image Classification](phases/04-computer-vision/04-image-classification/) | Build | Python |
+| 05 | [Transfer Learning & Fine-Tuning](phases/04-computer-vision/05-transfer-learning/) | Build | Python |
+| 06 | [Object Detection — YOLO from Scratch](phases/04-computer-vision/06-object-detection-yolo/) | Build | Python |
+| 07 | [Semantic Segmentation — U-Net](phases/04-computer-vision/07-semantic-segmentation-unet/) | Build | Python |
+| 08 | [Instance Segmentation — Mask R-CNN](phases/04-computer-vision/08-instance-segmentation-mask-rcnn/) | Build | Python |
+| 09 | [Image Generation — GANs](phases/04-computer-vision/09-image-generation-gans/) | Build | Python |
+| 10 | [Image Generation — Diffusi
 
 <!-- README_TRUNCATED -->

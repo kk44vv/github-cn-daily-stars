@@ -1,0 +1,57 @@
+Rust语言圣经
+
+为国内用户量身打造、最用心的 Rust 教程，新手入门，老手提升生产力。
+
+- 在线阅读: https://course.rs
+- 在线练习：https://practice.course.rs
+- 电子书下载：[PDF](https://github.com/sunface/rust-course/releases/latest/download/rust-course.pdf) / [EPUB](https://github.com/sunface/rust-course/releases/latest/download/rust-course.epub)（随正文自动更新）
+- AI 前沿学习：https://beatai.org 每日精选全球好文，实时、高质、有用
+
+## 创作感悟
+
+Rust 语言圣经已写 170 余章、110 余万字、历经 800 多个小时，每一章节都是纯手工，绝无质量上的妥协( 优秀的读者们应该都有此体会 )。
+
+曾有读者问： 这么好的书为何是开源，而非出版？原因很简单，Rust 要在国内发展起来，必须得有追梦之人去做不计付出的事，我希望自己能贡献一份微薄之力。
+
+但要说完全无欲无求，emmm，看到项目多了一颗 🌟，好像也非常开心，有什么能比读者大大的赞美更宝贵:)
+
+你们用指尖绘制星空，那里繁星点点，每一颗都在激励着我们披荆斩棘、不断前行。不夸张的说，没有你们，开源世界就没有星光，自然也不会有今日的开源盛世。
+
+能与大家在茫茫人海中相识，这感觉真好！
+
+## 🏆 贡献者
+
+非常感谢本教程的[所有贡献者](https://github.com/sunface/rust-course/graphs/contributors)，正是有了你们，才有了现在的高质量 Rust 教程! 特别感谢：
+
+                EluvK
+
+                AllanDowney
+
+                孙立刚
+
+                JesseAtSZ
+
+                Rustln
+
+                1132719438
+
+### 电子书
+
+本书的 EPUB / PDF 电子书版本由以下贡献者负责制作和维护：
+
+                SnowballXueQiu
+
+## 开源协议
+
+在开源版权上，我们选择了 [No License](https://choosealicense.com/no-permission/)，这意味着读者可以随意的 fork 和阅读，但是**不能私下修改后再包装分发**，如果有这方面的需求，请联系我们，望理解。
+
+## 借鉴的书籍
+
+站在巨人的肩膀上，能帮我们看的更远，特此感谢以下巨人：
+
+- [Rust Book](https://doc.rust-lang.org/book)
+- [Rust nomicon](https://doc.rust-lang.org/nomicon/intro.html)
+- [Async Rust](https://rust-lang.github.io/async-book/01_getting_started/01_chapter.html)
+- 详细清单参见 [这里](./assets/writing-material/books.md)
+
+因为它们绝大部分是支持 APACHE + MIT 双协议的，因此我们选择了遵循其中的 MIT 协议，并在这里统一对借鉴的书籍进行说明。

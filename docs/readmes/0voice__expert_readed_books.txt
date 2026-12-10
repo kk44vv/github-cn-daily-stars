@@ -1,0 +1,180 @@
+## 2025年最新总结，推荐工程师合适读本，计算机科学，软件技术，软件工程，创业，设计类，思想类，数学类等等，内容介绍，读后感受，欢迎沟通交流心得。
+
+---
+
+      计算机科学
+
+      软件技术类
+
+      软件工程
+
+      创业类
+
+      哲学类
+
+      大佬书籍
+
+      历史类
+
+      思想类
+
+      数学类
+
+      经济类
+
+      小说类
+
+      人物传
+
+###### 喜欢的书籍，请购买正版书籍。尊重知识，尊重原作者付出。电子书只能满足收藏欲望，不足以满足对知识的渴望。如有侵权，提交issue，第一时间删除。
+
+## 计算机科学类
+
+#### [TCP-IP详解卷1：协议 - W.Richard Stevens](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/TCP-IP%E8%AF%A6%E8%A7%A3%E5%8D%B71%EF%BC%9A%E5%8D%8F%E8%AE%AE%20-%20W.Richard%20Stevens%20-%20%E6%9C%BA%E6%A2%B0%E5%B7%A5%E4%B8%9A%E5%87%BA%E7%89%88%E7%A4%BE.pdf)
+#### [TCP-IP详解卷2：实现 - W.Richard Stevens](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/TCP-IP%E8%AF%A6%E8%A7%A3%E5%8D%B72%EF%BC%9A%E5%AE%9E%E7%8E%B0%20-%20W.Richard%20Stevens%20-%20%E6%9C%BA%E6%A2%B0%E5%B7%A5%E4%B8%9A%E5%87%BA%E7%89%88%E7%A4%BE.pdf)
+#### [TCP-IP详解卷3：TCP事务协议，HTTP，NNTP和UNIX域协议 - W.Richard Stevens](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/TCP-IP%E8%AF%A6%E8%A7%A3%E5%8D%B73%EF%BC%9ATCP%E4%BA%8B%E5%8A%A1%E5%8D%8F%E8%AE%AE%EF%BC%8CHTTP%EF%BC%8CNNTP%E5%92%8CUNIX%E5%9F%9F%E5%8D%8F%E8%AE%AE%20-%20W.Richard%20Stevens%20-%20%E6%9C%BA%E6%A2%B0%E5%B7%A5%E4%B8%9A%E5%87%BA%E7%89%88%E7%A4%BE.pdf)
+#### [UNIX编程艺术](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/UNIX%E7%BC%96%E7%A8%8B%E8%89%BA%E6%9C%AF.pdf)
+#### [Windows核心编程](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/Windows%E6%A0%B8%E5%BF%83%E7%BC%96%E7%A8%8B(%E7%AC%AC5%E7%89%88)%E4%B8%AD%E6%96%87%E7%89%88.pdf)
+#### [性能之巅](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E6%80%A7%E8%83%BD%E4%B9%8B%E5%B7%85.md)
+#### [操作系统 精髓与设计原理 ](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%20%20%E7%B2%BE%E9%AB%93%E4%B8%8E%E8%AE%BE%E8%AE%A1%E5%8E%9F%E7%90%86%20%20%E5%8E%9F%E4%B9%A6%E7%AC%AC6%E7%89%88_12636594.pdf)
+#### [unix高级环境编程](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/UNIX%E7%8E%AF%E5%A2%83%E9%AB%98%E7%BA%A7%E7%BC%96%E7%A8%8B%E4%B8%AD%E6%96%87%E7%89%88.pdf)
+#### [Effective C++中文版改善程序与设计的55个具体做法](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%5BEffective%20C%2B%2B%E4%B8%AD%E6%96%87%E7%89%88%E6%94%B9%E5%96%84%E7%A8%8B%E5%BA%8F%E4%B8%8E%E8%AE%BE%E8%AE%A1%E7%9A%8455%E4%B8%AA%E5%85%B7%E4%BD%93%E5%81%9A%E6%B3%95%5D.(%E7%BE%8E)Scott_Meyers.pdf)
+#### [数据结构(C语言版)](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%5B%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84(C%E8%AF%AD%E8%A8%80%E7%89%88)%5D.%E4%B8%A5%E8%94%9A%E6%95%8F_%E5%90%B4%E4%BC%9F%E6%B0%91.%E6%89%AB%E6%8F%8F%E7%89%88.pdf)
+#### [黑客工具全程揭秘](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%5B%E9%BB%91%E5%AE%A2%E5%B7%A5%E5%85%B7%E5%85%A8%E7%A8%8B%E6%8F%AD%E7%A7%98.%E5%BC%A0%E9%BD%90.%E6%89%AB%E6%8F%8F%E7%89%88.pdf)
+#### [htkbook](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/htkbook.pdf)
+#### [wince内核定制学习](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/wince%E5%86%85%E6%A0%B8%E5%AE%9A%E5%88%B6%E5%AD%A6%E4%B9%A0.pdf)
+#### [Linux内核完全剖析基于0.12内核](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/wince%E5%86%85%E6%A0%B8%E5%AE%9A%E5%88%B6%E5%AD%A6%E4%B9%A0.pdf)
+#### [华为防火墙技术漫谈](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E3%80%8A%E5%8D%8E%E4%B8%BA%E9%98%B2%E7%81%AB%E5%A2%99%E6%8A%80%E6%9C%AF%E6%BC%AB%E8%B0%88%E3%80%8B.(%E5%BE%90%E6%85%A7%E6%B4%8B).pdf)
+#### [嵌入式实时操作系统uCOS-II](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E3%80%8A%E5%B5%8C%E5%85%A5%E5%BC%8F%E5%AE%9E%E6%97%B6%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9FuCOS-II%E3%80%8B(%E7%AC%AC%E4%BA%8C%E7%89%88).pdf)
+#### [电脑报](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E3%80%8A%E7%94%B5%E8%84%91%E6%8A%A5%E3%80%8B2017%E5%B9%B4%E5%90%88%E8%AE%A2%E6%9C%AC.pdf)
+#### [鸟哥的linux私房菜：基础学习篇](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E3%80%8A%E9%B8%9F%E5%93%A5%E7%9A%84linux%E7%A7%81%E6%88%BF%E8%8F%9C%EF%BC%9A%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0%E7%AF%87%20%EF%BC%88%E7%AC%AC%E5%9B%9B%E7%89%88%EF%BC%89%E3%80%8B.pdf)
+#### [数据结构（C语言版）](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E4%B8%A5%E8%94%9A%E6%95%8F%EF%BC%9A%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%EF%BC%88C%E8%AF%AD%E8%A8%80%E7%89%88%EF%BC%89.pdf)
+#### [代码整洁之道](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E4%BB%A3%E7%A0%81%E6%95%B4%E6%B4%81%E4%B9%8B%E9%81%93(%E4%B8%AD%E6%96%87%E5%AE%8C%E6%95%B4%E7%89%88).pdf)
+#### [冈萨雷斯数字图像处理MATLAB版](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E5%86%88%E8%90%A8%E9%9B%B7%E6%96%AF%E6%95%B0%E5%AD%97%E5%9B%BE%E5%83%8F%E5%A4%84%E7%90%86MATLAB%E7%89%88.%E4%B8%AD%E6%96%87%E7%89%88.pdf)
+#### [华为“网络工程师”培训专用教程](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E5%8D%8E%E4%B8%BA%E2%80%9C%E7%BD%91%E7%BB%9C%E5%B7%A5%E7%A8%8B%E5%B8%88%E2%80%9D%E5%9F%B9%E8%AE%AD%E4%B8%93%E7%94%A8%E6%95%99%E7%A8%8B.pdf)
+#### [嵌入式实时操作系统uCOS-II](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E5%B5%8C%E5%85%A5%E5%BC%8F%E5%AE%9E%E6%97%B6%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9FuCOS-II%5B%E9%82%B5%E8%B4%9D%E8%B4%9D%5D.pdf)
+#### [应用随机过程（分析随机过程）](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E5%BA%94%E7%94%A8%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B%EF%BC%88%E5%88%86%E6%9E%90%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B%EF%BC%89.pdf)
+
+#### [数据结构C++描述](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84C%2B%2B%E6%8F%8F%E8%BF%B0.pdf)
+#### [机器学习与R语言](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%8ER%E8%AF%AD%E8%A8%80.pdf)
+#### [模式分类](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E6%A8%A1%E5%BC%8F%E5%88%86%E7%B1%BB.pdf)
+#### [比较全的树莓派入门介绍](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E6%AF%94%E8%BE%83%E5%85%A8%E7%9A%84%E6%A0%91%E8%8E%93%E6%B4%BE%E5%85%A5%E9%97%A8%E4%BB%8B%E7%BB%8D.pdf)
+#### [深入linux内核架构](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E6%B7%B1%E5%85%A5linux%E5%86%85%E6%A0%B8%E6%9E%B6%E6%9E%84.md)
+#### [深入理解计算机系统](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E6%B7%B1%E5%85%A5%E7%90%86%E8%A7%A3%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F.pdf)
+#### [现代操作系统](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E7%8E%B0%E4%BB%A3%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E7%AC%AC%E4%B8%89%E7%89%88%E9%AB%98%E6%B8%85.pdf)
+#### [矢量量化技术与应用](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E7%9F%A2%E9%87%8F%E9%87%8F%E5%8C%96%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%BA%94%E7%94%A8.pdf)
+#### [算法导论](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E7%AE%97%E6%B3%95%E5%AF%BC%E8%AE%BA(%E5%8E%9F%E4%B9%A6%E7%AC%AC3%E7%89%88).pdf)
+#### [经典算法大全](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E7%BB%8F%E5%85%B8%E7%AE%97%E6%B3%95%E5%A4%A7%E5%85%A8.pdf)
+#### [绘图及GUI](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E7%BB%98%E5%9B%BE%E5%8F%8AGUI.pdf)
+#### [网络管理员教程](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E7%BD%91%E7%BB%9C%E7%AE%A1%E7%90%86%E5%91%98%E6%95%99%E7%A8%8B_%E7%AC%AC4%E7%89%88_%E5%AE%8C%E6%95%B4%E7%89%88_%E5%B8%A6%E4%B9%A6%E7%AD%BE%E7%9B%AE%E5%BD%95.pdf)
+#### [网络详细设计及实施方案](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E7%BD%91%E7%BB%9C%E8%AF%A6%E7%BB%86%E8%AE%BE%E8%AE%A1%E5%8F%8A%E5%AE%9E%E6%96%BD%E6%96%B9%E6%A1%88.pdf)
+#### [自己动手做操作系统](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E8%87%AA%E5%B7%B1%E5%8A%A8%E6%89%8B%E5%81%9A%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F.pdf)
+#### [蓝牙4.0底层核心技术协议研究与实现.pdf](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E8%93%9D%E7%89%994.0%E5%BA%95%E5%B1%82%E6%A0%B8%E5%BF%83%E6%8A%80%E6%9C%AF%E5%8D%8F%E8%AE%AE%E7%A0%94%E7%A9%B6%E4%B8%8E%E5%AE%9E%E7%8E%B0.pdf)
+#### [蓝牙技术详解](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E8%93%9D%E7%89%99%E6%8A%80%E6%9C%AF%E8%AF%A6%E8%A7%A3%EF%BC%88%E4%B8%AD%E6%96%87%E7%89%88%EF%BC%89.pdf)
+#### [计算机体系结构](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E8%AE%A1%E7%AE%97%E6%9C%BA%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84.pdf)
+#### [计算机组成与体系结构性能设计](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E4%B8%8E%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84%E6%80%A7%E8%83%BD%E8%AE%BE%E8%AE%A1(%E5%8E%9F%E4%B9%A6%E7%AC%AC8%E7%89%88).pdf)
+#### [计算机组成与设计-硬件-软件接口](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E4%B8%8E%E8%AE%BE%E8%AE%A1-%E7%A1%AC%E4%BB%B6-%E8%BD%AF%E4%BB%B6%E6%8E%A5%E5%8F%A3.pdf)
+#### [计算机组成原理](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86.pdf)
+#### [语音信号处理](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E8%AF%AD%E9%9F%B3%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86.pdf)
+#### [语音信号数字处理(](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E8%AF%AD%E9%9F%B3%E4%BF%A1%E5%8F%B7%E6%95%B0%E5%AD%97%E5%A4%84%E7%90%86(L.R.Rabiner).pdf)
+#### [Python网络数据采集](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/Python%E7%BD%91%E7%BB%9C%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86.epub)
+
+#### [图解HTTP](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E5%9B%BE%E8%A7%A3HTTP.mobi)
+#### [数据结构与算法分析](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95%E5%88%86%E6%9E%90.mobi)
+#### [普拉达Stephen Prata-C-Primer-Plus](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E6%99%AE%E6%8B%89%E8%BE%BE-(Stephen-Prata)-C-Primer-Plus(%E7%AC%AC6%E7%89%88)(%E4%B8%AD%E6%96%87%E7%89%88).mobi)
+#### [计算机程序设计艺术](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E8%89%BA%E6%9C%AF(%E7%AC%AC3%E7%89%88)%E2%80%94%E2%80%94%5B%E7%AC%AC1%E5%8D%B7%5D%E5%9F%BA%E6%9C%AC%E7%AE%97%E6%B3%95.pdf)
+#### [计算机程序的构造和解释](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E7%9A%84%E6%9E%84%E9%80%A0%E5%92%8C%E8%A7%A3%E9%87%8A%20pdf%20%E4%B8%AD%E6%96%87%E7%89%88.pdf)
+#### [编译原理](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%EF%BC%88%E9%AB%98%E6%B8%85%E9%BE%99%E4%B9%A6%E4%B8%AD%E6%96%87%E7%89%88%EF%BC%89.pdf)
+#### [编码 隐匿在计算机软硬件背后的语言](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E7%BC%96%E7%A0%81%20%E9%9A%90%E5%8C%BF%E5%9C%A8%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%BD%AF%E7%A1%AC%E4%BB%B6%E8%83%8C%E5%90%8E%E7%9A%84%E8%AF%AD%E8%A8%80.pdf)
+#### [12网络通信之 HTTP详解](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/12%E7%BD%91%E7%BB%9C%E9%80%9A%E4%BF%A1%E4%B9%8B%20HTTP%E8%AF%A6%E8%A7%A3.pdf)
+#### [2D图像硬件加速引擎的设计优化](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/2D%E5%9B%BE%E5%83%8F%E7%A1%AC%E4%BB%B6%E5%8A%A0%E9%80%9F%E5%BC%95%E6%93%8E%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%BC%98%E5%8C%96.pdf)
+#### [5G 网络安全研究报告](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/5G%20%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf)
+#### [Digital Image Processing 2ed](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/Digital%20Image%20Processing%202ed.pdf)
+#### [GVBook1.4RR](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/GVBook1.4RR.pdf)
+#### [HAPIBook1.4](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/HAPIBook1.4.pdf)
+#### [HMM的学习问题和解码问题研究](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/HMM%E7%9A%84%E5%AD%A6%E4%B9%A0%E9%97%AE%E9%A2%98%E5%92%8C%E8%A7%A3%E7%A0%81%E9%97%AE%E9%A2%98%E7%A0%94%E7%A9%B6.pdf)
+#### [HTK_basic_tutorial](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/HTK_basic_tutorial.pdf)
+#### [Introducing Windows Azure](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/Introducing%20Windows%20Azure.pdf)
+#### [TransBook1.0](https://github.com/0voice/expert_readed_books/blob/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/TransBook1.0.pdf)
+
+## 软件技术类
+
+#### [ASP.NET+mvc+4框架揭秘](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/ASP.NET%2BMVC%2B4%E6%A1%86%E6%9E%B6%E6%8F%AD%E7%A7%98(%E8%92%8B%E9%87%91%E6%A5%A0).pdf)
+#### [Android NDK Beginner's Guide](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Android%20NDK%20Beginner's%20Guide.pdf)
+#### [Android-Design-4.0](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Android-Design-4.0.pdf)
+#### [Android任务驱动式教程](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Android%E4%BB%BB%E5%8A%A1%E9%A9%B1%E5%8A%A8%E5%BC%8F%E6%95%99%E7%A8%8B.pdf)
+#### [Android内存泄漏调试教程](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Android%E5%86%85%E5%AD%98%E6%B3%84%E6%BC%8F%E8%B0%83%E8%AF%95%E6%95%99%E7%A8%8B.pdf)
+#### [Android基础教程](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Android%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B.pdf)
+#### [Android应用开发入门教程](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Android%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B(%E7%BB%8F%E5%85%B8%E7%89%88).pdf)
+#### [Android应用开发揭秘](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Android%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%E6%8F%AD%E7%A7%98.pdf)
+#### [Android应用开发详解](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Android%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%E8%AF%A6%E8%A7%A3.pdf)
+#### [Android程序开发初级教程](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Android%E7%A8%8B%E5%BA%8F%E5%BC%80%E5%8F%91%E5%88%9D%E7%BA%A7%E6%95%99%E7%A8%8B.pdf)
+#### [Android自定义控件](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Android%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8E%A7%E4%BB%B6.pdf)
+#### [Android软件安全与逆向分析](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Android%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8%E4%B8%8E%E9%80%86%E5%90%91%E5%88%86%E6%9E%90.pdf)
+#### [Android高级编程](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Android%E9%AB%98%E7%BA%A7%E7%BC%96%E7%A8%8B.pdf)
+#### [Apress.Beginning.The.Linux.Command.Line.2009](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Apress.Beginning.The.Linux.Command.Line.2009.pdf)
+#### [andord-emulator-network](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/andord-emulator-network.pdf)
+#### [android内核剖析](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/android%E5%86%85%E6%A0%B8%E5%89%96%E6%9E%90.pdf)
+#### [C Primer Plus](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/C%20Primer%20Plus(%E7%AC%AC%E4%BA%94%E7%89%88)%E4%B8%AD%E6%96%87%E7%89%88.pdf)
+#### [C++ Templates](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/C%2B%2B%20Templates%E4%B8%AD%E6%96%87%E7%89%88.pdf)
+#### [C++Primer](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/C%2B%2BPrimer%E4%B8%AD%E6%96%87%E7%89%88(%E7%AC%AC4%E7%89%88).zip)
+#### [C++程序设计](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/C%2B%2B%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1.pdf)
+#### [CodeGuru+Visual+C++编程精粹](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/CodeGuru%2BVisual%2BC%2B%2B%E7%BC%96%E7%A8%8B%E7%B2%BE%E7%B2%B9.pdf)
+#### [CMD命令行高级教程](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/CMD%E5%91%BD%E4%BB%A4%E8%A1%8C%E9%AB%98%E7%BA%A7%E6%95%99%E7%A8%8B.pdf)
+#### [C和指针](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/C%E5%92%8C%E6%8C%87%E9%92%88.pdf)
+#### [C语言函数声明的陷阱](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/C%E8%AF%AD%E8%A8%80%E5%87%BD%E6%95%B0%E5%A3%B0%E6%98%8E%E7%9A%84%E9%99%B7%E9%98%B1.pdf)
+#### [C语言最新编程技巧200例](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/C%E8%AF%AD%E8%A8%80%E6%9C%80%E6%96%B0%E7%BC%96%E7%A8%8B%E6%8A%80%E5%B7%A7200%E4%BE%8B%EF%BC%88%E4%BF%AE%E8%AE%A2%E6%9C%AC%EF%BC%89.pdf)
+#### [C语言游戏编程从入门到精通1](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/C%E8%AF%AD%E8%A8%80%E6%B8%B8%E6%88%8F%E7%BC%96%E7%A8%8B%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E7%B2%BE%E9%80%9A(1).pdf)
+#### [C语言程序开发范例宝典](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/C%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E5%BC%80%E5%8F%91%E8%8C%83%E4%BE%8B%E5%AE%9D%E5%85%B8.pdf)
+#### [c语言函数大全](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/c%E8%AF%AD%E8%A8%80%E5%87%BD%E6%95%B0%E5%A4%A7%E5%85%A8.pdf)
+#### [C陷阱与缺陷](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/C%E9%99%B7%E9%98%B1%E4%B8%8E%E7%BC%BA%E9%99%B7.pdf)
+#### [D3_RFID读卡器开发手册](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/D3_RFID%E8%AF%BB%E5%8D%A1%E5%99%A8%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C.pdf)
+#### [Docker 容器与容器云](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Docker%20%E5%AE%B9%E5%99%A8%E4%B8%8E%E5%AE%B9%E5%99%A8%E4%BA%91%EF%BC%88%E7%AC%AC2%E7%89%88%EF%BC%89.pdf)
+#### [Elasticsearch 权威指南](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Elasticsearch%20%E6%9D%83%E5%A8%81%E6%8C%87%E5%8D%97%EF%BC%88%E4%B8%AD%E6%96%87%E7%89%88%EF%BC%89.pdf)
+#### [FastDFS分布式存储实战](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/FastDFS%E5%88%86%E5%B8%83%E5%BC%8F%E5%AD%98%E5%82%A8%E5%AE%9E%E6%88%98.pdf)
+#### [google android market发布流程与攻略](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/google%20android%20market%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B%E4%B8%8E%E6%94%BB%E7%95%A5.pdf)
+#### [HBase权威指南](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/HBase%E6%9D%83%E5%A8%81%E6%8C%87%E5%8D%97(%E4%B8%AD%E6%96%87%E7%89%88).pdf)
+#### [Hadoop权威指南](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Hadoop%E6%9D%83%E5%A8%81%E6%8C%87%E5%8D%97%EF%BC%88%E7%AC%AC2%E7%89%88%EF%BC%89%E4%BF%AE%E8%AE%A2%E5%8D%87%E7%BA%A7%E7%89%88%20%E9%AB%98%E6%B8%85%E4%B8%AD%E6%96%87PDF.pdf)
+#### [Hive编程指南](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Hive%E7%BC%96%E7%A8%8B%E6%8C%87%E5%8D%97%20PDF%20%E4%B8%AD%E6%96%87%E9%AB%98%E6%B8%85%E7%89%88.pdf)
+#### [Hadoop应用架构](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/%5B%E5%9B%BE%E7%81%B5%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E4%B8%9B%E4%B9%A6%5D.Hadoop%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84.pdf)
+#### [Hadoop数据分析](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/%5B%E5%9B%BE%E7%81%B5%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E4%B8%9B%E4%B9%A6%5D.Hadoop%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90.pdf)
+#### [Hadoop深度学习](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/%5B%E5%9B%BE%E7%81%B5%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E4%B8%9B%E4%B9%A6%5D.Hadoop%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0.pdf)
+#### [haproxy架构指南](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/haproxy%E6%9E%B6%E6%9E%84%E6%8C%87%E5%8D%97%EF%BC%88%E4%B8%AD%E6%96%87%E7%BF%BB%E8%AF%91%E7%89%88%EF%BC%89.pdf)
+#### [J2ME中文教程_calf1.01a](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/J2ME%E4%B8%AD%E6%96%87%E6%95%99%E7%A8%8B_calf1.01a.pdf)
+#### [Java基础教程](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Java%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B.pdf)
+#### [Java核心技术 卷1:基础知识](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Java%E6%A0%B8%E5%BF%83%E6%8A%80%E6%9C%AF(%E5%8D%B71)%EF%BC%9A%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86(%E5%8E%9F%E4%B9%A6%E7%AC%AC8%E7%89%88).pdf)
+#### [Java核心技术 卷2:高级特性](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Java%E6%A0%B8%E5%BF%83%E6%8A%80%E6%9C%AF%E5%8D%B7%202%20%E9%AB%98%E7%BA%A7%E7%89%B9%E6%80%A7%20%E5%8E%9F%E4%B9%A6%E7%AC%AC8%E7%89%88.pdf)
+#### [Java程序员面试宝典2013版](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Java%E7%A8%8B%E5%BA%8F%E5%91%98%E9%9D%A2%E8%AF%95%E5%AE%9D%E5%85%B82013%E7%89%88.pdf)
+#### [Java编码规范及实践](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Java%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83%E5%8F%8A%E5%AE%9E%E8%B7%B5.pdf)
+#### [Java语言程序设计-基础篇](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Java%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1-%E5%9F%BA%E7%A1%80%E7%AF%87(%E5%8E%9F%E4%B9%A6%E7%AC%AC8%E7%89%88).pdf)
+#### [Java语言程序设计-进阶篇](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Java%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1-%E8%BF%9B%E9%98%B6%E7%AF%87(%E5%8E%9F%E4%B9%A6%E7%AC%AC8%E7%89%88).pdf)
+#### [Kafka技术内幕-图文详解Kafka源码设计与实现](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Kafka%E6%8A%80%E6%9C%AF%E5%86%85%E5%B9%95-%E5%9B%BE%E6%96%87%E8%AF%A6%E8%A7%A3Kafka%E6%BA%90%E7%A0%81%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0%20%2C%E9%83%91%E5%A5%87%E7%85%8C%20%2CPg703%20%2C2017.11%E2%80%94%E2%80%94PDF%E7%94%B5%E5%AD%90%E4%B9%A6%E4%B8%8B%E8%BD%BD%20%E5%B8%A6%E4%B9%A6%E7%AD%BE%E7%9B%AE%E5%BD%95%20%E9%AB%98%E6%B8%85%E5%AE%8C%E6%95%B4%E7%89%88%E2%80%94%E2%80%94%E6%A0%B7%E6%9C%AC.pdf)
+#### [Linux入门教程](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Linux%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B(%E7%B2%BE%E5%8D%8E%E5%9F%BA%E7%A1%80%E7%89%88).pdf)
+#### [Linux内核0.11详细注释](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Linux%E5%86%85%E6%A0%B80.11%E8%AF%A6%E7%BB%86%E6%B3%A8%E9%87%8A.pdf)
+#### [Linux内核完全注释](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Linux%E5%86%85%E6%A0%B8%E5%AE%8C%E5%85%A8%E6%B3%A8%E9%87%8AV3.0.pdf)
+#### [loadrunner性能测试完全讲义](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/loadrunner%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E5%AE%8C%E5%85%A8%E8%AE%B2%E4%B9%89.pdf)
+#### [MATLAB 5.X应用与技巧](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/MATLAB%205.X%E5%BA%94%E7%94%A8%E4%B8%8E%E6%8A%80%E5%B7%A7.pdf)
+#### [MATLAB5.X入门与提高](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/MATLAB5.X%E5%85%A5%E9%97%A8%E4%B8%8E%E6%8F%90%E9%AB%98.pdf)
+#### [MATLAB6.5辅助图像处理](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/MATLAB6.5%E8%BE%85%E5%8A%A9%E5%9B%BE%E5%83%8F%E5%A4%84%E7%90%86.pdf)
+#### [MATLAB6.x图像处理](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/MATLAB6.x%E5%9B%BE%E5%83%8F%E5%A4%84%E7%90%86.pdf)
+#### [MATLAB命令大全](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/MATLAB%E5%91%BD%E4%BB%A4%E5%A4%A7%E5%85%A8.pdf)
+#### [MATLAB实例分析](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/MATLAB%E5%AE%9E%E4%BE%8B%E5%88%86%E6%9E%90.pdf)
+#### [MATLAB应用程序接口用户指南](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/MATLAB%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E6%8E%A5%E5%8F%A3%E7%94%A8%E6%88%B7%E6%8C%87%E5%8D%97.pdf)
+#### [MatLab工程数学应用](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/MatLab%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6%E5%BA%94%E7%94%A8.pdf)
+#### [MatLab程序设计recommended](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/MatLab%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1recommended.pdf)
+#### [Matlab7官方学习手册](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Matlab7%E5%AE%98%E6%96%B9%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C.pdf)
+#### [Matlab与数值分析实验](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Matlab%E4%B8%8E%E6%95%B0%E5%80%BC%E5%88%86%E6%9E%90%E5%AE%9E%E9%AA%8C.pdf)
+#### [Matlab程序实例](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Matlab%E7%A8%8B%E5%BA%8F%E5%AE%9E%E4%BE%8B.pdf)
+#### [Mini6410 Android2.3编程开发指南](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Mini6410%20Android2.3%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97-20110322.pdf)
+#### [Mini6410 Qt4和Qtopia编程开发指南](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/Mini6410%20Qt4%E5%92%8CQtopia%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97-20110112.pdf)
+#### [MongoDB权威指南](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/MongoDB%E6%9D%83%E5%A8%81%E6%8C%87%E5%8D%97.pdf)
+#### [matlab](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/matlab.pdf)
+#### [matlab17](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/matlab17.pdf)
+#### [matlab6.0数学手册](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/matlab6.0%E6%95%B0%E5%AD%A6%E6%89%8B%E5%86%8C.pdf)
+#### [matlab解微分方程 english recommended](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/matlab%E8%A7%A3%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%20english%20recommended.pdf)
+#### [memcached全面剖析](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/memcached%E5%85%A8%E9%9D%A2%E5%89%96%E6%9E%90.pdf)
+#### [OpenStack设计与实现](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/OpenStack%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0.md)
+#### [PHP从入门到精通](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/PHP%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E7%B2%BE%E9%80%9A(%E7%AC%AC3%E7%89%88).pdf)
+#### [RFID系列之入门篇](https://github.com/0voice/expert_readed_books/blob/master/%E8%BD%AF%E4%BB%B6%E6%8A%80%E6%9C%AF/RFID%E7%B3%BB%E5%88%97%E4%B9%8B%E5%85%A5%E9%97%A8%E7%AF%87
+
+<!-- README_TRUNCATED -->

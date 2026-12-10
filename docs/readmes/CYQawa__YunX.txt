@@ -1,25 +1,10 @@
-<div align="center">
-
-<img src="app/src/main/res/drawable/icon.png" width="120" alt="云析 YunX" />
-
 # 云析 · YunX
 
 **粘贴分享链接，直接高速下载 —— 一个开源的 Android 网盘 / 视频解析下载应用**
 
 识别夸克 / UC / 迅雷 / 百度 / 139 / 123 / 115 / 光鸭 / 蓝奏云 / 蓝奏云优享版 的分享链接并自动匹配提取码；也能解析抖音 / 小红书 / 快手 / 微博 / AcFun / 哔哩哔哩 / Pixiv 的视频与图集。Range 分片并发 + 断点续传，图片 / 视频 / 音频可在线预览。
 
-[![Release](https://img.shields.io/github/v/release/CYQawa/YunX?style=flat-square\&label=release\&color=4C8BF5)](https://github.com/CYQawa/YunX/releases/latest)
-[![Stars](https://img.shields.io/github/stars/CYQawa/YunX?style=flat-square\&logo=github\&color=4C8BF5)](https://github.com/CYQawa/YunX/stargazers)
-[![License](https://img.shields.io/badge/license-AGPL--3.0-blue?style=flat-square)](./LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square\&logo=android\&logoColor=white)](#构建)
-[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square\&logo=kotlin\&logoColor=white)](https://kotlinlang.org/)
-[![Compose](https://img.shields.io/badge/Jetpack%20Compose-MD3Expressive-4285F4?style=flat-square\&logo=jetpackcompose\&logoColor=white)](https://developer.android.com/jetpack/compose)
-
 [下载最新版](https://github.com/CYQawa/YunX/releases/latest) · [功能](#功能) · [使用](#使用) · [构建](#构建) · [常见问题](#常见问题)
-
-[![QQ交流群](https://img.shields.io/badge/QQ%E7%BE%A4-635207650-12B7F5?style=flat-square\&logo=qq\&logoColor=white)](http://qm.qq.com/cgi-bin/qm/qr?...\&group_code=635207650)
-
-</div>
 
 ***
 
@@ -32,11 +17,11 @@
 
 ## 截图
 
-|           <br />          |            <br />           |            <br />            |
+|                     |                       |                        |
 | :-----------------------: | :-------------------------: | :--------------------------: |
-|  ![解析输入](images/Link.jpg) | ![文件列表](images/Parsing.jpg) | ![下载管理](images/Download.jpg) |
+|   |  |  |
 |            解析直链           |             分享解析            |             下载管理             |
-| ![网盘登录](images/Login.jpg) |  ![设置](images/Setting.jpg)  |    ![关于](images/about.jpg)   |
+|  |    |       |
 |            网盘登录           |              设置             |              关于              |
 
 ## 功能
@@ -144,21 +129,15 @@ git clone https://github.com/CYQawa/YunX.git
 
 ## 常见问题
 
-<details>
-<summary><b>百度网盘下载/转存不了？</b></summary>
+百度网盘下载/转存不了？
 
 你的账号被风控了，见[issue #9](https://github.com/CYQawa/YunX/issues/9)
 
-</details>
-
-<details>
-<summary><b>有PC端吗？</b></summary>
+有PC端吗？
 
 有。官方 PC 端由协作者 雑魚（[tidain](https://github.com/tidain)）开发维护：[YunX-Desktop](https://github.com/tidain/YunX-Desktop)
 
 由于作者没有电脑、无法开发 PC 端，**PC 端的开发与维护由 雑魚 独立负责，作者不参与**；PC 端相关的功能与问题请到对应仓库反馈。
-
-</details>
 
 ## 反倒卖
 
@@ -176,12 +155,6 @@ git clone https://github.com/CYQawa/YunX.git
 
 ## 贡献者
 
-<sub><sup>Contributors</sup></sub>
-
-<a href="https://github.com/CYQawa/YunX/graphs/contributors">
-  <img alt="contributors" src="https://contrib.rocks/image?repo=CYQawa/YunX" />
-</a>
+Contributors
 
 ## Star History
-
-[![Star History Chart](https://api.star-history.com/chart?repos=CYQawa/YunX\&type=date\&legend=top-left\&sealed_token=hccCg_4ek01_Sz38X79eMbjM11mNpOZti6_hLoztWW4Zdtx-8FScydd7YTdiCBUWvgpsuGDO70RrUKP-bOfbI3Gw8BnME1zIl5EHA9JWsv--_DDwWPjvKbZiAGNDslG3ZTDZ-Ssiapu7j08W4fPT6emGWaIIuawHoIw3Nic_xQu7hUSVO6_YeJRGRoEy)](https://www.star-history.com/?repos=YunX%2FYunX%2CCYQawa%2FYunX\&type=date\&legend=top-left)

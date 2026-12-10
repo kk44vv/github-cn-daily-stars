@@ -1,0 +1,1091 @@
+## GOPROXY简介
+
+---
+
+GoProxy是一款轻量级、功能强大、高性能的http代理、https代理、socks5代理、内网穿透代理服务器、ss代理、游戏盾、游戏代理，支持API代理认证。websocket代理、tcp代理、udp代理、socket代理、高防服务器。支持正向代理、反向代理、透明代理、TCP内网穿透、UDP内网穿透、HTTP内网穿透、HTTPS内网穿透、https代理负载均衡、http代理负载均衡、socks5代理负载均衡、socket代理负载均衡、ss代理负载均衡、TCP/UDP端口映射、SSH中转、TLS加密传输、协议转换、防污染DNS代理，限速，限连接数。官方QQ交流群: 608062193。
+
+---
+
+### [官方网站](https://www.goproxy.win/)
+### [点击我观看视频教程](https://space.bilibili.com/472844633)
+- [下载地址](https://github.com/snail007/goproxy/releases)
+- [参考手册](https://snail007.goproxyauth.com/goproxy/manual/zh/)
+- [桌面版](https://github.com/snail007/proxy_admin_free/blob/master/README_ZH.md)
+- [安卓全局代理版](https://github.com/snail007/goproxy-ss-plugin-android)
+- [安卓全能代理版](https://github.com/snail007/goproxy-android)
+- [安卓内网穿透客户端](https://github.com/snail007/lanass)
+- [SDK](https://github.com/snail007/goproxy-sdk)
+- [GORPOXY实战教程](https://snail007.goproxyauth.com/goproxy/)
+- [免费版VS商业版(安装、激活)](https://snail007.goproxyauth.com/goproxy/page/free_vs_commercial/)
+
+## 国内下载
+
+请在github的下载链接前面加上: `https://mirrors.goproxyauth.com/` 。
+
+比如`v10.4`的github下载链接是：
+
+`https://github.com/snail007/goproxy/releases/download/v10.4/proxy-linux-amd64.tar.gz`
+
+那么国内下载地址就是：
+
+`https://mirrors.goproxyauth.com/https://github.com/snail007/goproxy/releases/download/v10.4/proxy-linux-amd64.tar.gz`
+
+此地址也适用于wget，curl直接命令行下载。
+
+## ProxyAdmin介绍预览（这不是goproxy，是控制面板友情链接；安装使用goproxy请往下看，谢谢！）
+
+`ProxyAdmin` 是强大的代理服务工具 snail007/goproxy 的控制面板，运行了它，一秒让你的服务器变为强大的代理服务器，友好的交互界面，小白也能轻松上手，让你用起来得心应手，心情舒畅。
+
+### goproxy能干什么？
+- 链式代理，程序本身可以作为一级代理，如果设置了上级代理那么可以作为二级代理，乃至N级代理。
+- 通讯加密，如果程序不是一级代理，而且上级代理也是本程序，那么可以加密和上级代理之间的通讯，采用底层tls高强度加密，安全无特征。
+- 智能HTTP代理，HTTPS代理，SOCKS5代理，会自动判断访问的网站是否屏蔽，如果被屏蔽那么就会使用上级代理(前提是配置了上级代理)访问网站;如果访问的网站没有被屏蔽，为了加速访问，代理会直接访问网站，不使用上级代理。
+- 域名黑白名单，更加自由的控制网站的访问方式。
+- 跨平台性，无论你是windows，linux，还是mac，甚至是树莓派，都可以很好的运行proxy。
+- 多协议支持，支持HTTP(S)，TCP，UDP，Websocket，SOCKS5代理。
+- TCP/UDP端口转发。
+- 游戏盾，游戏代理，高防服务器。
+- 内网穿透，P2P传输，协议支持TCP和UDP，针对HTTP的优化穿透。
+- SSH中转，HTTP(S)，SOCKS5代理支持SSH中转，上级Linux服务器不需要任何服务端，本地一个proxy即可开心上网。
+- [KCP](https://github.com/xtaci/kcp-go)协议支持，HTTP(S)，SOCKS5代理支持KCP协议传输数据，降低延迟，提升浏览体验。
+- 动态选择上级代理，通过外部API，HTTP(S)，SOCKS5，SPS代理可以实现基于用户或者IP的限速，连接数限制，动态获取上级。
+- 灵活的上级分配，HTTP(S)，SOCKS5，SPS代理可以通过配置文件实现基于用户或者IP的限速，连接数限制，指定上级。
+- 反向代理，支持直接把域名解析到proxy监听的ip，然后proxy就会帮你代理访问需要访问的HTTP(S)网站。
+- 透明HTTP(S)代理，配合iptables，在网关直接把出去的80，443方向的流量转发到proxy，就能实现无感知的智能路由器代理。
+- 协议转换，可以把已经存在的HTTP(S)或SOCKS5或SS代理转换为一个端口同时支持HTTP(S)和SOCKS5和SS代理，转换后的SOCKS5和SS代理如果上级是SOCKS5代理，那么支持UDP功能，同时支持强大的级联认证功能。
+- 自定义底层加密传输，http(s)\sps\socks代理在tcp之上可以通过tls标准加密以及kcp协议加密tcp数据，除此之外还支持在tls和kcp之后进行自定义加密，也就是说自定义加密和tls|kcp是可以联合使用的，内部采用AES256加密，使用的时候只需要自己定义一个密码即可。
+- 底层压缩高效传输，http(s)\sps\socks代理在tcp之上可以通过自定义加密和tls标准加密以及kcp协议加密tcp数据，在加密之后还可以对数据进行压缩，也就是说压缩功能和自定义加密和tls|kcp是可以联合使用的。
+- 安全的DNS代理，可以通过本地的proxy提供的DNS代理服务器与上级代理加密通讯实现安全防污染的DNS查询。
+- 负载均衡，高可用，HTTP(S)\SOCKS5\SPS代理支持上级负载均衡和高可用，多个上级重复-P参数即可。
+- 指定出口IP，HTTP(S)\SOCKS5\SPS代理支持客户端用入口IP连接过来的，就用入口IP作为出口IP访问目标网站的功能。如果入口IP是内网IP，出口IP不会使用入口IP
+- 支持限速，HTTP(S)\SOCKS5\SPS\TCP代理支持限速。
+- 支持限连接数，HTTP(S)\SOCKS5\SPS\TCP代理支持限连接数。
+- SOCKS5代理支持级联认证。
+- 证书参数使用base64数据，默认情况下-C，-K参数是crt证书和key文件的路径，如果是base64://开头，那么就认为后面的数据是base64编码的，会解码后使用。
+- 支持客户端IP黑白名单，更加安全的控制客户端对代理服务的访问，如果黑白名单同时设置，那么只有白名单生效。socks/http(s)/sps/tcp/udp/dns/内网穿透bridge/内网穿透tbridge，都支持客户端IP黑白名单。
+- 端口范围批量监听，HTTP(S)\SOCKS5\SPS\TCP代理支持指定端口范围监听，避免启动过多进程，提高性能。
+
+### 为什么需要它？
+
+- 当由于某某原因，我们不能访问我们在其它地方的服务，我们可以通过多个相连的proxy节点建立起一个安全的隧道访问我们的服务。
+- 微信接口本地开发，方便调试。
+- 远程访问内网机器。
+- 和小伙伴一起玩局域网游戏。
+- 以前只能在局域网玩的，现在可以在任何地方玩。
+- 替代圣剑内网通，显IP内网通，花生壳之类的工具。
+- 有大量IP资源，想变现，对外提供IP代理服务。
+- 有大量拨号VPS，想对外提供IP代理服务。
+- 公司安全要求，审计员工对互联网的访问。
+- 想要一个高性能稳定的，认证功能齐全的代理服务。
+- 想一个固定入口，实现动态IP出口。
+- ..。
+
+本页手册适用于最新版goproxy，其他版本可能有的地方不再适用，请自己根据命令帮助使用。
+
+### 加入组织
+
+[点击加入 Telegram 交流群](https://t.me/snail007_goproxy)
+
+## 下载安装 goproxy
+
+### 快速安装 goproxy
+
+如果你的VPS是linux64位的系统，那么只需要执行下面一句，就可以完成自动安装和配置.
+
+提示:所有操作需要root权限。
+
+免费版执行这个：
+
+```shell
+bash -c "$(curl -s -L https://mirrors.goproxyauth.com/https://github.com/snail007/goproxy/blob/master/install_auto.sh)" @ cn
+```
+
+商业版执行这个：
+
+```shell
+bash -c "$(curl -s -L https://mirrors.goproxyauth.com/https://github.com/snail007/goproxy/blob/master/install_auto_commercial.sh)" @ cn
+```
+
+安装完成，配置目录是/etc/proxy，更详细的使用方法请参考上面的手册目录，进一步了解你想要使用的功能。
+如果安装失败或者你的vps不是linux64位系统，请按照下面的半自动步骤安装:
+
+### 手动安装 goproxy
+
+1.下载goproxy
+
+根据你的平台和CPU类型选择,下载地址: https://github.com/snail007/goproxy/releases ,
+
+这里以 `proxy-linux-amd64.tar.gz` `v10.4` 为例,具体使用的时候,请根据你的平台和CPU类型选择具体文件名称.
+
+免费版执行这个：
+
+```shell
+cd /root/proxy/
+wget https://mirrors.goproxyauth.com/https://github.com/snail007/goproxy/releases/download/v10.4/proxy-linux-amd64.tar.gz
+```
+
+商业版执行这个：
+
+```shell
+cd /root/proxy/
+wget https://mirrors.goproxyauth.com/https://github.com/snail007/goproxy/releases/download/v10.4/proxy-linux-amd64_commercial.tar.gz
+```
+
+2.下载自动安装脚本
+
+免费版执行这个：
+
+```shell
+cd /root/proxy/
+wget https://mirrors.goproxyauth.com/https://raw.githubusercontent.com/snail007/goproxy/master/install.sh
+chmod +x install.sh
+./install.sh
+```
+
+商业版执行这个：
+
+```shell
+cd /root/proxy/
+wget https://mirrors.goproxyauth.com/https://raw.githubusercontent.com/snail007/goproxy/master/install_commercial.sh
+chmod +x install_commercial.sh
+./install_commercial.sh
+```
+
+## 升级更新
+更新默认使用镜像地址下载，如果使用镜像无法更新，可以设置环境变量：`UPDATE_MIRROR=false`，禁用镜像下载。
+Windows: 先执行 `set UPDATE_MIRROR=false` 然后执行 `proxy update`
+Linux: 先执行 `export UPDATE_MIRROR=false`  然后执行 `proxy update`
+
+### Linux
+用`root`打开一个终端，如果proxy不再系统PATH里面，需要cd进入proxy目录执行`./proxy`。
+下面假设proxy在/usr/bin/proxy，执行用的是`proxy`。
+
+```shell
+proxy update
+```
+
+已经安装了最新的版本，默认不会更新，如果想强制更新加上 -f 参数即可。
+
+```shell
+proxy update -f
+```
+
+### Windows
+用`管理员`权限打开命令提示符窗口，如果proxy不再系统PATH里面，需要cd进入proxy目录执行。
+这里假设proxy在c:\gp\proxy,根据你的情况调整命令。
+
+```bat
+c:\
+cd gp
+proxy update
+```
+
+已经安装了最新的版本，默认不会更新，如果想强制更新加上 -f 参数即可。
+
+```shell
+c:\
+cd gp
+proxy update -f
+```
+
+## TODO
+- http，socks代理多个上级负载均衡?
+- http(s)代理增加pac支持?
+- 欢迎加群反馈..。
+
+## License
+Proxy is licensed under GPLv3 license。
+
+## Contact
+官方QQ交流群: 608062193
+
+## Donation
+
+如果proxy帮助你解决了很多问题，你可以通过下面的捐赠更好的支持proxy。
+
+### 源代码申明
+
+本项目作者发现大量的开发者基于本项目进行二次开发或使用大量本项目核心代码而不遵循GPLv3协议，这严重违背了本项目使用GPLv3开源协议的初衷，鉴于这种情况，本项目采取源代码延迟发布策略，在一定程度上遏制这些不尊重开源，不尊重他人劳动成果的行为。
+本项目会持续更新迭代，持续发布全平台的二进制程序，给大家提供强大便捷的代理工具。
+如果你有定制，商业需求请发邮件至`arraykeys@gmail.com`
+
+## goproxy使用手册
+
+## 如何安装
+
+### 1. Linux安装
+
+[点击查看Linux安装教程](https://github.com/snail007/goproxy/blob/master/README_ZH.md#%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85-goproxy)
+
+### 2. 苹果Mac系统安装
+
+[点击查看苹果Mac系统安装教程](https://github.com/snail007/proxy_admin_free/blob/master/README_ZH.md#%E8%A7%86%E9%A2%91%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B)
+
+### 3. Windows安装
+
+为了方便操作,推荐Windows用户使用proxy-admin面板,[点击查看Windows安装教程](https://github.com/snail007/proxy_admin_free/blob/master/README_ZH.md#%E8%A7%86%E9%A2%91%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B)
+
+当然你也可以使用命令行goproxy[点击查看手动安装](https://github.com/snail007/goproxy/blob/master/README_ZH.md#%E6%89%8B%E5%8A%A8%E5%AE%89%E8%A3%85-goproxy)
+
+### 4. 其它平台安装
+
+[点击查看其它安装教程](https://github.com/snail007/goproxy/blob/master/README_ZH.md#%E6%89%8B%E5%8A%A8%E5%AE%89%E8%A3%85-goproxy)
+
+## 免费版、商业版说明
+
+本手册描述功能,`proxyadmin商业版`和`goproxy商业版`全部包含;认证等高级功能参数免费版和VIP控制面板不包含;
+
+如果您用`goproxy免费版`执行某些命令或者`proxyadmin 免费版`、`proxyadmin VIP版`服务启动失败的时候遇到,类似如下xxx参数不存在的提示,说明这个参数是商业版的功能,您需要下载并购买商业版授权才能使用.
+` err : unknown short flag '-a'`
+
+以下软件都是相互独立使用，没有依赖关系，需要购买的也是分别单独购买使用。
+
+| 软件名称            | 免费版功能 | 商业版功能 | 购买使用 |                                               特点                                                |                            传送门                             |
+|:----------------|:-----:|:-----:|:----:|:-----------------------------------------------------------------------------------------------:|:----------------------------------------------------------:|
+| proxyadmin 免费版  |   √   |   x   |  x   |                     Web界面操作，支持Linux，Windows，macOS，免费使用，服务数量有限制，适合个人，小白和白嫖党                      |    [下载安装](https://github.com/snail007/proxy_admin_free)    |
+| proxyadmin VIP版 |   √   |   x   |  √   |                           Web界面操作，支持更多平台，功能和免费版一样，服务数量无限制，适合个体户或者小集体                            |    [下载安装](https://github.com/snail007/proxy-admin-vip)     |
+| proxyadmin 商业版  |   √   |   √   |  √   |                                Web界面操作，支持更多平台，无限制，适合集体或公司对外提供服务                                 | [下载安装](https://github.com/snail007/proxy-admin-commercial) |
+| proxyadmin 集群版  |   √   |   √   |  √   | Web界面操作，支持Linux，Windows，macOS，无限制，配合`goproxy 商业版`,可以实现以组为单位，管理海量机器上的proxy服务，适合有大量机器的集体或公司对外提供服务 |  [下载安装](https://github.com/snail007/proxy-admin-cluster)   |
+| goproxy 免费版     |   √   |   x   |  x   |                    命令行操作，全平台支持，免费使用，稳定且灵活，适合一切熟悉命令行的大佬或集体或公司白嫖，自用或者大规模部署对外服务                    |        [下载安装](https://github.com/snail007/goproxy)         |
+| goproxy 商业版     |   √   |   √   |  √   |                              命令行操作，全平台支持，稳定且灵活，适合集体或公司大规模部署对外提供服务                               |        [下载安装](https://github.com/snail007/goproxy)         |
+
+关于免费版功能和商业版功能对比请看这里,[`免费版`和`商业版`功能对比](https://snail007.goproxyauth.com/goproxy/page/free_vs_commercial/).
+
+[商业版激活绑定教程](https://snail007.goproxyauth.com/goproxy/page/free_vs_commercial/)
+
+提示：
+
+**免费和付费软件均没有额外技术支持，不按着手册操作的一切问题请自行解决。付费软件免费享有`手册功能`使用指导和`首次安装配置`指导。**
+
+## FAQ
+
+[别点我](https://snail007.goproxyauth.com/goproxy/page/faq/goproxy%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94/)
+
+## 首次使用必看,谢谢!!！
+
+### 1. 环境
+
+该手册教程，默认系统是linux，程序是proxy；所有操作需要root权限；
+
+如果你的是windows，请使用windows版本的proxy.exe即可。
+
+### 2. 使用配置文件
+
+接下来的教程都是通过命令行参数介绍使用方法，也可以通过读取配置文件获取参数。
+
+具体格式是通过@符号指定配置文件，例如:proxy @configfile.txt
+
+configfile.txt里面的格式是，第一行是子命令名称，第二行开始一行一个参数，
+
+格式:`参数 参数值`，没有参数值的直接写参数，比如:--nolog
+
+比如configfile.txt内容如下:
+
+```shell
+http
+-t tcp
+-p :33080
+--forever
+```
+
+### 3. 调试输出
+
+默认情况下，日志输出的信息不包含文件行数，某些情况下为了排除程序问题，快速定位问题，
+
+可以使用--debug参数，输出代码行数和毫秒时间。
+
+### 4. 使用日志文件
+
+默认情况下，日志是直接在控制台显示出来的，如果要保存到文件，可以使用--log参数，
+
+比如: --log proxy.log，日志就会输出到proxy.log方便排除问题。
+
+默认会输出info和warn日志，如果只关注warn日志，可以使用`--warn`参数，只输出warn日志。
+
+### 5. 生成加密通讯需要的证书文件
+
+http(s)代理、tcp代理、udp代理、socks5代理、内网穿透等功能和上级通讯的时候，为了安全我们采用TLS加密通讯，当然可以选择不加密通信通讯，本教程所有和上级通讯都采用加密，需要证书文件。
+
+***所有端必须使用相同的proxy.crt和proxy.key***
+
+1.通过下面的命令生成自签名的证书和key文件。
+`proxy keygen -C proxy`
+会在当前程序目录下面生成证书文件proxy.crt和key文件proxy.key。
+
+2.通过下面的命令生，使用自签名证书proxy.crt和key文件proxy.key签发新证书:goproxy.crt和goproxy.key。
+`proxy keygen -s -C proxy -c goproxy`
+会在当前程序目录下面生成证书文件goproxy.crt和key文件goproxy.key。
+
+3.默认情况下证书的里面的域名是随机的，可以使用`-n test.com`参数指定。
+
+4.更多用法:`proxy keygen --help`。
+
+### 6. 后台运行
+
+默认执行proxy之后，如果要保持proxy运行，不能关闭命令行。
+
+如果想在后台运行proxy，命令行可以关闭，只需要在命令最后加上--daemon参数即可。
+
+比如:
+
+`proxy http -t tcp -p "0.0.0.0:38080" --daemon`
+
+### 7. 守护运行
+
+守护运行参数--forever，比如: `proxy http --forever` ，
+
+proxy会fork子进程，然后监控子进程，如果子进程异常退出，5秒后重启子进程。
+
+该参数配合后台运行参数--daemon和日志参数--log，可以保障proxy一直在后台执行不会因为意外退出，
+
+而且可以通过日志文件看到proxy的输出日志内容。
+
+比如: `proxy http -p ":9090" --forever --log proxy.log --daemon`
+
+### 8. 安全建议
+
+当VPS在nat设备后面，vps上网卡IP都是内网IP，这个时候可以通过-g参数添加vps的外网ip防止死循环。
+
+假设你的vps外网ip是23.23.23.23，下面命令通过-g参数设置23.23.23.23
+
+`proxy http -g "23.23.23.23"`
+
+### 9. 负载均衡和高可用
+
+HTTP(S)\SOCKS5\SPS\TCP代理支持上级负载均衡和高可用，多个上级重复-P参数即可。
+
+负载均衡策略支持5种，可以通过`--lb-method`参数指定:
+
+roundrobin 轮流使用
+
+leastconn 使用最小连接数的
+
+leasttime 使用连接时间最小的
+
+hash 使用根据客户端地址计算出一个固定上级
+
+weight 根据每个上级的权重和连接数情况，选择出一个上级
+
+提示:
+
+1.负载均衡检查时间间隔可以通过`--lb-retrytime`设置，单位毫秒
+
+2.负载均衡连接超时时间可以通过`--lb-timeout`设置，单位毫秒
+
+3.如果负载均衡策略是权重(weight)，-P格式为:2.2.2.2:3880?w=1，1就是权重，大于0的整数。
+
+4.如果负载均衡策略是hash，默认是根据客户端地址选择上级，可以通过开关`--lb-hashtarget`使用访问的目标地址选择上级。
+
+5.TCP代理没有参数`--lb-hashtarget`.
+
+6.默认是负载均衡+高可用模式,如果使用了参数`--lb-onlyha`就只使用高可用模式,依据负载均衡策略选择一个节点,之后就一直使用这个节点,直到这个节点不再存活,那么会依据负载均衡策略再选择一个节点使用,以此循环.
+
+7.如果检查节点全部不再存活,那么每次连接都会随机选取一个节点使用.
+
+### 10. 代理跳板跳转
+
+http(s)代理，SPS代理，内网穿透，tcp代理都支持通过中间第三方代理连接上级，
+
+参数是:--jumper，所有格式如下:
+
+```text
+http://username:password@host:port
+http://host:port
+https://username:password@host:port
+https://host:port
+socks5://username:password@host:port
+socks5://host:port
+socks5s://username:password@host:port
+socks5s://host:port
+ss://method:password@host:port
+```
+
+http，socks5代表的是普通的http和socks5代理。
+
+https，socks5s代表的是通过tls保护的http和socks5代理，
+
+也就是http代理 over TLS ， socks over TLS。
+
+### 11. 域名黑白名单
+
+socks/http(s)/sps代理都支持域名黑白名单。
+
+用--stop参数指定一个域名黑名单列表文件，那么当用户连接文件里面这些域名的时候连接就会被断开。
+
+用--only参数指定一个域名白名单列表文件，那么当用户连接文件里面这些域名之外的域名的时候连接就会被断开。
+
+如果同时设置了--stop和--only，那么只有--only会起作用。
+
+黑白域名名单文件内容格式如下:
+
+```text
+**.baidu.com
+*.taobao.com
+a.com
+192.168.1.1
+192.168.*.*
+?.qq.com
+```
+
+说明:
+
+1.一行一个域名，域名写法支持通配符`*`和`?`，`*`代表任意个字符，`?`代表一个任意字符，
+
+2.`**.baidu.com` 匹配无论是多少级所有后缀是`.baidu.com`的域名。
+
+3.`*.taobao.com` 匹配后缀是`.taobao.com`的三级域名。
+
+4.还可以直接是IP地址。
+
+5.`#`开头的为注释。
+
+### 12. 端口黑名单
+
+socks/http(s)/sps代理都支持端口黑名单。
+
+用--stop-port参数指定一个端口黑名单列表文件，那么当用户连接文件里面这些端口的时候连接就会被断开。
+
+端口黑名单文件内容格式如下:
+
+```text
+3306
+22
+```
+
+说明:
+
+1.一行一个端口。
+2.`#`开头的为注释。
+
+### 13. 客户端IP黑白名单
+
+socks/http(s)/sps/tcp/udp/dns/内网穿透bridge/内网穿透tbridge，都支持客户端IP黑白名单。
+
+用--ip-deny参数指定一个客户端IP黑名单列表文件，那么当用户的IP在这个文件里面的时候连接就会被断开。
+
+用--ip-allow参数指定一个客户端IP白名单列表文件，那么当用户的IP不在这个文件里面的时候连接就会被断开。
+
+如果同时设置了--ip-deny和--ip-allow，那么只有--ip-allow会起作用。
+
+客户端IP黑白名单文件内容格式如下:
+
+```text
+192.168.1.1
+192.168.*.*
+192.168.1?.*
+```
+
+说明:
+
+1.一行一个域名，域名写法支持通配符`*`和`?`，`*`代表任意个字符，`?`代表一个任意字符。
+
+2.`#`开头的为注释。
+
+### 14. 协议加载文件
+
+proxy的各种代理功能里面很多地方都有参数设置一个文件，比如：--blocked 指定一个直接走上级的域名列表文件，参数值是文件的路径，
+
+如果参数支持协议加载文件，那么文件路径不仅可以是文件路径，还可以是：
+
+a.“base64://”开头的base64编码的上面说明的文件内容，比如：base64://ajfpoajsdfa=
+
+b.”str://“开头的英文逗号分割的多个，比如：str://xxx,yyy
+
+proxy的blocked，direct，stop，only，hosts，resolve.rules，rewriter.rules，ip.allow，ip.deny 文件支持协议加载。
+
+### 15. 客户端并发连接数
+
+socks5\sps\http代理,控制客户端并发连接数参数是:`--max-conns-rate`,控制每秒客户端的最大连接数,默认20, 0为不限制.
+
+### 16. 监听多个端口
+
+`tcp/http/socks/sps`支持同时监听多个端口以及范围端口。 一般情况下监听一个端口就可以，不过如果需要同时监听多个两个端口，或者范围端口，那么-p参数是支持的，
+格式是：`-p 0.0.0.0:80,0.0.0.0:443,0.0.0.0:8000-9000,:5000-6000`，多个绑定用逗号分隔即可。
+
+## 1.HTTP代理
+
+### 1.1.普通一级HTTP代理
+
+`proxy http -t tcp -p "0.0.0.0:38080"`
+
+-p参数支持的写法：
+
+```text
+  -p ":8081"  监听8081
+  -p ":8081,:8082"  监听8081和8082
+  -p ":8081,:8082,:9000-9999" 监听8081和8082以及9000,9001至9999，共1002个端口
+```
+
+### 1.2.普通二级HTTP代理
+
+使用本地端口8090，假设上级HTTP代理是`22.22.22.22:8080`
+
+`proxy http -t tcp -p "0.0.0.0:8090" -T tcp -P "22.22.22.22:8080" `
+
+我们还可以指定网站域名的黑白名单文件，一行一个域名，匹配规则是最右匹配，比如:baidu.com，匹配的是*.*.baidu.com，黑名单的域名直接走上级代理，白名单的域名不走上级代理。
+
+`proxy http -p "0.0.0.0:8090" -T tcp -P "22.22.22.22:8080"  -b blocked.txt -d direct.txt`
+
+### 1.3.HTTP二级代理(加密)
+
+> 注意: 后面二级代理使用的`proxy.crt`和`proxy.key`应与一级代理一致
+
+一级HTTP代理(VPS，IP:22.22.22.22)
+`proxy http -t tls -p ":38080" -C proxy.crt -K proxy.key`
+
+二级HTTP代理(本地Linux)
+`proxy http -t tcp -p ":8080" -T tls -P "22.22.22.22:38080" -C proxy.crt -K proxy.key`
+那么访问本地的8080端口就是访问VPS上面的代理端口38080。
+
+二级HTTP代理(本地windows)
+`proxy.exe http -t tcp -p ":8080" -T tls -P "22.22.22.22:38080" -C proxy.crt -K proxy.key`
+然后设置你的windos系统中，需要通过代理上网的程序的代理为http模式，地址为：127.0.0.1，端口为：8080，程序即可通过加密通道通过vps上网。
+
+### 1.4.HTTP三级代理(加密)
+
+一级HTTP代理VPS_01，IP:22.22.22.22
+`proxy http -t tls -p ":38080" -C proxy.crt -K proxy.key`
+二级HTTP代理VPS_02，IP:33.33.33.33
+`proxy http -t tls -p ":28080" -T tls -P "22.22.22.22:38080" -C proxy.crt -K proxy.key`
+三级HTTP代理(本地)
+`proxy http -t tcp -p ":8080" -T tls -P "33.33.33.33:28080" -C proxy.crt -K proxy.key`
+那么访问本地的8080端口就是访问一级HTTP代理上面的代理端口38080。
+
+### 1.5.Basic认证，API认证
+
+请参考`9.API认证` 和 `10.本地认证`
+
+### 1.6.HTTP代理流量强制走上级HTTP代理
+
+默认情况下，proxy会智能判断一个网站域名是否无法访问，如果无法访问才走上级HTTP代理.通过--always可以使全部HTTP代理流量强制走上级HTTP代理。
+`proxy http --always -t tls -p ":28080" -T tls -P "22.22.22.22:38080" -C proxy.crt -K proxy.key`
+
+### 1.7.HTTP(S)通过SSH中转
+
+说明:ssh中转的原理是利用了ssh的转发功能，就是你连接上ssh之后，可以通过ssh代理访问目标地址。
+假设有:vps
+
+- IP是2.2.2.2， ssh端口是22， ssh用户名是:user， ssh用户密码是:demo
+- 用户user的ssh私钥名称是user.key
+
+#### *1.7.1 ssh用户名和密码的方式*
+
+本地HTTP(S)代理28080端口，执行:
+`proxy http -T ssh -P "2.2.2.2:22" -u user -A demo -t tcp -p ":28080"`
+
+#### *1.7.2 ssh用户名和密钥的方式*
+
+本地HTTP(S)代理28080端口，执行:
+`proxy http -T ssh -P "2.2.2.2:22" -u user -S user.key -t tcp -p ":28080"`
+
+### 1.8.KCP协议传输
+
+KCP协议需要--kcp-key参数设置一个密码用于加密解密数据
+
+一级HTTP代理(VPS，IP:22.22.22.22)
+`proxy http -t kcp -p ":38080" --kcp-key mypassword`
+
+二级HTTP代理(本地Linux)
+`proxy http -t tcp -p ":8080" -T kcp -P "22.22.22.22:38080" --kcp-key mypassword`
+那么访问本地的8080端口就是访问VPS上面的代理端口38080，数据通过kcp协议传输，注意kcp走的是udp协议协议，所以防火墙需放开38080的udp协议。
+
+### 1.9 HTTP(S)反向代理
+
+proxy不仅支持在其他软件里面通过设置代理的方式，为其他软件提供代理服务，而且支持直接把请求的网站域名解析到proxy监听的ip上，然后proxy监听80和443端口，那么proxy就会自动为你代理访问需要访问的HTTP(S)网站。
+
+使用方式:
+在"最后一级proxy代理"的机器上，因为proxy要伪装成所有网站，网站默认的端口HTTP是80，HTTPS是443，让proxy监听80和443端口即可.参数-p多个地址用逗号分割。
+`proxy http -t tcp -p :80,:443`
+
+这个命令就在机器上启动了一个proxy代理，同时监听80和443端口，既可以当作普通的代理使用，也可以直接把需要代理的域名解析到这个机器的IP上。
+
+如果有上级代理那么参照上面教程设置上级即可，使用方式完全一样。
+`proxy http -t tcp -p :80,:443 -T tls -P "2.2.2.2:33080" -C proxy.crt -K proxy.key`
+
+注意:
+proxy所在的服务器的DNS解析结果不能受到自定义的解析影响，不然就死循环了，proxy代理最好指定`--dns-address 8.8.8.8`参数。
+
+### 1.10 HTTP(S)透明代理
+
+该模式需要具有一定的网络基础，相关概念不懂的请自行搜索解决。
+假设proxy现在在路由器上运行，启动命令如下:
+`proxy http -t tcp -p :33080 -T tls -P "2.2.2.2:33090" -C proxy.crt -K proxy.key`
+
+然后添加iptables规则，下面是参考规则:
+
+```shell
+#上级proxy服务端服务器IP地址:
+proxy_server_ip=2.2.2.2
+
+#路由器运行proxy监听的端口:
+proxy_local_port=33080
+
+#下面的就不用修改了
+#create a new chain named PROXY
+iptables -t nat -N PROXY
+
+# Ignore your PROXY server's addresses
+# It's very IMPORTANT， just be careful。
+
+iptables -t nat -A PROXY -d $proxy_server_ip -j RETURN
+
+# Ignore LANs IP address
+iptables -t nat -A PROXY -d 0.0.0.0/8 -j RETURN
+iptables -t nat -A PROXY -d 10.0.0.0/8 -j RETURN
+iptables -t nat -A PROXY -d 127.0.0.0/8 -j RETURN
+iptables -t nat -A PROXY -d 169.254.0.0/16 -j RETURN
+iptables -t nat -A PROXY -d 172.16.0.0/12 -j RETURN
+iptables -t nat -A PROXY -d 192.168.0.0/16 -j RETURN
+iptables -t nat -A PROXY -d 224.0.0.0/4 -j RETURN
+iptables -t nat -A PROXY -d 240.0.0.0/4 -j RETURN
+
+# Anything to port 80 443 should be redirected to PROXY's local port
+iptables -t nat -A PROXY -p tcp --dport 80 -j REDIRECT --to-ports $proxy_local_port
+iptables -t nat -A PROXY -p tcp --dport 443 -j REDIRECT --to-ports $proxy_local_port
+
+# Apply the rules to nat client
+iptables -t nat -A PREROUTING -p tcp -j PROXY
+# Apply the rules to localhost
+iptables -t nat -A OUTPUT -p tcp -j PROXY
+```
+
+- 清空整个链 iptables -F 链名比如iptables -t nat -F PROXY
+- 删除指定的用户自定义链 iptables -X 链名 比如 iptables -t nat -X PROXY
+- 从所选链中删除规则 iptables -D 链名 规则详情 比如 iptables -t nat -D PROXY -d 223.223.192.0/255.255.240.0 -j RETURN
+
+### 1.11 自定义DNS
+
+--dns-address和--dns-ttl参数，用于自己指定proxy访问域名的时候使用的dns（--dns-address）
+以及解析结果缓存时间（--dns-ttl）秒数，避免系统dns对proxy的干扰，另外缓存功能还能减少dns解析时间提高访问速度。
+比如：
+`proxy http -p ":33080" --dns-address "8.8.8.8:53" --dns-ttl 300`
+
+`--dns-address` 支持设置多个dns地址，负载均衡，英文半角逗号分割。比如：--dns-address "1.1.1.1:53,8.8.8.8:53"
+
+还可以用参数`--dns-interface`指定dns解析使用的网卡，比如：`--dns-interface eth0`，dns解析就会走eth0网卡，此参数必须设置`--dns-address`才有效。
+
+### 1.12 自定义加密
+
+proxy的http(s)代理在tcp之上可以通过tls标准加密以及kcp协议加密tcp数据，除此之外还支持在tls和kcp之后进行自定义
+加密，也就是说自定义加密和tls|kcp是可以联合使用的，内部采用AES256加密，使用的时候只需要自己定义一个密码即可，
+加密分为两个部分，一部分是本地(-z)是否加密解密，一部分是与上级(-Z)传输是否加密解密。
+自定义加密要求两端都是proxy才可以，下面分别用二级，三级为例:
+
+二级实例
+
+一级vps(ip:2.2.2.2)上执行:
+`proxy http -t tcp -z demo_password -p :7777`
+本地二级执行:
+`proxy http -T tcp -P 2.2.2.2:777 -Z demo_password -t tcp -p :8080`
+这样通过本地代理8080访问网站的时候就是通过与上级加密传输访问目标网站。
+
+三级实例
+
+一级vps(ip:2.2.2.2)上执行:
+`proxy http -t tcp -z demo_password -p :7777`
+二级vps(ip:3.3.3.3)上执行:
+`proxy http -T tcp -P 2.2.2.2:7777 -Z demo_password -t tcp -z other_password -p :8888`
+本地三级执行:
+`proxy http -T tcp -P 3.3.3.3:8888 -Z other_password -t tcp -p :8080`
+这样通过本地代理8080访问网站的时候就是通过与上级加密传输访问目标网站。
+
+### 1.13 压缩传输
+
+proxy的http(s)代理在tcp之上可以通过tls标准加密以及kcp协议加密tcp数据，在自定义加密之前还可以对数据进行压缩，
+也就是说压缩功能和自定义加密和tls|kcp是可以联合使用的，压缩分为两个部分，一部分是本地(-m)是否压缩传输，
+一部分是与上级(-M)传输是否压缩。
+压缩要求两端都是proxy才可以，压缩也在一定程度上保护了(加密)数据，下面分别用二级，三级为例:
+
+二级实例
+
+一级vps(ip:2.2.2.2)上执行:
+`proxy http -t tcp -m -p :7777`
+本地二级执行:
+`proxy http -T tcp -P 2.2.2.2:777 -M -t tcp -p :8080`
+这样通过本地代理8080访问网站的时候就是通过与上级压缩传输访问目标网站。
+
+三级实例
+
+一级vps(ip:2.2.2.2)上执行:
+`proxy http -t tcp -m -p :7777`
+二级vps(ip:3.3.3.3)上执行:
+`proxy http -T tcp -P 2.2.2.2:7777 -M -t tcp -m -p :8888`
+本地三级执行:
+`proxy http -T tcp -P 3.3.3.3:8888 -M -t tcp -p :8080`
+这样通过本地代理8080访问网站的时候就是通过与上级压缩传输访问目标网站。
+
+### 1.14 负载均衡
+
+HTTP(S)代理支持上级负载均衡，多个上级重复-P参数即可。
+
+`proxy http --lb-method=hash -T tcp -P 1.1.1.1:33080 -P 2.1.1.1:33080 -P 3.1.1.1:33080`
+
+### 1.14.1 设置重试间隔和超时时间
+
+`proxy http --lb-method=leastconn --lb-retrytime 300 --lb-timeout 300 -T tcp -P 1.1.1.1:33080 -P 2.1.1.1:33080 -P 3.1.1.1:33080 -t tcp -p :33080`
+
+### 1.14.2 设置权重
+
+`proxy http --lb-method=weight -T tcp -P 1.1.1.1:33080?w=1 -P 2.1.1.1:33080?w=2 -P 3.1.1.1:33080?w=1 -t tcp -p :33080`
+
+### 1.14.3 使用目标地址选择上级
+
+`proxy http --lb-hashtarget --lb-method=hash -T tcp -P 1.1.1.1:33080 -P 2.1.1.1:33080 -P 3.1.1.1:33080 -t tcp -p :33080`
+
+### 1.15 限速
+
+限速100K，通过`-l`参数即可指定，比如:100K 2000K 1M . 0意味着无限制。
+
+`proxy http -t tcp -p 2.2.2.2:33080 -l 100K`
+
+### 1.16 指定出口IP
+
+`--bind-listen`参数，就可以开启客户端用`入口IP`连接过来的，就用`入口IP`作为`出口IP`访问目标网站的功能。如果绑定了不正确的IP会导致代理不能工作。
+
+普通多IP用法：
+
+`proxy http -t tcp -p :33080 --bind-listen`
+
+上面的写法适合本机有大量IP，不想一个一个单独写，比如本机有IP`3.3.3.3`,当客户端使用`3.3.3.3`连接代理，那么`3.3.3.3`就会作为客户端的出口IP， 这里的`3.3.3.3`就是`入口IP`和`出口IP`
+，你会发现`入口IP`和`出口IP`是一样的，`--bind-listen`这种模式人为不能干预`入口IP`和`出口IP`。
+
+单独用法：
+
+本机有IP：`5.5.5.5`，开一个代理端口`6666`，凡是通过`5.5.5.5:6666`端口进来的，都使用`5.5.5.5`作为出口IP。
+
+命令如下：
+
+`proxy http -t tcp -p 5.5.5.5:6666 --bind-listen`
+
+#### 自由指定出口IP
+
+上面的`--bind-listen`参数虽然可以指定出口IP，但是`入口IP`和`出口IP`不能人为干预。如果想入口IP和出口IP不一样， 可以使用`--bind-ip`参数，格式：`IP:端口`，比如： `1.1.1.1:8080`
+，`[2000:0:0:0:0:0:0:1]:8080`。 多个绑定需求，可以重复`--bind-ip`参数即可。
+
+比如本机有IP`5.5.5.5`,`6.6.6.6`，监听了`8888`和`7777`两个端口，命令如下：
+
+`proxy http -t tcp -p :8888,:7777 --bind-ip 5.5.5.5:7777 --bind-ip 6.6.6.6:8888`
+
+那么客户端访问`7777`端口，出口IP就是`5.5.5.5`，访问`8888`端口，出口IP就是`6.6.6.6`，如果同时设置了`--bind-ip`和`--bind-listen`,`--bind-ip`的优先级更高。
+
+另外，`--bind-ip`参数的`IP`部分，支持指定`网卡名称`，`通配符`，还能指定多个，详细说明如下：
+
+- 指定网卡名称，比如：`--bind-ip eth0:7777`，那么客户端访问`7777`端口，出口IP就是eth0网卡的IP。
+- 网卡名称支持通配符，比如：`--bind-ip eth0.*:7777`，那么客户端访问`7777`端口，出口IP就是`eth0.`开头网卡的IP中随机选择的一个。
+- IP支持通配符，比如：`--bind-ip 192.168.?.*:7777`，那么客户端访问`7777`端口，出口IP就是机器所有IP中，匹配`192.168.?.*`的IP中随机选择的一个。
+- 还可以是网卡名称和IP的多个组合，多个使用半角逗号分割，比如：`--bind-ip pppoe??,192.168.?.*:7777`，那么客户端访问`7777`端口，出口IP就是机器网卡名称匹配`pppoe??`
+  和机器所有IP中匹配`192.168.?.*`的IP中随机选择的一个。
+- 通配符`*`代表0至任意多个字符，`?`代表1个字符。
+- 如果网卡IP发生变化，也会实时生效。
+- 可以通过`--bind-refresh`参数，指定刷新本地网卡信息的间隔，默认`5`，单位秒。
+
+### 1.17 证书参数使用base64数据
+
+默认情况下-C，-K参数是crt证书和key文件的路径，
+
+如果是base64://开头，那么就认为后面的数据是base64编码的，会解码后使用。
+
+### 1.18 智能模式
+
+智能模式设置，可以是intelligent|direct|parent三者之一。
+默认是:parent。
+每个值的含义如下:
+`--intelligent=direct`，不在blocked里面的目标都直连。
+`--intelligent=parent`，不在direct里面的目标都走上级。
+`--intelligent=intelligent`，blocked和direct里面都没有的目标，智能判断是否使用上级访问目标。
+
+### 1.19 查看帮助
+
+`proxy help http`
+
+## 2.TCP代理
+
+### 2.1 普通一级TCP代理
+
+本地执行:
+`proxy tcp -p ":33080" -T tcp -P "192.168.22.33:22"`
+那么访问本地33080端口就是访问192.168.22.33的22端口。
+
+`-p`参数支持的写法：
+
+```text
+  -p ":8081"  监听8081
+  -p ":8081,:8082"  监听8081和8082
+  -p ":8081,:8082,:9000-9999" 监听8081和8082以及9000,9001至9999，共1002个端口
+```
+
+如果本地监听端口数量大于1，那么将会连接与本地端口一致的对应上级端口，忽略`-P`里面的端口。
+
+如果需要所有端口进来的连接，都连接到上级指定端口，可以加上参数`--lock-port`。
+
+比如：
+
+`proxy tcp -p ":33080-33085" -T tcp -P "192.168.22.33:0"`
+
+那么`33080`端口进来的连接，将会连接192.168.22.33的`33080`端口，其它端口以此类推，本地和上级端口一致，此时参数`-P`里面的端口用`0`。
+
+如果想无论是`33080`，`33081`等端口进来的连接都连接到192.168.22.33的`22`端口，可以加上参数`--lock-port`
+
+`proxy tcp -p ":33080-33085" -T tcp -P "192.168.22.33:22" --lock-port`
+
+### 2.2 普通二级TCP代理
+
+VPS(IP:22.22.22.33)执行:
+`proxy tcp -p ":33080" -T tcp -P "127.0.0.1:8080"`
+本地执行:
+`proxy tcp -p ":23080" -T tcp -P "22.22.22.33:33080"`
+那么访问本地23080端口就是访问22.22.22.33的8080端口。
+
+### 2.3 普通三级TCP代理
+
+一级TCP代理VPS_01，IP:22.22.22.22
+`proxy tcp -p ":38080" -T tcp -P "66.66.66.66:8080"`
+二级TCP代理VPS_02，IP:33.33.33.33
+`proxy tcp -p ":28080" -T tcp -P "22.22.22.22:38080"`
+三级TCP代理(本地)
+`proxy tcp -p ":8080" -T tcp -P "33.33.33.33:28080"`
+那么访问本地8080端口就是通过加密TCP隧道访问66.66.66.66的8080端口。
+
+### 2.4 加密二级TCP代理
+
+VPS(IP:22.22.22.33)执行:
+`proxy tcp -t tls -p ":33080" -T tcp -P "127.0.0.1:8080" -C proxy.crt -K proxy.key`
+本地执行:
+`proxy tcp -p ":23080" -T tls -P "22.22.22.33:33080" -C proxy.crt -K proxy.key`
+那么访问本地23080端口就是通过加密TCP隧道访问22.22.22.33的8080端口。
+
+### 2.5 加密三级TCP代理
+
+一级TCP代理VPS_01，IP:22.22.22.22
+`proxy tcp -t tls -p ":38080" -T tcp -P "66.66.66.66:8080" -C proxy.crt -K proxy.key`
+二级TCP代理VPS_02，IP:33.33.33.33
+`proxy tcp -t tls -p ":28080" -T tls -P "22.22.22.22:38080" -C proxy.crt -K proxy.key`
+三级TCP代理(本地)
+`proxy tcp -p ":8080" -T tls -P "33.33.33.33:28080" -C proxy.crt -K proxy.key`
+那么访问本地8080端口就是通过加密TCP隧道访问66.66.66.66的8080端口。
+
+### 2.6 通过代理连接上级
+
+有时候proxy所在的网络不能直接访问外网，需要通过一个https或者socks5代理才能上网，那么这个时候
+-J参数就可以帮助你让proxy的tcp端口映射的时候通过https或者socks5代理去连接上级-P，将外部端口映射到本地。
+-J参数格式如下:
+
+https代理写法:
+代理需要认证，用户名:username 密码:password
+https://username:password@host:port
+代理不需要认证
+https://host:port
+
+socks5代理写法:
+代理需要认证，用户名:username 密码:password
+socks5://username:password@host:port
+代理不需要认证
+socks5://host:port
+
+host:代理的IP或者域名
+port:代理的端口
+
+### 2.7 指定出口IP
+
+当TCP代理当上级类型（参数：-T）是tcp当时候，支持指定`出口IP`。`--bind-listen`参数，就可以开启客户端用`入口IP`连接过来的，就用`入口IP`作为`出口IP`
+访问目标网站的功能。如果绑定了不正确的IP会导致代理不能工作。
+
+普通多IP用法：
+
+`proxy tcp -t tcp -p :33080 --bind-listen -T tcp -P 2.2.2.2:3322`
+
+上面的写法适合本机有大量IP，不想一个一个单独写，比如本机有IP`3.3.3.3`,当客户端使用`3.3.3.3`连接代理，那么`3.3.3.3`就会作为客户端的出口IP， 这里的`3.3.3.3`就是`入口IP`和`出口IP`
+，你会发现`入口IP`和`出口IP`是一样的，`--bind-listen`这种模式人为不能干预`入口IP`和`出口IP`。
+
+单独用法：
+
+本机有IP：`5.5.5.5`，开一个代理端口`6666`，凡是通过`5.5.5.5:6666`端口进来的，都使用`5.5.5.5`作为出口IP。
+
+命令如下：
+
+`proxy tcp -t tcp -p 5.5.5.5:6666 --bind-listen -T tcp -P 2.2.2.2:3322`
+
+#### 自由指定出口IP
+
+上面的`--bind-listen`参数虽然可以指定出口IP，但是`入口IP`和`出口IP`不能人为干预。如果想入口IP和出口IP不一样， 可以使用`--bind-ip`参数，格式：`IP:端口`，比如： `1.1.1.1:8080`
+，`[2000:0:0:0:0:0:0:1]:8080`。 多个绑定需求，可以重复`--bind-ip`参数即可。
+
+比如本机有IP`5.5.5.5`,`6.6.6.6`，监听了`8888`和`7777`两个端口，命令如下：
+
+`proxy tcp -t tcp -p :8888,:7777 --bind-ip 5.5.5.5:7777 --bind-ip 6.6.6.6:8888 -T tcp -P 2.2.2.2:3322`
+
+那么客户端访问`7777`端口，出口IP就是`5.5.5.5`，访问`8888`端口，出口IP就是`6.6.6.6`，如果同时设置了`--bind-ip`和`--bind-listen`,`--bind-ip`的优先级更高。
+
+另外，`--bind-ip`参数的`IP`部分，支持指定`网卡名称`，`通配符`，还能指定多个，详细说明如下：
+
+- 指定网卡名称，比如：`--bind-ip eth0:7777`，那么客户端访问`7777`端口，出口IP就是eth0网卡的IP。
+- 网卡名称支持通配符，比如：`--bind-ip eth0.*:7777`，那么客户端访问`7777`端口，出口IP就是`eth0.`开头网卡的IP中随机选择的一个。
+- IP支持通配符，比如：`--bind-ip 192.168.?.*:7777`，那么客户端访问`7777`端口，出口IP就是机器所有IP中，匹配`192.168.?.*`的IP中随机选择的一个。
+- 还可以是网卡名称和IP的多个组合，多个使用半角逗号分割，比如：`--bind-ip pppoe??,192.168.?.*:7777`，那么客户端访问`7777`端口，出口IP就是机器网卡名称匹配`pppoe??`
+  和机器所有IP中匹配`192.168.?.*`的IP中随机选择的一个。
+- 通配符`*`代表0至任意多个字符，`?`代表1个字符。
+- 如果网卡IP发生变化，也会实时生效。
+- 可以通过`--bind-refresh`参数，指定刷新本地网卡信息的间隔，默认`5`，单位秒。
+
+### 2.8 限速，限制连接数
+
+- **限制连接数**
+  参数`--max-conns`可以限制每个端口的最大连接数。
+  比如限制每个端口最多1000个连接数：
+  `proxy tcp -p ":33080" -T tcp -P "192.168.22.33:22" --max-conns 1000`
+- **限制tcp连接速率**
+  参数`--rate-limit`可以限制每个tcp连接的速率。
+  比如限制每个tcp连接速率为100k/s：
+  `proxy tcp -p ":33080" -T tcp -P "192.168.22.33:22" --rate-limit 100k`
+- **限制客户端IP总速率**
+  参数`--ip-rate`可以IP维度，限制每个客户端IP的总速率。
+  比如限制每个客户端IP总速率为1M/s：
+  `proxy tcp -p ":33080" -T tcp -P "192.168.22.33:22" --ip-rate 1M`
+- **限制端口总速率**
+  参数`--port-rate`可以在`服务IP:端口`维度，限制每个服务端口总速率。
+  比如限制每个端口总速率为10M/s：
+  `proxy tcp -p ":33080" -T tcp -P "192.168.22.33:22" --port-rate 10M`
+- **联合限速**
+  `--rate-limit`和（`--ip-rate`或`--port-rate`）可以同时使用。既限制总速率，也限制单个tcp速率。
+
+### 2.9 压缩传输
+
+`--c`控制本地和客户端之间是否压缩传输，默认false；`--C`控制本地和上级之间是否压缩传输，默认false。
+
+示例：
+
+VPS(IP:22.22.22.33)执行:
+`proxy tcp -t tcp --c -p ":33080" -T tcp -P "127.0.0.1:8080"`
+本地执行:
+`proxy tcp -t tcp -p ":23080" -T tcp -P "22.22.22.33:33080" --C`
+
+### 2.10 查看帮助
+
+`proxy help tcp`
+
+## 3.UDP代理
+
+### 3.1.普通一级UDP代理
+
+本地执行:
+`proxy udp -p ":5353" -T udp -P "8.8.8.8:53"`
+那么访问本地UDP:5353端口就是访问8.8.8.8的UDP:53端口。
+
+`-p`参数支持的写法：
+
+```text
+  -p ":8081"  监听8081
+  -p ":8081,:8082"  监听8081和8082
+  -p ":8081,:8082,:9000-9999" 监听8081和8082以及9000,9001至9999，共1002个端口
+```
+
+如果本地监听端口数量大于1，那么将会连接与本地端口一致的对应上级端口，忽略`-P`里面的端口。
+
+如果需要所有端口进来的连接，都连接到上级指定端口，可以加上参数`--lock-port`。
+
+比如：
+
+`proxy udp -p ":33080-33085" -T udp -P "192.168.22.33:0"`
+
+那么`33080`端口进来的连接，将会连接192.168.22.33的`33080`端口，其它端口以此类推，本地和上级端口一致，此时参数`-P`里面的端口用`0`。
+
+如果想无论是`33080`，`33081`等端口进来的连接都连接到192.168.22.33的`2222`端口，可以加上参数`--lock-port`
+
+`proxy udp -p ":33080-33085" -T udp -P "192.168.22.33:2222" --lock-port`
+
+### 3.2.普通二级UDP代理
+
+VPS(IP:22.22.22.33)执行:
+`proxy tcp -p ":33080" -T udp -P "8.8.8.8:53"`
+本地执行:
+`proxy udp -p ":5353" -T tcp -P "22.22.22.33:33080"`
+那么访问本地UDP:5353端口就是通过TCP隧道，通过VPS访问8.8.8.8的UDP:53端口。
+
+### 3.3.普通三级UDP代理
+
+一级TCP代理VPS_01，IP:22.22.22.22
+`proxy tcp -p ":38080" -T udp -P "8.8.8.8:53"`
+二级TCP代理VPS_02，IP:33.33.33.33
+`proxy tcp -p ":28080" -T tcp -P "22.22.22.22:38080"`
+三级TCP代理(本地)
+`proxy udp -p ":5353" -T tcp -P "33.33.33.33:28080"`
+那么访问本地5353端口就是通过TCP隧道，通过VPS访问8.8.8.8的53端口。
+
+### 3.4.加密二级UDP代理
+
+VPS(IP:22.22.22.33)执行:
+`proxy tcp -t tls -p ":33080" -T udp -P "8.8.8.8:53" -C proxy.crt -K proxy.key`
+本地执行:
+`proxy udp -p ":5353" -T tls -P "22.22.22.33:33080" -C proxy.crt -K proxy.key`
+那么访问本地UDP:5353端口就是通过加密TCP隧道，通过VPS访问8.8.8.8的UDP:53端口。
+
+### 3.5.加密三级UDP代理
+
+一级TCP代理VPS_01，IP:22.22.22.22
+`proxy tcp -t tls -p ":38080" -T udp -P "8.8.8.8:53" -C proxy.crt -K proxy.key`
+二级TCP代理VPS_02，IP:33.33.33.33
+`proxy tcp -t tls -p ":28080" -T tls -P "22.22.22.22:38080" -C proxy.crt -K proxy.key`
+三级TCP代理(本地)
+`proxy udp -p ":5353" -T tls -P "33.33.33.33:28080" -C proxy.crt -K proxy.key`
+那么访问本地5353端口就是通过加密TCP隧道，通过VPS_01访问8.8.8.8的53端口。
+
+### 3.6 指定出口IP
+
+当UDP代理当上级类型（参数：-T）是udp当时候，支持指定`出口IP`。使用`--bind-listen`参数，就可以开启客户端用`入口IP`连接过来的，就用`入口IP`作为`出口IP`
+访问目标的功能。如果绑定了不正确的IP会导致代理不能工作。
+
+`proxy udp -p ":33080" -T udp -P "192.168.22.33:2222" -B`
+
+### 3.7 查看帮助
+
+`proxy help udp`
+
+## 4.内网穿透
+
+### 4.1、原理说明
+
+内网穿透，分为两个版本，“多链接版本”和“多路复用版本”，一般像web服务这种不是长时间连接的服务建议用“多链接版本”，如果是要保持长时间连接建议使用“多路复用版本”。
+
+1. 多链接版本，对应的子命令是tserver，tclient，tbridge。
+1. 多路复用版本，对应的子命令是server，client，bridge。
+1. 多链接版本和多路复用版本的参数和使用方式完全一样。
+1. 多路复用版本的server，client可以开启压缩传输，参数是--c。
+1. server，client要么都开启压缩，要么都不开启，不能只开一个。
+
+下面的教程以“多路复用版本”为例子，说明使用方法。
+内网穿透由三部分组成:client端，server端，bridge端；client和server主动连接bridge端进行桥接。
+
+### 4.2、TCP普通用法
+
+背景:
+
+- 公司机器A提供了web服务80端口
+- 有VPS一个，公网IP:22.22.22.22
+
+需求:
+在家里能够通过访问VPS的28080端口访问到公司机器A的80端口
+
+步骤:
+
+1. 在vps上执行
+   `proxy bridge -p ":33080" -C proxy.crt -K proxy.key`
+   `proxy server -r ":28080@:80" -P "127.0.0.1:33080" -C proxy.crt -K proxy.key`
+
+1. 在公司机器A上面执行
+   `proxy client -P "22.22.22.22:33080" -C proxy.crt -K proxy.key`
+
+1. 完成
+
+### 4.3、微信接口本地开发
+
+背景:
+
+- 自己的笔记本提供了nginx服务80端口
+- 有VPS一个，公网IP:22.22.22.22
+
+需求:
+在微信的开发帐号的网页回调接口配置里面填写地址:http://22.22.22.22/calback.php
+然后就可以访问到笔记本的80端口下面的calback.php，如果需要绑定域名，可以用自己的域名
+比如:wx-dev.xxx.com解析到22.22.22.22
+
+<!-- README_TRUNCATED -->
