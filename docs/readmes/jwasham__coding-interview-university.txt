@@ -1,615 +1,797 @@
-# Coding Interview University
+# 编程面试大学
 
-> I originally created this as a short to-do list of study topics for becoming a software engineer,
-> but it grew to the large list you see today. After going through this study plan, [I got hired
-> as a Software Development Engineer at Amazon](https://startupnextdoor.com/ive-been-acquired-by-amazon/?src=ciu)!
-> You probably won't have to study as much as I did. Anyway, everything you need is here.
+> 原先我为了成为一个软件工程师而建立这份简单的学习主题清单， 但这份清单随着时间的推移而膨胀成今天这样。在做完这份清单上的每个目标后，[我成为了 Amazon 的软件开发工程师](https://startupnextdoor.com/ive-been-acquired-by-amazon/?src=ciu)! 你或许不需要像我一样学习这么多。但是，让你成为一位称职工程师所需要的知识都在这里了。
 >
-> I studied about 8-12 hours a day, for several months. This is my story: [Why I studied full-time for 8 months for a Google interview](https://medium.freecodecamp.org/why-i-studied-full-time-for-8-months-for-a-google-interview-cc662ce9bb13)
+>我每天自学8~12小时，这样持续了好几个月。这是我的故事：[为什么我为了 Google 面试而自学了8个月](https://medium.freecodecamp.org/why-i-studied-full-time-for-8-months-for-a-google-interview-cc662ce9bb13)。
 >
-> **Please Note:** You won't need to study as much as I did. I wasted a lot of time on things I didn't need to know. More info about that is below. I'll help you get there without wasting your precious time.
+> **请注意:** 你不需要像我一样那么努力学习。我在一些不必要的事情上浪费了很多时间。关于这个问题下面有更多信息。我会帮助你节省宝贵的时间，让你达到目标。
+> 在这份清单内的主题会让你拥有足够的知识去面对几乎每家软件公司的技术面试，包括科技巨头：Amazon、Facebook、Google，以及 Microsoft。
 >
-> The items listed here will prepare you well for a technical interview at just about any software company,
-> including the giants: Amazon, Facebook, Google, and Microsoft.
->
-> *Best of luck to you!*
+> **祝你好运!**
 
-Translations:
+## 这是？
 
-- [Bahasa Indonesia](translations/README-id.md)
-- [Bulgarian](translations/README-bg.md)
-- [Español](translations/README-es.md)
-- [German](translations/README-de.md)
-- [Japanese (日本語)](translations/README-ja.md)
-- [Marathi](translations/README-mr.md)
-- [Polish](translations/README-pl.md)
-- [Português Brasileiro](translations/README-ptbr.md)
-- [Russian](translations/README-ru.md)
-- [Tiếng Việt - Vietnamese](translations/README-vi.md)
-- [Urdu - اردو](translations/README-ur.md)
-- [Uzbek](translations/README-uz.md)
-- [বাংলা - Bangla](translations/README-bn.md)
-- [ខ្មែរ - Khmer](translations/README-kh.md)
-- [简体中文](translations/README-cn.md)
-- [繁體中文](translations/README-tw.md)
+这是我为成为一家大公司的软件工程师制定的多月学习计划。
 
-Translations in progress:
+**要求:**
+* 一点编程经验（变量、循环、方法/函数等）
+* 耐心
+* 时间
 
-- [Afrikaans](https://github.com/jwasham/coding-interview-university/issues/1164)
-- [Arabic](https://github.com/jwasham/coding-interview-university/issues/98)
-- [French](https://github.com/jwasham/coding-interview-university/issues/89)
-- [Greek](https://github.com/jwasham/coding-interview-university/issues/166)
-- [Italian](https://github.com/jwasham/coding-interview-university/issues/1030)
-- [Korean(한국어)](https://github.com/jwasham/coding-interview-university/issues/118)
-- [Malayalam](https://github.com/jwasham/coding-interview-university/issues/719)
-- [Persian - Farsi](https://github.com/jwasham/coding-interview-university/issues/186)
-- [Telugu](https://github.com/jwasham/coding-interview-university/issues/117)
-- [Thai](https://github.com/jwasham/coding-interview-university/issues/156)
-- [Turkish](https://github.com/jwasham/coding-interview-university/issues/2005)
-- [Українська](https://github.com/jwasham/coding-interview-university/issues/106)
-- [עברית](https://github.com/jwasham/coding-interview-university/issues/82)
-- [हिन्दी](https://github.com/jwasham/coding-interview-university/issues/81)
+注意，这是一份关于 **软件工程** 的学习计划，而不是前端工程或全栈开发。
+这些职业路径有很多详细的路线图和课程资料可以在其他地方找到（请参阅 https://roadmap.sh/ 获取更多信息）。
 
-## What is it?
-
-This is my multi-month study plan for becoming a software engineer for a large company.
-
-**Required:**
-* A little experience with coding (variables, loops, methods/functions, etc)
-* Patience
-* Time
-
-Note this is a study plan for **software engineering**, not frontend engineering or full-stack development. There are really
-super roadmaps and coursework for those career paths elsewhere (see https://roadmap.sh/ for more info).
-
-There is a lot to learn in a university Computer Science program, but only knowing about 75% is good enough for an interview, so that's what I cover here.
-For a complete CS self-taught program, the resources for my study plan have been included in Kamran Ahmed's Computer Science Roadmap: https://roadmap.sh/computer-science
+在大学计算机科学专业中，有很多知识需要学习，但是只掌握大约75%的内容就足够应对面试了，这也是我在这里涵盖的内容。
+如果你想进行完整的自学计算机科学项目，可以参考Kamran Ahmed的计算机科学路线图：https://roadmap.sh/computer-science
 
 ---
 
-## Table of Contents
+## 目录
 
-### The Study Plan
+### 学习计划
 
-- [What is it?](#what-is-it)
-- [Why use it?](#why-use-it)
-- [How to use it](#how-to-use-it)
-- [Don't feel you aren't smart enough](#dont-feel-you-arent-smart-enough)
-- [A Note About Video Resources](#a-note-about-video-resources)
-- [Choose a Programming Language](#choose-a-programming-language)
-- [Books for Data Structures and Algorithms](#books-for-data-structures-and-algorithms)
-- [Interview Prep Books](#interview-prep-books)
-- [Don't Make My Mistakes](#dont-make-my-mistakes)
-- [What you Won't See Covered](#what-you-wont-see-covered)
-- [The Daily Plan](#the-daily-plan)
-- [Coding Question Practice](#coding-question-practice)
-- [Coding Problems](#coding-problems)
+- [这是？](#这是)
+- [为何要用到它？](#为何要用到它)
+- [如何使用它](#如何使用它)
+- [不要觉得自己不够聪明](#不要觉得自己不够聪明)
+- [相关视频资源](#相关视频资源)
+- [选择编程语言](#选择编程语言)
+- [数据结构和算法的书籍](#数据结构和算法的书籍)
+- [面试准备书籍](#面试准备书籍)
+- [不要犯我的错误](#不要犯我的错误)
+- [没有包含的内容](#没有包含的内容)
+- [日常计划](#日常计划)
+- [编程问题练习](#编程问题练习)
+- [编程问题](#编程问题)
 
-### Topics of Study
+### 学习的主题
 
-- [Algorithmic complexity / Big-O / Asymptotic analysis](#algorithmic-complexity--big-o--asymptotic-analysis)
-- [Data Structures](#data-structures)
-    - [Arrays](#arrays)
-    - [Linked Lists](#linked-lists)
-    - [Stack](#stack)
-    - [Queue](#queue)
-    - [Hash table](#hash-table)
-- [More Knowledge](#more-knowledge)
-    - [Binary search](#binary-search)
-    - [Bitwise operations](#bitwise-operations)
-- [Trees](#trees)
-    - [Trees - Intro](#trees---intro)
-    - [Binary search trees: BSTs](#binary-search-trees-bsts)
-    - [Heap / Priority Queue / Binary Heap](#heap--priority-queue--binary-heap)
-    - balanced search trees (general concept, not details)
-    - traversals: preorder, inorder, postorder, BFS, DFS
-- [Sorting](#sorting)
-    - selection
-    - insertion
-    - heapsort
-    - quicksort
-    - mergesort
-- [Graphs](#graphs)
-    - directed
-    - undirected
-    - adjacency matrix
-    - adjacency list
-    - traversals: BFS, DFS
-- [Even More Knowledge](#even-more-knowledge)
-    - [Recursion](#recursion)
-    - [Dynamic Programming](#dynamic-programming)
-    - [Design Patterns](#design-patterns)
-    - [Combinatorics (n choose k) & Probability](#combinatorics-n-choose-k--probability)
-    - [NP, NP-Complete and Approximation Algorithms](#np-np-complete-and-approximation-algorithms)
-    - [How computers process a program](#how-computers-process-a-program)
-    - [Caches](#caches)
-    - [Processes and Threads](#processes-and-threads)
-    - [Testing](#testing)
-    - [String searching & manipulations](#string-searching--manipulations)
-    - [Tries](#tries)
-    - [Floating Point Numbers](#floating-point-numbers)
+- [算法复杂度 / Big-O / 渐进分析法](#算法复杂度--big-o--渐进分析法)
+- [数据结构](#数据结构)
+    - [数组（Arrays）](#数组arrays)
+    - [链表（Linked Lists）](#链表linked-lists)
+    - [堆栈（Stack）](#堆栈stack)
+    - [队列（Queue）](#队列queue)
+    - [哈希表（Hash table）](#哈希表hash-table)
+- [更多的知识](#更多的知识)
+    - [二分查找（Binary search）](#二分查找binary-search)
+    - [按位运算（Bitwise operations）](#按位运算bitwise-operations)
+- [树（Trees）](#树trees)
+    - [树-介绍](#树-介绍)
+    - [二叉查找树（Binary search trees）：BSTs](#二叉查找树binary-search-treesbsts)
+    - [堆（Heap） / 优先级队列（Priority Queue） / 二叉堆（Binary Heap）](#堆heap--优先级队列priority-queue--二叉堆binary-heap)
+    - 平衡搜索树 (总体概念，不涉及细节)
+    - 遍历：前序、中序、后序、BFS、DFS
+- [排序](#排序sorting)
+    - 选择排序（selection）
+    - 插入排序（insertion）
+    - 堆排序（heapsort）
+    - 快速排序（quicksort）
+    - 归并排序（merge sort）
+- [图（Graphs）](#图graphs)
+    - 有向图（directed）
+    - 无向图（undirected）
+    - 邻接矩阵（adjacency matrix）
+    - 邻接表（adjacency list）
+    - 遍历：广度优先(BFS), 深度优先(DFS)
+- [更多知识](#更多知识)
+    - [递归](#递归recursion)
+    - [动态规划](#动态规划dynamic-programming)
+    - [设计模式](#设计模式)
+    - [组合 & 概率](#组合combinatorics-n-中选-k-个--概率probability)
+    - [NP, NP-完全和近似算法](#np-np-完全和近似算法)
+    - [缓存](#缓存cache)
+    - [进程和线程](#进程processe和线程thread)
+    - [测试](#测试)
+    - [调度](#调度)
+    - [字符串搜索和操作](#字符串搜索和操作)
+    - [字典树（Tries）](#字典树tries)
+    - [浮点数](#浮点数)
     - [Unicode](#unicode)
-    - [Endianness](#endianness)
-    - [Networking](#networking)
-- [Final Review](#final-review)
+    - [字节顺序](#字节序Endianness)
+    - [网络](#网络视频)
+- [最终复习](#最终复习)
 
-### Getting the Job
+### 获得工作机会
 
-- [Update Your Resume](#update-your-resume)
-- [Interview Process & General Interview Prep](#interview-process--general-interview-prep)
-- [Be thinking of for when the interview comes](#be-thinking-of-for-when-the-interview-comes)
-- [Have questions for the interviewer](#have-questions-for-the-interviewer)
-- [Once You've Got The Job](#once-youve-got-the-job)
+- [更新你的简历](#更新你的简历)
+- [找工作](#找工作)
+- [面试流程与一般面试准备](#面试流程与一般面试准备)
+- [当面试来临的时候](#当面试来临的时候)
+- [问面试官的问题](#问面试官的问题)
+- [当你获得了梦想的职位](#当你获得了梦想的职位)
 
-**---------------- Everything below this point is optional ----------------**
+**---------------- 以下所有内容均为可选项 ----------------**
 
-### Optional Extra Topics & Resources
+### 可选的额外主题和资源
 
-- [Additional Books](#additional-books)
-- [System Design, Scalability, Data Handling](#system-design-scalability-data-handling) (if you have 4+ years experience)
-- [Additional Learning](#additional-learning)
-    - [Compilers](#compilers)
+- [额外书籍](#额外书籍)
+- [系统设计、可扩展性和数据处理](#系统设计、可扩展性和数据处理)
+- [附加学习](#附加学习)
+    - [编译器](#编译器)
     - [Emacs and vi(m)](#emacs-and-vim)
-    - [Unix command line tools](#unixlinux-command-line-tools)
-    - [Information theory](#information-theory-videos)
-    - [Parity & Hamming Code](#parity--hamming-code-videos)
-    - [Entropy](#entropy)
-    - [Cryptography](#cryptography)
-    - [Compression](#compression)
-    - [Computer Security](#computer-security)
-    - [Garbage collection](#garbage-collection)
-    - [Parallel Programming](#parallel-programming)
-    - [Messaging, Serialization, and Queueing Systems](#messaging-serialization-and-queueing-systems)
-    - [A*](#a)
-    - [Fast Fourier Transform](#fast-fourier-transform)
-    - [Bloom Filter](#bloom-filter)
+    - [Unix 命令行工具](#unix-命令行工具)
+    - [信息论](#信息论-视频)
+    - [奇偶校验位 & 汉明码 (视频)](#奇偶校验位--汉明码-视频)
+    - [系统熵值](#系统熵值Entropy)
+    - [密码学](#密码学)
+    - [压缩](#压缩)
+    - [计算机安全](#计算机安全)
+    - [垃圾回收](#垃圾回收)
+    - [并行编程](#并行编程)
+    - [消息传递，序列化和队列化的系统](#消息传递序列化和队列系统)
+    - [A*搜索算法](#a*搜索算法)
+    - [快速傅里叶变换](#快速傅里叶变换)
+    - [布隆过滤器](#布隆过滤器)
     - [HyperLogLog](#hyperloglog)
-    - [Locality-Sensitive Hashing](#locality-sensitive-hashing)
-    - [van Emde Boas Trees](#van-emde-boas-trees)
-    - [Augmented Data Structures](#augmented-data-structures)
-    - [Balanced search trees](#balanced-search-trees)
-        - AVL trees
-        - Splay trees
-        - Red/black trees
-        - 2-3 search trees
-        - 2-3-4 Trees (aka 2-4 trees)
-        - N-ary (K-ary, M-ary) trees
-        - B-Trees
-    - [k-D Trees](#k-d-trees)
-    - [Skip lists](#skip-lists)
-    - [Network Flows](#network-flows)
-    - [Disjoint Sets & Union Find](#disjoint-sets--union-find)
-    - [Math for Fast Processing](#math-for-fast-processing)
-    - [Treap](#treap)
-    - [Linear Programming](#linear-programming-videos)
-    - [Geometry, Convex hull](#geometry-convex-hull-videos)
-    - [Discrete math](#discrete-math)
-- [Additional Detail on Some Subjects](#additional-detail-on-some-subjects)
-- [Video Series](#video-series)
-- [Computer Science Courses](#computer-science-courses)
-- [Papers](#papers)
+    - [局部敏感哈希](#局部敏感哈希)
+    - [van Emde Boas 树](#van-emde-boas-树)
+    - [增强数据结构](#增强数据结构)
+    - [平衡查找树](#平衡查找树balanced-search-trees)
+        - AVL 树
+        - 伸缩树（Splay tree）
+        - 红黑树
+        - 2-3 查找树
+        - 2-3-4 树(也称 2-4 树)
+        - N-ary (K-ary, M-ary)树
+        - B 树
+    - [k-D 树](#k-d树)
+    - [跳表](#跳表)
+    - [网络流](#网络流)
+    - [不相交集 & 联合查找](#不相交集--联合查找)
+    - [快速处理的数学](#快速处理的数学)
+    - [树堆 (Treap)](#树堆-treap)
+    - [线性规划](#线性规划linear-programming视频)
+    - [几何：凸包（Geometry, Convex hull）](#几何凸包geometry-convex-hull视频)
+    - [离散数学](#离散数学)
+- [一些主题的额外内容](#一些主题的额外内容)
+- [视频系列](#视频系列)
+- [计算机科学课程](#计算机科学课程)
+- [论文](#论文)
 
 ---
 
-## Why use it?
+## 为何要用到它？
 
-If you want to work as a software engineer for a large company, these are the things you have to know.
+如果你想在一家大公司担任软件工程师，这些是你必须了解的事情。
 
-If you missed out on getting a degree in computer science, like I did, this will catch you up and save four years of your life.
+如果你错过了计算机科学的学位，就像我一样，这将帮助你迎头赶上，并节省四年的时间。
 
-When I started this project, I didn't know a stack from a heap, didn't know Big-O anything, or anything about trees, or how to
-traverse a graph. If I had to code a sorting algorithm, I can tell ya it would have been terrible.
-Every data structure I had ever used was built into the language, and I didn't know how they worked
-under the hood at all. I never had to manage memory unless a process I was running would give an "out of
-memory" error, and then I'd have to find a workaround. I used a few multidimensional arrays in my life and
-thousands of associative arrays, but I never created data structures from scratch.
+当我开始这个项目时，我对堆栈和堆没有任何了解，
+也不知道大O表示法或者关于树的任何东西，也不知道如何遍历图形。
+如果让我编写一个排序算法，相信我它会很糟糕。
+我曾经使用过的每种数据结构都是内置在语言中的，并且我完全不知道它们在底层是如何工作的。
+除非运行中的进程出现“内存不足”错误，否则我从来没有管理过内存，并且那时候就需要找到一种解决方法。
+在我的生活中，我使用过一些多维数组和成千上万个关联数组，但从未从头开始创建数据结构。
 
-It's a long plan. It may take you months. If you are familiar with a lot of this already it will take you a lot less time.
+这是一个漫长的计划，以至于花费了我数月的时间。若你早已熟悉大部分的知识，那么也许能节省大量的时间。
 
-**[⬆ back to top](#table-of-contents)**
+## 如何使用它
 
-## How to use it
+下面所有的东西都只是一个概述。因此，你需要由上而下逐一地去处理它。
 
-Everything below is an outline, and you should tackle the items in order from top to bottom.
+在学习过程中，我使用 GitHub 特殊语法的 Markdown 去检查计划的进展，包括使用包含任务进度的任务列表。
+- [更多关于 Github-flavored Markdown 的详情](https://guides.github.com/features/mastering-markdown/#GitHub-flavored-markdown)
 
-I'm using GitHub's special markdown flavor, including tasks lists to track progress.
-  - [More about GitHub-flavored markdown](https://guides.github.com/features/mastering-markdown/#GitHub-flavored-markdown)
+### 如果你不想使用 Git
 
-### If you don't want to use git
+在该页面上，单击顶部附近的 Code 按钮，然后单击“Download ZIP”。解压文件，就可以使用文本文件了。
 
-On this page, click the Code button near the top, then click "Download ZIP". Unzip the file and you can work with the text files.
+如果你打开一个代码编辑器，你会看到所有格式都很好。
 
-If you're open in a code editor that understands markdown, you'll see everything formatted nicely.
+### 如果你不介意 Git
 
-### If you're comfortable with git
+创建一个新的分支，这样你就可以检查类似这样的项目了，只需在方括号中放入一个x：[x]
 
-Create a new branch so you can check items like this, just put an x in the brackets: [x]
+1. 在 GitHub 上 Fork 该仓库： 点击 Fork 按钮，将 `https://github.com/jwasham/coding-interview-university` 仓库复制到你的 GitHub 账号中。
 
-1. ***Fork the GitHub repo:*** `https://github.com/jwasham/coding-interview-university` by clicking on the Fork button.
+2. 克隆项目到本地：
 
-1. Clone to your local repo:
-
-    ```bash
-    git clone https://github.com//coding-interview-university.git
+    ```
+    git clone git@github.com:/coding-interview-university.git
     cd coding-interview-university
-    git remote add upstream https://github.com/jwasham/coding-interview-university.git
-    git remote set-url --push upstream DISABLE  # so that you don't push your personal progress back to the original repo
+    git remote add upstream https://github.com/jwasham/coding-interview-university
+    git remote set-url --push upstream DISABLE  # 这样你就不会将个人进展推回到原始仓库了。
     ```
 
-1. Mark all boxes with X after you completed your changes:
+3. 在你完成了一些修改后，在框框中打 x：
 
-    ```bash
+    ```
     git commit -am "Marked personal progress"
-    git pull upstream main  # keep your fork up-to-date with changes from the original repo
+    git pull upstream main  # 将您的分支与原始仓库中的更改保持最新
 
     git push # just pushes to your fork
     ```
 
-**[⬆ back to top](#table-of-contents)**
+## 不要觉得自己不够聪明
 
-## Don't feel you aren't smart enough
+- 大多数成功的软件工程师都非常聪明，但他们都有一种觉得自己不够聪明的不安全感。
+- 下面的视频可以帮助你克服这种不安全感：
+    - [天才程序员的神话](https://www.youtube.com/watch?v=0SARbwvhupQ)
+    - [不要单打独斗：面对技术中的隐形怪物](https://www.youtube.com/watch?v=1i8ylq4j_EY)
 
-- Successful software engineers are smart, but many have an insecurity that they aren't smart enough.
-- The following videos may help you overcome this insecurity:
-    - [The myth of the Genius Programmer](https://www.youtube.com/watch?v=0SARbwvhupQ)
-    - [It's Dangerous to Go Alone: Battling the Invisible Monsters in Tech](https://www.youtube.com/watch?v=1i8ylq4j_EY)
+## 相关视频资源
 
-**[⬆ back to top](#table-of-contents)**
+部分视频只能通过在 Coursera 或者 Edx 课程上注册登录才能观看。
+这些视频被称为网络公开课程（MOOC）。有时候某些课程需要等待好几个月才能获取，这期间你无法观看这些课程的影片。
 
-## A Note About Video Resources
+很感谢你能帮我把网络公开课程的视频链接转换成公开的，可持续访问的视频源，
+比如 YouTube 视频，以代替那些在线课程的视频。
+此外，一些大学的讲座视频也是我所青睐的。
 
-Some videos are available only by enrolling in a Coursera or EdX class. These are called MOOCs.
-Sometimes the classes are not in session so you have to wait a couple of months, so you have no access.
+## 选择编程语言
 
-It would be great to replace the online course resources with free and always-available public sources,
-such as YouTube videos (preferably university lectures), so that you people can study these anytime,
-not just when a specific online course is in session.
+你需要为你做的编程面试选择一种编程语言，
+但你也需要找到一种可以用来学习计算机科学概念的语言。
 
-**[⬆ back to top](#table-of-contents)**
+最好是同一种语言，这样你只需精通其中一种。
 
-## Choose a Programming Language
+### 对于这个学习计划
 
-You'll need to choose a programming language for the coding interviews you do,
-but you'll also need to find a language that you can use to study computer science concepts.
+在这个学习计划中，我主要使用了两种编程语言：C和Python。
 
-Preferably the language would be the same, so that you only need to be proficient in one.
+* C: 非常底层。它允许你处理指针和内存的分配与释放，因此你能够深入理解数据结构和算法。
+    在像Python或Java这样的高级语言中，这些细节被隐藏起来。在日常工作中，这是很好的，
+    但当你学习这些底层数据结构时，感受它们与计算机硬件的联系也是非常有益的。
+    - C 语言无处不在。在你学习的过程中，你会在书籍、讲座、视频以及**任何地方**看到C语言的例子。
+    - [《C程序设计语言（第2版）》](https://www.amazon.com/Programming-Language-Brian-W-Kernighan/dp/0131103628)
+        - 这是一本简短的书，但它会让你很好地掌握C语言，只要稍微练习一下，
+            你很快就能熟练使用。理解C语言有助于你了解程序和内存是如何工作的。
+        - 你不需要深入研究这本书（甚至不用读完它）。只要阅读到你感觉舒服，并能写一些C语言的代码就可以了。
+        - [书中问题的答案](https://github.com/lekkas/c-algorithms)
+* Python: 现代且非常灵活，我学习它是因为它非常实用，同时在面试中也能让我写更少的代码。
 
-### For this Study Plan
+这是我的个人喜好，当然你可以根据自己的偏好来选择。
 
-When I did the study plan, I used 2 languages for most of it: C and Python
-
-* C: Very low level. Allows you to deal with pointers and memory allocation/deallocation, so you feel the data structures
-    and algorithms in your bones. In higher-level languages like Python or Java, these are hidden from you. In day-to-day work, that's terrific,
-    but when you're learning how these low-level data structures are built, it's great to feel close to the metal.
-    - C is everywhere. You'll see examples in books, lectures, videos, *everywhere* while you're studying.
-    - [The C Programming Language, 2nd Edition](https://www.amazon.com/Programming-Language-Brian-W-Kernighan/dp/0131103628)
-        - This is a short book, but it will give you a great handle on the C language and if you practice it a little
-            you'll quickly get proficient. Understanding C helps you understand how programs and memory work.
-        - You don't need to go super deep in the book (or even finish it). Just get to where you're comfortable reading and writing in C.
-* Python: Modern and very expressive, I learned it because it's just super useful and also allows me to write less code in an interview.
-
-This is my preference. You do what you like, of course.
-
-You may not need it, but here are some sites for learning a new language:
+也许你并不需要，但以下是一些学习新编程语言的网站：
 - [Exercism](https://exercism.org/tracks)
-- [Codewars](https://www.codewars.com)
+- [Codewars](http://www.codewars.com)
 - [HackerEarth](https://www.hackerearth.com/for-developers/)
 - [Scaler Topics (Java, C++)](https://www.scaler.com/topics/)
-- [Programiz PRO Community Challenges](https://programiz.pro/)
+- [Programiz PRO Community Challenges)](https://programiz.pro/)
 
-### For your Coding Interview
+### 对于你的编程面试
 
-You can use a language you are comfortable in to do the coding part of the interview, but for large companies, these are solid choices:
+你可以在编程这一环节，使用一种自己用起来较为舒适的语言去完成编程，但对于大公司，你只有三种固定的选择：
 
 - C++
 - Java
 - Python
 
-You could also use these, but read around first. There may be caveats:
+你也可以使用下面两种编程语言，但可能会有某些限制，你需要事先查明：
 
 - JavaScript
 - Ruby
 
-Here is an article I wrote about choosing a language for the interview:
-[Pick One Language for the Coding Interview](https://startupnextdoor.com/important-pick-one-language-for-the-coding-interview/).
-This is the original article my post was based on: [Choosing a Programming Language for Interviews](https://web.archive.org/web/20210516054124/http://blog.codingforinterviews.com/best-programming-language-jobs/)
+这是我写的一篇关于选择面试语言的文章：
+[为编程面试选择一种语言](https://startupnextdoor.com/important-pick-one-language-for-the-coding-interview/)。
+这是我发布帖子所基于的原始文章： [Choosing a Programming Language for Interviews](https://web.archive.org/web/20210516054124/http://blog.codingforinterviews.com/best-programming-language-jobs/)
 
-You need to be very comfortable in the language and be knowledgeable.
+你需要对你所选择的语言感到非常舒适且足够了解。
 
-Read more about choices:
-- [Choose the Right Language for Your Coding Interview](https://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/)
+更多关于语言选择的阅读：
+- [选择适合你的编程面试的语言](http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/)
 
-[See language-specific resources here](programming-language-resources.md)
+[在此查看相关语言的资源](../programming-language-resources.md)
 
-**[⬆ back to top](#table-of-contents)**
+## 数据结构和算法的书籍
 
-## Books for Data Structures and Algorithms
+这本书将为你的计算机科学打下基础。
 
-This book will form your foundation for computer science.
-
-Just choose one, in a language that you will be comfortable with. You'll be doing a lot of reading and coding.
-
-### Python
-
-- [Coding Interview Patterns: Nail Your Next Coding Interview](https://geni.us/q7svoz) (**Main Recommendation**)
-    - An insider’s perspective on what interviewers are truly looking for and why.
-    - 101 real coding interview problems with detailed solutions.
-    - Intuitive explanations that guide you through each problem as if you were solving it in a live interview.
-    - 1000+ diagrams to illustrate key concepts and patterns.
+只需选择一种你感到舒适的语言。你将会进行大量阅读和编码工作。
 
 ### C
 
-- [Algorithms in C, Parts 1-5 (Bundle), 3rd Edition](https://www.amazon.com/Algorithms-Parts-1-5-Bundle-Fundamentals/dp/0201756080)
-    - Fundamentals, Data Structures, Sorting, Searching, and Graph Algorithms
+- [C语言中的算法，第1-5部分（捆绑包），第3版](https://www.amazon.com/Algorithms-Parts-1-5-Bundle-Fundamentals/dp/0201756080)
+    - 基础知识，数据结构，排序，搜索和图算法
+
+### Python
+
+- [Python数据结构和算法](https://www.amazon.com/Structures-Algorithms-Python-Michael-Goodrich/dp/1118290275/)
+    - 作者：Goodrich、Tamassia、Goldwasser
+    - 我非常喜爱这本书，它包含了所有东西
+    - 很 Python 的代码
+    - 我的读书报告：https://startupnextdoor.com/book-report-data-structures-and-algorithms-in-python/
 
 ### Java
 
-Your choice:
+你的选择：
 
 - Goodrich, Tamassia, Goldwasser
-    - [Data Structures and Algorithms in Java](https://www.amazon.com/Data-Structures-Algorithms-Michael-Goodrich/dp/1118771338/)
+    - [Java数据结构与算法](https://www.amazon.com/Data-Structures-Algorithms-Michael-Goodrich/dp/1118771338/)
 - Sedgewick and Wayne:
-    - [Algorithms](https://www.amazon.com/Algorithms-4th-Robert-Sedgewick/dp/032157351X/)
-    - Free Coursera course that covers the book (taught by the authors!):
-        - [Algorithms I](https://www.coursera.org/learn/algorithms-part1)
-        - [Algorithms II](https://www.coursera.org/learn/algorithms-part2)
+    - [算法（第4版）](https://www.amazon.com/Algorithms-4th-Robert-Sedgewick/dp/032157351X/)
+    - 免费Coursera课程，涵盖该书内容（由作者授课！）：
+        - [算法I](https://www.coursera.org/learn/algorithms-part1)
+        - [算法II](https://www.coursera.org/learn/algorithms-part2)
 
 ### C++
 
-Your choice:
+你的选择：
 
 - Goodrich, Tamassia, and Mount
-    - [Data Structures and Algorithms in C++, 2nd Edition](https://www.amazon.com/Data-Structures-Algorithms-Michael-Goodrich/dp/0470383275)
+    - [C++数据结构与算法（第2版）](https://www.amazon.com/Data-Structures-Algorithms-Michael-Goodrich/dp/0470383275)
 - Sedgewick and Wayne
-    - [Algorithms in C++, Parts 1-4: Fundamentals, Data Structure, Sorting, Searching](https://www.amazon.com/Algorithms-Parts-1-4-Fundamentals-Structure/dp/0201350882/)
-    - [Algorithms in C++ Part 5: Graph Algorithms](https://www.amazon.com/Algorithms-Part-Graph-3rd-Pt-5/dp/0201361183/)
+    - [C++算法（第1-4部分）：基础知识，数据结构，排序，搜索](https://www.amazon.com/Algorithms-Parts-1-4-Fundamentals-Structure/dp/0201350882/)
+    - [C++算法第5部分：图算法](https://www.amazon.com/Algorithms-Part-Graph-3rd-Pt-5/dp/0201361183/)
 
-**[⬆ back to top](#table-of-contents)**
+## 面试准备书籍
 
-## Interview Prep Books
+你不需要买一堆这些。老实说，《破解编程面试》可能已经足够了，
+但我买了更多来给自己更多的练习。但我总是做得太多。
 
-Here are some recommended books to supplement your learning.
-
-- [Coding Interview Patterns: Nail Your Next Coding Interview](https://geni.us/q7svoz)
+这两个都是我买的，他们给了我大量的练习。
 
 - [Programming Interviews Exposed: Coding Your Way Through the Interview, 4th Edition](https://www.amazon.com/Programming-Interviews-Exposed-Through-Interview/dp/111941847X/)
-    - Answers in C++ and Java
-    - This is a good warm-up for Cracking the Coding Interview
-    - Not too difficult. Most problems may be easier than what you'll see in an interview (from what I've read)
+    - 提供C++和Java语言的答案
+    - 这本书是准备《Cracking the Coding Interview》的很好热身书
+    - 难度适中。大多数问题可能比实际面试中遇到的问题要简单（根据我所读的内容）
+- [Cracking the Coding Interview, 6th Edition](http://www.amazon.com/Cracking-Coding-Interview-6th-Programming/dp/0984782850/)
+    - 提供Java语言的答案
 
-- [Cracking the Coding Interview, 6th Edition](https://www.amazon.com/Cracking-Coding-Interview-6th-Programming/dp/0984782850/)
-    - answers in Java
+### 如果你有很多额外的时间：
 
-### If you have tons of extra time:
-
-Choose one:
+选择一个：
 
 - [Elements of Programming Interviews (C++ version)](https://www.amazon.com/Elements-Programming-Interviews-Insiders-Guide/dp/1479274836)
 - [Elements of Programming Interviews in Python](https://www.amazon.com/Elements-Programming-Interviews-Python-Insiders/dp/1537713949/)
 - [Elements of Programming Interviews (Java version)](https://www.amazon.com/Elements-Programming-Interviews-Java-Insiders/dp/1517435803/)
-        - [Companion Project - Method Stub and Test Cases for Every Problem in the Book](https://github.com/gardncl/elements-of-programming-interviews)
+        - [配套项目-本书中每个问题的方法存根和测试用例](https://github.com/gardncl/elements-of-programming-interviews)
 
-**[⬆ back to top](#table-of-contents)**
+## 不要犯我的错误
 
-## Don't Make My Mistakes
+这个列表在很多个月里不断增长，是的，它变得失控了。
 
-This list grew over many months, and yes, it got out of hand.
+以下是我犯过的一些错误，这样你就能有更好的体验。而且你将节省数月时间。
 
-Here are some mistakes I made so you'll have a better experience. And you'll save months of time.
+### 1. 你不可能把所有的东西都记住
 
-### 1. You Won't Remember it All
+我看了数小时的视频并做了大量笔记，几个月后有很多东西我都不记得了。
+我花了三天时间浏览我的笔记并制作闪卡，以便进行复习。其实，并不需要那么多知识。
 
-I watched hours of videos and took copious notes, and months later there was much I didn't remember. I spent 3 days going
-through my notes and making flashcards, so I could review. I didn't need all of that knowledge.
+请阅读以下的文章以免重蹈覆辙:
 
-Please, read so you won't make my mistakes:
+[记住计算机科学知识](https://startupnextdoor.com/retaining-computer-science-knowledge/)。
 
-[Retaining Computer Science Knowledge](https://startupnextdoor.com/retaining-computer-science-knowledge/).
+### 2. 使用抽认卡
 
-### 2. Use Flashcards
+为了解决善忘的问题，我制作了一个抽认卡的网页，用于添加两种抽认卡：一般的及带有代码的。每种卡都会有不同的格式设计。
+而且，我还以移动设备为先去设计这些网页，以使得在任何地方，我都能通过我的手机及平板去回顾知识。
 
-To solve the problem, I made a little flashcard site where I could add flashcards of 2 types: general and code.
-Each card has a different formatting. I made a mobile-first website, so I could review on my phone or tablet, wherever I am.
+你也可以免费制作属于你自己的抽认卡网站：
 
-Make your own for free:
+- [抽认卡页面的代码仓库](https://github.com/jwasham/computer-science-flash-cards)
 
-- [Flashcards site repo](https://github.com/jwasham/computer-science-flash-cards)
+**我不建议使用我的闪卡**。它们太多了，而且大部分都是你不需要的琐事。
 
-**I DON'T RECOMMEND using my flashcards.** There are too many and most of them are trivia that you don't need.
+但是如果你不想听我的话，那就随你吧：
+- [我的抽认卡数据库 ── 旧 1200 张](https://github.com/jwasham/computer-science-flash-cards/blob/main/cards-jwasham.db)
+- [我的抽认卡数据库 ── 新 1800 张](https://github.com/jwasham/computer-science-flash-cards/blob/main/cards-jwasham-extreme.db)
 
-But if you don't want to listen to me, here you go:
-- [My flash cards database (1200 cards)](https://github.com/jwasham/computer-science-flash-cards/blob/main/cards-jwasham.db):
-- [My flash cards database (extreme - 1800 cards)](https://github.com/jwasham/computer-science-flash-cards/blob/main/cards-jwasham-extreme.db):
+有一点需要记住的是，我做事有点过头，以至于卡片都覆盖到所有的东西上，从汇编语言和 Python 的细枝末节，到机器学习和统计都被覆盖到卡片上。
+而这种做法，对于要求来说是多余的。
 
-Keep in mind I went overboard and have cards covering everything from assembly language and Python trivia to machine learning and statistics.
-It's way too much for what's required.
+**在抽认卡上做笔记：** 若你第一次发现你知道问题的答案时，先不要急着把其标注成“已知”。
+反复复习这张抽认卡，直到每次都能答对后才是真正学会了这个问题。
+反复地问答可帮助你深刻记住该知识点。
 
-**Note on flashcards:** The first time you recognize you know the answer, don't mark it as known. You have to see the
-same card and answer it several times correctly before you really know it. Repetition will put that knowledge deeper in
-your brain.
+这里有个替代我抽认卡的网站 [Anki](http://ankisrs.net/)，很多人向我推荐过它。
+这个网站用同一个字卡重复出现的方式让你牢牢地记住知识。
+这个网站非常容易使用，支持多平台，并且有云端同步功能。在 iOS 平台上收费25美金，其他平台免费。
 
-An alternative to using my flashcard site is [Anki](https://ankisrs.net/), which has been recommended to me numerous times.
-It uses a repetition system to help you remember. It's user-friendly, available on all platforms, and has a cloud sync system.
-It costs $25 on iOS but is free on other platforms.
+这是我用 Anki 这个网站里的格式所储存的抽认卡资料库: https://ankiweb.net/shared/info/25173560 （感谢 [@xiewenya](https://github.com/xiewenya)）。
 
-My flashcard database in Anki format: https://ankiweb.net/shared/info/25173560 (thanks [@xiewenya](https://github.com/xiewenya)).
+一些学生提到了关于空白间距的格式问题，可以通过以下方法进行修复：打开卡片组，编辑卡片，点击"卡片"选项，选择"样式"单选按钮，在卡片类中添加成员 "white-space: pre;"。
 
-Some students have mentioned formatting issues with white space that can be fixed by doing the following: open the deck, edit the card, click cards, select the "styling" radio button, and add the member "white-space: pre;" to the card class.
+### 3. 在学习过程中做编程面试题
 
-### 3. Do Coding Interview Questions While You're Learning
+**这非常重要。**
 
-THIS IS VERY IMPORTANT.
+在学习数据结构和算法的同时，开始做编程面试题。
 
-Start doing coding interview questions while you're learning data structures and algorithms.
+你需要将所学知识应用于解决问题，否则你会忘记。我曾经犯过这个错误。
 
-You need to apply what you're learning to solve problems, or you'll forget. I made this mistake.
+一旦你学完一个主题，并且对它有了一定的掌握，比如 **链表（linked lists）**:
+1. 打开其中一本[编程面试书籍](#interview-prep-books)（或下方列出的编程问题网站之一）。
+1. 请先做2或3个关于链表的问题。
+1. 继续学习下一个主题。
+1. 稍后，回来再做另外2或3个链表问题。
+1. 使用这种方法来学习每个新主题。
 
-Once you've learned a topic, and feel somewhat comfortable with it, for example, **linked lists**:
-1. Open one of the [coding interview books](#interview-prep-books) (or coding problem websites, listed below)
-1. Do 2 or 3 questions regarding linked lists.
-1. Move on to the next learning topic.
-1. Later, go back and do another 2 or 3 linked list problems.
-1. Do this with each new topic you learn.
+**在学习这些内容的过程中不断做问题，而不是之后。**
 
-**Keep doing problems while you're learning all this stuff, not after.**
+你被雇佣的不是因为你的知识，而是因为你知道如何应用这些知识。
 
-You're not being hired for knowledge, but how you apply the knowledge.
+下面列出了许多资源供你参考。继续前进吧。
 
-There are many resources for this, listed below. Keep going.
+### 4. 专注
 
-### 4. Focus
+在学习的过程中，往往会有许多令人分心的事占据着我们宝贵的时间。
+因此，专注和集中注意力是非常困难的。放点纯音乐能帮上一些忙。
 
-There are a lot of distractions that can take up valuable time. Focus and concentration are hard. Turn on some music
-without lyrics and you'll be able to focus pretty well.
+## 没有包含的内容
 
-**[⬆ back to top](#table-of-contents)**
-
-## What you won't see covered
-
-These are prevalent technologies but not part of this study plan:
+有一些熟悉且普遍的技术在此未被谈及到：
 
 - Javascript
-- HTML, CSS, and other front-end technologies
+- HTML，CSS和其他前端技术
 - SQL
 
-**[⬆ back to top](#table-of-contents)**
+## 日常计划
 
-## The Daily Plan
+这门课涵盖了很多主题。每个主题可能需要你几天的时间，甚至可能需要一周或更长时间。这取决于你的日程安排。
 
-This course goes over a lot of subjects. Each will probably take you a few days, or maybe even a week or more. It depends on your schedule.
+每天，按照列表中的下一个主题，观看一些关于该主题的视频，
+然后用你选择的语言为这门课程编写该数据结构或算法的实现。
 
-Each day, take the next subject in the list, watch some videos about that subject, and then write an implementation
-of that data structure or algorithm in the language you chose for this course.
+在这里你可以查看到我的代码：
+- [C](https://github.com/jwasham/practice-c)
+- [C++](https://github.com/jwasham/practice-cpp)
+- [Python](https://github.com/jwasham/practice-python)
 
-You can see my code here:
- - [C](https://github.com/jwasham/practice-c)
- - [C++](https://github.com/jwasham/practice-cpp)
- - [Python](https://github.com/jwasham/practice-python)
+你不需要记住每个算法。你只需要能够理解它，以便能够编写自己的实现即可。
 
-You don't need to memorize every algorithm. You just need to be able to understand it enough to be able to write your own implementation.
+## 编程问题练习
 
-**[⬆ back to top](#table-of-contents)**
+    这是为什么？我还没有准备好面试。
 
-## Coding Question Practice
+[那就回去阅读这部分。](#3-do-coding-interview-questions-while-youre-learning)
 
-    Why is this here? I'm not ready to interview.
+为什么你需要练习编程问题：
+- 识别问题，并确定合适的数据结构和算法
+- 收集问题的要求
+- 像在面试中那样口头表达解决问题的过程
+- 在白板或纸上编写代码，而不是在计算机上
+- 为您的解决方案确定时间和空间复杂度（参见下文中的大O表示法）。
+- 对你的解决方案进行测试
 
-[Then go back and read this.](#3-do-coding-interview-questions-while-youre-learning)
+在面试中，有一种方法论的、有交流的问题解决方法。你可以从编程面试书籍中了解这些，
+但我发现下面这个网站也非常出色：
+[算法设计画布](http://www.hiredintech.com/algorithm-design/)
 
-Why you need to practice doing programming problems:
-- Problem recognition, and where the right data structures and algorithms fit in
-- Gathering requirements for the problem
-- Talking your way through the problem like you will in the interview
-- Coding on a whiteboard or paper, not a computer
-- Coming up with time and space complexity for your solutions (see Big-O below)
-- Testing your solutions
+在白板或纸上写代码，而不是在计算机上。使用一些样例输入进行测试。然后在计算机上键入并进行测试。
 
-There is a great intro for methodical, communicative problem-solving in an interview. You'll get this from the programming
-interview books, too, but I found this outstanding:
-[Algorithm design canvas](https://www.hiredintech.com/algorithm-design/)
+如果家里没有白板，请从艺术用品店购买一个大型的绘图本。
+你可以坐在沙发上练习。这就是我的"沙发白板"。照片中我加了一支笔来衡量尺寸。如果你使用钢笔，你会希望能擦除。
+会很快变得凌乱， **我用铅笔和橡皮擦。**
 
-Write code on a whiteboard or paper, not a computer. Test with some sample inputs. Then type it and test it out on a computer.
+**编程问题练习并不是为了记住解决编程问题的答案。**
 
-If you don't have a whiteboard at home, pick up a large drawing pad from an art store. You can sit on the couch and practice.
-This is my "sofa whiteboard". I added the pen in the photo just for scale. If you use a pen, you'll wish you could erase.
-Gets messy quickly. **I use a pencil and eraser.**
+## 编程问题
 
-**Coding question practice is not about memorizing answers to programming problems.**
+别忘了参考你的主要编程面试书籍[这里](#interview-prep-books).
 
-**[⬆ back to top](#table-of-contents)**
+解决问题：
+- [如何找到解决方案](https://www.topcoder.com/thrive/articles/How%20To%20Find%20a%20Solution)
+- [如何分析Topcoder问题陈述](https://www.topcoder.com/thrive/articles/How%20To%20Dissect%20a%20Topcoder%20Problem%20Statement%20Content)
 
-## Coding Problems
+编程面试问题视频：
+- [IDeserve（88个视频）](https://www.youtube.com/playlist?list=PLamzFoFxwoNjPfxzaWqs7cZGsPYy0x_gI)
+- [Tushar Roy（5个播放列表）](https://www.youtube.com/user/tusharroy2525/playlists?shelf_id=2&view=50&sort=dd)
+    - 非常适合问题解决方案的演示
+- [Nick White - LeetCode解答（187个视频）](https://www.youtube.com/playlist?list=PLU_sdQYzUj2keVENTP0a5rdykRSgg9Wp-)
+    - 解释解决方案和代码的很好
+    - 你可以在短时间内观看多个视频
+- [FisherCoder - LeetCode解答](https://youtube.com/FisherCoder)
 
-Don't forget your key coding interview books [here](#interview-prep-books).
-
-Solving Problems:
-- [How to Find a Solution](https://www.topcoder.com/thrive/articles/How%20To%20Find%20a%20Solution)
-- [How to Dissect a Topcoder Problem Statement](https://www.topcoder.com/thrive/articles/How%20To%20Dissect%20a%20Topcoder%20Problem%20Statement%20Content)
-
-Coding Interview Question Videos:
-- [IDeserve (88 videos)](https://www.youtube.com/playlist?list=PLamzFoFxwoNjPfxzaWqs7cZGsPYy0x_gI)
-- [Tushar Roy (5 playlists)](https://www.youtube.com/user/tusharroy2525/playlists?shelf_id=2&view=50&sort=dd)
-    - Super for walkthroughs of problem solutions
-- [Nick White - LeetCode Solutions (187 Videos)](https://www.youtube.com/playlist?list=PLU_sdQYzUj2keVENTP0a5rdykRSgg9Wp-)
-    - Good explanations of the solution and the code
-    - You can watch several in a short time
-- [FisherCoder - LeetCode Solutions](https://youtube.com/FisherCoder)
-
-Challenge/Practice sites:
+挑战/练习网站：
 - [LeetCode](https://leetcode.com/)
-    - My favorite coding problem site. It's worth the subscription money for the 1-2 months you'll likely be preparing.
-    - See Nick White and FisherCoder Videos above for code walk-throughs.
+    - 我最喜欢的编程问题网站。对于你准备的1-2个月时间，订阅会费是值得的。
+    - 观看上面提到的Nick White和FisherCoder的视频，可以帮助你理解代码解决方案。
 - [HackerRank](https://www.hackerrank.com/)
 - [TopCoder](https://www.topcoder.com/)
 - [Codeforces](https://codeforces.com/)
 - [Codility](https://codility.com/programmers/)
 - [Geeks for Geeks](https://practice.geeksforgeeks.org/explore/?page=1)
 - [AlgoExpert](https://www.algoexpert.io/product)
-    - Created by Google engineers, this is also an excellent resource to hone your skills.
+    - 由谷歌工程师创建，也是提高你技能的优秀资源。
 - [Project Euler](https://projecteuler.net/)
-    - very math-focused, and not really suited for coding interviews
+    - 主要关注数学问题，并不完全适合编程面试。
 
-**[⬆ back to top](#table-of-contents)**
+## 让我们开始吧
 
-## Let's Get Started
+好了，说得够多了，让我们学习吧!
 
-Alright, enough talk, let's learn!
+但在学习的同时，不要忘记做上面的编码问题！
 
-But don't forget to do coding problems from above while you learn!
+## 算法复杂度 / Big-O / 渐进分析法
 
-## Algorithmic complexity / Big-O / Asymptotic analysis
+- 这里没有什么需要实施的，你只是在观看视频并记笔记！耶！
+- 这里有很多视频，只要看到你理解为止就好了，你随时可以回来复习。
+- 如果你不理解背后的所有数学，不要担心。
+- 你只需要理解如何用大O表示法来表达算法的复杂度。
+- [哈佛大学CS50 - 渐进符号（视频）](https://www.youtube.com/watch?v=iOq5kSKqeR4)
+- [大O符号（通用快速教程）（视频）](https://www.youtube.com/watch?v=V6mKVRU1evU)
+- [大O符号（以及Ω和Θ）- 最佳数学解释（视频）](https://www.youtube.com/watch?v=ei-A_wy5Yxw&index=2&list=PL1BaGV1cIH4UhkL8a9bJGG356covJ76qN)
+- [Skiena（视频）](https://www.youtube.com/watch?v=z1mkCe3kVUA)
+- [加州大学伯克利分校关于大O符号（视频）](https://archive.org/details/ucberkeley_webcast_VIS4YDpuP98)
+- [摊还分析（视频）](https://www.youtube.com/watch?v=B3SpQZaAZP4&index=10&list=PL1BaGV1cIH4UhkL8a9bJGG356covJ76qN)
+- TopCoder（包括递归关系和主定理）：
+    - [计算复杂性：第1部分](https://www.topcoder.com/thrive/articles/Computational%20Complexity%20part%20one)
+    - [计算复杂性：第2部分](https://www.topcoder.com/thrive/articles/Computational%20Complexity%20part%20two)
+- [速查表](http://bigocheatsheet.com/)
+- [[回顾] 在 18 分钟内分析算法（播放列表）（视频）](https://www.youtube.com/playlist?list=PL9xmBV_5YoZMxejjIyFHWa-4nKg6sdoIv)
 
-- Nothing to implement here, you're just watching videos and taking notes! Yay!
-- There are a lot of videos here. Just watch enough until you understand it. You can always come back and review.
-- Don't worry if you don't understand all the math behind it.
-- You just need to understand how to express the complexity of an algorithm in terms of Big-O.
-- [Harvard CS50 - Asymptotic Notation (video)](https://www.youtube.com/watch?v=iOq5kSKqeR4)
-- [Big O Notations (general quick tutorial) (video)](https://www.youtube.com/watch?v=V6mKVRU1evU)
-- [Big O Notation (and Omega and Theta) - best mathematical explanation (video)](https://www.youtube.com/watch?v=ei-A_wy5Yxw&index=2&list=PL1BaGV1cIH4UhkL8a9bJGG356covJ76qN)
-- [Skiena (video)](https://www.youtube.com/watch?v=z1mkCe3kVUA)
-- [UC Berkeley Big O (video)](https://archive.org/details/ucberkeley_webcast_VIS4YDpuP98)
-- [Amortized Analysis (video)](https://www.youtube.com/watch?v=B3SpQZaAZP4&index=10&list=PL1BaGV1cIH4UhkL8a9bJGG356covJ76qN)
-- TopCoder (includes recurrence relations and master theorem):
-    - [Computational Complexity: Section 1](https://www.topcoder.com/thrive/articles/Computational%20Complexity%20part%20one)
-    - [Computational Complexity: Section 2](https://www.topcoder.com/thrive/articles/Computational%20Complexity%20part%20two)
-- [Cheat sheet](https://bigocheatsheet.com/)
-- [[Review] Analyzing Algorithms (playlist) in 18 minutes (video)](https://www.youtube.com/playlist?list=PL9xmBV_5YoZMxejjIyFHWa-4nKg6sdoIv)
+好吧，差不多就到这里了。
 
-Well, that's about enough of that.
+当你阅读《破解编程面试》时，有一个章节专门讲述此事，并在最后进行了一次测验，
+以测试你是否能够确定不同算法的运行时间复杂度。这是一个非常全面的复习和测试。
 
-When you go through "Cracking the Coding Interview", there is a chapter on this, and at the end there is a quiz to see
-if you can identify the runtime complexity of different algorithms. It's a super review and test.
+## 数据结构
 
-**[⬆ back to top](#table-of-contents)**
-
-## Data Structures
-
-- ### Arrays
-    - About Arrays:
-    	- [Arrays CS50 Harvard University](https://www.youtube.com/watch?v=tI_tIZFyKBw&t=3009s)
-        - [Arrays (video)](https://www.coursera.org/lecture/data-structures/arrays-OsBSF)
-        - [UC Berkeley CS61B - Linear and Multi-Dim Arrays (video)](https://archive.org/details/ucberkeley_webcast_Wp8oiO_CZZE) (Start watching from 15m 32s)
-        - [Dynamic Arrays (video)](https://www.coursera.org/lecture/data-structures/dynamic-arrays-EwbnV)
-        - [Jagged Arrays (video)](https://www.youtube.com/watch?v=1jtrQqYpt7g)
-    - Implement a vector (mutable array with automatic resizing):
-        - Practice coding using arrays and pointers, and pointer math to jump to an index instead of using indexing.
-        - New raw data array with allocated memory
-            - can allocate int array under the hood, just not use its features
-            - start with 16, or if the starting number is greater, use power of 2 - 16, 32, 64, 128
-        - size() - number of items
-        - capacity() - number of items it can hold
+- ### 数组（Arrays）
+    - 介绍：
+        - [数组 CS50 哈佛大学](https://www.youtube.com/watch?v=tI_tIZFyKBw&t=3009s)
+        - [数组（视频）](https://www.coursera.org/lecture/data-structures/arrays-OsBSF)
+        - [加州大学伯克利分校CS61B - 线性和多维数组（视频）](https://archive.org/details/ucberkeley_webcast_Wp8oiO_CZZE)（从15分32秒开始）
+        - [动态数组（视频）](https://www.coursera.org/lecture/data-structures/dynamic-arrays-EwbnV)
+        - [嵌套数组（视频）](https://www.youtube.com/watch?v=1jtrQqYpt7g)
+    - 实现一个动态数组（可自动调整大小的可变数组）：
+        - 练习使用数组和指针去编码，并且指针是通过计算去跳转而不是使用索引
+        - 通过分配内存来新建一个原生数据型数组
+            - 可以使用 int 类型的数组，但不能使用其语法特性
+            - 从大小为16或更大的数（使用2的倍数 —— 16、32、64、128）开始编写
+        - size() —— 数组元素的个数
+        - capacity() —— 可容纳元素的个数
         - is_empty()
-        - at(index) - returns the item at a given index, blows up if index out of bounds
+        - at(index) —— 返回对应索引的元素，且若索引越界则愤然报错
         - push(item)
-        - insert(index, item) - inserts item at index, shifts that index's value and trailing elements to the right
-        - prepend(item) - can use insert above at index 0
-        - pop() - remove from end, return value
-        - delete(index) - delete item at index, shifting all trailing elements left
-        - remove(item) - looks for value and removes index holding it (even if in multiple places)
-        - find(item) - looks for value and returns first index with that value, -1 if not found
-        - resize(new_capacity) // private function
-            - when you reach capacity, resize to double the size
-            - when popping an item, if the size is 1/4 of capacity, resize to half
-    
+        - insert(index, item) —— 在指定索引中插入元素，并把后面的元素依次后移
+        - prepend(item) —— 可以使用上面的 insert 函数，传参 index 为 0
+        - pop() —— 删除在数组末端的元素，并返回其值
+        - delete(index) —— 删除指定索引的元素，并把后面的元素依次前移
+        - remove(item) —— 删除指定值的元素，并返回其索引（即使有多个元素）
+        - find(item) —— 寻找指定值的元素并返回其中第一个出现的元素其索引，若未找到则返回 -1
+        - resize(new_capacity) // 私有函数
+            - 若数组的大小到达其容积，则变大一倍
+            - 获取元素后，若数组大小为其容积的1/4，则缩小一半
+    - 时间复杂度
+        - 在数组末端增加/删除、定位、更新元素，只允许占 O(1) 的时间复杂度（平摊（amortized）去分配内存以获取更多空间）
+        - 在数组任何地方插入/移除元素，只允许 O(n) 的时间复杂度
+    - 空间复杂度
+        - 因为在内存中分配的空间邻近，所以有助于提高性能
+        - 空间需求 = （大于或等于 n 的数组容积）* 元素的大小。即便空间需求为 2n，其空间复杂度仍然是 O(n)
+
+- ### 链表（Linked Lists）
+    - 介绍：
+        - [链表 CS50 哈佛大学](https://www.youtube.com/watch?v=2T-A_GFuoTo&t=650s) - 这样建立了直观感。
+        - [单链表（视频）](https://www.coursera.org/lecture/data-structures/singly-linked-lists-kHhgK)
+        - [CS 61B - 链表1（视频）](https://archive.org/details/ucberkeley_webcast_htzJdKoEmO0)
+        - [CS 61B - 链表 2（视频）](https://archive.org/details/ucberkeley_webcast_-c4I3gFYe3w)
+        - [[复习] 4分钟了解链表（视频）](https://youtu.be/F8AbOfQwl1c)
+    - [C代码（视频）](https://www.youtube.com/watch?v=QN6FPiD0Gzo)
+            - 不是整个视频，只是关于Node结构和内存分配的部分。
+    - 链表 vs 数组：
+        - [核心链表与数组（视频）](https://www.coursera.org/lecture/data-structures-optimizing-performance/core-linked-lists-vs-arrays-rjBs9)
+        - [在现实世界中，链表与数组的比较（视频）](https://www.coursera.org/lecture/data-structures-optimizing-performance/in-the-real-world-lists-vs-arrays-QUaUd)
+    - [为什么你需要避免使用链表（视频）](https://www.youtube.com/watch?v=YQs6IC-vgmo)
+    - 的确：你需要关于“指向指针的指针”的相关知识：（因为当你传递一个指针到一个函数时，
+      该函数可能会改变指针所指向的地址）该页只是为了让你了解“指向指针的指针”这一概念。
+      但我并不推荐这种链式遍历的风格。因为，这种风格的代码，其可读性和可维护性太低。
+        - [指向指针的指针](https://www.eskimo.com/~scs/cclass/int/sx8.html)
+    - 实现（我实现了使用尾指针以及没有使用尾指针这两种情况）：
+        - size() —— 返回链表中数据元素的个数
+        - empty() —— 若链表为空则返回一个布尔值 true
+        - value_at(index) —— 返回第 n 个元素的值（从0开始计算）
+        - push_front(value) —— 添加元素到链表的首部
+        - pop_front() —— 删除首部元素并返回其值
+        - push_back(value) —— 添加元素到链表的尾部
+        - pop_back() —— 删除尾部元素并返回其值
+        - front() —— 返回首部元素的值
+        - back() —— 返回尾部元素的值
+        - insert(index, value) —— 插入值到指定的索引，并把当前索引的元素指向到新的元素
+        - erase(index) —— 删除指定索引的节点
+        - value_n_from_end(n) —— 返回倒数第 n 个节点的值
+        - reverse() —— 逆序链表
+        - remove_value(value) —— 删除链表中指定值的第一个元素
+    - 双向链表
+        - [介绍（视频）](https://www.coursera.org/learn/data-structures/lecture/jpGKD/doubly-linked-lists)
+        - 并不需要实现
+
+- ### 堆栈（Stack）
+    - [堆栈（视频）](https://www.coursera.org/learn/data-structures/lecture/UdKzQ/stacks)
+    - [[Review] Stacks in 3 minutes (video)](https://youtu.be/KcT3aVgrrpU)
+    - 可以不实现，因为使用数组来实现是微不足道的事
+
+- ### 队列（Queue）
+    - [队列（视频）](https://www.coursera.org/learn/data-structures/lecture/EShpq/queue)
+    - [原型队列/先进先出（FIFO）](https://en.wikipedia.org/wiki/Circular_buffer)
+    - [[Review] Queues in 3 minutes (video)](https://youtu.be/D6gu-_tmEpQ)
+    - 使用含有尾部指针的链表来实现:
+        - enqueue(value) —— 在尾部添加值
+        - dequeue() —— 删除最早添加的元素并返回其值（首部元素）
+        - empty()
+    - 使用固定大小的数组实现：
+        - enqueue(value) —— 在可容的情况下添加元素到尾部
+        - dequeue() —— 删除最早添加的元素并返回其值
+        - empty()
+        - full()
+    - 花销：
+        - 在糟糕的实现情况下，使用链表所实现的队列，其入列和出列的时间复杂度将会是 O(n)。
+        因为，你需要找到下一个元素，以致循环整个队列
+        - enqueue：O(1)（平摊（amortized）、链表和数组 [探测（probing）]）
+        - dequeue：O(1)（链表和数组）
+        - empty：O(1)（链表和数组）
+
+- ### 哈希表（Hash table）
+    - 视频：
+        - [链式哈希表（视频）](https://www.youtube.com/watch?v=0M_kIqhwbFo&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb&index=8)
+        - [Table Doubling 和 Karp-Rabin（视频）](https://www.youtube.com/watch?v=BRO7mVIFt08&index=9&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb)
+        - [Open Addressing 和密码型哈希（Cryptographic Hashing）（视频）](https://www.youtube.com/watch?v=rvdJDijO2Ro&index=10&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb)
+        - [PyCon 2010：强大的字典（视频）](https://www.youtube.com/watch?v=C4Kc8xzcA68)
+        - [PyCon 2017：字典更强大（视频）](https://www.youtube.com/watch?v=66P5FMkWoVU)
+        - [(高级) 随机化：通用和完美哈希（视频）](https://www.youtube.com/watch?v=z0lJ2k0sl1g&list=PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp&index=11)
+        - [(进阶)完美哈希（Perfect hashing）（视频）](https://www.youtube.com/watch?v=N0COwN14gt0&list=PL2B4EEwhKD-NbwZ4ezj7gyc_3yNrojKM9&index=4)
+        - [[复习]4分钟了解哈希表（视频）](https://youtu.be/knV86FlSXJ8)
+
+    - 在线课程：
+        - [核心哈希表（视频）](https://www.coursera.org/lecture/data-structures-optimizing-performance/core-hash-tables-m7UuP)
+        - [数据结构（视频）](https://www.coursera.org/learn/data-structures/home/week/4)
+        - [电话簿问题（视频）](https://www.coursera.org/lecture/data-structures/phone-book-problem-NYZZP)
+        - 分布式哈希表：
+            - [Dropbox中的即时上传和存储优化（视频）](https://www.coursera.org/lecture/data-structures/instant-uploads-and-storage-optimization-in-dropbox-DvaIb)
+            - [分布式哈希表（视频）](https://www.coursera.org/lecture/data-structures/distributed-hash-tables-tvH8H)
+
+    - 使用线性探测法的数组实现
+        - hash(k, m) - m是哈希表的大小
+        - add(key, value) - 如果键已存在，则更新值
+        - exists(key) - 检查键是否存在
+        - get(key) - 获取给定键的值
+        - remove(key) - 删除给定键的值
+
+## 更多的知识
+
+- ### 二分查找（Binary search）
+    - [二分查找（视频）](https://www.youtube.com/watch?v=D5SrAga1pno)
+    - [二分查找（视频）](https://www.khanacademy.org/computing/computer-science/algorithms/binary-search/a/binary-search)
+    - [详情](https://www.topcoder.com/community/data-science/data-science-tutorials/binary-search/)
+    - [蓝图](https://leetcode.com/discuss/general-discussion/786126/python-powerful-ultimate-binary-search-template-solved-many-problems)
+    - [【复习】四分钟二分查找(视频)](https://youtu.be/fDKIpRe8GW4)
+    - 实现：
+        - 二分查找（在一个已排序好的整型数组中查找）
+        - 迭代式二分查找
+
+- ### 按位运算（Bitwise operations）
+    - [Bits 速查表](https://github.com/jwasham/coding-interview-university/blob/main/extras/cheat%20sheets/bits-cheat-sheet.pdf) ── 你需要知道大量2的幂数值（从2^1 到 2^16 及 2^32）
+    - 好好理解位操作符的含义：&、|、^、~、>>、<<
+        - [字码（words）](https://en.wikipedia.org/wiki/Word_(computer_architecture))
+        - 好的介绍：
+            [位操作（视频）](https://www.youtube.com/watch?v=7jkIUgLC29I)
+        - [C 语言编程教程 2-10：按位运算（视频）](https://www.youtube.com/watch?v=d0AwjSpNXR0)
+        - [位操作](https://en.wikipedia.org/wiki/Bit_manipulation)
+        - [按位运算](https://en.wikipedia.org/wiki/Bitwise_operation)
+        - [Bithacks](https://graphics.stanford.edu/~seander/bithacks.html)
+        - [位元抚弄者（The Bit Twiddler）](http://bits.stephan-brumme.com/)
+        - [交互式位元抚弄者（The Bit Twiddler Interactive）](http://bits.stephan-brumme.com/interactive.html)
+        - [位操作技巧（Bit Hacks）（视频）](https://www.youtube.com/watch?v=ZusiKXcz_ac)
+        - [练习位操作](https://pconrad.github.io/old_pconrad_cs16/topics/bitOps/)
+    - 一补数和补码
+        - [二进制：利 & 弊（为什么我们要使用补码）（视频）](https://www.youtube.com/watch?v=lKTsv6iVxV4)
+        - [一补数（1s Complement）](https://en.wikipedia.org/wiki/Ones%27_complement)
+        - [补码（2s Complement）](https://en.wikipedia.org/wiki/Two%27s_complement)
+    - 计算置位（Set Bits）
+        - [计算一个字节中置位（Set Bits）的四种方式（视频）](https://youtu.be/Hzuzo9NJrlc)
+        - [计算比特位](https://graphics.stanford.edu/~seander/bithacks.html#CountBitsSetKernighan)
+        - [如何在一个 32 位的整型中计算置位（Set Bits）的数量](http://stackoverflow.com/questions/109023/how-to-count-the-number-of-set-bits-in-a-32-bit-integer)
+    - 交换值：
+        - [交换（Swap）](http://bits.stephan-brumme.com/swap.html)
+    - 绝对值：
+        - [绝对整型（Absolute Integer）](http://bits.stephan-brumme.com/absInteger.html)
+
+## 树（Trees）
+
+- ### 树-介绍
+    - [树的介绍（视频）](https://www.coursera.org/learn/data-structures/lecture/95qda/trees)
+    - [树遍历（视频）](https://www.coursera.org/lecture/data-structures/tree-traversal-fr51b)
+    - [BFS（广度优先搜索）和DFS（深度优先搜索）（视频）](https://www.youtube.com/watch?v=uWL6FJhq5fM)
+        - BFS 笔记
+            - 层次遍历（BFS，使用队列）
+            - 时间复杂度： O(n)
+            - 空间复杂度：最佳情况：O(1)，最坏情况：O(n/2)=O(n)
+        - DFS 笔记：
+            - 时间复杂度：O(n)
+            - 空间复杂度：
+                - 最好情况：O(log n) - 树的平均高度
+                - 最坏情况：O(n)
+            - 中序遍历（DFS：左、节点本身、右）
+            - 后序遍历（DFS：左、右、节点本身）
+            - 先序遍历（DFS：节点本身、左、右）
+    - [[复习]4分钟内的广度优先搜索（视频）](https://youtu.be/HZ5YTanv5QE)
+    - [[复习] 4分钟内的深度优先搜索（视频）](https://youtu.be/Urx87-NMm6c)
+    - [[复习]11分钟内的树遍历（播放列表）（视频）](https://www.youtube.com/playlist?list=PL9xmBV_5YoZO1JC2RgEi04nLy6D-rKk6b)
+
+- ### 二叉查找树（Binary search trees）：BSTs
+    - [二叉搜索树复习（视频）](https://www.youtube.com/watch?v=x6At0nzX92o&index=1&list=PLA5Lqm4uh9Bbq-E0ZnqTIa8LRaL77ica6)
+    - [介绍（视频）](https://www.coursera.org/learn/data-structures/lecture/E7cXP/introduction)
+    - [MIT（视频）](https://www.youtube.com/watch?v=9Jry5-82I68)
+    - C/C++:
+        - [二叉查找树 —— 在 C/C++ 中实现（视频）](https://www.youtube.com/watch?v=COZK7NATh4k&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P&index=28)
+        - [BST 的实现 —— 在堆栈和堆中的内存分配（视频）](https://www.youtube.com/watch?v=hWokyBoo0aI&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P&index=29)
+        - [在二叉查找树中找到最小和最大的元素（视频）](https://www.youtube.com/watch?v=Ut90klNN264&index=30&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P)
+        - [寻找二叉树的高度（视频）](https://www.youtube.com/watch?v=_pnqMz5nrRs&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P&index=31)
+        - [二叉树的遍历 —— 广度优先和深度优先策略（视频）](https://www.youtube.com/watch?v=9RHO6jU--GU&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P&index=32)
+        - [二叉树：层序遍历（视频）](https://www.youtube.com/watch?v=86g8jAQug04&index=33&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P)
+        - [二叉树的遍历：先序、中序、后序（视频）](https://www.youtube.com/watch?v=gm8DUJJhmY4&index=34&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P)
+        - [判断一棵二叉树是否为二叉查找树（视频）](https://www.youtube.com/watch?v=yEwSGhSsT0U&index=35&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P)
+        - [从二叉查找树中删除一个节点（视频）](https://www.youtube.com/watch?v=gcULXE7ViZw&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P&index=36)
+        - [二叉查找树中序遍历的后继者（视频）](https://www.youtube.com/watch?v=5cPbNCrdotA&index=37&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P)
+    - 实现：
+        - [insert    // 将值插入树中](https://leetcode.com/problems/insert-into-a-binary-search-tree/submissions/987660183/)
+        - get_node_count // 查找树上的节点数
+        - print_values // 从小到大打印树中节点的值
+        - delete_tree
+        - is_in_tree // 如果值存在于树中则返回 true
+        - [get_height // 以节点为单位返回高度（单个节点的高度为1）](https://www.geeksforgeeks.org/find-the-maximum-depth-or-height-of-a-tree/)
+        - get_min   // 返回树上的最小值
+        - get_max   // 返回树上的最大值
+        - is_binary_search_tree
+        - delete_value
+        - get_successor // 返回给定值的后继者，若没有则返回-1
+
+- ### 堆（Heap） / 优先级队列（Priority Queue） / 二叉堆（Binary Heap）
+    - 以树形结构可视化，但通常在存储上是线性的（数组、链表）
+    - [堆（Heap）](https://en.wikipedia.org/wiki/Heap_(data_structure))
+    - [堆简介（视频）](https://www.coursera.org/lecture/data-structures/introduction-2OpTs)
+    - [二叉树（视频）](https://www.coursera.org/learn/data-structures/lecture/GRV2q/binary-trees)
+    - [树高度备注（视频）](https://www.coursera.org/learn/data-structures/supplement/S5xxz/tree-height-remark)
+    - [基本操作（视频）](https://www.coursera.org/learn/data-structures/lecture/0g1dl/basic-operations)
+    - [完全二叉树（视频）](https://www.coursera.org/learn/data-structures/lecture/gl5Ni/complete-binary-trees)
+    - [伪代码（视频）](https://www.coursera.org/learn/data-structures/lecture/HxQo9/pseudocode)
+    - [堆排序 - 跳转到开始部分（视频）](https://youtu.be/odNJmw5TOEE?list=PLFDnELG9dpVxQCxuD-9BSy2E7BWY3t5Sm&t=3291)
+    - [堆排序（视频）](https://www.coursera.org/lecture/data-structures/heap-sort-hSzMO)
+    - [构建堆（视频）](https://www.coursera.org/lecture/data-structures/building-a-heap-dwrOS)
+    - [MIT：堆和堆排序（视频）](https://www.youtube.com/watch?v=B7hVxCmfPtM&index=4&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb)
+    - [CS 61B Lecture 24：优先队列（视频）](https://archive.org/details/ucberkeley_webcast_yIUFT6AKBGE)
+    - [线性时间构建堆（大顶堆）](https://www.youtube.com/watch?v=MiyLo8adrWw)
+    - [[复习] 13分钟了解堆（视频）](https://www.youtube.com/playlist?list=PL9xmBV_5YoZNsyqgPW-DNwUeT8F8uhWc6)
+    - 实现一个大顶堆：
+        - insert
+        - sift_up —— 用于插入元素
+        - get_max —— 返回最大值但不移除元素
+        - get_size() —— 返回存储的元素数量
+        - is_empty() —— 若堆为空则返回 true
+        - extract_max —— 返回最大值并移除
+        - sift_down —— 用于获取最大值元素
+        - remove(i) —— 删除指定索引的元素
+        - heapify —— 构建堆，用于堆排序
+        - heap_sort() —— 拿到一个未排序的数组，然后使用大顶堆或者小顶堆进行就地排序
+
+## 排序（Sorting）
+
+- 笔记:
+    - 实现各种排序，知道每种排序的最坏、最好和平均的复杂度分别是什么场景:
+        - 不要用冒泡排序 - 效率太差 - 时间复杂度 O(n^2), 除非 n <= 16
+    - 排序算法的稳定性 ("快排是稳定的么?")
+        - [排序算法的稳定性](https://en.wikipedia.org/wiki/Sorting_algorithm#Stability)
+        - [排序算法的稳定性](http://stackoverflow.com/questions/1517793/stability-in-sorting-algorithms)
+        - [排序算法的稳定性](http://www.geeksforgeeks.org/stability-in-sorting-algorithms/)
+        - [排序算法 - 稳定性](http://homepages.math.uic.edu/~leon/cs-mcs401-s08/handouts/stability.pdf)
+    - 哪种排序算法可以用链表？哪种用数组？哪种两者都可？
+        - 并不推荐对一个链表排序，但归并排序是可行的.
+        - [链表的归并排序](http://www.geeksforgeeks.org/merge-sort-for-linked-list/)
+
+- 关于堆排序，请查看前文堆的数据结构部分。堆排序很强大，不过是非稳定排序。
+
+- [Sedgewick ── 归并排序（5个视频）](https://www.coursera.org/learn/algorithms-part1/home/week/3)
+    - [1. 归并排序（Mergesort）](https://www.coursera.org/lecture/algorithms-part1/mergesort-ARWDq)
+    - [2. 自底向上的归并排序（Bottom up Mergesort）](https://www.coursera.org/learn/algorithms-part1/lecture/PWNEl/bottom-up-mergesort)
+    - [3. 排序复杂性（Sorting Complexity）](https://www.coursera.org/lecture/algorithms-part1/sorting-complexity-xAltF)
+    - [4. 比较器（Comparators）](https://www.coursera.org/lecture/algorithms-part1/comparators-9FYhS)
+    - [5. 稳定性（Stability）](https://www.coursera.org/learn/algorithms-part1/lecture/pvvLZ/stability)
+
+- [Sedgewick ── 快速排序（4个视频）](https://www.coursera.org/learn/algorithms-part1/home/week/3)
+    - [1. 快速排序（Quicksort）](https://www.coursera.org/lecture/algorithms-part1/quicksort-vjvnC)
+    - [2. 选择排序（Selection）](https://www.coursera.org/lecture/algorithms-part1/selection-UQxFT)
+    - [3. 重复键（Duplicate Keys）](https://www.coursera.org/lecture/algorithms-part1/duplicate-keys-XvjPd)
+    - [4. 系统排序（System Sorts）](https://www.coursera.org/lecture/algorithms-part1/system-sorts-QBNZ7)
+
+- 加州大学伯克利分校：
+    - [CS 61B Lecture 29：排序 I（视频）](https://archive.org/details/ucberkeley_webcast_EiUvYS2DT6I)
+    - [CS 61B Lecture 30：排序 II（视频）](https://archive.org/details/ucberkeley_webcast_2hTY3t80Qsk)
+    - [CS 61B Lecture 32：排序 III（视频）](https://archive.org/details/ucberkeley_webcast_Y6LOLpxg6Dc)
+    - [CS 61B Lecture 33：排序 V（视频）](https://archive.org/details/ucberkeley_webcast_qNMQ4ly43p4)
+    - [CS 61B 2014-04-21：基数排序（视频）](https://archive.org/details/ucberkeley_webcast_pvbBMd-3NoI)
+
+- [冒泡排序（视频）](https://www.youtube.com/watch?v=P00xJgWzz2c&index=1&list=PL89B61F78B55
 
 <!-- README_TRUNCATED -->

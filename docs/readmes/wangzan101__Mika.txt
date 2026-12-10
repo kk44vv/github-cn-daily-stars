@@ -1,179 +1,167 @@
 # Mika
 
-**The AI assistant that lives in your phone: say one sentence, and it gets the job done in the background.**
+**住在你手机里的 AI 助手：说一句，它在后台把事办完。**
 
-It operates apps, browses the web, runs code, makes images and videos, answers and places calls, and reads and writes your phone's data. It works on a hidden background screen, so you keep using your phone as usual.
+操作 App、上网、跑代码、生成图片视频、接打电话、读写手机数据都行。它在一块看不见的后台屏上干活，你的手机照常用。
 
-Open source and free · No server · No root
+开源免费 · 没有服务器 · 不用 Root
 
-English · [简体中文](docs/readme/README.zh-CN.md) · [繁體中文](docs/readme/README.zh-Hant.md) · [日本語](docs/readme/README.ja.md) · [한국어](docs/readme/README.ko.md) · [Español](docs/readme/README.es.md) · [Türkçe](docs/readme/README.tr.md) · [Tiếng Việt](docs/readme/README.vi.md) · [Português](docs/readme/README.pt.md) · [Русский](docs/readme/README.ru.md) · [Bahasa Indonesia](docs/readme/README.id.md) · [العربية](docs/readme/README.ar.md) · [فارسی](docs/readme/README.fa.md)
+[English](../../README.md) · 简体中文 · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [فارسی](README.fa.md)
 
-📱Leaves your screen aloneWorks on a separate background screen while you use your phone
-🧩Works with any appReads the screen and finds buttons like a person, no per-app integration
-📲Install and goOne APK: no root, no computer kept plugged in
-🔒Your data stays on your phoneNo Mika server; it talks only to the model you pick
-🧠Gets better with useRemembers your preferences and turns finished tasks into skills
+📱不占你的屏幕在单独的后台屏上干活，你照常用手机
+🧩什么 App 都能用像人一样看屏幕、找按钮，不用逐个适配
+📲装上就能用一个 APK，不用 Root、不用一直连电脑
+🔒数据留在手机上没有 Mika 服务器，只发给你选的模型
+🧠越用越顺手记住偏好，办成的事变成技能
 
-## What it can do for you
+## 它能替你办什么
 
-Just say it. Everything below is a real screen recording or screenshot from a test phone.
+说一句话就行。下面都是测试机上的真实录屏和截图。
 
-Several demos use apps popular in China: WeChat is the main messaging app there, Meituan is for food delivery, and Xiaohongshu (RED) and Dianping are for finding places to go. Mika isn't tied to them; it works with any app or website on your phone.
+📱 操作任何 App
+🌐 上网
 
-📱 Operate any app
-🌐 Browse the web
+「美团上点一份上次那家的外卖」刷着视频点胶囊说，视频不停；停在下单前等你同意
+「把前三家都在大众点评收藏」看着小红书的名单「问这一屏」，它一家家搜到收好
+「对比 iPhone 17 Pro 和小米 17 Pro，做成表格」后台浏览器翻官网和评测，表格附上来源
 
-"Order the same takeout as last time on Meituan"Said from the capsule while a video plays; it stops before checkout for your OK
-"Save the top three on Dianping""Ask about this screen" on a Xiaohongshu list; it finds and saves each one
-"Compare the iPhone 17 Pro and Xiaomi 17 Pro in a table"Reads official sites and reviews in the background browser; sources included
+🧮 文件与计算
+🎨 生成图片和视频
 
-🧮 Files and computing
-🎨 Images and videos
+「看看上个月钱都花哪了，画个图」在手机里跑 Python，回你一张图和几句结论
+「把这个月的票据照片合成一个 PDF」直接从相册挑出票据，PDF 发到对话里
+「给周末的读书会做一张海报」出图，另附能直接打印的 A4 PDF
 
-"Where did my money go last month? Draw a chart"Runs Python on the phone and replies with a chart and takeaways
-"Put this month's receipt photos into one PDF"Picks the receipts from the gallery and sends the PDF to the chat
-"Make a poster for this weekend's book club"Plus an A4 PDF ready to print
+📞 接打电话
+🗂️ 读写手机数据
+⏰ 自动化
 
-📞 Answer and place calls
-🗂️ Phone data
-⏰ Automation
+来电它替你接，要办的事它替你打挂断后给你摘要和待办
+「最近 7 天我刷得最多的是哪几个 App？」不开 App，几秒出排行
+「每天 8 点看看新开的 issue，挑出 bug 排个序」建好定时任务，到点自己办
 
-It answers calls for you and makes calls to get things doneYou get a summary and to-dos after hang-up
-"Which apps did I use most in the last 7 days?"No app opened, ranked in seconds
-"Every day at 8, check new issues and rank the bugs"Sets up a scheduled task that runs on time
+还可以说：
 
-You can also say:
+- **操作 App**：「总结一下群里今天聊了啥」；设成默认数字助理后，长按电源键也能带着这一屏叫它（什么 App 都能用，不用 Root、不用逐个适配；登录、验证码、付款交给你）
+- **上网**：「搜搜大家对这款耳机的评价，总结优缺点」「把这篇论文的 PDF 下下来，翻成中文」（内置电脑版浏览器，登录过的网站保持登录，能下载上传）
+- **文件**：「把这段录音转成文字，整理成会议纪要」「把这几张截图里的表格汇总成一个 Excel」（每个对话一个 Linux 沙箱，能跑 Python、Node 和 shell）
+- **生成**：发一张照片「背景换成海边」；「用这张照片做一段 5 秒的视频」（画图用 OpenAI 或 Gemini，做视频用火山方舟 Seedance，都用你自己的 Key）
+- **电话**：「打给王师傅，问明天几点能来修空调」；接完电话，顺手起草一条微信跟进消息（标准模式：语音识别 → 你的聊天模型 → 语音合成，什么模型都行；也可以用实时模式，OpenAI Realtime 或火山方舟豆包）
+- **手机数据**：「明天的会改到 4 点，短信告诉参会的人」「刚才那条验证码是多少」「开勿扰，明早 7 点关掉」（删除、发短信前先问你）
+- **自动化**：「把淘宝、京东、支付宝的签到都做了，以后每天 8 点自动做」「这件降价超过 50 块告诉我」
+- **小应用**：「给我做个喝水记录」「这周喝了多少水？」（Mika 在聊天里做的小工具，各有自己的数据和界面；定时任务、提醒也能往里记）
 
-- **Apps**: "Sum up what the group chatted about today"; set Mika as the default digital assistant and long-press the power button to call it with the current screen (works with any app, no root, no per-app integration; logins, verification codes and payments are handed to you)
-- **Web**: "See what people say about these earbuds and sum up the pros and cons", "Download this paper's PDF and translate it into Chinese" (a built-in desktop-class browser that stays signed in, downloads and uploads)
-- **Files**: "Transcribe this recording and turn it into meeting notes", "Combine the tables in these screenshots into one Excel sheet" (each conversation has a Linux sandbox that runs Python, Node and shell)
-- **Create**: send a photo, "change the background to a beach"; "make a 5-second video from this photo" (images with OpenAI or Gemini, videos with Volcengine Ark Seedance, all on your own key)
-- **Calls**: "Call the repairman and ask what time he can come fix the AC tomorrow"; after a call, draft a follow-up message (Standard mode: speech recognition → your chat model → speech synthesis, any models; or Realtime with OpenAI Realtime or Volcengine Ark Doubao)
-- **Phone data**: "Move tomorrow's meeting to 4 and text everyone invited", "What was that verification code just now?", "Turn on Do Not Disturb and turn it off at 7 tomorrow" (asks you before deleting or texting)
-- **Automation**: "Do my daily check-ins in these shopping apps, and every day at 8 from now on", "Tell me when this drops by more than $50"
-- **Mini apps**: "Make me a water-intake tracker", "How much water did I drink this week?" (little tools Mika builds in chat, each with its own data and screen; scheduled tasks and reminders can write into them)
+## 在哪都能叫它
 
-## Call it from anywhere
+人在外面，微信里发一句结果发回微信；飞书也一样
+电脑上的 AI 助手也能派活Claude Code、Codex 一句话，手机上就办起来（从电脑使用 Mika）
 
-Out and about? Send one line in WeChatResults come back to WeChat; Feishu works too
-AI agents on your computer can hand it tasksOne sentence in Claude Code or Codex and it gets done on the phone (use Mika from a computer)
-
-| From | How |
+| 从哪 | 怎么用 |
 |---|---|
-| **Floating capsule** | In any app, tap the capsule and pick **Ask about this screen** to send it what you're looking at: "how should I reply?", "save these places"; you can also type or speak |
-| **Long-press power** | Once Mika is the default digital assistant, long-press to call it with the current screen attached |
-| **Phone calls** | Answers and places calls for you, then writes up a summary and follow-up messages |
+| **悬浮胶囊** | 在别的 App 里点一下胶囊，选「问这一屏」，把眼前这一屏发给它：「这个怎么回」「把这几家都收藏」；也可以直接打字、说话 |
+| **长按电源键** | 设成默认数字助理后，长按就叫出来，自动带上当前这一屏 |
+| **电话** | 替你接听、替你拨打，挂断后整理摘要和跟进消息 |
 
-## Get started in three steps
+## 三步开始
 
-1. **Install**: download the APK from [Releases](https://github.com/wangzan101/Mika/releases/latest).
-2. **Connect a model**: in Settings › Model, enter an API key, or just sign in with a ChatGPT, xAI or OpenRouter account ([models and sign-in](docs/models.en.md)). Models are billed at the provider's prices; Mika itself is free.
-3. **To operate phone apps**: follow the "Set up phone control" wizard in Settings and pair wireless debugging on the phone once ([setup guide](docs/setup-guide.en.md)). Skip this if you only want chat, web and files.
+1. **安装**：从 [Releases](https://github.com/wangzan101/Mika/releases/latest) 下载 APK。
+2. **接上模型**：设置 › 模型，填一把 API Key，或者直接用 ChatGPT、xAI、OpenRouter 账号登录（[模型与登录](../models.md)）。模型按服务商的价格计费，Mika 本身不收钱。
+3. **要它操作 App**：跟着设置里的「设置手机操作」向导，在手机上配对一次无线调试（[设置指南](../setup-guide.md)）。只聊天、上网、处理文件可以跳过这步。
 
-Then try saying: "Set alarms for 9:40 and 10:00 tomorrow morning".
+然后试试说：「帮我订明早 9:40 和 10:00 的闹钟」。
 
-> 💡 Have a computer handy? Send this to the AI agent on it and it will set everything up for you:
-> `Follow https://github.com/wangzan101/Mika/blob/main/docs/install-with-agent.en.md to install Mika on the Android phone connected over USB.`
+> 💡 手边有电脑？把下面这句话发给电脑上的 AI 助手，它会替你装好：
+> `请按 https://github.com/wangzan101/Mika/blob/main/docs/install-with-agent.md 的步骤，帮我把 Mika 安装到通过 USB 连着的安卓手机上。`
 
-## And more
+## 还有这些
 
-Splash ads, skipped in a blink
-Ask about this screen: "how should I reply?"
-Show it once and it learns
-Say it once, remembered for good
+开屏广告，一闪就跳过
+问这一屏：「这个怎么回」
+演示一遍，它就学会了
+说一次，以后都记得
 
-- **Talk while it works**: add, correct or stop at any time while a task runs; after a stop, say "continue" and it picks up where it left off.
-- **Saved and multi-step tasks**: save things you say often as templates with blanks; chain several steps and it does them in order.
-- **Hold to talk**: the phone's built-in recognition, a dozen-plus speech providers, or an offline voice pack.
-- **Extensions**: MCP servers (Notion, GitHub and more, with guided setup) and plugins; a Feishu bot ([Feishu](docs/feishu.en.md)).
-- **See every step**: replay what it tapped and typed at each step; token usage by day and by provider.
+- **边办边聊**：任务进行中随时补充、更正或叫停；停下后说「继续」，它从停下的地方接着做。
+- **常用任务、多步骤任务**：常说的话存成带填空的模板；几步连着的事按顺序一步步办。
+- **按住说话**：手机自带识别、十几家语音服务商，或者不联网的离线语音包。
+- **扩展**：MCP 服务（Notion、GitHub 等跟着引导就能接入）和插件；飞书机器人（[飞书](../feishu.md)）。
+- **过程可查**：每一步点了什么、输入了什么都能回看；Token 用量按天、按服务商统计。
 
-By default Mika runs in **Ask mode**: it checks with you only before spending money (placing orders, paying) and just does everything else. You can switch to **Autonomous mode** instead ([Ask and Autonomous](docs/modes.en.md)). For the details of each feature, see [features in detail](docs/features.en.md).
+默认是**询问模式**：只有花钱（下单、付款）先问你，其他事直接做完。也可以换成**自主模式**（[询问与自主](../modes.md)）。每一项的细节见[功能详细说明](../features.md)。
 
-Apps and websites with built-in usage knowledge (anything not listed still works)
+已经写了使用知识的 App 和网站（没写到的照样能用）
 
-The names are shown as they appear in the knowledge files.
-
-| Category | Built in |
+| 类别 | 内置 |
 |---|---|
-| **Apps** | 阿里巴巴, 支付宝, Amazon, Android 设置, 百度, 百家号, 哔哩哔哩, BOSS直聘, ChatGPT, Chrome, 得到, 大众点评, Discord, 抖音, 飞书, GitHub, Gmail, Google Calendar, Google Maps, Instagram, 京东, 即刻, 快手, 领英, 美团, 美团外卖, Netflix, 拼多多, QQ, QQ邮箱, QQ音乐, Reddit, Slack, Spotify, 淘宝, Telegram, TikTok, 今日头条, Uber, Uber Eats, 微信, 微博, WhatsApp, X, 闲鱼, 小黑盒, 小红书, YouTube, 知乎 |
-| **Websites** | 铁路12306, 1688, Amazon, 百度搜索, 哔哩哔哩, Google Calendar, 携程旅行, 大众点评, 豆瓣, 抖音, GitHub, Instagram, 京东, Gmail, Google Maps, 美团, 淘宝网, Telegram, 百度贴吧, 百度热搜, 微博, 搜狗微信, WhatsApp, 小红书, 小宇宙, QQ音乐, YouTube, 知乎, BOSS直聘 |
-| **How-to skills** | App 自带函数, 改 Mika 自己的设置, 把内容整理成文字, 处理 PDF 文档, 查清一件事, 消息与邮件, 做小应用, 写技能 |
+| **App** | 阿里巴巴、支付宝、Amazon、Android 设置、百度、百家号、哔哩哔哩、BOSS直聘、ChatGPT、Chrome、得到、大众点评、Discord、抖音、飞书、GitHub、Gmail、Google Calendar、Google Maps、Instagram、京东、即刻、快手、领英、美团、美团外卖、Netflix、拼多多、QQ、QQ邮箱、QQ音乐、Reddit、Slack、Spotify、淘宝、Telegram、TikTok、今日头条、Uber、Uber Eats、微信、微博、WhatsApp、X、闲鱼、小黑盒、小红书、YouTube、知乎 |
+| **网站** | 铁路12306、1688、Amazon、百度搜索、哔哩哔哩、Google Calendar、携程旅行、大众点评、豆瓣、抖音、GitHub、Instagram、京东、Gmail、Google Maps、美团、淘宝网、Telegram、百度贴吧、百度热搜、微博、搜狗微信、WhatsApp、小红书、小宇宙、QQ音乐、YouTube、知乎、BOSS直聘 |
+| **通用做法**（技能） | App 自带函数、改 Mika 自己的设置、把内容整理成文字、处理 PDF 文档、查清一件事、消息与邮件、做小应用、写技能 |
 
-Supported model providers
+支持的模型服务商
 
-Presets for DeepSeek, 通义千问, 阿里云百炼 Token Plan, Kimi, 智谱, 智谱 Coding Plan, 硅基流动, 火山方舟, 火山方舟 Coding Plan, 火山方舟 Agent Plan, MiniMax, 阶跃星辰, 腾讯混元, 百度千帆, OpenRouter, OpenDesign Go, OpenCode Go, Anthropic, Gemini, OpenAI, xAI, Mistral, Groq, Cloudflare Workers AI, Ollama, LM Studio and more; for any other provider pick Custom (自定义), which takes any OpenAI-compatible, Anthropic, Gemini or OpenAI Responses endpoint.
+内置 DeepSeek、通义千问、阿里云百炼 Token Plan、Kimi、智谱、智谱 Coding Plan、硅基流动、火山方舟、火山方舟 Coding Plan、火山方舟 Agent Plan、MiniMax、阶跃星辰、腾讯混元、百度千帆、OpenRouter、OpenDesign Go、OpenCode Go、Anthropic、Gemini、OpenAI、xAI、Mistral、Groq、Cloudflare Workers AI、Ollama、LM Studio 等服务商预设；其他服务商选「自定义」，OpenAI 兼容、Anthropic、Gemini、OpenAI Responses 接口都能接。
 
-You can also skip the key and sign in with a ChatGPT (Plus / Pro), xAI / Grok or OpenRouter account. Steps for adding a model, and what to know about each sign-in, are in [models and sign-in](docs/models.en.md).
+## 能在哪些手机上用
 
-## Which phones
+安卓 10 起能聊天、上网、处理文件；操作 App 要安卓 12，**推荐安卓 14+**。不确定自己的手机行不行？设置 › 高级 › 恢复与修复 › **兼容性自检**，一分钟左右跑完，结果可以一键[反馈给我们](https://github.com/wangzan101/Mika/issues/new?template=device-report.yml)。
 
-Chat, web and files work from Android 10; operating apps needs Android 12, and **Android 14+ is recommended**. Not sure your phone is up to it? Run Settings › Advanced › Recovery & repair › **Compatibility self-check**: it takes about a minute, and you can [send us the results](https://github.com/wangzan101/Mika/issues/new?template=device-report.yml) in one tap.
+详细要求
 
-Detailed requirements
-
-| | Requirement |
+| | 要求 |
 |---|---|
-| Chat, web, files | Android 10 or later |
-| Operating phone apps | Android 12 or later; **Android 14+ recommended** (the background screen has its own focus, so it doesn't get in the way of your typing on the main screen, and tasks from different conversations can run at the same time) |
-| Linux sandbox | arm64 devices |
-| AI calls | Depends on the phone's call audio; on a few models the other side can't hear the AI |
+| 聊天、上网、文件 | 安卓 10 及以上 |
+| 操作手机 App | 安卓 12 及以上；**推荐安卓 14+**（后台屏有自己的焦点，不影响你在主屏打字；不同对话的任务也能同时进行） |
+| Linux 沙箱 | arm64 设备 |
+| AI 接打电话 | 和机型的通话音频有关，个别机型对方听不到声音 |
 
-## Privacy & safety
+## 隐私与安全
 
-- **There is no Mika server**: what you say and what's on your screen go only to the model provider you set up; API keys and memories are stored encrypted on the phone, conversations and run records stay on the device, and update checks only contact GitHub and the update mirrors listed under About (on by default; you can edit them or turn them off).
-- Memory keeps only preferences and ways of doing things you've clearly told it, and you can view, edit or delete them; passwords, verification codes and card numbers are never kept.
-- Operating third-party apps and websites automatically may break their terms of service, so use your own judgment. For anything important, use Ask mode and check the results ([disclaimer](docs/disclaimer.en.md)). Apps like WeChat run their own risk controls and may show a security warning or restrict login when operated automatically: keep the pace moderate and be careful with important accounts.
+- **没有 Mika 服务器**：你的话、屏幕内容只发给你自己配置的模型服务商；API Key 和记忆加密存在手机上，对话、运行记录只存在本机，检查更新只访问 GitHub 和「关于」里列出的更新镜像（默认打开，可以增删或关掉）。
+- 记忆只记你明确说过的偏好和做法，可以查看、修改、删除；密码、验证码、卡号不记。
+- 自动操作第三方 App 和网站可能违反它们的用户协议，请自行判断。重要的事用询问模式，并检查结果（[免责声明](../disclaimer.md)）。微信等 App 有自己的风控，被自动操作时可能提示安全风险或限制登录：控制频率，重要账号谨慎使用。
 
-FAQ
+常见问题
 
-**Wireless debugging turned itself off?** Android turns it off when you change Wi-Fi or restart. With your permission, Mika turns it back on by itself; if it still can't connect, go back to "Set up phone control" and pair again.
+**无线调试自己关掉了？** 安卓在换 Wi-Fi、重启后会关掉它。你允许的话，Mika 会自己重新打开；还是连不上，就回到「设置手机操作」重新配对。
 
-**Can't find wireless debugging on my phone?** Some phone systems leave it out. You can start the phone helper from a computer over USB instead; see the [setup guide](docs/setup-guide.en.md).
+**系统里找不到无线调试？** 有的手机系统去掉了这一项，可以用电脑经 USB 启动手机助手，见[设置指南](../setup-guide.md)。
 
-**Some screens can't be read or captured?** Pages like payments and password entry block screenshots, so Mika asks you to take over there.
+**能用自己电脑上跑的模型吗？** 可以，服务商选「自定义」，填局域网地址。
 
-**Can I use a model running on my own computer?** Yes: pick "Custom" as the provider and enter its address on your local network.
+更多问答见[常见问题](../faq.md)。
 
-**Is the app in English?** Yes. The app UI comes in English, Arabic, Persian, Simplified Chinese, Traditional Chinese, Japanese, Korean, Spanish, Portuguese, Russian, Indonesian, Turkish and Vietnamese, follows your system language, and can be switched in Settings › Language & appearance. The built-in app and website knowledge is written in Chinese, but that doesn't limit you: the model reads it fine, and you can talk to Mika in English.
+## 它是怎么做到的
 
-**Where do updates come from?** Only from this repository's [Releases](https://github.com/wangzan101/Mika/releases); you can also upgrade in the app from About › Check for updates.
+手机助手经无线调试启动（配对一次），在一块单独的虚拟屏上打开 App；Mika 读界面结构、看不清时再看图，决定下一步点哪。完整结构见[架构说明](../dev/architecture.md)。
 
-More answers are in the [FAQ](docs/faq.en.md).
-
-## How it works
-
-The phone helper is started over wireless debugging (pair once) and opens apps on a separate virtual screen; Mika reads the UI structure, looks at a screenshot when that isn't enough, and decides what to tap next. The full design is in the [architecture notes](docs/dev/architecture.md).
-
-Diagram
+结构图
 
 ```mermaid
 flowchart LR
-    you["What you say"] --> mika["Mika(on your phone)"]
-    mika  model["Model provider you pick"]
-    mika --> screen["Background screenphone helper + accessibility"] --> apps["Apps on the phone"]
-    mika --> web["Built-in browser"] --> sites["Websites"]
-    mika --> data["Phone dataSMS, calendar, contacts…"]
-    mika --> box["Linux sandbox"]
-    mika --> call["Callsreal-time voice"]
+    you["你的一句话"] --> mika["Mika（在你手机上）"]
+    mika  model["你选的模型服务商"]
+    mika --> screen["后台屏手机助手 + 无障碍读屏"] --> apps["手机上的 App"]
+    mika --> web["内置浏览器"] --> sites["网站"]
+    mika --> data["手机数据短信、日历、联系人……"]
+    mika --> box["Linux 沙箱"]
+    mika --> call["电话实时语音"]
 ```
 
-## Community & contributing
+## 社区与贡献
 
-- **Docs**: all docs and a suggested reading order are in the [docs index](docs/README.en.md)
-- **Community**: join the [X group chat](https://x.com/i/chat/group_join/g2116926829198246025/48B52j5svL); to reach the author on WeChat, scan the QR code in the app under About › Contact the author (mention Mika in your request)
-- **Follow the author**: X [@wangzan101](https://x.com/wangzan101)
-- **Report a problem**: [open an issue](https://github.com/wangzan101/Mika/issues/new/choose); About › Send feedback in the app can attach diagnostics
-- **Contribute**: the easiest start is adding usage knowledge for an app or website (plain text, no code needed); code contributions are welcome too, see the [contributing guide](.github/CONTRIBUTING.md)
+- **文档**：全部文档和阅读顺序见[文档目录](../README.md)
+- **交流**：App 里「关于 › 联系作者」扫码加作者微信（请备注 Mika）；不用微信可以加入 [X 群聊](https://x.com/i/chat/group_join/g2116926829198246025/48B52j5svL)
+- **关注作者**：X [@wangzan101](https://x.com/wangzan101)
+- **反馈问题**：[提 Issue](https://github.com/wangzan101/Mika/issues/new/choose)，App 里「关于 › 反馈问题」可以附上诊断信息
+- **参与贡献**：门槛最低的是给某个 App 或网站补一份使用知识（纯文本，不用写代码）；也欢迎贡献代码，见[贡献指南](../../.github/CONTRIBUTING.zh-CN.md)
 
-⭐ If Mika saves you time, give it a star — it helps more people find it.
+⭐ 如果 Mika 帮你省了时间，点个 Star，让更多人找到它。
 
 ## Star History
 
-## Contributors
+## 贡献者
 
-Thanks to everyone who has helped build Mika:
+感谢每一位参与 Mika 的人：
 
-## License
+## 许可证
 
-[Apache-2.0](LICENSE) · [NOTICE](NOTICE) · [Third-party components](licenses/THIRD_PARTY_NOTICES.md)
+[Apache-2.0](../../LICENSE) · [NOTICE](../../NOTICE) · [第三方组件](../../licenses/THIRD_PARTY_NOTICES.md)

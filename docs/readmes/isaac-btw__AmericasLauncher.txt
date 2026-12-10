@@ -1,168 +1,134 @@
-☕ BUY ME A COFFEE
-You can buy me a coffee to support and develop Americas Launcher. Remember, the Launcher is free and will always remain free!
-BNB Smart Chain wallet (BEP-20) (Only for AI membership purchases.)
+☕ 请我喝杯咖啡
+您可以请我喝杯咖啡，以支持并推动 Americas Launcher 的开发。请记住，启动器是免费的，并且将永远保持免费！
 
-**English** | [Türkçe](readme/README.tr.md) | [Русский](readme/README.ru.md) | [中文](readme/README.zh.md) | [Español](readme/README.es.md) | [Italiano](readme/README.it.md) | [Polski](readme/README.pl.md) | [Português (BR)](readme/README.pt-BR.md) | [हिन्दी](readme/README.hi.md) | [Українська](readme/README.uk.md) | [Français](readme/README.fr.md) | [ไทย](readme/README.th.md)
+[English](../README.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md) | **中文** | [Español](README.es.md) | [Italiano](README.it.md) | [Polski](README.pl.md) | [Português (BR)](README.pt-BR.md) | [हिन्दी](README.hi.md) | [Українська](README.uk.md) | [Français](README.fr.md) | [ไทย](README.th.md)
 
-**Windows Build:** ✅ Working  ·
+## 目录
 
-**Linux Build:** 🚧 Work in progress  ·  Source: [AmericasLauncher-linux](https://github.com/isaac-btw/AmericasLauncher-linux), open for pull requests  ·
-
-**Mac Build:** ✅ Supported, maintained by [JzM1ckey](https://github.com/JzM1ckey): [AmericasLauncher-MacOS](https://github.com/JzM1ckey/AmericasLauncher-MacOS)
-
-## Contents
-
-- [Screenshots](#screenshots)
-- [Features](#features)
-- [How to Use](#how-to-use)
-- [The Launch tabs](#the-launch-tabs)
-- [CNF: the three models](#cnf-the-three-models)
-- [Recommended Runners](#recommended-runners)
-- [Runners List](#runners-list)
-- [Save and Mods](#save-and-mods)
-- [Port Status](#port-status)
-- [Settings](#settings)
-- [Requirements](#requirements)
-- [Building the Launcher](#building-the-launcher)
-- [License](#license)
-- [Disclaimer](#disclaimer)
+- [功能特性](#功能特性)
+- [使用方法](#使用方法)
+  - [1. 设置游戏](#1-设置游戏)
+  - [2. 选择 runner](#2-选择-runner)
+  - [3. 安装（下载并编译）runner](#3-安装下载并编译runner)
+  - [4. 启动游戏](#4-启动游戏)
+  - [各 runner 的工作方式](#各-runner-的工作方式)
+  - [自定义 runner（Custom Runners）](#自定义-runnercustom-runners)
+  - [主页上的 Quick Play](#主页上的-quick-play)
+- [支持的 Runner](#支持的-runner)
+- [使用方法](#使用方法)
+- [许可证](#许可证)
 
 # Americas Launcher
 
-A modern Windows launcher that sets up, updates, builds and launches the runners for the game on your own PC, with live port progress tracking built in.
+一个现代化的 Windows 启动器，可在 Windows 上自动配置、更新、编译和启动 Xbox Series X|S (GDK) 兼容层，并内置实时移植进度追踪功能。
 
-> This project is intended **only for games you legally own**, unpacked on your own PC. Americas Launcher does **not** include, download, or distribute games, keys, or console SDK files.
+> 本项目**仅适用于您合法拥有**且已解压到自己电脑上的游戏。Americas Launcher **不**包含、下载或分发任何游戏、密钥或主机 SDK 文件。
 
-## Screenshots
+## 功能特性
 
-Americas Launcher is a Windows launcher for the game. It sets up and updates the runners for you, starts them with your Game Folder and settings, and keeps your saves and mods in one place. Everything is managed from the sidebar: **Home**, **Launch**, **Save**, **Mods**, **Port Status** and **Settings**.
+- **现代 720p 界面：** 深色界面，支持 8 个可选 Runner 卡片。
+- **一键安装 / 更新：** 通过 `winget` 自动检查并安装缺失的依赖（Git、Visual Studio C++ Build Tools、Rust），克隆并本地编译各个 Runner。
+- **集成控制台输出：** Runner 输出和启动前着色器/管线编译日志直接显示在启动器日志框中。
+- **Stop Game：** 点击启动后按钮变为 **Stop Game**，可随时停止游戏或管线编译进程。
+- **Runner 设置：** 为每个 Runner 单独配置 **Pipeline**、**Xbox Series X/S** 和 **分辨率**（`540p`、`720p`、`1080p`、`2K`、`4K`）。
+- **实时移植状态：** 由 [Portwatch VI](https://portwatch-vi.xyz/) 提供实时进度追踪。
+- **自定义 Runner：** 在 **Settings > Custom Runners** 中最多可添加三个自己的 Runner（Custom Runner 1、2、3）：粘贴 GitHub 仓库地址（不带 `.git`），启动器会像其他 Runner 一样克隆、编译并启动它。仓库必须能像 VIctory 分支一样编译（`cargo build --release`，`target\release\victory.exe`）。可在 Launch 页面用卡片上的铅笔图标重命名。
+- **Home：** 启动器以 Home 页面打开：**Quick Play**（只需设置一次 Runner，之后 Check Update、Build、Play）、Release Notes 以及 Planned / Future Updates 列表。
+- **Nvidia - VIctory 页面：** 位于 Launch 下的独立页面：Install / Check for updates、Play with Framegen、DLSS 设置、鼠标和键盘，以及独立的日志。
+- **Save 和 Mods（仅限 Nvidia - VIctory）：** 显示游戏的存档文件夹和 mods 文件夹（`%LOCALAPPDATA%\victory\mods`），并可打开它们。
+- **Auto Update：** 在 Settings 中开启后，新版本启动器会在启动时自动安装，无需任何点击。
 
-## Features
+## 使用方法
 
-- **Home:** The launcher opens on Home. **Quick Play** is on the left, with the **Planned / Future Updates** list under it. **Recommended Runners for now** lists the runners per graphics card, and **Release Notes** (open by default) are on the right.
-- **Launch:** Four tabs under **Launch** in the sidebar: **Darner**, **FoxHound**, **ReVIctory** and **CNF**. Each has its own page. See [The Launch tabs](#the-launch-tabs).
-- **Save and Mods:** Shows the save and mod folders of each runner. See [Save and Mods](#save-and-mods).
-- **Port Status:** Live progress from [Portwatch VI](https://portwatch-vi.xyz/).
-- **Settings:** Game folder, updates, runner links, Custom Runners, recommended settings, storage and cache. See [Settings](#settings).
-- **Integrated log:** Runner output shows in the log box inside the launcher. No separate console window pops up.
-- **Update notice:** On startup the launcher checks for updates and shows "New Update available" next to the title. An optional **Auto Update** switch installs new versions as soon as the launcher opens.
-- **Language:** English, Russian (Русский), Spanish (Español), French (Français), Turkish (Türkçe), Polish (Polski), Portuguese (Português BR), Simplified Chinese (简体中文), Traditional Chinese (繁體中文), Catalan (Català), Galician (Galego), Italian (Italiano), Persian (فارسی) and Thai (ไทย). Pick it with the box at the bottom of the sidebar. Persian uses a right-to-left layout. Logs and release notes stay in English.
+本节按步骤说明如何使用启动器，适合从未使用过它的用户。
 
-## How to Use
+### 1. 设置游戏
 
-### 1. Set up your game
+1. 打开左侧边栏的 **Settings（设置）**。
+2. 选择 **Game Folder（游戏文件夹）**（存放已解包游戏文件的文件夹）和 **Game Executable（游戏可执行文件）**（`Game.exe`）。
 
-1. Open **Settings** in the left sidebar.
-2. Pick your **Game Folder** (the folder with your unpacked game files) and your **Game Executable**.
+### 2. 选择 runner
 
-### 2. Pick a runner
+*Runner* 是启动游戏的程序。进入 **Launch** 页面，点击你要使用的 runner 卡片。被选中的卡片会高亮显示，该页面上的所有按钮都会使用它。
 
-Open **Launch** in the sidebar and choose the tab you want: **Darner**, **FoxHound**, **ReVIctory** or **CNF**.
+### 3. 安装（下载并编译）runner
 
-### 3. Install and play
+在 Launch 页面点击 **Install / Update**。启动器会替你完成全部操作：
 
-Each tab has its own **Install** / **Check for updates** and **Play** buttons. Read the log box at the bottom of the page to follow what the launcher is doing. Click **Stop** (or **Stop Game**) to close the game.
+- 检查 runner 需要的工具（Git、Visual Studio C++ Build Tools 和 Rust），缺少的会通过 `winget` 自动安装。首次可能需要几分钟。
+- 大多数 runner 是**源代码项目**：启动器通过 `git` 从 GitHub 或 git.gtahub.st 下载源代码，并在你的电脑上**编译**。每一步都可以在底部的日志框中看到。
+- 完成后卡片会显示 runner 已安装。之后点击 **Check Update / Update** 即可获取最新版本。
 
-### 4. Quick Play (optional)
+### 4. 启动游戏
 
-On **Home**, **Quick Play** lets you set one runner up once, then use **Check Update / Update**, **Build** and **Play** from the front page. The gear has **Change Settings**, **New Setup** and **Delete Setup**.
+点击 **Launch Game**，会先出现一个简短提示。点击 **Stop Game**（同一个按钮）即可关闭游戏。第一次游玩时游戏会生成着色器缓存，因此第二次和第三次启动会更流畅。
 
-## The Launch tabs
+### 各 runner 的工作方式
 
-Under **Launch** there are four tabs. Each one has its own page.
+大多数 runner 按上述步骤使用。以下四个的工作方式不同：
 
-- **Darner:** Darner (Old Nvidia-VIctory) has its own page with **Install last** (newest `darner.exe` from the [releases](https://git.gtahub.st/TrustNo1/Darner/releases)) and **Install old** (pick an earlier release). **Check for updates** tells you if there is a newer one, and **Play with Framegen** starts the game. Once in the game, press **F1** for the game's own settings menu.
-- **FoxHound:** FoxHound runs as a separate program. **Install** downloads its zip from the latest release and unpacks it. **Open FoxHound** starts `Foxhound.exe`, which has its own settings window.
-- **ReVIctory:** ReVIctory has its own page under **Launch**, with the same install, update and play steps as the other tabs.
-- **CNF:** CNF has three models, described below.
+- **Darner (Old Nvidia-VIctory)：** 它在 **Launch** 下有自己的页面，而不是普通卡片。
+  - **Install last** 会从 [git.gtahub.st 发布页](https://git.gtahub.st/TrustNo1/Darner/releases) 下载最新的 `darner.exe`。**Install old** 可以选择较早的版本，例如最新版有问题时。
+  - 两者都会先询问游戏文件所在的文件夹。
+  - **Check for updates** 会告诉你是否有更新的版本。
+  - **Play with Framegen** 启动游戏，其输出和输入框会显示在页面上。
+  - 进入游戏后，按 **F1** 打开游戏自带的设置菜单。
+- **FoxHound：** 作为独立程序单独运行。它是 **Launch** 下的子页面，而不是 runner 卡片。
+  - **Install** 会从最新发布版下载 FoxHound 的 zip 包并为你解压。
+  - **Open FoxHound** 启动 `Foxhound.exe`，它有自己的设置窗口。
+  - 在游戏中按 **F1** 打开 FoxHound 的设置。
+- **Leila：** 以现成的 `leila.exe` 形式下载，因此不需要编译。
+  - 在 Launch 页面使用 **Install last**（最新版）或 **Install old**（选择较早的版本）。你需要选择 `leila.exe` 存放的文件夹。
+  - **Launch** 会不带任何额外参数地启动 `leila.exe`。Leila 会自行创建游戏文件夹和设置。
+  - Leila 的 GPU 和 Console 按钮已关闭且无法更改，因为 Leila 不使用它们。
+- **XCL：** 直接从你已解包的游戏文件夹运行游戏，游戏文件不会被修改。首次启动时，游戏的着色器会在 XCL 自己的窗口中预先准备，所以会更慢；之后的启动会更快。
 
-## CNF: the three models
+### 自定义 runner（Custom Runners）
 
-The CNF page has three cards at the top, from left to right. Click a card to open its steps and log below it. Click the same card again to hide them. Only one model is open at a time.
+最多可以添加三个你自己的 runner（**Custom Runner 1、2 和 3**）：
 
-- **Original CNF** (`original CNF build`): The original CNF build. Its folder is `%LOCALAPPDATA%\CNF-Larp` by default.
-- **Community CNF-Larp** (`Community CNF-Larp`): A separate runner in `%LOCALAPPDATA%\CNF-Larp-Community`. **Install last** selects the Windows NVIDIA package from [larpcity/larp](https://github.com/larpcity/larp) (either `-windows-nvidia-FULL.zip` or `-windows-FULL.zip`). When that build is already installed, **Install last** downloads the release's small `-UPDATE.zip` over it instead, and falls back to the FULL zip if the update cannot be applied. Use **Install old** to select an older release or its Linux or Windows AMD build; it always downloads a FULL zip.
-- **Larp-AMD** (`Community Larp for AMD Gpu`): A separate runner in `%LOCALAPPDATA%\CNF-Larp-AMD`. It installs the release zip from [iceboerg00/larp-amd](https://github.com/iceboerg00/larp-amd). Update zips are skipped.
+1. 打开 **Settings > Custom Runners**。
+2. 粘贴项目的 GitHub 地址（不带 `.git`）。
+3. 启动器会像其他 runner 一样下载、编译并启动它。
+4. 如需改名，点击 Launch 页面卡片上的铅笔图标。
 
-Each model has the same three steps:
+你的项目必须像 VIctory 分支那样编译：`cargo build --release`，会生成 `target\release\victory.exe`。否则编译会失败。
 
-1. **Get the runner:** **Install** (the newest release, or **Install old** to pick an earlier one), **Check for updates** and the **GitHub** button. The gear icon at the top right has **Move CNF folder**, **Set default folder** and **Check manually added CNF** (Original CNF only).
-2. **Play:** **Play Series S**, **Play Series X** and **Stop**. These run `series-s.cmd` or `series-x.cmd` in the runner's folder.
-3. **Game settings:** Open this section after the first run to edit the title's settings for its next start. For **LarpCity (Community)**, the launcher reads the installed title's `settings.ini` for option names, descriptions and allowed values. New options and choices appear when LarpCity includes them in that file. An update can keep an older file and its comments. Reopening Game settings rereads the file. Older files without annotations use the built-in CNF catalog. Keyboard and mouse entries come from the installed controls files. Environment variables, command-line flags and F10 preferences without choice annotations need explicit launcher support.
+### 主页上的 Quick Play
 
-   Settings follow the F10 tabs. In **Memory > Memory budgets**, select a preset or type a custom value, then click **Save**. The Community page edits the package's frame-rate cap and streaming budget in `options.ini`, F10 preferences in `menu_style.ini`, and mouse and keyboard bindings in `controls.ini`. The Memory tab shows which streaming budget is active. A package override takes precedence over the saved F10 budget. In **Controls**, choose a profile or edit an individual binding. Use **Add key** to record another input for the same action (for example, `UP, T` for D-pad Up). **Replace** records a new binding list starting with one input. Single-input actions have a **Record** button. Esc cancels recording. **Reset** discards that action?s unsaved edits and restores its last saved keys. Click **Save** to apply a change and switch to **Custom** while keeping the rest of the layout. You can also type comma-separated alternatives or `none` to clear a binding. The Play buttons select the corresponding saved console when the title folder exists. For **HDR10**, enable HDR in Windows, then choose **Enable HDR10** in the launcher. Under **Display**, select a game monitor to place the window there on launch. **Runner default** leaves placement to LarpCity. If the selected monitor is disconnected, the launcher uses the runner default until it reconnects. The HDR fields show the selected display's Windows peak luminance and SDR white level. **Save** sets an override and **Auto** follows Windows again. LarpCity currently also requires HDR on its first output. The Series S and Series X Play buttons pass these preferences to LarpCity at startup.
+**Home（主页）** 是最先打开的页面，左侧是 **Quick Play**。
 
-Below the steps is the log box with an input line at the bottom, so you can type into the running game.
+1. 点击 runner 的**齿轮**图标，先设置一次。设置会在弹出窗口中打开。
+2. 之后使用三个按钮：
+   - **Check Update / Update** 获取 runner 的最新版本。
+   - **Build** 重新编译它，例如更新后。
+   - **Play** 使用该 runner 启动游戏。
+3. 齿轮菜单还有 **Change Settings**、**New Setup**（从头重新设置）和 **Delete Setup**（删除已保存的设置）。
 
-Every install of a CNF model runs `configure.cmd` afterwards, and the Game Folder is filled in automatically. Install also keeps your save progress: files in `data` and `mods` that already exist are never overwritten or deleted. Only new files from the zip are added.
+**Release Notes** 位于主页右侧，**Planned / Future Updates** 列表位于 Quick Play 下方。
 
-Saves are on the **Save** page, in a card for each model (closed by default). Each card shows its own model's save folder.
+## 支持的 Runner
 
-## Recommended Runners
+| Runner | 基于 | 最佳适配 | 仓库 |
+|---|---|---|---|
+| **XCL** | 独立 Xbox Series 兼容层 | Both | [xcl-dev/xcl](https://github.com/xcl-dev/xcl) |
+| **Dexnom - VIctory Based** | VIctory 分支 | Both | [DexNom/VIctory](https://github.com/DexNom/VIctory) |
+| **KLBF-LAB** | VIctory 分支 | AMD | [PastiiJay/klbf-lab](https://github.com/PastiiJay/klbf-lab) |
+| **VIctory(Original)** | 原版 VIctory 兼容层 | Unknown | [Marvisak/VIctory](https://github.com/Marvisak/VIctory) |
+| **hyphenn - VIctory Based** | VIctory 分支 | Unknown | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) |
+| **Nvidia - VIctory Based** | VIctory 分支（基于 AvatarManz） | Nvidia | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) |
+| **CGBJ - Victory Based** | VIctory 分支 | Nvidia | [DoubleGhosty/cool_fox](https://github.com/DoubleGhosty/cool_fox) |
+| **Custom Runner 1 / 2 / 3** | 您自己的仓库（按 VIctory 分支方式编译） | Unknown | 在 Settings > Custom Runners 中填写的 URL |
 
-The Home screen lists the runners recommended for each graphics card:
+_Custom Runner 是由您自行添加的第三方项目，运行前请先检查其代码。_
 
-- **NVIDIA:** Community CNF-Larp, Original CNF, Darner
-- **AMD:** Larp-AMD, ReVIctory, Community CNF-Larp
+## 使用方法
 
-## Runners List
+1. 打开 **Settings**，选择 **Game Folder** 和 **Game Executable** (`Game.exe`)。
+2. 转到 **Launch** 页面并点击想要使用的 Runner 卡片。
+3. 点击 **Install / Update** 安装依赖并编译 Runner。
+4. 点击 **Launch Game** 启动游戏。
 
-| Runner | Link |
-|---|---|
-| Darner (Old Nvidia-VIctory) | [git.gtahub.st/TrustNo1/Darner](https://git.gtahub.st/TrustNo1/Darner) |
-| FoxHound | [git.gtahub.st/github/readmet3xt-lab--foxhound](https://git.gtahub.st/github/readmet3xt-lab--foxhound) |
-| ReVIctory | [github.com/ReTerryDavis/ReVIctory](https://github.com/ReTerryDavis/ReVIctory) |
-| CNF (Original) | [git.gtahub.st/recklessfish/CNF-Larp](https://git.gtahub.st/recklessfish/CNF-Larp) |
-| Community CNF-Larp | [github.com/larpcity/larp](https://github.com/larpcity/larp) |
-| Larp-AMD | [github.com/iceboerg00/larp-amd](https://github.com/iceboerg00/larp-amd) |
-| Leila | [github.com/tshadofr/Leila](https://github.com/tshadofr/Leila) |
-| VIctory - SandBar | [github.com/SandBar-developer/VIctory-SandBar](https://github.com/SandBar-developer/VIctory-SandBar) |
-| Custom Runner 1, 2, 3 | The GitHub address you enter in Settings > Custom Runners |
+## 许可证
 
-## Save and Mods
-
-- **Save** shows the save folder of each runner. Darner and VIctory-based runners have their own cards, and each CNF model has its own card. The cards are closed by default. The folder is found automatically; the **Open save folder** button opens it.
-- **Mods** shows the mods folder of the CNF runner and what is in it.
-
-## Port Status
-
-The **Port Status** tab fetches live data from **[Portwatch VI](https://portwatch-vi.xyz/)** ([`4lwayz/portwatch-vi`](https://github.com/4lwayz/portwatch-vi)). It shows the overall progress, the milestones and the latest tracked updates.
-
-## Settings
-
-- **Check for Updates:** Checks GitHub Releases for a newer launcher version. **Auto Update** installs new versions when the launcher opens.
-- **Game Folder & Game Executable:** Select your game folder and `.exe` file once. The launcher remembers them.
-- **Custom Runners:** Add up to three runners of your own. Paste a GitHub repository URL (without `.git`). The repository must build like a VIctory fork (`cargo build --release`, `target\release\victory.exe`).
-- **Runners:** The GitHub addresses of the runners. Click one to open its page in your browser.
-- **Recommended Settings & Launch Options:** What each runner's project recommends, for the GPU you choose on the Launch page. Your own launch options win over the recommended ones.
-- **Storage & Cache:** Shows the disk space used by installed runners and the shader cache. **Cool Start (Reset)** removes all installed runners, the pipeline cache, the CNF runner folders and the ReVIctory folder, and clears the saved install state. Your Game Folder and Game Executable settings are kept.
-- **Review Before Build:** Splits Install / Update into two steps: **Update Source** downloads the runner's code without building it, and **Build** builds the downloaded code. This lets you check the code before it is built.
-
-## Requirements
-
-- Windows 10/11 (64-bit) with [winget](https://learn.microsoft.com/windows/package-manager/) (App Installer)
-- A D3D12 GPU
-- Several GB of free disk space and an internet connection for the first setup
-- [.NET 8 SDK](https://dotnet.microsoft.com/download) to build the launcher from source, or use a release build
-
-## Building the Launcher
-
-```powershell
-git clone https://github.com/isaac-btw/AmericasLauncher.git
-cd AmericasLauncher/src/AmericasLauncher
-dotnet run
-```
-
-To create a release build:
-
-```powershell
-dotnet publish -c Release -r win-x64 --self-contained false -o publish
-```
-
-## License
-
-[GNU GPL v3](LICENSE) (`GPL-3.0-only`).
-
-## Disclaimer
-
-Americas Launcher is an independent open-source project and has **no affiliation, association, authorization, endorsement, or connection whatsoever with Grand Theft Auto (GTA), Rockstar Games, or Take-Two Interactive**. It is also not affiliated with the developers of VIctory, ReVIctory or Portwatch VI. Those projects are developed separately under their own licenses. Use of pirated or leaked content is not supported.
+[GNU GPL v3](../LICENSE) (`GPL-3.0-only`).

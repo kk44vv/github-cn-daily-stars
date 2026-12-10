@@ -7,8 +7,11 @@ README 缓存模块。
 前端在打开项目详情时按需 fetch，不进入 data.js，避免首屏数据体积膨胀。
 
 策略：
-  1. 中文优先：先看仓库根目录有没有中文版 README（README_zh.md / README_CN.md /
-     README.zh-CN.md 等），有就用它；没有才用默认 README。
+  1. 中文优先，三级探测：
+     a) 默认 README 本身已是中文（前 4000 字含 >=30 个汉字）→ 直接用，不再探测；
+     b) 解析默认 README 里的语言切换链接（如 [简体中文](docs/readme/README_zh.md)）；
+     c) 扫描根目录及 docs/、docs/readme/ 等常见子目录里的中文 README 文件。
+     只有简体/中文版优先，其次繁体，都没有才用默认 README。
   2. 只留文字：去掉 HTML 标签（<div>/<img>/<table> 等）、HTML 注释、Markdown 图片、
      徽章行，只保留可读文字和 Markdown 文本结构（标题/列表/代码块/链接）。
   3. 单文件上限 30000 字符，超出部分截断并打标记。
@@ -43,6 +46,27 @@ ZH_README_NAMES = [
     "readme_中文.md", "中文readme.md",
 ]
 ZH_HINT_RE = re.compile(r"(^|[_\-.])?(zh|cn|zh[-_]?cn|zh[-_]?hans|中文)($|[_\-.])", re.I)
+CJK_RE = re.compile(r"[\u4e00-\u9fff\u3400-\u4dbf]")
+
+# 默认 README 本身是否已含足够中文：前 4000 字 >= 30 个汉字
+CN_ENOUGH_CHARS = 4000
+CN_ENOUGH_HAN = 30
+
+# README 里的语言切换链接，例如 [简体中文](docs/readme/README_zh.md)
+MD_LANG_LINK_RE = re.compile(r"\[([^\]]{0,40})\]\(([^)]{1,300})\)", re.I)
+ZH_LABEL_RE = re.compile(r"(简体|简中|中文|zh[\s_\-]?cn|zh[\s_\-]?hans|^cn$)", re.I)
+TRAD_LABEL_RE = re.compile(r"繁體|繁体|zh[\s_\-]?(tw|hk|hant)", re.I)
+# 中文 README 文件名（简体/繁体都算，繁体优先级低）
+ZH_FILE_RE = re.compile(r"^readme[._\-]?(zh|cn|中文)([\.\-_].*)?\.md$", re.I)
+TRAD_FILE_RE = re.compile(r"(zh[\-_]?(tw|hk|hant)|繁體|繁体)", re.I)
+
+# 中文版常见存放目录（优先级从高到低）
+ZH_SEARCH_DIRS = [
+    "",                 # 仓库根目录
+    "docs/readme", "docs/readmes", "docs/zh", "docs/zh-cn", "docs/zh-CN",
+    "docs/i18n/zh-CN", "docs/i18n/zh", "doc", "zh", "zh-CN", ".github",
+]
+MAX_ZH_DIR_PROBES = 6   # 单次最多探测几个子目录，控制 API 用量
 
 # 需要清洗的 HTML 块（脚本/样式整体丢弃）
 HTML_BLOCK_RE = re.compile(r"<(script|style)\b[^>]*>.*?</\1\s*>", re.I | re.S)
@@ -146,24 +170,86 @@ def _api_get(url: str, token: str, accept: str = "application/vnd.github+json",
     return None, {}
 
 
-def pick_zh_readme(full_name: str, token: str) -> str:
-    """返回优先使用的 README 路径；找不到中文版则用默认（返回空串走 /readme）。"""
-    # 列仓库根目录，找中文 README 文件
-    items, _ = _api_get(f"https://api.github.com/repos/{full_name}/contents/", token)
-    if not isinstance(items, list):
+def _cjk_count(text: str, limit: int = CN_ENOUGH_CHARS) -> int:
+    return len(CJK_RE.findall((text or "")[:limit]))
+
+
+def _norm_local_path(raw: str) -> str:
+    """把 README 里的链接转成仓库内相对路径；外链或越界路径返回空串。"""
+    if not raw:
         return ""
-    names = {i.get("name", ""): i.get("path", "") for i in items
-             if isinstance(i, dict) and i.get("type") == "file"}
-    lower_map = {k.lower(): (k, v) for k, v in names.items()}
-    for candidate in ZH_README_NAMES:
-        hit = lower_map.get(candidate)
-        if hit:
-            return hit[1]
-    # 兜底：任意含 zh/cn/中文 提示且以 readme 开头的文件
-    for key, (_orig, path) in lower_map.items():
-        if key.startswith("readme") and ZH_HINT_RE.search(key):
-            return path
-    return ""
+    p = urllib.parse.unquote(raw.strip().split("#")[0].split("?")[0].strip())
+    p = p.lstrip("<").rstrip(">").strip()
+    if re.match(r"^[a-z][a-z0-9+.-]*:", p, re.I) or p.startswith("//"):
+        return ""                      # http/https/mailto 等外链
+    while p.startswith("./"):
+        p = p[2:]
+    if p.startswith("/"):
+        p = p[1:]
+    if not p or ".." in p.split("/"):
+        return ""
+    return p
+
+
+def pick_zh_readme(full_name: str, token: str, default_text: str = None) -> str:
+    """返回应优先使用的中文 README 路径；默认 README 已是中文或找不到时返回空串。"""
+    if default_text is None:
+        default_text, _ = _api_get(
+            f"https://api.github.com/repos/{full_name}/readme",
+            token, accept="application/vnd.github.raw")
+    if not default_text:
+        return ""
+    # a) 默认 README 本身就是中文，不必再探测（已是中文的不用处理）
+    if _cjk_count(default_text) >= CN_ENOUGH_HAN:
+        return ""
+
+    # b) 从默认 README 的语言切换链接直接拿中文版路径
+    simp_links, trad_links, link_dirs = [], [], []
+    for m in MD_LANG_LINK_RE.finditer(default_text[:30000]):
+        label, raw = m.group(1), m.group(2)
+        zh_label = bool(ZH_LABEL_RE.search(label))
+        trad_label = bool(TRAD_LABEL_RE.search(label))
+        if not zh_label and not trad_label:
+            continue
+        path = _norm_local_path(raw)
+        if not path:
+            continue
+        if path.lower().endswith(".md"):
+            bucket = trad_links if (trad_label or TRAD_FILE_RE.search(path)) else simp_links
+            if path not in bucket:
+                bucket.append(path)
+        else:
+            if path not in link_dirs:
+                link_dirs.append(path.rstrip("/"))
+    if simp_links:
+        return simp_links[0]
+
+    # c) 扫根目录 + 链接指向的目录 + 常见中文文档目录
+    probe_dirs = []
+    for d in link_dirs + ZH_SEARCH_DIRS:
+        if d not in probe_dirs:
+            probe_dirs.append(d)
+    probe_dirs = probe_dirs[:MAX_ZH_DIR_PROBES]
+    trad_found = ""
+    for d in probe_dirs:
+        url = (f"https://api.github.com/repos/{full_name}/contents/{urllib.parse.quote(d)}"
+               if d else f"https://api.github.com/repos/{full_name}/contents/")
+        items, _ = _api_get(url, token)
+        if not isinstance(items, list):
+            continue
+        simp, trad = [], []
+        for it in items:
+            if not isinstance(it, dict) or it.get("type") != "file":
+                continue
+            low = it.get("name", "").lower()
+            if ZH_FILE_RE.match(low) or low == "中文readme.md":
+                hit = it.get("path", "")
+                (trad if TRAD_FILE_RE.search(low) else simp).append(hit)
+        if simp:
+            return simp[0]
+        if not trad_found and trad:
+            trad_found = trad[0]
+    return trad_found
 
 
 def fetch_one(full_name: str, out_dir: Path, token: str, force: bool = False) -> tuple:
@@ -172,22 +258,23 @@ def fetch_one(full_name: str, out_dir: Path, token: str, force: bool = False) ->
     if not force and target.exists() and target.stat().st_size > 0:
         return (full_name, "cached", target.stat().st_size)
 
-    path = pick_zh_readme(full_name, token)
-    if path:
-        url = f"https://api.github.com/repos/{full_name}/contents/{urllib.parse.quote(path)}"
-        accept = "application/vnd.github.raw"
-    else:
-        url = f"https://api.github.com/repos/{full_name}/readme"
-        accept = "application/vnd.github.raw"
-
-    text, _hdr = _api_get(url, token, accept=accept)
-    if text is None:
-        # 中文版可能带了但抓取失败，退回默认 README 再试一次
-        if path:
-            text, _hdr = _api_get(f"https://api.github.com/repos/{full_name}/readme",
-                                  token, accept=accept)
-    if text is None:
+    # 先抓默认 README：既能判断是否已是中文，也能从中解析语言切换链接
+    default_text, _ = _api_get(
+        f"https://api.github.com/repos/{full_name}/readme",
+        token, accept="application/vnd.github.raw")
+    if default_text is None:
         return (full_name, "no_readme", 0)
+
+    path = pick_zh_readme(full_name, token, default_text)
+    text = default_text
+    if path:
+        zh_text, _ = _api_get(
+            f"https://api.github.com/repos/{full_name}/contents/{urllib.parse.quote(path)}",
+            token, accept="application/vnd.github.raw")
+        if zh_text:
+            text = zh_text
+        else:
+            path = ""       # 抓不到中文版则回退默认
 
     cleaned = clean_readme(text)
     if not cleaned.strip():

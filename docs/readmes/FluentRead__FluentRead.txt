@@ -1,97 +1,96 @@
-# FluentRead
+# 流畅阅读
 
-**Closer languages. A bigger world.**
+**让语言更近，让世界更大。**
 
-An open-source browser extension for bilingual translation.
+一款开源的浏览器双语翻译插件。
 
-[Install](#installation) · [Website](https://read.thinkstu.com/en/) · [User guide](https://read.thinkstu.com/en/guide/) · [Sponsorship](#sponsorship) · [Privacy policy](https://read.thinkstu.com/en/guide/privacy) · [简体中文](./misc/README_ZH.md) · [LINUX DO Community](https://linux.do) · [GPL-3.0](./LICENSE)
+[安装](#安装) · [官网](https://read.thinkstu.com/) · [使用指南](https://read.thinkstu.com/guide/) · [赞助合作](#企业与项目赞助) · [隐私政策](https://read.thinkstu.com/guide/privacy) · [English](../README.md) · [LINUX DO 社区](https://linux.do) · [GPL-3.0](../LICENSE)
 
-FluentRead is an open-source, privacy-first reading, translation, and language-learning workspace for the web. It displays translations alongside original webpages and brings together local offline AI models, PaddleOCR + LaMa manga & image translation, 19-format document translation (up to 300 MB PDF, native `.doc`/`.ppt`/`.xls`, and scanned PDF OCR), video & meeting subtitles with local Whisper/Qwen3 ASR, offline dictionaries with AnkiConnect & re-encounter review, a writing assistant, and a keyboard-first global command palette.
+流畅阅读是一款开源、注重隐私的全场景浏览器阅读、翻译与语言学习工作台。除在原网页中对照阅读原文与译文外，还完整覆盖本地离线 AI 模型、PaddleOCR + LaMa 漫画与图片翻译、17 种格式文档翻译（含扫描版 PDF OCR）、视频与会议双语字幕（支持本地 Whisper / Qwen3-ASR 离线转写）、离线词典与 AnkiConnect / 「再次遇见」复习闭环、写作助手、端到端加密云同步以及全局命令面板。
 
-We began developing FluentRead in January 2024. Since then, FluentRead has remained open source and free to use.
+我们从 2024 年 1 月开始开发流畅阅读。从那时起，流畅阅读始终保持开源，并免费向用户提供。
 
-[▶ Watch the 56-second introduction](https://read.thinkstu.com/videos/fluentread-promo-en.mp4)
+[▶ 观看 56 秒介绍视频](https://read.thinkstu.com/videos/fluentread-promo-zh.mp4)
 
-For a closer look, [watch the full official introduction (4+ minutes, in Chinese on Bilibili)](https://www.bilibili.com/video/BV1qhHJ6uEiF/).
+想进一步了解流畅阅读，可以[观看完整官方介绍片（4 分多钟 · B 站）](https://www.bilibili.com/video/BV1qhHJ6uEiF/)。
 
-## Features
+## 主要功能
 
-| Feature | Description |
+| 功能 | 说明 |
 | --- | --- |
-| Webpage translation & Smart Highlighting | Full-page bilingual or translation-only reading, hover/selection/section translation, original-text restoration, per-site rules, and zero-download pure-local cross-paragraph TF-IDF smart highlighting. |
-| Global Command Palette & Scenario Onboarding | Press `Alt+K` (customizable) from any page to search and run actions with Chinese/English/Pinyin matching, or jump-start with 5 scenario presets (Academic, Developer, Language Learning, Media & Manga, Cross-border Work). |
-| Local offline AI & translation engines | Free engines, DeepL, OpenAI/Claude/Gemini/DeepSeek, local Ollama / LM Studio, and on-device browser translation, with glossaries, custom prompts, translation styles, and 8 UI languages (`简体中文`, `繁體中文`, English, 日本語, 한국어, Français, Русский, Español). |
-| Manga, image & area translation | PaddleOCR text detection and LaMa background inpainting for seamless continuous manga reading, webpage image translation, and area screenshot translation. |
-| 19-format document translation | Translate PDF (up to 300 MB, including scanned PDF OCR), ePub, Word (`.docx`/`.doc`), PowerPoint (`.pptx`/`.ppt`), Excel (`.xlsx`/`.xls`), LaTeX, Markdown, HTML, TXT, JSON/CSV/TSV, and SRT/VTT/ASS/LRC subtitles — with side-by-side bilingual reading, inline revision editing, and export. |
-| Video & meeting subtitles + local ASR | Bilingual subtitles for YouTube, X, Bilibili, and online meetings, with local Whisper and Qwen3-ASR offline transcription when native captions are unavailable. |
-| AI reading card & learning loop | Contextual meaning, sentence analysis, and follow-up Q&A; built-in offline dictionaries, vocabulary book, AnkiConnect sync, and "Re-encounter" passive review when saved words reappear on the web. |
-| Writing assistant & privacy protection | Input-box translation and polishing directly inside web editors, paired with automatic redaction of sensitive data before cloud translation requests. |
-| E2EE cloud sync & ecosystem | End-to-end encrypted configuration backup via Google Drive and WebDAV; available across Chrome, Edge, Firefox, Safari, Userscript, and companion [integrations](./integrations/) for Obsidian, Zotero, and Thunderbird. |
+| 网页翻译与智能高亮 | 全文双语对照与仅译文模式、悬浮/划词/局部区域翻译、原文恢复、网站专属适配规则，以及零下载纯本地跨段 TF-IDF 智能高亮。 |
+| 全局命令面板与场景引导 | 在任意网页按 `Alt+K`（可自定义）打开命令面板，支持中文、英文与拼音模糊检索；内置 5 大使用场景预设（学术科研、程序员/技术文档、语言学习、追剧与漫画、跨境办公）一键无损配置。 |
+| 本地离线 AI 与丰富引擎 | 支持免费引擎、DeepL、OpenAI / Claude / Gemini / DeepSeek、本地 Ollama / LM Studio 与浏览器端离线模型；提供术语库、自定义提示词、译文样式与 8 种界面语言（简体中文、繁體中文、English、日本語、한국어、Français、Русский、Español）。 |
+| 漫画、图片与圈选翻译 | 集成 PaddleOCR 文字检测与 LaMa 背景修复，支持漫画连续翻译、网页图片翻译以及屏幕区域圈选识别与复制。 |
+| 17 种格式文档翻译 | 支持 PDF（含扫描版 PDF OCR 识别）、ePub、DOCX、PPTX、Markdown、HTML、TXT、SRT/VTT/ASS 字幕等 17 种格式，支持双语对照阅读、逐段校订与多格式导出。 |
+| 视频与会议字幕 + 本地 ASR | 支持 YouTube、X、B 站及在线会议双语字幕；无原生字幕时可调用本地 Whisper 或 Qwen3-ASR 模型离线生成 AI 字幕。 |
+| AI 阅读卡片与学习闭环 | 结合段落语境解释含义、拆解句式并连续追问；内置离线词典、单词本、AnkiConnect 同步与「再次遇见」网页重现复习机制。 |
+| 写作助手与隐私脱敏 | 在网页输入框内直接翻译、润色与改写，并在发送云端翻译前自动识别与脱敏敏感隐私内容。 |
+| 端到端加密云同步与多端生态 | 支持 Google Drive 与 WebDAV 端到端加密配置备份；覆盖 Chrome、Edge、Firefox、Safari、油猴脚本，并提供 Obsidian、Zotero、Thunderbird [第三方集成](../integrations/)。 |
 
-See the [user guide](https://read.thinkstu.com/en/guide/) for instructions and supported formats. AI explanations require a configured AI service. Third-party pricing and availability depend on the provider.
+各功能的使用方法与支持范围见[使用指南](https://read.thinkstu.com/guide/)。AI 讲解需要配置可用的 AI 服务；第三方服务的费用与可用性由服务商决定。
 
-## Installation
+## 安装
 
-[Chrome](https://chromewebstore.google.com/detail/djnlaiohfaaifbibleebjggkghlmcpcj) · [Edge](https://microsoftedge.microsoft.com/addons/detail/kakgmllfpjldjhcnkghpplmlbnmcoflp) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/%E6%B5%81%E7%95%85%E9%98%85%E8%AF%BB/) · [Safari](./docs/maintainers/releases.md#本地打包) · [Userscript](./docs/en/guide/userscript.md) · [Integrations (Obsidian / Zotero / Thunderbird)](./integrations/)
+[Chrome](https://chromewebstore.google.com/detail/djnlaiohfaaifbibleebjggkghlmcpcj) · [Edge](https://microsoftedge.microsoft.com/addons/detail/kakgmllfpjldjhcnkghpplmlbnmcoflp) · [Firefox](https://addons.mozilla.org/zh-CN/firefox/addon/%E6%B5%81%E7%95%85%E9%98%85%E8%AF%BB/) · [Safari](../docs/maintainers/releases.md#本地打包) · [油猴脚本](https://greasyfork.org/zh-CN/scripts/482986) · [第三方集成（Obsidian / Zotero / Thunderbird）](../integrations/)
 
-1. Install the extension and refresh the webpage.
-2. Open FluentRead, pick your interface language (8 languages including Simplified & Traditional Chinese), and optionally apply a scenario preset (Academic, Developer, Language Learning, Media & Manga, or Cross-border Work).
-3. Click “Translate page” or press `Alt+K` anytime to open the Global Command Palette.
+1. 安装扩展并刷新需要翻译的网页。
+2. 打开流畅阅读，选择界面语言（支持含简繁中文在内的 8 种语言），可按需一键应用使用场景预设（学术科研、程序员、语言学习、追剧与漫画、跨境办公）。
+3. 点击“翻译页面”，或随时按 `Alt+K` 呼出全局命令面板快速操作。
 
-Store updates may arrive at different times. The userscript provides core webpage translation features. See the [installation guide](https://read.thinkstu.com/en/guide/getting-started) for browser and feature availability.
+各浏览器商店的版本更新可能存在时间差。油猴脚本提供核心网页翻译能力；完整支持范围见[安装指南](https://read.thinkstu.com/guide/getting-started)。
 
-## Sponsorship
+## 企业与项目赞助
 
-The project is currently funded mainly out of pocket, with a few hundred US dollars spent each month on maintenance. We believe FluentRead can make the world a little better.
+项目目前主要由个人支持，每月投入数百美元用于项目维护。我们相信，流畅阅读能为世界带来更多美好。
 
-Thank you to [**bilibili Index-Translate**](https://index-translate.bilibili.com/) for becoming FluentRead’s first sponsor.
+感谢 [**哔哩哔哩 Index-Translate**](https://index-translate.bilibili.com/) 成为流畅阅读的首位赞助伙伴。
 
-[Become a sponsor](https://read.thinkstu.com/en/guide/support#sponsorship) · [Email us](mailto:a1914493943@gmail.com?subject=FluentRead%20sponsorship) · [Add on WeChat](https://read.thinkstu.com/support/wechat-contact.jpg)
+[成为赞助伙伴](https://read.thinkstu.com/guide/support#sponsorship) · [邮件联系](mailto:a1914493943@gmail.com?subject=FluentRead%20sponsorship) · [添加微信](https://read.thinkstu.com/support/wechat-contact.jpg)
 
-## Local development
+## 本地开发
 
-Use the Node.js version in `.nvmrc` to match CI. Run pnpm through Corepack to use the version pinned in `package.json` even when your shell has an older global pnpm.
+按 `.nvmrc` 和 `package.json` 的 `packageManager` 字段分别安装 Node.js 和 pnpm。首次运行 `pnpm install --frozen-lockfile` 安装依赖。
 
-```sh
-nvm install
-corepack pnpm install --frozen-lockfile
-```
+- `pnpm dev` 启动本地开发。
+- `pnpm zip` 构建并打包 Chrome 扩展。
 
-- `corepack pnpm dev` starts local development.
-- `corepack pnpm zip` builds and packages the Chrome extension.
+[扩展源码](../src/) · [第三方集成](../integrations/) · [文档源码](../docs/) · [组件预览](../docs/development/storybook/) · [测试](../tests/)
 
-[Extension code](./src/) · [Integrations](./integrations/) · [Documentation source](./docs/) · [Component previews](./docs/development/storybook/) · [Tests](./tests/)
+[其他浏览器打包](../docs/maintainers/releases.md#本地打包)
 
-[Other browsers](./docs/maintainers/releases.md#本地打包) · [Firefox source review](./scripts/amo/README.md)
+## 贡献与反馈
 
-## Contributing
+欢迎通过 [Issue](https://github.com/FluentRead/FluentRead/issues) 报告问题或提出建议，并通过 Pull Request 改进代码、文档、界面翻译及[网站适配](../docs/contributing/site-adaptation.md)。
 
-Report bugs and propose changes through [Issues](https://github.com/FluentRead/FluentRead/issues). Pull requests for code, documentation, interface translations, and [website adaptation](./docs/contributing/site-adaptation.md) are welcome.
+## 设计系统
 
-## Support
+运行 `pnpm storybook` 可在本地查看真实 Vue 组件、界面皮肤与交互状态。详见[设计系统与组件预览](../docs/guide/design-system.md)。使用 `pnpm docs:build:site` 可一起构建文档与组件展示站。
 
-FluentRead is an open-source project whose continued development is made possible by the generous support of its community. Voluntary contributions are welcome through either service.
+## 支持项目
 
-WeChat SupportKo-fi · International
+流畅阅读是一个开源项目，其持续开发离不开社区的慷慨支持。可以通过微信赞赏或 Ko-fi 自愿赞赏。
 
-Scan with WeChat. Click the image to enlarge.
-Support thinkstu on Ko-fi ↗ko-fi.com/thinkstu
+微信赞赏Ko-fi · 国际支持
 
-## Acknowledgments
+使用微信扫码，点击图片可查看原图。
+通过 Ko-fi 支持 thinkstu ↗ko-fi.com/thinkstu
 
-FluentRead grows alongside a vibrant open-source community. We are grateful to the following projects and their contributors for their openness and generosity:
+## 致谢
 
-- [Read Frog](https://github.com/mengxi-ream/read-frog)
-- [KISS Translator](https://github.com/fishjar/kiss-translator)
+流畅阅读的成长离不开开源社区。感谢以下项目及其贡献者的开放与分享：
+
+- [陪读蛙](https://github.com/mengxi-ream/read-frog)
+- [简约翻译](https://github.com/fishjar/kiss-translator)
 - [Duo Translator](https://github.com/linuxscreen/duo-translator)
-- [InfoLens](https://github.com/dqy08/InfoLens) — Smart Highlighting is inspired by its heatmap reading-cue idea (Apache-2.0)
+- [InfoLens](https://github.com/dqy08/InfoLens) —— 智能高亮的设计参考了它的热力图阅读辅助思路（Apache-2.0）
 
-Thank you to everyone who has contributed to FluentRead, including the many we couldn't name here, and to every user for embracing a product that is still far from perfect. We hope to keep building together with you, and to bring a little more good into the world.
+感谢每一位为流畅阅读做出贡献的朋友，包括许多未能在此一一列出的人；也感谢每一位用户包容这个仍不完美的产品。希望与你们一起，为这个世界带来更多美好。
 
-## License and privacy
+## 许可证与隐私
 
-FluentRead is released under [GPL-3.0](./LICENSE). See [third-party notices](./public/third-party-notices/) for component attribution and licenses.
+流畅阅读按 [GPL-3.0](../LICENSE) 开源发布，第三方组件的来源与许可见[第三方声明](../public/third-party-notices/)。
 
-Settings and learning records stay local by default; cloud translation uses your selected provider. Optional cloud configuration backup supports Google Drive and [WebDAV](https://read.thinkstu.com/en/guide/webdav), including service credentials while excluding wordbooks, conversations, and usage statistics. See the [privacy policy](https://read.thinkstu.com/en/guide/privacy) for permissions, encryption, and deletion details.
+设置和学习记录默认保存在本机，云端翻译由所选服务处理。云同步备份支持 Google Drive（Chrome 测试功能）与 WebDAV，可将完整配置（含服务凭据）加密备份到你自己的云盘或服务器，不包含单词本、聊天记录和用量统计。权限、加密及删除方式见[隐私政策](https://read.thinkstu.com/guide/privacy)。
 
-## Star History
+## Star 历史

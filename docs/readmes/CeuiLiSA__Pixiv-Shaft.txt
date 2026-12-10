@@ -1,171 +1,171 @@
-**PixShaft (Shaft)** is an open-source third-party Pixiv client for Android — illustrations, manga, novels, rankings, FANBOX and pixiv COMIC, all in one app. Material You, fluid, and it doesn't feel third-party at all.
+**PixShaft（Shaft）** 是一个开源的 Pixiv 第三方安卓客户端：插画 · 漫画 · 小说 · 排行榜 · FANBOX · pixiv COMIC，流畅、Material You —— 能想到的体验都在这里。
 
-Android 7.0+ · direct connection in mainland China · free, open source, no ads
+支持 Android 7.0+ · 中国大陆可直连 · 开源无广告
 
 ---
 
-**English** | [简体中文](./README/README.zh-CN.md) | [日本語](./README/README.ja.md)
+[English](../README.md) | **简体中文** | [日本語](./README.ja.md)
 
 > [!NOTE]
-> This is an unofficial third-party client for [Pixiv](https://www.pixiv.net). All illustrations, manga, and novel works are copyrighted by their respective creators or Pixiv. This project is open-source for learning and communication purposes only.
+> 本应用是 [Pixiv](https://www.pixiv.net) 的非官方第三方客户端。所有插画、漫画、小说作品版权归各自创作者或 Pixiv 所有。本项目开源仅用于学习与交流。
 
-## ✨ Features
+## ✨ 特性
 
-### A Pixiv client that can actually keep up
-From browsing and discovery to downloads and bookmarks, from FANBOX to pixiv COMIC — everything you'd want to do on Pixiv, done properly.
+### 一个能打的 Pixiv 客户端
+从浏览发现到下载收藏，从 FANBOX 到 pixiv COMIC —— 把你在 Pixiv 想做的事都做到极致。
 
-#### 🎯 A feed made for you
-Personalised illustration, manga and novel recommendations, trending tags refreshed in real time — every pull-to-refresh is a new surprise.
+#### 🎯 为你而生的推荐流
+插画、漫画、小说个性化推荐，热门标签实时更新，每次下拉都是新惊喜。
 
-#### 🏆 Rankings & chart hub
-Daily / weekly / monthly rankings with a date picker to revisit any day; the Discover tab adds bookmark charts, AI charts, charts by era, wallpaper charts, tag zones and artist charts.
+#### 🏆 排行榜与榜单专区
+日 / 周 / 月榜带日期选择器，回看任意一天；发现页还有收藏榜、AI 榜、年代榜、壁纸榜、标签专区与画师榜。
 
-#### 🔍 Powerful search & filters
-Six sort orders, upload period, bookmark-count range, aspect ratio and resolution, a three-way AI switch — and sorting by popularity **without** Pixiv Premium.
+#### 🔍 强大的搜索与筛选
+六档排序、投稿期间、喜欢数区间、长宽比与分辨率，AI 作品三档切换 —— 按热度排序**无需** Pixiv 高级会员。
 
-#### 🖼️ Reverse image search
-SauceNAO / TinEye / IQDB / Ascii2D, one tap to find the source.
+#### 🖼️ 以图搜图
+SauceNAO / TinEye / IQDB / Ascii2D 一键溯源。
 
-#### 🎁 FANBOX & pixiv COMIC
-Native FANBOX: post feed, recommended creators, full post bodies and plans — no more hand-off to the browser; the pixiv COMIC home lives in the app too. One account, everything connected.
+#### 🎁 FANBOX 与 pixiv COMIC
+原生 FANBOX：投稿流、推荐创作者、帖子正文与赞助方案，不再只是丢给浏览器；pixiv COMIC 首页也直接进 App，一个账号全都通。
 
-#### 📖 Novel reader · local library
-Series, chapters, bookmarks and a progress percentage, with related illustrations mixed in automatically; point it at a folder to read local txt files, and bookmarking saves the whole novel as TXT.
+#### 📖 小说阅读器 · 本地书库
+系列、章节、书签、进度百分比一应俱全，还能自动混排插画；选个文件夹就能读本地 txt，收藏即存整篇 TXT。
 
-#### 👥 Fast multi-account switching
-Follows, DMs, bookmarks — hop freely between accounts.
+#### 👥 多账号快速切换
+关注、私信、收藏，多个账号自由穿梭。
 
-#### ⬇️ Batch download · resumable
-Queue a whole set at once and pick up from where a flaky network dropped it; batch-rename with naming templates, export captions alongside, or hand the jobs to aria2 on your NAS.
+#### ⬇️ 批量下载 · 断点续传
+整组作品一次入队，网络抖动断了从断点接着下；可按命名模板批量重命名、连简介一起导出，也能把任务甩给 NAS 上的 aria2。
 
-#### 🙈 Mute settings
-Manage by tag and by artist separately, or mute a single work in place — cards get blurred and one tap reveals them.
+#### 🙈 屏蔽设定
+按标签、按作者分别管理，单个作品也能就地屏蔽 —— 卡片打码后一点即可揭开。
 
-#### 🔖 Watch later
-Long-press a card to stash it. Purely local, never reported — collect a batch and browse at leisure.
+#### 🔖 稍后再看
+长按卡片先收进来，纯本地不上报，攒一波再慢慢看。
 
-#### 📡 Network self-check · painless direct connection
-Built-in network test page: DNS, App API, web endpoints and a real image download are checked one by one, and IPv6 pollution gets called out on the spot. Slow? Switch images to pixiv.cat / pixiv.re / pixiv.nl or your own reverse proxy, or use your own App API proxy.
+#### 📡 网络自检 · 直连不折腾
+内置网络测试页：DNS、App API、网页端点与真实图片下载逐项体检，IPv6 污染当场点名。慢就换 pixiv.cat / pixiv.re / pixiv.nl 或自建反代，也可以走自己的 App API 代理。
 
-#### ⚡ Instant cold start · local first
-Home recommendations, rankings and latest works open instantly from the last snapshot while the network refreshes quietly in the background; bookmarks and follows go into a persistent queue so a tap while offline is never lost.
+#### ⚡ 冷启秒开 · 本地优先
+自研列表框架：首页推荐、排行榜、最新作品打开先秒显上次的快照，网络在后台悄悄刷新；收藏与关注还会进持久化队列，断网点了也不会丢。
 
-## 📱 Interface
+## 📱 界面
 
-### Every screen, polished
-Real-device captures — what you see here is exactly what you get when you open the app.
+### 每一屏，都打磨到位
+真机实拍 —— 你在这里看到的，就是你打开 App 时用到的。
 
-HomeRecommendations & rankings, one screen awayPersonalised feed · Rankings carousel · One-tap bookmark
-ViewerHigh-res viewing, every detailMulti-page fold · Download / bookmark / comment capsule · Load original · Reverse search
-SearchExactly what you're looking forSix sort orders · Bookmark-count range · AI three-way · Safe only
+首页推荐与排行，一屏直达个性化推荐 · 排行榜横滑 · 卡片一键收藏
+看图高清看图，细节毕现多 P 折叠 · 下载 / 收藏 / 评论胶囊 · 加载原图 · 以图搜图
+搜索想看的，精准筛出来六档排序 · 喜欢数区间 · AI 三档 · 仅安全
 
-ArtistStep into the artist's worldAdvanced tag search · Works / bookmarks nav · Add to home screen
-Works wallIllustrations, manga and novels, tab by tabWaterfall gallery · Bookmark from the card · Manga series
-DiscoverFeatures, columns & chart hubManga / novel columns · PixiVision · Trending tags · Chart hub
+画师走进画师的世界标签高级搜索 · 作品 / 收藏导航 · 添加到桌面
+作品墙插画、漫画、小说分栏浏览瀑布流 · 卡片收藏 · 漫画系列
+发现特辑、专栏与榜单专区漫画 / 小说专栏 · PixiVision 特辑 · 热度标签 · 榜单专区
 
-Trending tagsLive trends, with cover previewsReal-time tags · Cover preview · One tap in
-DownloadsBatch download · queue managementBatch queue · Resumable · Caption export · Batch rename · aria2 remote
-MangaSerialised manga, chapter by chapterFollow series · Read whole chapters · Batch download / bookmark
+热门标签实时热门，紧跟潮流实时热门标签 · 封面预览 · 一键进入
+下载批量下载 · 队列管理批量队列 · 断点续传 · 简介导出 · 批量重命名 · aria2 远程
+漫画漫画连载，逐话追更系列追更 · 整话阅读 · 批量下载 / 收藏
 
-Manga readerTurns like paper, immersiveTwo-way paging · Bookmarks · Translate the whole series · Night mode
-Novel readerImmersive readingProgress percentage · Auto-mixed illustrations · Local txt library
+漫画阅读翻页如纸，沉浸看番双向翻页 · 书签 · 翻译整部漫画 · 夜间模式
+小说沉浸式小说阅读器常驻进度百分比 · 自动混排插画 · 本地 txt 书库
 
-More about each screen
+每一屏的更多说明
 
-- **Home** — rankings preview in a horizontal strip, a personalised waterfall feed, bookmark straight from the card, long-press for the action menu. On a tablet in landscape you can turn on two-pane: list on the left, detail on the right.
-- **Viewer** — ZoomImage engine for silky zooming, three double-tap behaviours to choose from, force-load the original at any time. Multi-page works fold into one and expand with a tap or open in the reader; download, bookmark and comments sit in a floating capsule, with reverse image search and AI upscaling on the same screen.
-- **Search** — switch between six sort orders with one tap: popularity preview, newest, oldest, popular, popular (male), popular (female). Stack on search scope, type, upload period, bookmark-count range, aspect ratio and resolution, plus a three-way AI switch (any / hide / only) — sorting by popularity needs no Pixiv Premium.
-- **Artist** — follow artists you like and see their illustrations, manga, novels, manga series and bookmarks at a glance; the advanced tag search panel digs through all of that artist's tags, and the profile can be pinned to your home screen.
-- **Discover** — manga and novel columns on top, then official PixiVision features, live trending tags and newest uploads; further down, bookmark charts, AI charts, charts by era, wallpaper charts, tag zones and artist charts — good work always surfaces.
-- **Trending tags** — Original, VTuber, Genshin, Wuthering Waves, Blue Archive… trending tags refreshed in real time with cover previews.
-- **Downloads** — queue a whole set, with downloading / waiting / done sections; resume from where the connection dropped, batch-rename with naming templates, export captions alongside, or send jobs straight to aria2 on your NAS.
-- **Manga** — series shown chapter by chapter; follow the author to never miss an update. Open to read, batch download a whole set, and bookmark / un-bookmark while multi-selecting.
-- **Manga reader** — previous / next chapter flow, paging direction, progress bar, table of contents, bookmarks and night mode; "translate the whole series" keeps running in the background after you leave the viewer.
-- **Novel reader** — series, contents, night mode, font size / line spacing / background to taste, an always-on progress percentage at the bottom, and related illustrations mixed in automatically. Pick a folder to read local txt; bookmarking saves the whole TXT.
+- **首页** —— 排行榜横滑预览，为你推荐瀑布流，卡片上直接收藏、长按出操作菜单。一打开就能刷到喜欢的画师与作品；平板横屏还能开双栏，左边列表右边详情。
+- **看图** —— ZoomImage 引擎丝滑缩放，双击缩放行为三选一，随手还能强制加载原图。多 P 作品折叠成一张，一键展开或丢进阅读器连着看；下载、收藏、评论收进悬浮胶囊，以图搜图与 AI 画质增强也在同一屏。
+- **搜索** —— 排序六档一点即换：热度预览、从新到旧、从旧到新、按热度、男性向热度、女性向热度。再叠上检索范围、作品类别、投稿期间、喜欢数区间、长宽比与分辨率，AI 作品三档切换（不限 / 屏蔽 / 只看）—— 按热度排序无需 Pixiv 高级会员。
+- **画师** —— 关注喜欢的画师，插画、漫画、小说、漫画系列与收藏一目了然；标签高级搜索面板可以在这位画师的全部标签里翻找，还能把主页钉到桌面。
+- **发现** —— 漫画与小说专栏摆在最上面，接着是官方 PixiVision 特辑、实时热度标签和最新投稿；再往下还有收藏榜、AI 榜、年代榜、壁纸榜、标签专区和画师榜，好作品总能被翻出来。
+- **热门标签** —— 原创、VTuber、原神、鸣潮、BlueArchive…… 热门标签实时更新，带封面预览，一眼锁定当下流行。
+- **下载** —— 整组作品一次入队，下载中 / 等待 / 已完成分区清晰；断线从断点续传，命名模板可批量改名、连作品简介一起导出，也能直接发到 NAS 上的 aria2。
+- **漫画** —— 系列漫画整话呈现，关注作者即可追更不漏。点开即读，还能批量下载整组保存，批量选择时顺手收藏或取消收藏。
+- **漫画阅读** —— 上一话 / 下一话流畅切换，翻页方向、进度条、目录、书签、夜间模式齐备；一键「翻译整部」，退出看图页也在后台继续翻。
+- **小说** —— 系列、目录、夜间模式，字号行距与背景随心调，底部常驻进度百分比；还能自动混排相关插画。选个文件夹就能读本地 txt，收藏即存整篇 TXT。
 
-## 🤖 AI
+## 🤖 AI 能力
 
-### AI on board, one level up
-Generative AI in your pocket — sharper images, manga you can read, characters cut out in a tap, smoother ugoira.
+### AI 加持，体验再进一阶
+把生成式 AI 装进口袋 —— 让每张图更清晰、每话漫画看得懂、每个角色随手抠出、每张动图更顺滑。
 
-#### 🔍 Super-resolution upscaling
-AI super-resolution enlarges low-res illustrations 2–4×, rebuilding hair strands and line detail so thumbnails and old images come back in HD.
-- 2× / 4× smart upscaling
-- Line-art sharpening · denoise
-- On-device inference · nothing uploaded
+#### 🔍 超分辨率画质增强
+AI 超分将低清插画放大 2–4 倍，重建发丝与线条细节，缩略图、老图也能还原高清。
+- 2× / 4× 智能放大
+- 线稿锐化 · 降噪
+- 本地推理 · 不上传
 
-#### ✂️ Smart cut-out
-Separate character from background in one tap, with edges clean down to single hairs, and export a transparent PNG — avatars, stickers and fan-art material ready to go.
-- Hair-level edges
-- Transparent PNG export
-- Batch processing
+#### ✂️ 智能抠图
+一键分离角色与背景，边缘干净到发丝级，导出透明 PNG，做头像、表情包、二创素材即取即用。
+- 发丝级边缘
+- 透明 PNG 导出
+- 支持批量处理
 
-#### 💬 Manga translation (OCR + MT)
-Detects speech bubbles automatically, translates in place and re-typesets; "translate the whole series" finishes multiple pages in one go and keeps running after you leave the viewer. Besides the built-in engine you can plug in your own OpenAI-compatible endpoint.
-- Automatic bubble detection
-- Translate whole series · runs in background
-- Custom AI endpoint · streaming
+#### 💬 翻译漫画（OCR + 翻译）
+自动识别画框里的对话气泡，原位翻译并回填嵌字；「翻译整部」一键翻完多页，退出看图页仍在后台跑。除内置引擎外，还能填自己的 OpenAI 兼容接口。
+- 气泡自动检测
+- 翻译整部 · 后台继续
+- 自定义 AI 接口 · 流式
 
-#### 🎞️ Ugoira frame interpolation (RIFE)
-RIFE interpolation adaptively brings ugoira up to 2× / 4×, close to the 50 fps ceiling; playback uses a frame-sequence player so motion no longer depends on the device.
-- Adaptive 2× / 4×
-- Save as H.264 MP4
-- A fraction of the size of a GIF
+#### 🎞️ 动图 AI 补帧（RIFE）
+RIFE 补帧把 Ugoira 动图自适应插到 2× / 4×，贴近 50fps 上限；播放走帧序列播放器，动作速率不再看设备脸色。
+- 自适应 2× / 4×
+- 可存成 H.264 MP4
+- 体积仅 GIF 的十几分之一
 
-AI features keep evolving — more coming.
+AI 功能持续进化中 · 更多能力陆续上线
 
-## 🛠️ Under the hood
+## 🛠️ 技术
 
-A modern Android stack, Kotlin-first, with a clear architecture and an eye on performance and battery. See the module docs for the in-house pieces: [feeds](./docs/feeds-module.md) · [actionqueue](./docs/action-queue.md) · [direct connect](./docs/direct-connect.md) · [image host](./docs/image-host.md).
+现代 Android 技术栈，Kotlin 优先，架构清晰，性能与电量友好。自研模块的说明见：[feeds](../docs/feeds-module.md) · [actionqueue](../docs/action-queue.md) · [直连](../docs/direct-connect.md) · [图片源](../docs/image-host.md)。
 
-### Building from source
+### 从源码构建
 
 ```bash
 git clone https://github.com/CeuiLiSA/Pixiv-Shaft.git
 cd Pixiv-Shaft
 
 ./gradlew assembleDebug      # debug APK
-./gradlew assembleRelease    # release APK (needs a signing config)
+./gradlew assembleRelease    # release APK（需要签名配置）
 ```
 
-**Requirements:** JDK 17+, Android SDK 36 · Min SDK 24 (Android 7.0), Target SDK 36 (Android 16)
+**要求：** JDK 17+、Android SDK 36 · 最低 Android 7.0（Min SDK 24），目标 Android 16（Target SDK 36）
 
-> **Windows build tip:** If cloning to a non-system drive (e.g. `D:\`, `R:\`), KSP may fail with `different roots`. See [Windows KSP Cross-Drive Troubleshooting](docs/windows-ksp-cross-drive-troubleshooting.md).
+> **Windows 构建提示：** 若将项目克隆到非系统盘（如 `D:\`、`R:\` 等），KSP 编译可能会因跨盘符抛出 `different roots` 错误。排查与解决方法见 [Windows 跨盘符构建排查指南](../docs/windows-ksp-cross-drive-troubleshooting.md)。
 
-## 💎 Plans
+## 💎 订阅
 
-Shaft itself is free, open source and ad-free forever, with every feature unlocked — including AI upscaling, cut-out, manga translation and ugoira interpolation. The one thing with a quota is **"sort any keyword by popularity"**, because it uses shared search resources. Subscribing only multiplies that quota; it never unlocks exclusive features.
+Shaft 本体永远免费、开源、无广告，全部功能不上锁 —— 包括 AI 超分、抠图、漫画翻译与动图补帧。只有「任意关键字按热度排序」这一项要占用公共搜索资源，才做了额度 —— 订阅只是把额度加倍，不解锁任何独占功能。
 
 | | Free | Pro | Max |
 |---|---|---|---|
-| Popularity-sort quota | 1× | 5× | 20× |
-| All illustration / manga / novel / ranking features | ✅ | ✅ | ✅ |
-| AI upscaling, cut-out, translation, interpolation | ✅ | ✅ | ✅ |
-| Sort any keyword by popularity | basic quota, then falls back to popularity preview | ✅ | ✅ |
-| Auto-renew | — | no, falls back to Free on expiry | no, falls back to Free on expiry |
+| 热度排序额度 | 1× | 5× | 20× |
+| 插画 / 漫画 / 小说 / 排行榜全部功能 | ✅ | ✅ | ✅ |
+| AI 超分、抠图、翻译与动图补帧 | ✅ | ✅ | ✅ |
+| 任意关键字按热度排序 | 基础额度，用完自动降为热度预览 | ✅ | ✅ |
+| 自动续费 | — | 否，到期自动回到免费档 | 否，到期自动回到免费档 |
 
-Already a pixiv Premium member? Popularity sort goes straight through the official API — unlimited, no subscription needed. The in-app **Usage** page shows remaining quota and lets you order directly; orders placed on Afdian can be claimed with "Restore purchase". Prices and details: [pixshaft.com](https://pixshaft.com/#pricing) · [afdian.com/a/pixshaft](https://afdian.com/a/pixshaft).
+已经是 pixiv Premium 会员？热度排序直接走官方接口，不限次数，也不用订阅。App 内「使用情况」页可以随时查看剩余额度并直接下单，付完自动到账；在爱发电站外下单的，用订单号「恢复购买」即可认领。价格与详情见 [pixshaft.com](https://pixshaft.com/#pricing) · [afdian.com/a/pixshaft](https://afdian.com/a/pixshaft)。
 
-## ❓ FAQ
+## ❓ 常见问题
 
-Are PixShaft and Shaft the same app?Yes. PixShaft is the public name on Google Play and at pixshaft.com; the project codename is Shaft (repository Pixiv-Shaft). Same open-source code, same team — look for pixshaft.com.
-Is PixShaft an official app?No. PixShaft (Shaft) is an unofficial third-party Pixiv client, open-sourced for learning and communication only. All illustrations, manga and novels are copyrighted by their creators or Pixiv.
-Do I have to pay, or have Premium?The app is completely free, open source and ad-free, with nothing locked — including AI upscaling, cut-out, manga translation and ugoira interpolation. The only quota is on "sort any keyword by popularity" (it uses shared search resources): free users get a base quota and fall back to popularity preview when it runs out, or you can turn off default popularity sorting in Settings and keep the quota for when you need it. For more quota, subscribe to Pro (5×) or Max (20×); pixiv Premium members go straight through the official API with no limit and no subscription.
-Does direct connection work in mainland China?Yes. Shaft ships with a direct-connection scheme, so mainland users can browse without an extra proxy. If it won't connect, open the built-in network test page — DNS, App API, web endpoints and a real image download are checked one by one and IPv6 pollution is called out; slow images can be switched to pixiv.cat / pixiv.re / pixiv.nl or your own reverse proxy, and you can also fill in your own App API proxy.
-If a download breaks halfway, is it wasted?No. Downloads are resumable — retries and cold starts continue from the last progress. There's also batch rename, naming-template organisation, automatic caption export, "low-key download" (downloaded images don't crowd the front of your gallery or WeChat / QQ pickers), and remote download to aria2 on your NAS.
-Tablet support?Yes. In landscape you can enable two-pane mode: the feed in the left third, the artwork detail in the right two-thirds — tap and it opens on the right, no backing out. It's a switch; turn it off any time.
-Which Android versions?Android 7.0 and up (Min SDK 24), targeting Android 16 (Target SDK 36).
-Where do I download it?Install from Google Play, or grab the latest APK from GitHub Releases. It's fully open source — build it yourself if you like.
+PixShaft 和 Shaft 是同一个应用吗？是的。PixShaft 是本应用在 Google Play 与官网 pixshaft.com 上的对外名称，项目代号 Shaft（开源仓库名 Pixiv-Shaft）。同一套开源代码、同一个团队维护，认准 pixshaft.com 即可。
+PixShaft 是官方应用吗？不是。PixShaft（Shaft）是一个非官方的第三方 Pixiv 客户端，开源仅用于学习与交流。所有插画、漫画、小说作品版权归各自创作者或 Pixiv 所有。
+需要付费或会员吗？App 本身完全免费、开源、无广告，所有功能都不上锁 —— 包括 AI 超分、抠图、漫画翻译与动图补帧。唯一有额度的是「任意关键字按热度排序」（它要占用公共搜索资源）：免费用户有基础额度，用完会自动降为热度预览，也可以在设置里关掉默认热度排序，把额度留到真正需要的时候。想要更多额度可以订阅 Pro（5× 额度）或 Max（20× 额度）；已经是 pixiv Premium 会员的话直接走官方接口，不限次数，也不用订阅。
+中国大陆能直连吗？支持。Shaft 内置直连方案，大陆用户无需额外代理即可正常浏览。连不上时可以打开内置的网络测试页，DNS、App API、网页端点与真实图片下载会逐项体检，IPv6 污染会被当场点名；图片加载慢还能把图片源切到 pixiv.cat / pixiv.re / pixiv.nl 或自建反代，也可以填自己的 App API 代理。
+下载到一半断了会白下吗？不会。下载支持断点续传，重试和冷启动都能接着上次的进度下完。此外还有批量重命名、按命名模板整理、下载时自动导出作品简介、「低调下载」（下载的图不会挤在相册和微信 / QQ 选图的「最近」前排），以及把任务直接发给 NAS 上 aria2 的远程下载。
+支持平板吗？支持。平板横屏可以开启双栏模式，左侧 1/3 是信息流、右侧 2/3 是作品详情，点一下就在右边展开，不用来回退出；这是个可关的开关，不喜欢随时改回单栏。
+支持哪些 Android 版本？最低支持 Android 7.0（Min SDK 24），目标 Android 16（Target SDK 36），覆盖绝大多数在用设备。
+在哪里下载？可在 Google Play 安装，或前往 GitHub Releases 下载最新 APK。项目完全开源，欢迎自行构建。
 
-More in the [FAQ](./FAQ.md) · [install FAQ](./FAQ-install.md) · [download path & filename guide](./DOWNLOAD.md).
+更多见 [FAQ](../FAQ.md) · [安装 FAQ](../FAQ-install.md) · [下载路径与文件名指南](../DOWNLOAD.md)。
 
-## 🤝 Contributing
+## 🤝 参与贡献
 
-Contributions are welcome! Feel free to open issues or submit pull requests.
+欢迎提 issue 和 pull request！
 
-For V3 UI work, start with the [V3 design philosophy](docs/v3-design-philosophy.md), [component gallery](mockup/v3-design-system/index.html), and [page starter](mockup/v3-design-system/starter.html).
+设计或实现 V3 页面前，先读 [V3 设计哲学](../docs/v3-design-philosophy.md)，再看 [组件图鉴](../mockup/v3-design-system/index.html) 和 [页面模板](../mockup/v3-design-system/starter.html)。
 
-### 🏆 Top Contributors
+### 🏆 主要贡献者
 
     🥇 CeuiLiSA521 commits+143,913 / −85,914
     🥈 sunbeams001504 commits+21,001 / −9,963
@@ -179,30 +179,28 @@ For V3 UI work, start with the [V3 design philosophy](docs/v3-design-philosophy.
     LoxiaLiSA14 commits+50,536 / −15,637
     yxsra11 commits+182 / −53
 
-Commits from the GitHub contributors API; lines added / removed from git log --numstat. Snapshot taken 2026-04-21 — see the [live list](https://github.com/CeuiLiSA/Pixiv-Shaft/graphs/contributors).
+提交数来自 GitHub contributors API；增删行数来自 git log --numstat。快照于 2026-04-21 —— 实时列表见 [这里](https://github.com/CeuiLiSA/Pixiv-Shaft/graphs/contributors)。
 
-### All contributors
+### 全部贡献者
 
-## 💗 Support the Project
+## 💗 支持项目
 
-Shaft is free and open-source, built and maintained in spare time. If it has been
-useful to you, you can support continued development on **Afdian (爱发电)**:
+Shaft 免费开源，由业余时间开发维护。如果它对你有用，欢迎在 **爱发电** 支持持续开发：
 
 ### 💗 [afdian.com/a/pixshaft](https://afdian.com/a/pixshaft)
 
-Sponsorship is entirely optional — every feature of Shaft is, and will stay, free for
-everyone. Starring the repo, reporting bugs, and sending pull requests help just as much.
+赞助完全自愿 —— Shaft 的每一项功能现在和将来都对所有人免费。点个 Star、报个 bug、提个 PR，同样是莫大的帮助。
 
-## 📄 License
+## 📄 许可证
 
-Pixiv-Shaft is licensed under the [GNU General Public License, version 2](./LICENSE).
+Pixiv-Shaft 基于 [GNU General Public License, version 2](../LICENSE) 开源。
 
-The Telegram Android `SpoilerEffect2` renderer and shaders are derived from the official Telegram Android source; see [third-party notices](./THIRD_PARTY_NOTICES.md).
+Telegram Android 的 `SpoilerEffect2` 渲染器与着色器派生自 Telegram Android 官方源码；见 [第三方声明](../THIRD_PARTY_NOTICES.md)。
 
 ---
 
-**If you find Shaft useful, consider giving it a star!**
+**觉得 Shaft 好用？给个 Star 吧！**
 
-The README assets (hero, chips, framed screenshots) are generated by scripts/build_readme_assets.py from the real-device screenshots in snap/pixshaft/screens.
+README 里的 hero、chips、带边框截图等素材由 scripts/build_readme_assets.py 从 snap/pixshaft/screens 的真机截图生成。
 
 Made with love for the Pixiv community

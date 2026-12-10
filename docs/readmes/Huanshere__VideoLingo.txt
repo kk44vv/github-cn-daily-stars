@@ -1,141 +1,139 @@
-# Connect the World, Frame by Frame
+# 连接世界每一帧
 
 [**English**](/README.md)｜[**简体中文**](/translations/README.zh.md)｜[**繁體中文**](/translations/README.zh-TW.md)｜[**日本語**](/translations/README.ja.md)｜[**Español**](/translations/README.es.md)｜[**Русский**](/translations/README.ru.md)｜[**Français**](/translations/README.fr.md)
 
-## 🌟 Overview ([Try VL Now!](https://videolingo.io))
+**QQ群：875297969**
 
-VideoLingo combines speech recognition, subtitle translation, segmentation and dubbing in a Streamlit interface. It produces subtitle files and optionally subtitled or dubbed videos. Translation quality depends on the source audio, language and chosen models.
+## 🌟 简介（[在线体验！](https://videolingo.io)）
 
-Key features:
-- 🎥 YouTube video download via yt-dlp
+VideoLingo 在 Streamlit 界面中整合语音识别、字幕翻译、分句和配音，可生成字幕文件，以及可选的字幕视频或配音视频。翻译质量取决于原始音频、语言和所选模型。
 
-- Word-level speech recognition and alignment with Qwen3-ASR + Qwen3-ForcedAligner
+主要特点和功能：
+- 🎥 使用 yt-dlp 从 Youtube 链接下载视频
 
-- **📝 NLP and AI-powered subtitle segmentation**
+- 使用 Qwen3-ASR + Qwen3-ForcedAligner 进行词级语音识别与时间对齐
 
-- **📚 Custom + AI-generated terminology for coherent translation**
+- **📝 使用 NLP 和 AI 进行字幕分割**
 
-- Direct translation with optional reflection and natural rewriting
+- **📚 自定义 + AI 生成术语库，保证翻译连贯性**
 
-- Subtitle segmentation with configurable length limits
+- 直译，以及可选的反思和自然改写
 
-- **🗣️ Dubbing with GPT-SoVITS, OpenAI, Edge TTS, and more**
+- 按可配置的长度限制切分字幕
 
-- 🚀 One-click startup and processing in Streamlit
+- **🗣️ 支持 GPT-SoVITS、OpenAI、Edge TTS 等多种配音方案**
 
-- 🌍 Multi-language support in Streamlit UI
+- 🚀 一键启动，在 streamlit 中一键出片
 
-- 📝 Detailed logging with progress resumption
+- 🌍 多语言支持就绪的 streamlit UI
 
-- 🔍 Model searchbox with API auto-fetch — search and filter from your provider's full model list
+- 📝 详细记录每步操作日志，支持随时中断和恢复进度
 
-- ⏯️ Task control — pause, resume, or stop processing at any step
+- 🔍 模型搜索选择器，自动从 API 获取完整模型列表，支持搜索筛选
 
-The workflow combines transcription, translation, subtitle layout and dubbing in one project.
+- ⏯️ 任务控制 — 处理过程中可随时暂停、继续或停止
 
-## 🎥 Demo
+在同一个项目中完成转录、翻译、字幕排版和配音。
 
-### Dual Subtitles
+## 🎥 演示
+
+### 双语字幕
 ---
 https://github.com/user-attachments/assets/a5c3d8d1-2b29-4ba9-b0d0-25896829d951
 
-### Cosy2 Voice Clone
+### Cosy2 声音克隆
 ---
 https://github.com/user-attachments/assets/e065fe4c-3694-477f-b4d6-316917df7c0a
 
-### GPT-SoVITS with my voice
+### GPT-SoVITS 配音
 ---
 https://github.com/user-attachments/assets/47d965b2-b4ab-4a0b-9d08-b49a7bf3508c
 
-### Language Support
+### 语言支持
 
-**Input languages:**
+**输入语言支持：**
 
-🇺🇸 English 🤩 | 🇷🇺 Russian 😊 | 🇫🇷 French 🤩 | 🇩🇪 German 🤩 | 🇮🇹 Italian 🤩 | 🇪🇸 Spanish 🤩 | 🇯🇵 Japanese 😊 | 🇨🇳 Chinese 🤩
+🇺🇸 英语 🤩  |  🇷🇺 俄语 😊  |  🇫🇷 法语 🤩  |  🇩🇪 德语 🤩  |  🇮🇹 意大利语 🤩  |  🇪🇸 西班牙语 🤩  |  🇯🇵 日语 😊  |  🇨🇳 中文 🤩
 
-Dubbing languages depend on the selected TTS method.
+配音语言取决于所选 TTS。
 
-## Installation
+## 安装
 
-VideoLingo supports Windows, macOS (Apple Silicon / Intel), and Linux.
+VideoLingo 支持 Windows、macOS（Apple Silicon / Intel）和 Linux。
 
-### Ask your local AI agent 🤖
+### 让本地 AI Agent 帮你安装 🤖
 
-If you use an AI agent that can operate your computer, send it this prompt:
+如果你的 AI Agent 可以操作这台电脑，直接告诉它：
 
-> Install and launch GitHub's Huanshere/VideoLingo on my computer.
+> `帮我安装 GitHub 上的 Huanshere/VideoLingo，并启动它。`
 
-### Windows: one-click install 🎉
+### Windows 一键安装 🎉
 
-1. Download **Source code (zip)** from the [latest Release](https://github.com/Huanshere/VideoLingo/releases/latest), extract it to your Desktop or another folder, and open the folder.
-2. Double-click `OneKeyStart.bat` and keep the window open. On the first run, it automatically installs uv, Python 3.12, the app dependencies, and FFmpeg. An internet connection is required.
-3. After installation, VideoLingo opens automatically in your browser. Enter your API URL, key, and model in the sidebar to start using it.
+1. 从[最新版本页面](https://github.com/Huanshere/VideoLingo/releases/latest)下载 **Source code (zip)**，解压到桌面等方便找到的位置，并打开文件夹。
+2. 双击 `OneKeyStart.bat`，保持窗口打开。首次运行会自动安装 uv、Python 3.12、应用依赖和 FFmpeg，需要联网。
+3. 安装完成后，VideoLingo 会自动在浏览器中打开。在侧栏填写 API 地址、密钥和模型，就可以开始使用了。
 
-### Install from source (Windows, macOS, Linux)
+### 从源码安装（Windows、macOS、Linux）
 
 ```bash
 git clone https://github.com/Huanshere/VideoLingo.git && cd VideoLingo
 uv run start.py
 ```
 
-To start it later, run `uv run start.py` again from the VideoLingo folder. Apple Silicon uses MLX; Intel Macs use CPU recognition. By default, Intel Mac dubbing uses the new voice without the original background sound.
+以后在 VideoLingo 文件夹中运行 `uv run start.py` 即可启动。Apple Silicon 自动使用 MLX，Intel Mac 使用 CPU 识别。Intel Mac 默认配音只保留新生成的语音，不保留原视频的背景音。
 
-#### Docker (optional)
+#### Docker（可选）
 
-For a Linux NVIDIA container deployment, install Docker, a compatible GPU driver and the [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html). The image uses the same Python 3.12 setup and application dependencies, with CUDA 12.8.1/cu128 by default. See [Docker docs](/docs/pages/docs/docker.en-US.md) for the matched CUDA 12.6 alternative and persistence settings.
+在 Linux 上部署 NVIDIA GPU 容器，需要 Docker、兼容的显卡驱动和 [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)。镜像使用相同的 Python 3.12 安装流程和应用依赖，默认 CUDA 12.8.1/cu128。匹配的 CUDA 12.6 方案及数据持久化设置见 [Docker 文档](/docs/pages/docs/docker.zh-CN.md)。
 
 ```bash
 docker build -t videolingo .
 docker run -d -p 8501:8501 --gpus all videolingo
 ```
 
-## HTTP API (replaces Excel batch mode)
+## HTTP API（替代 Excel 批处理）
 
-For agents and scripts, use the local HTTP API instead of the former Excel batch mode.
-It shares the Streamlit pipeline and processes one operation at a time using `output/`.
-Configure `config.yaml` and start it from the project root. The command also installs missing dependencies on first use:
+Agent 和脚本可以直接使用本地 HTTP API，原来的 Excel 批处理模式已由它替代。
+API 与 Streamlit 共用处理流程，保留固定 `output/`，一次执行一个操作。
+配置 `config.yaml`，在项目根目录运行下面的命令。首次使用会自动安装缺少的依赖：
 
 ```bash
 uv run start.py --api
 ```
 
-See the **[HTTP API guide](docs/api.md)** for input, processing, progress, downloads,
-retries and serial batch processing. Interactive endpoint docs: [localhost:8000/docs](http://localhost:8000/docs).
+输入文件、启动处理、查询进度、下载结果、失败重试和串行批量处理，参见 **[HTTP API 使用文档](../docs/api.md)**。
+启动后也可打开 [交互式接口文档](http://localhost:8000/docs)。
 
-## LLM, ASR and TTS providers
-VideoLingo supports OpenAI-Like API format and various TTS interfaces:
-- LLM: choose an OpenAI-compatible Chat Completions provider and model that can return the structured JSON required by the workflow. [OpenLux](https://www.openlux.ai/register?aff=wKYu) is recommended; set the API URL to `https://api.openlux.ai/v1`. Prefer GPT-6 Luna with model ID `gpt-6-luna` for best value, GPT-6 Sol with `gpt-6-sol` for better quality, or Claude Opus 5.5 with `claude-opus-5-5` for best quality. OpenLux relay rates are in the install docs. Configure the API URL, key and model in the sidebar.
-- Speech recognition: run Qwen3-ASR + ForcedAligner locally (default), or choose ElevenLabs or MAI-Transcribe-2 in the sidebar. MAI supports an Azure Speech key or an OpenRouter key entered in the sidebar; audio is sent to the selected provider and may incur charges. WhisperX is not installed by the installer; to use it as a backend, follow [WhisperX (manual install)](docs/pages/docs/whisperx-manual.en-US.md).
-- TTS: OpenAI, Fish Audio, SiliconFlow Fish/CosyVoice2, GPT-SoVITS, Edge TTS, F5-TTS and a custom adapter in `core/tts_backend/custom_tts.py`.
+## LLM、语音识别与配音服务
+本项目支持 OpenAI-Like 格式的 api 和多种配音接口：
+- LLM：自行选择兼容 OpenAI Chat Completions、能够返回流程所需结构化 JSON 的服务和模型。推荐 [OpenLux](https://www.openlux.ai/register?aff=wKYu) 中转，API 地址填 `https://api.openlux.ai/v1`。默认性价比高用 GPT-6 Luna，模型 ID 填 `gpt-6-luna`；质量更好用 GPT-6 Sol，模型 ID 填 `gpt-6-sol`；质量最好用 Claude Opus 5.5，模型 ID 填 `claude-opus-5-5`。OpenLux 中转约价见安装文档。在侧栏配置 API 地址、密钥和模型。
+- 语音识别：本地运行 Qwen3-ASR + ForcedAligner（默认），或在侧栏选择 ElevenLabs、MAI-Transcribe-2。MAI 可使用 Azure Speech 密钥或 OpenRouter 密钥（在侧栏填写）；音频会发送到选定的服务商，可能产生费用。安装器不会安装 WhisperX；若要把它当作后端，见 [WhisperX（手动安装）](../docs/pages/docs/whisperx-manual.zh-CN.md)。
+- TTS：OpenAI、Fish Audio、SiliconFlow Fish/CosyVoice2、GPT-SoVITS、Edge TTS、F5-TTS，以及 `core/tts_backend/custom_tts.py` 中的自定义适配器。
 
-For detailed installation, LLM configuration, and usage instructions, please refer to the documentation: [English](/docs/pages/docs/start.en-US.md) | [中文](/docs/pages/docs/start.zh-CN.md)
+详细的安装、LLM 配置和使用说明可以参见文档：[English](/docs/pages/docs/start.en-US.md) | [简体中文](/docs/pages/docs/start.zh-CN.md)
 
-## Current Limitations
+## 当前限制
+1. 背景噪音和各语言的对齐模型会影响识别及词级时间戳，人声分离可能有所帮助。数字、符号可能缺少可靠的词级时间，需要检查生成的字幕。
 
-1. Background noise and language-specific alignment models affect recognition and word timestamps. Vocal separation may help. Numbers and symbols may lack reliable word timings; inspect the resulting subtitles.
+2. LLM 输出需满足流程要求的 JSON 结构，失败时检查 `output/gpt_log/error.json`。重试可能复用已成功的响应缓存和已完成的输出，仅更换模型不会重做所有步骤。不要一开始就删除全部输出。
 
-2. LLM output must satisfy the workflow's JSON structure. For failures, inspect `output/gpt_log/error.json`. Existing successful response caches and completed outputs can be reused on retry; changing the model alone does not regenerate every completed stage. Do not delete all output as the first troubleshooting step.
+3. 配音质量和时间匹配取决于翻译、TTS 服务及语速，变速处理不能保证表达自然或完全同步。
 
-3. Dubbing quality and timing depend on translation, the TTS service and speech rate. Speed adjustment does not guarantee natural delivery or perfect synchronization.
+4. 本地识别在每个音频片段中使用一种主要识别和对齐语言，混合语言语音不保证每种语言的文字和时间都准确。
 
-4. Local recognition uses one primary recognition/alignment language per audio segment. Mixed-language speech is not guaranteed to retain accurate text and timing in every language.
+5. 配音流程不会自动为每个说话人分配不同的声音。
 
-5. The dubbing workflow does not automatically assign a separate voice to each speaker.
+## 📄 许可证
 
-## 📄 License
-
-This project is licensed under the Apache 2.0 License. Special thanks to the following open source projects for their contributions:
+本项目采用 Apache 2.0 许可证，衷心感谢以下开源项目的贡献：
 
 [Qwen3-ASR](https://github.com/Qwen/Qwen3-ASR), [MLX Audio](https://github.com/Blaizzy/mlx-audio), [whisperX](https://github.com/m-bain/whisperX), [yt-dlp](https://github.com/yt-dlp/yt-dlp), [json_repair](https://github.com/mangiucugna/json_repair), [BELLE](https://github.com/LianjiaTech/BELLE)
 
-## 📬 Contact Me
+## 📬 联系
 
-- Submit [Issues](https://github.com/Huanshere/VideoLingo/issues) or [Pull Requests](https://github.com/Huanshere/VideoLingo/pulls) on GitHub
-- DM me on Twitter: [@Huanshere](https://twitter.com/Huanshere)
-- Email me at: team@videolingo.io
+- 加入 QQ 群寻求解答：875297969
+- 在 GitHub 上提交 [Issues](https://github.com/Huanshere/VideoLingo/issues) 或 [Pull Requests](https://github.com/Huanshere/VideoLingo/pulls)
+- 关注我的 Twitter：[@Huanshere](https://twitter.com/Huanshere)
+- 联系邮箱：team@videolingo.io
 
 ## ⭐ Star History
-
----
-
-If you find VideoLingo helpful, please give me a ⭐️!
