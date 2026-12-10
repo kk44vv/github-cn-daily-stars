@@ -1,16 +1,17 @@
 {
-  "updated_at": "2026-12-10 20:54:56",
+  "updated_at": "2026-12-10 20:59:42",
   "repos": {
     "h4ckf0r0day/obscura": {
-      "name": "h4ckf0r0day/obscura"
+      "name": "h4ckf0r0day/obscura",
+      "readme_checked": true
     },
     "Eynnzerr/TelemetryCleaner": {
       "name": "Eynnzerr/TelemetryCleaner",
       "url": "https://github.com/Eynnzerr/TelemetryCleaner",
       "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-      "stars": 6575,
-      "daily_stars": 264,
-      "forks": 419,
+      "stars": 6903,
+      "daily_stars": 592,
+      "forks": 432,
       "language": "Kotlin",
       "topics": [],
       "chinese_source": "description",
@@ -58,15 +59,17 @@
           "daily_stars": 264,
           "stars": 6575
         }
-      ]
+      ],
+      "created_at": "2026-11-11T06:25:10Z",
+      "default_branch": "main"
     },
     "Hut-hzf/ung220z-tool": {
       "name": "Hut-hzf/ung220z-tool",
       "url": "https://github.com/Hut-hzf/ung220z-tool",
       "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
-      "stars": 7828,
-      "daily_stars": 167,
-      "forks": 1661,
+      "stars": 7860,
+      "daily_stars": 199,
+      "forks": 1665,
       "language": "Python",
       "topics": [],
       "chinese_source": "description",
@@ -99,15 +102,17 @@
           "daily_stars": 167,
           "stars": 7828
         }
-      ]
+      ],
+      "created_at": "2026-11-15T11:16:46Z",
+      "default_branch": "main"
     },
     "Nwflower/Reims-Go": {
       "name": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "stars": 3503,
-      "daily_stars": 292,
-      "forks": 290,
+      "stars": 3573,
+      "daily_stars": 362,
+      "forks": 292,
       "language": "Go",
       "topics": [
         "golang",
@@ -161,14 +166,16 @@
           "daily_stars": 292,
           "stars": 3503
         }
-      ]
+      ],
+      "created_at": "2026-11-28T10:38:22Z",
+      "default_branch": "main"
     },
     "maboloshi/github-chinese": {
       "name": "maboloshi/github-chinese",
       "url": "https://github.com/maboloshi/github-chinese",
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
-      "stars": 40357,
-      "daily_stars": 146,
+      "stars": 40358,
+      "daily_stars": 108,
       "forks": 2216,
       "language": "JavaScript",
       "topics": [
@@ -181,30 +188,36 @@
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-10",
       "daily_history": [
         {
           "date": "2026-12-03",
           "daily_stars": 146,
           "stars": 39876
+        },
+        {
+          "date": "2026-12-10",
+          "daily_stars": 108,
+          "stars": 40358
         }
       ],
       "owner": "maboloshi",
-      "created_at": "2021-09-27T08:47:55Z"
+      "created_at": "2021-09-27T08:47:55Z",
+      "default_branch": "gh-pages"
     },
     "pengchujin/aerial-tv": {
       "name": "pengchujin/aerial-tv",
       "url": "https://github.com/pengchujin/aerial-tv",
       "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
       "stars": 14450,
-      "daily_stars": 117,
+      "daily_stars": 111,
       "forks": 1258,
       "language": "Kotlin",
       "topics": [],
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "daily_history": [
         {
           "date": "2026-12-03",
@@ -215,40 +228,52 @@
           "date": "2026-12-08",
           "daily_stars": 117,
           "stars": 14277
+        },
+        {
+          "date": "2026-12-10",
+          "daily_stars": 111,
+          "stars": 14450
         }
       ],
       "owner": "pengchujin",
-      "created_at": "2026-10-20T09:13:06Z"
+      "created_at": "2026-10-20T09:13:06Z",
+      "default_branch": "main"
     },
     "CYQawa/YunX": {
       "name": "CYQawa/YunX",
       "url": "https://github.com/CYQawa/YunX",
       "description": "YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨",
-      "stars": 10480,
-      "daily_stars": 167,
+      "stars": 10481,
+      "daily_stars": 117,
       "forks": 521,
       "language": "Kotlin",
       "topics": [],
       "chinese_source": "description",
       "readme_checked": true,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-10",
       "daily_history": [
         {
           "date": "2026-12-03",
           "daily_stars": 167,
           "stars": 9955
+        },
+        {
+          "date": "2026-12-10",
+          "daily_stars": 117,
+          "stars": 10481
         }
       ],
       "owner": "CYQawa",
-      "created_at": "2026-08-06T16:42:44Z"
+      "created_at": "2026-08-06T16:42:44Z",
+      "default_branch": "master"
     },
     "tidain/YunX-Desktop": {
       "name": "tidain/YunX-Desktop",
       "url": "https://github.com/tidain/YunX-Desktop",
       "description": "YunX（云析）的官方 windows 桌面端",
-      "stars": 9423,
-      "daily_stars": 113,
+      "stars": 9424,
+      "daily_stars": 165,
       "forks": 718,
       "language": "Kotlin",
       "topics": [],
@@ -274,15 +299,16 @@
         }
       ],
       "owner": "tidain",
-      "created_at": "2026-09-05T13:47:32Z"
+      "created_at": "2026-09-05T13:47:32Z",
+      "default_branch": "main"
     },
     "ZiChuanLan/freebie-radar": {
       "name": "ZiChuanLan/freebie-radar",
       "url": "https://github.com/ZiChuanLan/freebie-radar",
       "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
-      "stars": 5353,
-      "daily_stars": 130,
-      "forks": 657,
+      "stars": 5383,
+      "daily_stars": 160,
+      "forks": 662,
       "language": "TypeScript",
       "topics": [],
       "chinese_source": "description",
@@ -320,7 +346,9 @@
           "daily_stars": 130,
           "stars": 5353
         }
-      ]
+      ],
+      "created_at": "2026-11-12T09:08:11Z",
+      "default_branch": "main"
     },
     "CzzzzzzJ/mdldm-maitian": {
       "name": "CzzzzzzJ/mdldm-maitian",
@@ -365,7 +393,7 @@
       "name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 495314,
+      "stars": 495317,
       "forks": 119223,
       "language": "TypeScript",
       "topics": [
@@ -378,7 +406,18 @@
       "chinese_source": "readme",
       "owner": "morluto",
       "created_at": "2026-04-14T00:51:32Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 1568,
+      "default_branch": "main",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 1568,
+          "stars": 495317
+        }
+      ]
     },
     "freeCodeCamp/freeCodeCamp": {
       "name": "freeCodeCamp/freeCodeCamp",
@@ -424,7 +463,18 @@
       "chinese_source": "readme",
       "owner": "donnemartin",
       "created_at": "2017-02-26T16:15:28Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 154,
+      "default_branch": "master",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 154,
+          "stars": 379930
+        }
+      ]
     },
     "nilbuild/developer-roadmap": {
       "name": "nilbuild/developer-roadmap",
@@ -469,7 +519,7 @@
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 320589,
+      "stars": 320593,
       "forks": 46954,
       "language": "JavaScript",
       "topics": [
@@ -482,7 +532,18 @@
       "chinese_source": "readme",
       "owner": "affaan-m",
       "created_at": "2026-01-18T00:51:51Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 1015,
+      "default_branch": "main",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 1015,
+          "stars": 320593
+        }
+      ]
     },
     "practical-tutorials/project-based-learning": {
       "name": "practical-tutorials/project-based-learning",
@@ -527,7 +588,18 @@
       "chinese_source": "readme",
       "owner": "anomalyco",
       "created_at": "2025-04-30T20:08:00Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 338,
+      "default_branch": "dev",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 338,
+          "stars": 232207
+        }
+      ]
     },
     "TheAlgorithms/Python": {
       "name": "TheAlgorithms/Python",
@@ -709,7 +781,7 @@
       "name": "clash-verge-rev/clash-verge-rev",
       "url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "stars": 163574,
+      "stars": 163576,
       "forks": 11745,
       "language": "TypeScript",
       "topics": [
@@ -722,7 +794,18 @@
       "chinese_source": "readme",
       "owner": "clash-verge-rev",
       "created_at": "2023-11-21T18:24:03Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 329,
+      "default_branch": "dev",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 329,
+          "stars": 163576
+        }
+      ]
     },
     "open-webui/open-webui": {
       "name": "open-webui/open-webui",
@@ -741,7 +824,18 @@
       "chinese_source": "readme",
       "owner": "open-webui",
       "created_at": "2023-10-06T22:08:27Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 150,
+      "default_branch": "main",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 150,
+          "stars": 160717
+        }
+      ]
     },
     "farion1231/cc-switch": {
       "name": "farion1231/cc-switch",
@@ -760,13 +854,24 @@
       "chinese_source": "readme",
       "owner": "farion1231",
       "created_at": "2025-08-04T14:16:16Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 372,
+      "default_branch": "main",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 372,
+          "stars": 160325
+        }
+      ]
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 162008,
+      "stars": 162010,
       "forks": 17010,
       "language": "Python",
       "topics": [
@@ -779,7 +884,18 @@
       "chinese_source": "readme",
       "owner": "nextlevelbuilder",
       "created_at": "2025-11-30T11:36:31Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 792,
+      "default_branch": "main",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 792,
+          "stars": 162010
+        }
+      ]
     },
     "anthropics/claude-code": {
       "name": "anthropics/claude-code",
@@ -806,7 +922,18 @@
       "chinese_source": "readme",
       "owner": "Graphify-Labs",
       "created_at": "2026-04-03T15:49:07Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 645,
+      "default_branch": "v8",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 645,
+          "stars": 159330
+        }
+      ]
     },
     "CyC2018/CS-Notes": {
       "name": "CyC2018/CS-Notes",
@@ -850,7 +977,7 @@
       "name": "Ebony-Vinyl/dsh-our-free-model",
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "stars": 96713,
+      "stars": 96715,
       "forks": 2781,
       "language": "JavaScript",
       "topics": [
@@ -864,7 +991,7 @@
       "owner": "Ebony-Vinyl",
       "created_at": "2026-09-24T16:17:19Z",
       "readme_checked": true,
-      "daily_stars": 460,
+      "daily_stars": 618,
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-10",
       "daily_history": [
@@ -903,7 +1030,8 @@
           "daily_stars": 460,
           "stars": 96557
         }
-      ]
+      ],
+      "default_branch": "main"
     },
     "byoungd/up": {
       "name": "byoungd/up",
@@ -998,7 +1126,7 @@
       "name": "hmjz100/LinkSwift",
       "url": "https://github.com/hmjz100/LinkSwift",
       "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
-      "stars": 43014,
+      "stars": 43016,
       "forks": 3074,
       "language": "JavaScript",
       "topics": [
@@ -1012,7 +1140,7 @@
       "owner": "hmjz100",
       "created_at": "2022-08-10T11:59:44Z",
       "readme_checked": true,
-      "daily_stars": 126,
+      "daily_stars": 169,
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-10",
       "daily_history": [
@@ -1036,7 +1164,8 @@
           "daily_stars": 126,
           "stars": 42973
         }
-      ]
+      ],
+      "default_branch": "dev"
     },
     "songquanpeng/one-api": {
       "name": "songquanpeng/one-api",
@@ -1669,7 +1798,7 @@
       "owner": "521xueweihan",
       "created_at": "2016-05-04T06:24:11Z",
       "readme_checked": true,
-      "daily_stars": 263,
+      "daily_stars": 342,
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-10",
       "daily_history": [
@@ -1703,13 +1832,14 @@
           "daily_stars": 263,
           "stars": 194157
         }
-      ]
+      ],
+      "default_branch": "master"
     },
     "harry0703/MoneyPrinterTurbo": {
       "name": "harry0703/MoneyPrinterTurbo",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stars": 148664,
+      "stars": 148665,
       "forks": 24035,
       "language": "Python",
       "topics": [
@@ -1723,7 +1853,7 @@
       "owner": "harry0703",
       "created_at": "2024-03-11T02:57:34Z",
       "readme_checked": true,
-      "daily_stars": 194,
+      "daily_stars": 239,
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-10",
       "daily_history": [
@@ -1757,7 +1887,8 @@
           "daily_stars": 194,
           "stars": 148620
         }
-      ]
+      ],
+      "default_branch": "main"
     },
     "krahets/hello-algo": {
       "name": "krahets/hello-algo",
@@ -1795,7 +1926,7 @@
       "owner": "datawhalechina",
       "created_at": "2025-09-07T09:50:24Z",
       "readme_checked": true,
-      "daily_stars": 164,
+      "daily_stars": 208,
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-10",
       "daily_history": [
@@ -1819,13 +1950,14 @@
           "daily_stars": 164,
           "stars": 89599
         }
-      ]
+      ],
+      "default_branch": "main"
     },
     "666ghj/MiroFish": {
       "name": "666ghj/MiroFish",
       "url": "https://github.com/666ghj/MiroFish",
       "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
-      "stars": 88028,
+      "stars": 88029,
       "forks": 13327,
       "language": "Python",
       "topics": [
@@ -1839,7 +1971,7 @@
       "owner": "666ghj",
       "created_at": "2025-11-26T04:23:02Z",
       "readme_checked": true,
-      "daily_stars": 100,
+      "daily_stars": 124,
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-10",
       "daily_history": [
@@ -1848,7 +1980,8 @@
           "daily_stars": 100,
           "stars": 88005
         }
-      ]
+      ],
+      "default_branch": "main"
     },
     "fighting41love/funNLP": {
       "name": "fighting41love/funNLP",
@@ -1900,7 +2033,7 @@
       "owner": "ZhuLinsen",
       "created_at": "2026-01-10T06:43:20Z",
       "readme_checked": true,
-      "daily_stars": 163,
+      "daily_stars": 191,
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-10",
       "daily_history": [
@@ -1929,7 +2062,8 @@
           "daily_stars": 163,
           "stars": 77066
         }
-      ]
+      ],
+      "default_branch": "main"
     },
     "jingyaogong/minimind": {
       "name": "jingyaogong/minimind",
@@ -1946,7 +2080,7 @@
       "owner": "jingyaogong",
       "created_at": "2024-07-27T04:34:12Z",
       "readme_checked": true,
-      "daily_stars": 199,
+      "daily_stars": 259,
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-10",
       "daily_history": [
@@ -1980,7 +2114,8 @@
           "daily_stars": 199,
           "stars": 76331
         }
-      ]
+      ],
+      "default_branch": "master"
     },
     "NanmiCoder/MediaCrawler": {
       "name": "NanmiCoder/MediaCrawler",
@@ -2198,7 +2333,7 @@
       "owner": "lbjlaq",
       "created_at": "2025-11-26T10:47:13Z",
       "readme_checked": true,
-      "daily_stars": 105,
+      "daily_stars": 136,
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-10",
       "daily_history": [
@@ -2212,7 +2347,8 @@
           "daily_stars": 105,
           "stars": 35327
         }
-      ]
+      ],
+      "default_branch": "main"
     },
     "BigPizzaV3/CodexPlusPlus": {
       "name": "BigPizzaV3/CodexPlusPlus",
@@ -2245,7 +2381,7 @@
       "owner": "t8y2",
       "created_at": "2026-04-29T03:00:36Z",
       "readme_checked": true,
-      "daily_stars": 128,
+      "daily_stars": 170,
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-10",
       "daily_history": [
@@ -2259,7 +2395,8 @@
           "daily_stars": 128,
           "stars": 32852
         }
-      ]
+      ],
+      "default_branch": "main"
     },
     "sunface/rust-course": {
       "name": "sunface/rust-course",
@@ -2806,7 +2943,7 @@
       "owner": "bannedbook",
       "created_at": "2015-01-14T00:34:25Z",
       "readme_checked": true,
-      "daily_stars": 225,
+      "daily_stars": 251,
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-10",
       "daily_history": [
@@ -2815,7 +2952,8 @@
           "daily_stars": 225,
           "stars": 58883
         }
-      ]
+      ],
+      "default_branch": "master"
     },
     "gedoor/legado": {
       "name": "gedoor/legado",
@@ -2847,7 +2985,18 @@
       "chinese_source": "description",
       "owner": "gkd-kit",
       "created_at": "2023-07-04T03:59:15Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 125,
+      "default_branch": "main",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 125,
+          "stars": 46176
+        }
+      ]
     },
     "pppscn/SmsForwarder": {
       "name": "pppscn/SmsForwarder",
@@ -3382,7 +3531,7 @@
       "name": "debpalash/VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "stars": 125493,
+      "stars": 125494,
       "forks": 14111,
       "language": "Python",
       "topics": [
@@ -3395,7 +3544,18 @@
       "chinese_source": "readme",
       "owner": "debpalash",
       "created_at": "2026-04-09T21:40:26Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 780,
+      "default_branch": "main",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 780,
+          "stars": 125494
+        }
+      ]
     },
     "2dust/v2rayN": {
       "name": "2dust/v2rayN",
@@ -3414,7 +3574,18 @@
       "chinese_source": "readme",
       "owner": "2dust",
       "created_at": "2019-07-30T03:47:24Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 126,
+      "default_branch": "master",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 126,
+          "stars": 122537
+        }
+      ]
     },
     "thedotmack/claude-mem": {
       "name": "thedotmack/claude-mem",
@@ -3433,7 +3604,18 @@
       "chinese_source": "readme",
       "owner": "thedotmack",
       "created_at": "2025-08-31T20:50:03Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 182,
+      "default_branch": "main",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 182,
+          "stars": 122451
+        }
+      ]
     },
     "godotengine/godot": {
       "name": "godotengine/godot",
@@ -3482,7 +3664,7 @@
       "name": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "stars": 119217,
+      "stars": 119218,
       "forks": 10795,
       "language": "Python",
       "topics": [
@@ -3495,7 +3677,18 @@
       "chinese_source": "readme",
       "owner": "Panniantong",
       "created_at": "2026-02-24T02:10:24Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 438,
+      "default_branch": "main",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 438,
+          "stars": 119218
+        }
+      ]
     },
     "supabase/supabase": {
       "name": "supabase/supabase",
@@ -3542,7 +3735,18 @@
       "chinese_source": "readme",
       "owner": "nexu-io",
       "created_at": "2026-04-28T04:25:20Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 203,
+      "default_branch": "main",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 203,
+          "stars": 111782
+        }
+      ]
     },
     "google-gemini/gemini-cli": {
       "name": "google-gemini/gemini-cli",
@@ -3590,7 +3794,18 @@
       "chinese_source": "description",
       "owner": "ruanyf",
       "created_at": "2018-10-13T12:36:07Z",
-      "readme_checked": true
+      "readme_checked": true,
+      "daily_stars": 114,
+      "default_branch": "master",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 114,
+          "stars": 109646
+        }
+      ]
     },
     "hiroi-sora/Umi-OCR": {
       "name": "hiroi-sora/Umi-OCR",
@@ -12315,154 +12530,512 @@
       "readme_checked": true
     },
     "D4Vinci/Scrapling": {
-      "name": "D4Vinci/Scrapling"
+      "name": "D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+      "stars": 108853,
+      "daily_stars": 290,
+      "forks": 11462,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-scraping",
+        "automation",
+        "crawler",
+        "crawling"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2024-10-13T20:29:53Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 290,
+          "stars": 108853
+        }
+      ]
     },
     "tt-a1i/archify": {
-      "name": "tt-a1i/archify"
+      "name": "tt-a1i/archify",
+      "readme_checked": true
     },
     "heygen-com/hyperframes": {
-      "name": "heygen-com/hyperframes"
+      "name": "heygen-com/hyperframes",
+      "readme_checked": true
     },
     "Egonex-AI/Understand-Anything": {
-      "name": "Egonex-AI/Understand-Anything"
+      "name": "Egonex-AI/Understand-Anything",
+      "url": "https://github.com/Egonex-AI/Understand-Anything",
+      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+      "stars": 96063,
+      "daily_stars": 148,
+      "forks": 8170,
+      "language": "TypeScript",
+      "topics": [
+        "antigravity-skills",
+        "business-knowledge",
+        "claude-code",
+        "claude-skills",
+        "codebase-analysis"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-03-15T02:30:51Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 148,
+          "stars": 96063
+        }
+      ]
     },
     "cheaper-inference/OmniRoute": {
-      "name": "cheaper-inference/OmniRoute"
+      "name": "cheaper-inference/OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "stars": 93323,
+      "daily_stars": 297,
+      "forks": 14764,
+      "language": "TypeScript",
+      "topics": [
+        "a2a",
+        "ai-agents",
+        "ai-gateway",
+        "anthropic",
+        "claude"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-02-13T12:38:31Z",
+      "default_branch": "release/v3.8.56",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 297,
+          "stars": 93323
+        }
+      ]
     },
     "pingdotgg/t3code": {
-      "name": "pingdotgg/t3code"
+      "name": "pingdotgg/t3code",
+      "readme_checked": true
     },
     "career-ops-hq/career-ops": {
-      "name": "career-ops-hq/career-ops"
+      "name": "career-ops-hq/career-ops",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
+      "stars": 87759,
+      "daily_stars": 334,
+      "forks": 15998,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "ai-job-search",
+        "ats",
+        "career"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-04-04T18:21:18Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 334,
+          "stars": 87759
+        }
+      ]
     },
     "OpenMontageInc/OpenMontage": {
-      "name": "OpenMontageInc/OpenMontage"
+      "name": "OpenMontageInc/OpenMontage",
+      "readme_checked": true
     },
     "storytold/photocraft": {
-      "name": "storytold/photocraft"
+      "name": "storytold/photocraft",
+      "readme_checked": true
     },
     "hugohe3/ppt-master": {
-      "name": "hugohe3/ppt-master"
+      "name": "hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+      "stars": 83706,
+      "daily_stars": 375,
+      "forks": 6490,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "aippt",
+        "office",
+        "powerpoint",
+        "powerpoint-generation"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2025-12-10T06:54:33Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 375,
+          "stars": 83706
+        }
+      ]
     },
     "toeverything/AFFiNE": {
       "name": "toeverything/AFFiNE"
     },
     "cloudflare/security-audit-skill": {
-      "name": "cloudflare/security-audit-skill"
+      "name": "cloudflare/security-audit-skill",
+      "readme_checked": true
     },
     "mvanhorn/last30days-skill": {
-      "name": "mvanhorn/last30days-skill"
+      "name": "mvanhorn/last30days-skill",
+      "readme_checked": true
     },
     "usestrix/strix": {
-      "name": "usestrix/strix"
+      "name": "usestrix/strix",
+      "readme_checked": true
     },
     "remotion-dev/remotion": {
-      "name": "remotion-dev/remotion"
+      "name": "remotion-dev/remotion",
+      "readme_checked": true
     },
     "blader/humanizer": {
-      "name": "blader/humanizer"
+      "name": "blader/humanizer",
+      "readme_checked": true
     },
     "Alishahryar1/free-claude-code": {
-      "name": "Alishahryar1/free-claude-code"
+      "name": "Alishahryar1/free-claude-code",
+      "readme_checked": true
     },
     "HKUDS/CLI-Anything": {
-      "name": "HKUDS/CLI-Anything"
+      "name": "HKUDS/CLI-Anything",
+      "readme_checked": true
     },
     "HKUDS/DeepTutor": {
-      "name": "HKUDS/DeepTutor"
+      "name": "HKUDS/DeepTutor",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
+      "stars": 66743,
+      "daily_stars": 279,
+      "forks": 8039,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "ai-tutor",
+        "clawbot",
+        "cli-tool",
+        "deepresearch"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2025-12-28T15:35:54Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 279,
+          "stars": 66743
+        }
+      ]
     },
     "hindsightai/hindsight": {
-      "name": "hindsightai/hindsight"
+      "name": "hindsightai/hindsight",
+      "readme_checked": true
     },
     "coreyhaines31/marketingskills": {
-      "name": "coreyhaines31/marketingskills"
+      "name": "coreyhaines31/marketingskills",
+      "readme_checked": true
     },
     "ayghri/i-have-adhd": {
-      "name": "ayghri/i-have-adhd"
+      "name": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "stars": 65890,
+      "daily_stars": 334,
+      "forks": 3878,
+      "language": "Python",
+      "topics": [
+        "adhd",
+        "claude-",
+        "claude-code-plugin",
+        "claude-skills",
+        "developer-tools"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-05-13T20:42:06Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 334,
+          "stars": 65890
+        }
+      ]
     },
     "Gathin23/cleanyourtv": {
-      "name": "Gathin23/cleanyourtv"
+      "name": "Gathin23/cleanyourtv",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "stars": 64164,
+      "daily_stars": 231,
+      "forks": 8516,
+      "language": "Python",
+      "topics": [
+        "adb",
+        "adblock",
+        "android-tv",
+        "android-tv-launcher",
+        "apple-tv"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-10-17T08:12:35Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 231,
+          "stars": 64164
+        }
+      ]
     },
     "tashfeenahmed/freellmapi": {
-      "name": "tashfeenahmed/freellmapi"
+      "name": "tashfeenahmed/freellmapi",
+      "url": "https://github.com/tashfeenahmed/freellmapi",
+      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+      "stars": 64144,
+      "daily_stars": 472,
+      "forks": 9509,
+      "language": "TypeScript",
+      "topics": [],
+      "chinese_source": "readme",
+      "created_at": "2026-04-21T13:38:59Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 472,
+          "stars": 64144
+        }
+      ]
     },
     "ChromeDevTools/chrome-devtools-mcp": {
-      "name": "ChromeDevTools/chrome-devtools-mcp"
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "readme_checked": true
     },
     "multica-ai/multica": {
-      "name": "multica-ai/multica"
+      "name": "multica-ai/multica",
+      "readme_checked": true
     },
     "alibaba/open-code-review": {
-      "name": "alibaba/open-code-review"
+      "name": "alibaba/open-code-review",
+      "readme_checked": true
     },
     "obsidianmd/obsidian-skills": {
-      "name": "obsidianmd/obsidian-skills"
+      "name": "obsidianmd/obsidian-skills",
+      "readme_checked": true
     },
     "vercel-labs/agent-browser": {
-      "name": "vercel-labs/agent-browser"
+      "name": "vercel-labs/agent-browser",
+      "readme_checked": true
     },
     "herdrdev/herdr": {
-      "name": "herdrdev/herdr"
+      "name": "herdrdev/herdr",
+      "readme_checked": true
     },
     "Niko1221/Strata": {
-      "name": "Niko1221/Strata"
+      "name": "Niko1221/Strata",
+      "readme_checked": true
     },
     "storytold/craft-anything": {
-      "name": "storytold/craft-anything"
+      "name": "storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "stars": 51273,
+      "daily_stars": 673,
+      "forks": 10125,
+      "language": "Rust",
+      "topics": [],
+      "chinese_source": "readme",
+      "created_at": "2026-10-31T14:50:00Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 673,
+          "stars": 51273
+        }
+      ]
     },
     "yetone/magpie": {
-      "name": "yetone/magpie"
+      "name": "yetone/magpie",
+      "readme_checked": true
     },
     "trycua/cua": {
-      "name": "trycua/cua"
+      "name": "trycua/cua",
+      "readme_checked": true
     },
     "KnifeLemon/Filee": {
-      "name": "KnifeLemon/Filee"
+      "name": "KnifeLemon/Filee",
+      "url": "https://github.com/KnifeLemon/Filee",
+      "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
+      "stars": 35285,
+      "daily_stars": 436,
+      "forks": 2012,
+      "language": "C#",
+      "topics": [
+        "audio-converter",
+        "avalonia",
+        "batch-conversion",
+        "converter",
+        "csharp"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-09-29T20:05:15Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 436,
+          "stars": 35285
+        }
+      ]
     },
     "BaaRai/ARTEX": {
-      "name": "BaaRai/ARTEX"
+      "name": "BaaRai/ARTEX",
+      "readme_checked": true
     },
     "we-promise/sure": {
       "name": "we-promise/sure"
     },
     "erkamyaman/rust-anything": {
-      "name": "erkamyaman/rust-anything"
+      "name": "erkamyaman/rust-anything",
+      "readme_checked": true
     },
     "ersinkoc/phonebox": {
       "name": "ersinkoc/phonebox"
     },
     "4lwayz/portwatch-vi": {
-      "name": "4lwayz/portwatch-vi"
+      "name": "4lwayz/portwatch-vi",
+      "readme_checked": true
     },
     "wrong-nebula/forma": {
       "name": "wrong-nebula/forma"
     },
     "pithings/unkernel": {
-      "name": "pithings/unkernel"
+      "name": "pithings/unkernel",
+      "readme_checked": true
     },
     "EL4CTEO/fast-anything": {
-      "name": "EL4CTEO/fast-anything"
+      "name": "EL4CTEO/fast-anything",
+      "readme_checked": true
     },
     "alesha-pro/llm.asm": {
-      "name": "alesha-pro/llm.asm"
+      "name": "alesha-pro/llm.asm",
+      "readme_checked": true
     },
     "AFK-surf/xnulinux": {
-      "name": "AFK-surf/xnulinux"
+      "name": "AFK-surf/xnulinux",
+      "readme_checked": true
     },
     "nexu-io/opengame": {
-      "name": "nexu-io/opengame"
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "stars": 6565,
+      "daily_stars": 286,
+      "forks": 992,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-11-25T10:35:45Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 286,
+          "stars": 6565
+        }
+      ]
     },
     "gary23w/f-ck_data_brokers": {
       "name": "gary23w/f-ck_data_brokers"
     },
     "RMvdesi/obsidian-prism": {
-      "name": "RMvdesi/obsidian-prism"
+      "name": "RMvdesi/obsidian-prism",
+      "readme_checked": true
     },
     "DeadInternetStudios/100x-engineer-skill": {
-      "name": "DeadInternetStudios/100x-engineer-skill"
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "readme_checked": true
     },
     "INK-Q/agy-fast": {
-      "name": "INK-Q/agy-fast"
+      "name": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "stars": 5199,
+      "daily_stars": 295,
+      "forks": 256,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-ide"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-11-19T04:58:46Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 295,
+          "stars": 5199
+        }
+      ]
     },
     "Koimsurai/Arke": {
       "name": "Koimsurai/Arke"
@@ -12471,16 +13044,19 @@
       "name": "gelenmedya/rustyfiles"
     },
     "xikhar/papercraft": {
-      "name": "xikhar/papercraft"
+      "name": "xikhar/papercraft",
+      "readme_checked": true
     },
     "erkamyaman/unslop-anything": {
       "name": "erkamyaman/unslop-anything"
     },
     "baidu/Unlimited-SVG": {
-      "name": "baidu/Unlimited-SVG"
+      "name": "baidu/Unlimited-SVG",
+      "readme_checked": true
     },
     "mxhm11cr/WSM": {
-      "name": "mxhm11cr/WSM"
+      "name": "mxhm11cr/WSM",
+      "readme_checked": true
     },
     "voyager-so/vork": {
       "name": "voyager-so/vork"
@@ -12489,7 +13065,8 @@
       "name": "DEEIX-AI/Winc"
     },
     "igawa6/peanuts-native": {
-      "name": "igawa6/peanuts-native"
+      "name": "igawa6/peanuts-native",
+      "readme_checked": true
     },
     "lobomfz/VIctory-xmem": {
       "name": "lobomfz/VIctory-xmem"
@@ -12507,9 +13084,9 @@
       "name": "WhiteBr1ck/agy-powertools",
       "url": "https://github.com/WhiteBr1ck/agy-powertools",
       "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
-      "stars": 5779,
-      "daily_stars": 273,
-      "forks": 301,
+      "stars": 5846,
+      "daily_stars": 340,
+      "forks": 306,
       "language": "JavaScript",
       "topics": [
         "antigravity",
@@ -12558,25 +13135,56 @@
           "daily_stars": 273,
           "stars": 5779
         }
-      ]
+      ],
+      "created_at": "2026-11-16T21:35:31Z",
+      "default_branch": "main"
     },
     "bitcoin/bitcoin": {
       "name": "bitcoin/bitcoin"
     },
     "unslothai/unsloth": {
-      "name": "unslothai/unsloth"
+      "name": "unslothai/unsloth",
+      "readme_checked": true
     },
     "LadybirdBrowser/ladybird": {
-      "name": "LadybirdBrowser/ladybird"
+      "name": "LadybirdBrowser/ladybird",
+      "readme_checked": true
     },
     "nvdriver/nvdriver": {
-      "name": "nvdriver/nvdriver"
+      "name": "nvdriver/nvdriver",
+      "readme_checked": true
     },
     "microsoft/FreeHand": {
-      "name": "microsoft/FreeHand"
+      "name": "microsoft/FreeHand",
+      "readme_checked": true
     },
     "isaac-btw/AmericasLauncher": {
-      "name": "isaac-btw/AmericasLauncher"
+      "name": "isaac-btw/AmericasLauncher",
+      "url": "https://github.com/isaac-btw/AmericasLauncher",
+      "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+      "stars": 2861,
+      "daily_stars": 217,
+      "forks": 231,
+      "language": "C#",
+      "topics": [
+        "launcher",
+        "port",
+        "windows",
+        "xbox"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-11-25T11:02:41Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 217,
+          "stars": 2861
+        }
+      ]
     },
     "laravel/go": {
       "name": "laravel/go"
@@ -12585,52 +13193,135 @@
       "name": "luka0x12/Lyra"
     },
     "ruvnet/RuView": {
-      "name": "ruvnet/RuView"
+      "name": "ruvnet/RuView",
+      "readme_checked": true
     },
     "karpathy/autoresearch": {
-      "name": "karpathy/autoresearch"
+      "name": "karpathy/autoresearch",
+      "readme_checked": true
     },
     "rohitg00/ai-engineering-from-scratch": {
-      "name": "rohitg00/ai-engineering-from-scratch"
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "stars": 82896,
+      "daily_stars": 467,
+      "forks": 14942,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-engineering",
+        "computer-vision"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-03-18T18:38:02Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 467,
+          "stars": 82896
+        }
+      ]
     },
     "tw93/Mole": {
-      "name": "tw93/Mole"
+      "name": "tw93/Mole",
+      "readme_checked": true
     },
     "ai-job-search-dev/ai-job-search": {
-      "name": "ai-job-search-dev/ai-job-search"
+      "name": "ai-job-search-dev/ai-job-search",
+      "readme_checked": true
     },
     "bilawalsidhu/gods-eye-view": {
-      "name": "bilawalsidhu/gods-eye-view"
+      "name": "bilawalsidhu/gods-eye-view",
+      "readme_checked": true
     },
     "coollabsio/coolify": {
       "name": "coollabsio/coolify"
     },
     "Donchitos/Claude-Code-Game-Studios": {
-      "name": "Donchitos/Claude-Code-Game-Studios"
+      "name": "Donchitos/Claude-Code-Game-Studios",
+      "readme_checked": true
     },
     "cjpais/Handy": {
-      "name": "cjpais/Handy"
+      "name": "cjpais/Handy",
+      "readme_checked": true
     },
     "Anil-matcha/Open-Generative-AI": {
-      "name": "Anil-matcha/Open-Generative-AI"
+      "name": "Anil-matcha/Open-Generative-AI",
+      "readme_checked": true
     },
     "Droid-Deck/DroidDeck": {
-      "name": "Droid-Deck/DroidDeck"
+      "name": "Droid-Deck/DroidDeck",
+      "readme_checked": true
     },
     "komi-store/komi-store": {
-      "name": "komi-store/komi-store"
+      "name": "komi-store/komi-store",
+      "readme_checked": true
     },
     "pierridotite/mobile-agent-testers": {
-      "name": "pierridotite/mobile-agent-testers"
+      "name": "pierridotite/mobile-agent-testers",
+      "readme_checked": true
     },
     "mmdoctor/google-pro-helper": {
       "name": "mmdoctor/google-pro-helper"
     },
     "Lemxy/WinRust": {
-      "name": "Lemxy/WinRust"
+      "name": "Lemxy/WinRust",
+      "url": "https://github.com/Lemxy/WinRust",
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "stars": 3836,
+      "daily_stars": 485,
+      "forks": 235,
+      "language": "Rust",
+      "topics": [],
+      "chinese_source": "readme",
+      "created_at": "2026-11-17T14:27:06Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 485,
+          "stars": 3836
+        }
+      ]
     },
     "beautifulrem/tdl-next": {
-      "name": "beautifulrem/tdl-next"
+      "name": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "stars": 2953,
+      "daily_stars": 103,
+      "forks": 59,
+      "language": "Rust",
+      "topics": [
+        "cli",
+        "downloader",
+        "file-transfer",
+        "mtproto",
+        "ratatui"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-11-26T17:00:03Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 103,
+          "stars": 2953
+        }
+      ]
     },
     "sol1560/Captae": {
       "name": "sol1560/Captae"
@@ -12682,9 +13373,9 @@
       "name": "margbug01/MyDouyin",
       "url": "https://github.com/margbug01/MyDouyin",
       "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-      "stars": 3395,
-      "daily_stars": 315,
-      "forks": 336,
+      "stars": 3496,
+      "daily_stars": 416,
+      "forks": 349,
       "language": "Go",
       "topics": [
         "apple-silicon",
@@ -12723,7 +13414,9 @@
           "daily_stars": 315,
           "stars": 3395
         }
-      ]
+      ],
+      "created_at": "2026-11-15T15:51:05Z",
+      "default_branch": "main"
     },
     "linjiejim/ohmwork": {
       "name": "linjiejim/ohmwork",
@@ -12780,7 +13473,27 @@
       "name": "upscayl/upscayl"
     },
     "krisgfx9/Wireless-Device-Battery-Monitor": {
-      "name": "krisgfx9/Wireless-Device-Battery-Monitor"
+      "name": "krisgfx9/Wireless-Device-Battery-Monitor",
+      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+      "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+      "stars": 6938,
+      "daily_stars": 227,
+      "forks": 584,
+      "language": "C++",
+      "topics": [],
+      "chinese_source": "readme",
+      "created_at": "2026-11-16T19:28:29Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 227,
+          "stars": 6938
+        }
+      ]
     },
     "simplexai-labs/linger": {
       "name": "simplexai-labs/linger"
@@ -12792,10 +13505,12 @@
       "name": "DIYgod/pinky"
     },
     "openai/mcpfs": {
-      "name": "openai/mcpfs"
+      "name": "openai/mcpfs",
+      "readme_checked": true
     },
     "ibelick/skills": {
-      "name": "ibelick/skills"
+      "name": "ibelick/skills",
+      "readme_checked": true
     },
     "andrewngcanton-gif/MCP-SuperAssistant-G": {
       "name": "andrewngcanton-gif/MCP-SuperAssistant-G"
@@ -12833,43 +13548,73 @@
       ]
     },
     "NationalSecurityAgency/ghidra": {
-      "name": "NationalSecurityAgency/ghidra"
+      "name": "NationalSecurityAgency/ghidra",
+      "readme_checked": true
     },
     "vllm-project/vllm": {
       "name": "vllm-project/vllm"
     },
     "Stirling-Tools/Stirling-PDF": {
-      "name": "Stirling-Tools/Stirling-PDF"
+      "name": "Stirling-Tools/Stirling-PDF",
+      "readme_checked": true
     },
     "rtk-ai/rtk": {
-      "name": "rtk-ai/rtk"
+      "name": "rtk-ai/rtk",
+      "readme_checked": true
     },
     "ruvnet/ruflo": {
-      "name": "ruvnet/ruflo"
+      "name": "ruvnet/ruflo",
+      "readme_checked": true
     },
     "colbymchenry/codegraph": {
-      "name": "colbymchenry/codegraph"
+      "name": "colbymchenry/codegraph",
+      "readme_checked": true
     },
     "Fission-AI/OpenSpec": {
-      "name": "Fission-AI/OpenSpec"
+      "name": "Fission-AI/OpenSpec",
+      "readme_checked": true
     },
     "DavidHDev/react-bits": {
-      "name": "DavidHDev/react-bits"
+      "name": "DavidHDev/react-bits",
+      "readme_checked": true
     },
     "Tencent/WeKnora": {
-      "name": "Tencent/WeKnora"
+      "name": "Tencent/WeKnora",
+      "readme_checked": true
     },
     "FreeCAD/FreeCAD": {
       "name": "FreeCAD/FreeCAD"
     },
     "RikkaApps/Shizuku": {
-      "name": "RikkaApps/Shizuku"
+      "name": "RikkaApps/Shizuku",
+      "readme_checked": true
     },
     "vercel-labs/agent-desktop": {
-      "name": "vercel-labs/agent-desktop"
+      "name": "vercel-labs/agent-desktop",
+      "readme_checked": true
     },
     "JiaFeiMiao-K-Cat/DiscImageStudio": {
-      "name": "JiaFeiMiao-K-Cat/DiscImageStudio"
+      "name": "JiaFeiMiao-K-Cat/DiscImageStudio",
+      "url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio",
+      "description": "",
+      "stars": 11762,
+      "daily_stars": 106,
+      "forks": 474,
+      "language": "C#",
+      "topics": [],
+      "chinese_source": "readme",
+      "created_at": "2026-08-23T03:40:14Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 106,
+          "stars": 11762
+        }
+      ]
     },
     "Avaneesh-Inamdar/Stream-Tube-Desktop": {
       "name": "Avaneesh-Inamdar/Stream-Tube-Desktop"
@@ -12878,24 +13623,53 @@
       "name": "robbietilton/Editroom"
     },
     "fengyiqicoder/awesome-fable-5.2": {
-      "name": "fengyiqicoder/awesome-fable-5.2"
+      "name": "fengyiqicoder/awesome-fable-5.2",
+      "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+      "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 306 live works (every link checked) + 175 video demos, each with a GIF preview and creator credit. Updated daily.",
+      "stars": 2437,
+      "daily_stars": 171,
+      "forks": 151,
+      "language": "",
+      "topics": [
+        "ai-games",
+        "ai-generated",
+        "anthropic",
+        "awesome",
+        "awesome-list"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-11-10T13:56:30Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 171,
+          "stars": 2437
+        }
+      ]
     },
     "danielwh2/sprite-stacking": {
-      "name": "danielwh2/sprite-stacking"
+      "name": "danielwh2/sprite-stacking",
+      "readme_checked": true
     },
     "wesmar/wsa-next": {
-      "name": "wesmar/wsa-next"
+      "name": "wesmar/wsa-next",
+      "readme_checked": true
     },
     "DEEIX-AI/cpui": {
-      "name": "DEEIX-AI/cpui"
+      "name": "DEEIX-AI/cpui",
+      "readme_checked": true
     },
     "zheznanohana/nekodrop": {
       "name": "zheznanohana/nekodrop",
       "url": "https://github.com/zheznanohana/nekodrop",
       "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
-      "stars": 3235,
-      "daily_stars": 263,
-      "forks": 217,
+      "stars": 3283,
+      "daily_stars": 311,
+      "forks": 221,
       "language": "C#",
       "topics": [
         "airdrop",
@@ -12924,7 +13698,9 @@
           "daily_stars": 263,
           "stars": 3235
         }
-      ]
+      ],
+      "created_at": "2026-11-17T00:12:03Z",
+      "default_branch": "main"
     },
     "Futureppo/fuck_baidunetdisk": {
       "name": "Futureppo/fuck_baidunetdisk",
@@ -12954,73 +13730,144 @@
       ]
     },
     "elastic/elasticsearch": {
-      "name": "elastic/elasticsearch"
+      "name": "elastic/elasticsearch",
+      "readme_checked": true
     },
     "prometheus/prometheus": {
       "name": "prometheus/prometheus"
     },
     "jamiepine/voicebox": {
-      "name": "jamiepine/voicebox"
+      "name": "jamiepine/voicebox",
+      "readme_checked": true
     },
     "prettier/prettier": {
-      "name": "prettier/prettier"
+      "name": "prettier/prettier",
+      "readme_checked": true
     },
     "juspay/hyperswitch": {
-      "name": "juspay/hyperswitch"
+      "name": "juspay/hyperswitch",
+      "readme_checked": true
     },
     "helm/helm": {
       "name": "helm/helm"
     },
     "wrong-nebula/sculta": {
-      "name": "wrong-nebula/sculta"
+      "name": "wrong-nebula/sculta",
+      "readme_checked": true
     },
     "larpcity/larp": {
-      "name": "larpcity/larp"
+      "name": "larpcity/larp",
+      "readme_checked": true
     },
     "HKUDS/Game-Anything": {
-      "name": "HKUDS/Game-Anything"
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "stars": 5584,
+      "daily_stars": 1989,
+      "forks": 515,
+      "language": "JavaScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-12-06T05:12:35Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 1989,
+          "stars": 5584
+        }
+      ]
     },
     "MiniMax-AI/MFlashKV": {
-      "name": "MiniMax-AI/MFlashKV"
+      "name": "MiniMax-AI/MFlashKV",
+      "readme_checked": true
     },
     "AgenticOrgLab/ExecOrchestra": {
-      "name": "AgenticOrgLab/ExecOrchestra"
+      "name": "AgenticOrgLab/ExecOrchestra",
+      "readme_checked": true
     },
     "xikhar/pixelcore": {
-      "name": "xikhar/pixelcore"
+      "name": "xikhar/pixelcore",
+      "readme_checked": true
     },
     "onekb/OpenUU": {
-      "name": "onekb/OpenUU"
+      "name": "onekb/OpenUU",
+      "readme_checked": true
     },
     "tarpetos/mimvox": {
-      "name": "tarpetos/mimvox"
+      "name": "tarpetos/mimvox",
+      "readme_checked": true
     },
     "LumineResearch/Lumine2": {
-      "name": "LumineResearch/Lumine2"
+      "name": "LumineResearch/Lumine2",
+      "readme_checked": true
     },
     "ThreatDefence/agentic-attack-detections": {
-      "name": "ThreatDefence/agentic-attack-detections"
+      "name": "ThreatDefence/agentic-attack-detections",
+      "readme_checked": true
     },
     "koala73/worldmonitor": {
-      "name": "koala73/worldmonitor"
+      "name": "koala73/worldmonitor",
+      "readme_checked": true
     },
     "BerriAI/litellm": {
-      "name": "BerriAI/litellm"
+      "name": "BerriAI/litellm",
+      "readme_checked": true
     },
     "ShareX/ShareX": {
-      "name": "ShareX/ShareX"
+      "name": "ShareX/ShareX",
+      "readme_checked": true
     },
     "wangzan101/Mika": {
-      "name": "wangzan101/Mika"
+      "name": "wangzan101/Mika",
+      "url": "https://github.com/wangzan101/Mika",
+      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "stars": 11203,
+      "daily_stars": 159,
+      "forks": 2515,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "android",
+        "automation",
+        "jetpack-compose"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-10-29T14:34:07Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 159,
+          "stars": 11203
+        }
+      ]
     },
     "FrigadeHQ/yogurt": {
-      "name": "FrigadeHQ/yogurt"
+      "name": "FrigadeHQ/yogurt",
+      "readme_checked": true
     },
     "Forward-Future/scarlet": {
-      "name": "Forward-Future/scarlet"
+      "name": "Forward-Future/scarlet",
+      "readme_checked": true
     },
     "zhojyu/nedo": {
-      "name": "zhojyu/nedo"
+      "name": "zhojyu/nedo",
+      "readme_checked": true
     },
     "FaceOnLive/Face-Recognition-SDK-Android": {
       "name": "FaceOnLive/Face-Recognition-SDK-Android"
@@ -13140,6 +13987,177 @@
       "owner": "shaxiu",
       "created_at": "2025-03-14T18:22:25Z",
       "readme_checked": true
+    },
+    "microsoft/playwright": {
+      "name": "microsoft/playwright",
+      "readme_checked": true
+    },
+    "OpenCut-app/OpenCut": {
+      "name": "OpenCut-app/OpenCut",
+      "readme_checked": true
+    },
+    "OpenHands/OpenHands": {
+      "name": "OpenHands/OpenHands",
+      "readme_checked": true
+    },
+    "opendatalab/MinerU": {
+      "name": "opendatalab/MinerU",
+      "readme_checked": true
+    },
+    "docling-project/docling": {
+      "name": "docling-project/docling",
+      "readme_checked": true
+    },
+    "termux/termux-app": {
+      "name": "termux/termux-app",
+      "readme_checked": true
+    },
+    "QwinkleTee/fastsh": {
+      "name": "QwinkleTee/fastsh",
+      "readme_checked": true
+    },
+    "atomsprout/vphone-windows": {
+      "name": "atomsprout/vphone-windows",
+      "readme_checked": true
+    },
+    "ybblab/Jiumi": {
+      "name": "ybblab/Jiumi",
+      "url": "https://github.com/ybblab/Jiumi",
+      "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
+      "stars": 2389,
+      "daily_stars": 101,
+      "forks": 106,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "app-management",
+        "app-monitoring",
+        "appops"
+      ],
+      "chinese_source": "description",
+      "created_at": "2026-11-13T16:20:27Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 101,
+          "stars": 2389
+        }
+      ]
+    },
+    "PaddlePaddle/PaddleOCR": {
+      "name": "PaddlePaddle/PaddleOCR",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "stars": 94147,
+      "daily_stars": 109,
+      "forks": 11792,
+      "language": "Python",
+      "topics": [
+        "ai4science",
+        "chineseocr",
+        "document-parsing",
+        "document-translation",
+        "kie"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2020-05-08T10:38:16Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 109,
+          "stars": 94147
+        }
+      ]
+    },
+    "2dust/v2rayNG": {
+      "name": "2dust/v2rayNG",
+      "url": "https://github.com/2dust/v2rayNG",
+      "description": "A V2Ray client for Android, support Xray core and v2fly core",
+      "stars": 67489,
+      "daily_stars": 115,
+      "forks": 8874,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "proxy",
+        "shadowsocks",
+        "socks5",
+        "trojan"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2019-05-15T02:15:31Z",
+      "default_branch": "master",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 115,
+          "stars": 67489
+        }
+      ]
+    },
+    "router-for-me/CLIProxyAPI": {
+      "name": "router-for-me/CLIProxyAPI",
+      "url": "https://github.com/router-for-me/CLIProxyAPI",
+      "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
+      "stars": 60415,
+      "daily_stars": 105,
+      "forks": 9240,
+      "language": "Go",
+      "topics": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "devin"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2025-07-01T19:43:27Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 105,
+          "stars": 60415
+        }
+      ]
+    },
+    "Reukix/Reloc": {
+      "name": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "stars": 5264,
+      "daily_stars": 124,
+      "forks": 1555,
+      "language": "Swift",
+      "topics": [],
+      "chinese_source": "readme",
+      "created_at": "2026-11-25T17:29:48Z",
+      "default_branch": "main",
+      "readme_checked": true,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "daily_history": [
+        {
+          "date": "2026-12-10",
+          "daily_stars": 124,
+          "stars": 5264
+        }
+      ]
     }
   },
   "threshold": 100,

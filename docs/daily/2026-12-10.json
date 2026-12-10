@@ -1,18 +1,145 @@
 {
   "date": "2026-12-10",
-  "captured_at": "2026-12-10 14:22:44",
+  "captured_at": "2026-12-10 20:59:42",
   "candidates": 1515,
-  "qualified": 172,
+  "qualified": 202,
   "method": "24h 快照差值 + events 补漏",
   "threshold": 100,
   "repos": [
     {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "stars": 5584,
+      "daily_stars": 1989,
+      "forks": 515,
+      "language": "JavaScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-12-06T05:12:35Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 495317,
+      "daily_stars": 1568,
+      "forks": 119223,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-04-14T00:51:32Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 320593,
+      "daily_stars": 1015,
+      "forks": 46954,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-01-18T00:51:51Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": 162010,
+      "daily_stars": 792,
+      "forks": 17010,
+      "language": "Python",
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2025-11-30T11:36:31Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": 125494,
+      "daily_stars": 780,
+      "forks": 14111,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-04-09T21:40:26Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "stars": 51273,
+      "daily_stars": 673,
+      "forks": 10125,
+      "language": "Rust",
+      "topics": [],
+      "chinese_source": "readme",
+      "created_at": "2026-10-31T14:50:00Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 159330,
+      "daily_stars": 645,
+      "forks": 15355,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "ast",
+        "claude-code",
+        "code-analysis"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-04-03T15:49:07Z",
+      "default_branch": "v8"
+    },
+    {
       "name": "Ebony-Vinyl/dsh-our-free-model",
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "stars": 96557,
-      "daily_stars": 460,
-      "forks": 2772,
+      "stars": 96715,
+      "daily_stars": 618,
+      "forks": 2781,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -21,15 +148,113 @@
         "developer-tools",
         "dsh"
       ],
-      "chinese_source": "description"
+      "chinese_source": "description",
+      "created_at": "2026-09-24T16:17:19Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "Eynnzerr/TelemetryCleaner",
+      "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+      "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+      "stars": 6903,
+      "daily_stars": 592,
+      "forks": 432,
+      "language": "Kotlin",
+      "topics": [],
+      "chinese_source": "description",
+      "created_at": "2026-11-11T06:25:10Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "Lemxy/WinRust",
+      "url": "https://github.com/Lemxy/WinRust",
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "stars": 3836,
+      "daily_stars": 485,
+      "forks": 235,
+      "language": "Rust",
+      "topics": [],
+      "chinese_source": "readme",
+      "created_at": "2026-11-17T14:27:06Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "tashfeenahmed/freellmapi",
+      "url": "https://github.com/tashfeenahmed/freellmapi",
+      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+      "stars": 64144,
+      "daily_stars": 472,
+      "forks": 9509,
+      "language": "TypeScript",
+      "topics": [],
+      "chinese_source": "readme",
+      "created_at": "2026-04-21T13:38:59Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "stars": 82896,
+      "daily_stars": 467,
+      "forks": 14942,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-engineering",
+        "computer-vision"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-03-18T18:38:02Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "stars": 119218,
+      "daily_stars": 438,
+      "forks": 10795,
+      "language": "Python",
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-02-24T02:10:24Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "KnifeLemon/Filee",
+      "url": "https://github.com/KnifeLemon/Filee",
+      "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
+      "stars": 35285,
+      "daily_stars": 436,
+      "forks": 2012,
+      "language": "C#",
+      "topics": [
+        "audio-converter",
+        "avalonia",
+        "batch-conversion",
+        "converter",
+        "csharp"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-09-29T20:05:15Z",
+      "default_branch": "main"
     },
     {
       "name": "margbug01/MyDouyin",
       "url": "https://github.com/margbug01/MyDouyin",
       "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-      "stars": 3395,
-      "daily_stars": 315,
-      "forks": 336,
+      "stars": 3496,
+      "daily_stars": 416,
+      "forks": 349,
       "language": "Go",
       "topics": [
         "apple-silicon",
@@ -38,15 +263,55 @@
         "danmaku",
         "desktop-app"
       ],
-      "chinese_source": "description"
+      "chinese_source": "description",
+      "created_at": "2026-11-15T15:51:05Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+      "stars": 83706,
+      "daily_stars": 375,
+      "forks": 6490,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "aippt",
+        "office",
+        "powerpoint",
+        "powerpoint-generation"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2025-12-10T06:54:33Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "farion1231/cc-switch",
+      "url": "https://github.com/farion1231/cc-switch",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "stars": 160325,
+      "daily_stars": 372,
+      "forks": 10435,
+      "language": "Rust",
+      "topics": [
+        "ai-tools",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "desktop-app"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2025-08-04T14:16:16Z",
+      "default_branch": "main"
     },
     {
       "name": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "stars": 3503,
-      "daily_stars": 292,
-      "forks": 290,
+      "stars": 3573,
+      "daily_stars": 362,
+      "forks": 292,
       "language": "Go",
       "topics": [
         "golang",
@@ -55,15 +320,35 @@
         "qemu",
         "reims-vgpu"
       ],
-      "chinese_source": "description"
+      "chinese_source": "description",
+      "created_at": "2026-11-28T10:38:22Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "521xueweihan/HelloGitHub",
+      "url": "https://github.com/521xueweihan/HelloGitHub",
+      "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
+      "stars": 194236,
+      "daily_stars": 342,
+      "forks": 13501,
+      "language": "Python",
+      "topics": [
+        "awesome",
+        "github",
+        "hellogithub",
+        "python"
+      ],
+      "chinese_source": "description",
+      "created_at": "2016-05-04T06:24:11Z",
+      "default_branch": "master"
     },
     {
       "name": "WhiteBr1ck/agy-powertools",
       "url": "https://github.com/WhiteBr1ck/agy-powertools",
       "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
-      "stars": 5779,
-      "daily_stars": 273,
-      "forks": 301,
+      "stars": 5846,
+      "daily_stars": 340,
+      "forks": 306,
       "language": "JavaScript",
       "topics": [
         "antigravity",
@@ -72,26 +357,87 @@
         "telemetry",
         "ui-enhancement"
       ],
-      "chinese_source": "description"
+      "chinese_source": "description",
+      "created_at": "2026-11-16T21:35:31Z",
+      "default_branch": "main"
     },
     {
-      "name": "Eynnzerr/TelemetryCleaner",
-      "url": "https://github.com/Eynnzerr/TelemetryCleaner",
-      "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-      "stars": 6575,
-      "daily_stars": 264,
-      "forks": 419,
-      "language": "Kotlin",
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "description": "The open source coding agent.",
+      "stars": 232207,
+      "daily_stars": 338,
+      "forks": 31819,
+      "language": "TypeScript",
       "topics": [],
-      "chinese_source": "description"
+      "chinese_source": "readme",
+      "created_at": "2025-04-30T20:08:00Z",
+      "default_branch": "dev"
+    },
+    {
+      "name": "career-ops-hq/career-ops",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
+      "stars": 87759,
+      "daily_stars": 334,
+      "forks": 15998,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "ai-job-search",
+        "ats",
+        "career"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-04-04T18:21:18Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "stars": 65890,
+      "daily_stars": 334,
+      "forks": 3878,
+      "language": "Python",
+      "topics": [
+        "adhd",
+        "claude-",
+        "claude-code-plugin",
+        "claude-skills",
+        "developer-tools"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-05-13T20:42:06Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "clash-verge-rev/clash-verge-rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "stars": 163576,
+      "daily_stars": 329,
+      "forks": 11745,
+      "language": "TypeScript",
+      "topics": [
+        "clash",
+        "clash-meta",
+        "clash-verge",
+        "linux",
+        "mac"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2023-11-21T18:24:03Z",
+      "default_branch": "dev"
     },
     {
       "name": "zheznanohana/nekodrop",
       "url": "https://github.com/zheznanohana/nekodrop",
       "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
-      "stars": 3235,
-      "daily_stars": 263,
-      "forks": 217,
+      "stars": 3283,
+      "daily_stars": 311,
+      "forks": 221,
       "language": "C#",
       "topics": [
         "airdrop",
@@ -100,31 +446,128 @@
         "csharp",
         "iwlwifi"
       ],
-      "chinese_source": "description"
+      "chinese_source": "description",
+      "created_at": "2026-11-17T00:12:03Z",
+      "default_branch": "main"
     },
     {
-      "name": "521xueweihan/HelloGitHub",
-      "url": "https://github.com/521xueweihan/HelloGitHub",
-      "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-      "stars": 194157,
-      "daily_stars": 263,
-      "forks": 13502,
+      "name": "cheaper-inference/OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "stars": 93323,
+      "daily_stars": 297,
+      "forks": 14764,
+      "language": "TypeScript",
+      "topics": [
+        "a2a",
+        "ai-agents",
+        "ai-gateway",
+        "anthropic",
+        "claude"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-02-13T12:38:31Z",
+      "default_branch": "release/v3.8.56"
+    },
+    {
+      "name": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "stars": 5199,
+      "daily_stars": 295,
+      "forks": 256,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-ide"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-11-19T04:58:46Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+      "stars": 108853,
+      "daily_stars": 290,
+      "forks": 11462,
       "language": "Python",
       "topics": [
-        "awesome",
-        "github",
-        "hellogithub",
-        "python"
+        "ai",
+        "ai-scraping",
+        "automation",
+        "crawler",
+        "crawling"
       ],
-      "chinese_source": "description"
+      "chinese_source": "readme",
+      "created_at": "2024-10-13T20:29:53Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "stars": 6565,
+      "daily_stars": 286,
+      "forks": 992,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-11-25T10:35:45Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "HKUDS/DeepTutor",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
+      "stars": 66743,
+      "daily_stars": 279,
+      "forks": 8039,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "ai-tutor",
+        "clawbot",
+        "cli-tool",
+        "deepresearch"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2025-12-28T15:35:54Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "stars": 76391,
+      "daily_stars": 259,
+      "forks": 9983,
+      "language": "Python",
+      "topics": [
+        "artificial-intelligence",
+        "large-language-model"
+      ],
+      "chinese_source": "description",
+      "created_at": "2024-07-27T04:34:12Z",
+      "default_branch": "master"
     },
     {
       "name": "bannedbook/fanqiang",
       "url": "https://github.com/bannedbook/fanqiang",
       "description": "翻墙-科学上网",
-      "stars": 58883,
-      "daily_stars": 225,
-      "forks": 8899,
+      "stars": 58909,
+      "daily_stars": 251,
+      "forks": 8901,
       "language": "Kotlin",
       "topics": [
         "brook",
@@ -133,29 +576,17 @@
         "goflyway",
         "lightsocks"
       ],
-      "chinese_source": "description"
-    },
-    {
-      "name": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "stars": 76331,
-      "daily_stars": 199,
-      "forks": 9971,
-      "language": "Python",
-      "topics": [
-        "artificial-intelligence",
-        "large-language-model"
-      ],
-      "chinese_source": "description"
+      "chinese_source": "description",
+      "created_at": "2015-01-14T00:34:25Z",
+      "default_branch": "master"
     },
     {
       "name": "harry0703/MoneyPrinterTurbo",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stars": 148620,
-      "daily_stars": 194,
-      "forks": 24028,
+      "stars": 148665,
+      "daily_stars": 239,
+      "forks": 24035,
       "language": "Python",
       "topics": [
         "ai-video-generator",
@@ -164,26 +595,67 @@
         "instagram-reels",
         "llm"
       ],
-      "chinese_source": "description"
+      "chinese_source": "description",
+      "created_at": "2024-03-11T02:57:34Z",
+      "default_branch": "main"
     },
     {
-      "name": "Hut-hzf/ung220z-tool",
-      "url": "https://github.com/Hut-hzf/ung220z-tool",
-      "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
-      "stars": 7828,
-      "daily_stars": 167,
-      "forks": 1661,
+      "name": "Gathin23/cleanyourtv",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "stars": 64164,
+      "daily_stars": 231,
+      "forks": 8516,
       "language": "Python",
+      "topics": [
+        "adb",
+        "adblock",
+        "android-tv",
+        "android-tv-launcher",
+        "apple-tv"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-10-17T08:12:35Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "krisgfx9/Wireless-Device-Battery-Monitor",
+      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+      "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+      "stars": 6938,
+      "daily_stars": 227,
+      "forks": 584,
+      "language": "C++",
       "topics": [],
-      "chinese_source": "description"
+      "chinese_source": "readme",
+      "created_at": "2026-11-16T19:28:29Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "isaac-btw/AmericasLauncher",
+      "url": "https://github.com/isaac-btw/AmericasLauncher",
+      "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+      "stars": 2861,
+      "daily_stars": 217,
+      "forks": 231,
+      "language": "C#",
+      "topics": [
+        "launcher",
+        "port",
+        "windows",
+        "xbox"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-11-25T11:02:41Z",
+      "default_branch": "main"
     },
     {
       "name": "datawhalechina/hello-agents",
       "url": "https://github.com/datawhalechina/hello-agents",
       "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
-      "stars": 89599,
-      "daily_stars": 164,
-      "forks": 11188,
+      "stars": 89643,
+      "daily_stars": 208,
+      "forks": 11195,
       "language": "Python",
       "topics": [
         "agent",
@@ -191,15 +663,49 @@
         "rag",
         "tutorial"
       ],
-      "chinese_source": "description"
+      "chinese_source": "description",
+      "created_at": "2025-09-07T09:50:24Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design",
+      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+      "stars": 111782,
+      "daily_stars": 203,
+      "forks": 12578,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-design",
+        "byok",
+        "claude-code-for-design",
+        "claude-design"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-04-28T04:25:20Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "Hut-hzf/ung220z-tool",
+      "url": "https://github.com/Hut-hzf/ung220z-tool",
+      "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+      "stars": 7860,
+      "daily_stars": 199,
+      "forks": 1665,
+      "language": "Python",
+      "topics": [],
+      "chinese_source": "description",
+      "created_at": "2026-11-15T11:16:46Z",
+      "default_branch": "main"
     },
     {
       "name": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "stars": 77066,
-      "daily_stars": 163,
-      "forks": 59839,
+      "stars": 77094,
+      "daily_stars": 191,
+      "forks": 59856,
       "language": "Python",
       "topics": [
         "a-stock",
@@ -208,26 +714,55 @@
         "llm",
         "quant"
       ],
-      "chinese_source": "description"
+      "chinese_source": "description",
+      "created_at": "2026-01-10T06:43:20Z",
+      "default_branch": "main"
     },
     {
-      "name": "ZiChuanLan/freebie-radar",
-      "url": "https://github.com/ZiChuanLan/freebie-radar",
-      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
-      "stars": 5353,
-      "daily_stars": 130,
-      "forks": 657,
+      "name": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "stars": 122451,
+      "daily_stars": 182,
+      "forks": 10703,
       "language": "TypeScript",
-      "topics": [],
-      "chinese_source": "description"
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "anthropic",
+        "artificial-intelligence"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2025-08-31T20:50:03Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "fengyiqicoder/awesome-fable-5.2",
+      "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+      "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 306 live works (every link checked) + 175 video demos, each with a GIF preview and creator credit. Updated daily.",
+      "stars": 2437,
+      "daily_stars": 171,
+      "forks": 151,
+      "language": "",
+      "topics": [
+        "ai-games",
+        "ai-generated",
+        "anthropic",
+        "awesome",
+        "awesome-list"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-11-10T13:56:30Z",
+      "default_branch": "main"
     },
     {
       "name": "t8y2/dbx",
       "url": "https://github.com/t8y2/dbx",
       "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
-      "stars": 32852,
-      "daily_stars": 128,
-      "forks": 3022,
+      "stars": 32894,
+      "daily_stars": 170,
+      "forks": 3025,
       "language": "Rust",
       "topics": [
         "ai",
@@ -236,15 +771,17 @@
         "database",
         "database-client"
       ],
-      "chinese_source": "description"
+      "chinese_source": "description",
+      "created_at": "2026-04-29T03:00:36Z",
+      "default_branch": "main"
     },
     {
       "name": "hmjz100/LinkSwift",
       "url": "https://github.com/hmjz100/LinkSwift",
       "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
-      "stars": 42973,
-      "daily_stars": 126,
-      "forks": 3071,
+      "stars": 43016,
+      "daily_stars": 169,
+      "forks": 3074,
       "language": "JavaScript",
       "topics": [
         "123pan",
@@ -253,40 +790,173 @@
         "aria2",
         "baidu"
       ],
-      "chinese_source": "description"
+      "chinese_source": "description",
+      "created_at": "2022-08-10T11:59:44Z",
+      "default_branch": "dev"
     },
     {
       "name": "tidain/YunX-Desktop",
       "url": "https://github.com/tidain/YunX-Desktop",
       "description": "YunX（云析）的官方 windows 桌面端",
-      "stars": 9372,
-      "daily_stars": 113,
-      "forks": 713,
+      "stars": 9424,
+      "daily_stars": 165,
+      "forks": 718,
       "language": "Kotlin",
       "topics": [],
-      "chinese_source": "description"
+      "chinese_source": "description",
+      "created_at": "2026-09-05T13:47:32Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "ZiChuanLan/freebie-radar",
+      "url": "https://github.com/ZiChuanLan/freebie-radar",
+      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "stars": 5383,
+      "daily_stars": 160,
+      "forks": 662,
+      "language": "TypeScript",
+      "topics": [],
+      "chinese_source": "description",
+      "created_at": "2026-11-12T09:08:11Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "wangzan101/Mika",
+      "url": "https://github.com/wangzan101/Mika",
+      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "stars": 11203,
+      "daily_stars": 159,
+      "forks": 2515,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "android",
+        "automation",
+        "jetpack-compose"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-10-29T14:34:07Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "donnemartin/system-design-primer",
+      "url": "https://github.com/donnemartin/system-design-primer",
+      "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+      "stars": 379930,
+      "daily_stars": 154,
+      "forks": 59496,
+      "language": "Python",
+      "topics": [
+        "design",
+        "design-patterns",
+        "design-system",
+        "development",
+        "interview"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2017-02-26T16:15:28Z",
+      "default_branch": "master"
+    },
+    {
+      "name": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "stars": 160717,
+      "daily_stars": 150,
+      "forks": 23303,
+      "language": "Svelte",
+      "topics": [
+        "ai",
+        "llm",
+        "llm-ui",
+        "llm-webui",
+        "llms"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2023-10-06T22:08:27Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "Egonex-AI/Understand-Anything",
+      "url": "https://github.com/Egonex-AI/Understand-Anything",
+      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+      "stars": 96063,
+      "daily_stars": 148,
+      "forks": 8170,
+      "language": "TypeScript",
+      "topics": [
+        "antigravity-skills",
+        "business-knowledge",
+        "claude-code",
+        "claude-skills",
+        "codebase-analysis"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-03-15T02:30:51Z",
+      "default_branch": "main"
     },
     {
       "name": "lbjlaq/Antigravity-Manager",
       "url": "https://github.com/lbjlaq/Antigravity-Manager",
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
-      "stars": 35327,
-      "daily_stars": 105,
-      "forks": 3684,
+      "stars": 35358,
+      "daily_stars": 136,
+      "forks": 3686,
       "language": "Rust",
       "topics": [
         "account-manager",
         "antigravity"
       ],
-      "chinese_source": "description"
+      "chinese_source": "description",
+      "created_at": "2025-11-26T10:47:13Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "2dust/v2rayN",
+      "url": "https://github.com/2dust/v2rayN",
+      "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
+      "stars": 122537,
+      "daily_stars": 126,
+      "forks": 16494,
+      "language": "C#",
+      "topics": [
+        "proxy",
+        "shadowsocks",
+        "socks5",
+        "trojan",
+        "v2fly"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2019-07-30T03:47:24Z",
+      "default_branch": "master"
+    },
+    {
+      "name": "gkd-kit/gkd",
+      "url": "https://github.com/gkd-kit/gkd",
+      "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
+      "stars": 46176,
+      "daily_stars": 125,
+      "forks": 2190,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "android",
+        "auto",
+        "click",
+        "compose"
+      ],
+      "chinese_source": "description",
+      "created_at": "2023-07-04T03:59:15Z",
+      "default_branch": "main"
     },
     {
       "name": "666ghj/MiroFish",
       "url": "https://github.com/666ghj/MiroFish",
       "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
-      "stars": 88005,
-      "daily_stars": 100,
-      "forks": 13326,
+      "stars": 88029,
+      "daily_stars": 124,
+      "forks": 13327,
       "language": "Python",
       "topics": [
         "agent-memory",
@@ -295,7 +965,188 @@
         "knowledge-graph",
         "llms"
       ],
-      "chinese_source": "description"
+      "chinese_source": "description",
+      "created_at": "2025-11-26T04:23:02Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "stars": 5264,
+      "daily_stars": 124,
+      "forks": 1555,
+      "language": "Swift",
+      "topics": [],
+      "chinese_source": "readme",
+      "created_at": "2026-11-25T17:29:48Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "CYQawa/YunX",
+      "url": "https://github.com/CYQawa/YunX",
+      "description": "YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨",
+      "stars": 10481,
+      "daily_stars": 117,
+      "forks": 521,
+      "language": "Kotlin",
+      "topics": [],
+      "chinese_source": "description",
+      "created_at": "2026-08-06T16:42:44Z",
+      "default_branch": "master"
+    },
+    {
+      "name": "2dust/v2rayNG",
+      "url": "https://github.com/2dust/v2rayNG",
+      "description": "A V2Ray client for Android, support Xray core and v2fly core",
+      "stars": 67489,
+      "daily_stars": 115,
+      "forks": 8874,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "proxy",
+        "shadowsocks",
+        "socks5",
+        "trojan"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2019-05-15T02:15:31Z",
+      "default_branch": "master"
+    },
+    {
+      "name": "ruanyf/weekly",
+      "url": "https://github.com/ruanyf/weekly",
+      "description": "科技爱好者周刊，每周五发布",
+      "stars": 109646,
+      "daily_stars": 114,
+      "forks": 4614,
+      "language": "",
+      "topics": [],
+      "chinese_source": "description",
+      "created_at": "2018-10-13T12:36:07Z",
+      "default_branch": "master"
+    },
+    {
+      "name": "pengchujin/aerial-tv",
+      "url": "https://github.com/pengchujin/aerial-tv",
+      "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
+      "stars": 14450,
+      "daily_stars": 111,
+      "forks": 1258,
+      "language": "Kotlin",
+      "topics": [],
+      "chinese_source": "description",
+      "created_at": "2026-10-20T09:13:06Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "PaddlePaddle/PaddleOCR",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "stars": 94147,
+      "daily_stars": 109,
+      "forks": 11792,
+      "language": "Python",
+      "topics": [
+        "ai4science",
+        "chineseocr",
+        "document-parsing",
+        "document-translation",
+        "kie"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2020-05-08T10:38:16Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "maboloshi/github-chinese",
+      "url": "https://github.com/maboloshi/github-chinese",
+      "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
+      "stars": 40358,
+      "daily_stars": 108,
+      "forks": 2216,
+      "language": "JavaScript",
+      "topics": [
+        "github",
+        "greasyfork",
+        "macaque",
+        "tampermonkey",
+        "userscript"
+      ],
+      "chinese_source": "description",
+      "created_at": "2021-09-27T08:47:55Z",
+      "default_branch": "gh-pages"
+    },
+    {
+      "name": "JiaFeiMiao-K-Cat/DiscImageStudio",
+      "url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio",
+      "description": "",
+      "stars": 11762,
+      "daily_stars": 106,
+      "forks": 474,
+      "language": "C#",
+      "topics": [],
+      "chinese_source": "readme",
+      "created_at": "2026-08-23T03:40:14Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "router-for-me/CLIProxyAPI",
+      "url": "https://github.com/router-for-me/CLIProxyAPI",
+      "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
+      "stars": 60415,
+      "daily_stars": 105,
+      "forks": 9240,
+      "language": "Go",
+      "topics": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "devin"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2025-07-01T19:43:27Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "stars": 2953,
+      "daily_stars": 103,
+      "forks": 59,
+      "language": "Rust",
+      "topics": [
+        "cli",
+        "downloader",
+        "file-transfer",
+        "mtproto",
+        "ratatui"
+      ],
+      "chinese_source": "readme",
+      "created_at": "2026-11-26T17:00:03Z",
+      "default_branch": "main"
+    },
+    {
+      "name": "ybblab/Jiumi",
+      "url": "https://github.com/ybblab/Jiumi",
+      "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
+      "stars": 2389,
+      "daily_stars": 101,
+      "forks": 106,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "app-management",
+        "app-monitoring",
+        "appops"
+      ],
+      "chinese_source": "description",
+      "created_at": "2026-11-13T16:20:27Z",
+      "default_branch": "main"
     }
   ]
 }
