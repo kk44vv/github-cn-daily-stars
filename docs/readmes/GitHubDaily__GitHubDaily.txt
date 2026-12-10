@@ -1,0 +1,261 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GitHubDaily/GitHubDaily/master/assets/githubdaily_brand.png">
+</p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/GitHubDaily/GitHubDaily/master/assets/weixin.png"><img src="https://img.shields.io/badge/ GitHubDaily-公众号-brightgreen.svg" alt="WeChat"></a>
+  <a href="https://weibo.com/GitHubDaily"><img src="https://img.shields.io/badge/%E6%96%B0%E6%B5%AA-%E5%BE%AE%E5%8D%9A-red" alt="Weibo"></a>
+  <a href="https://www.zhihu.com/people/githubdaily"><img src="https://img.shields.io/badge/%E7%9F%A5%E4%B9%8E-blue" alt="Zhihu"></a>
+  <a href="https://x.com/intent/follow?screen_name=GitHub_Daily"><img alt="X (formerly Twitter) Follow" src="https://img.shields.io/twitter/follow/GitHub_Daily"></a>
+  <a href="https://github.com/GitHubDaily/GitHubDaily/stargazers"><img src="https://img.shields.io/github/stars/GitHubDaily/GitHubDaily" alt="GitHub stars"></a>
+</p>
+
+## 宗旨
+
+多年以前，我曾看到 GitHub 开源项目作者、全栈工程师 TJ Holowaychunk 说过这么一句话：
+
+"I don't read books, never went to school, I just read other people's code and always wonder how things work"。
+
+从那时起，我便认为，通过阅读源码，站在前辈的角度上，去思考代码架构与程序逻辑，乃是提升编程技巧最好的方式。
+
+因此，GitHub 也自然而然的，成为我最喜爱的开发者平台。
+
+秉着挖掘开源价值的初衷，GitHubDaily 自 2015 年 10 月 10 日正式成立。
+
+我们希望能通过这一举措，帮助开发者们发现当下最火的开源项目，掌控最新技术动态, 扩大技术视野, 并从开源项目的学习中获得编程能力的提升。
+
+目前，GitHubDaily 已累积分享超过 10000 个开源项目，内容包括但不限于 GitHub 上的开源技术资料、开发者工具、编程网站以及成熟应用。
+
+除了 GitHub 之外，我们也开始在下面多个社交媒体平台，帮助开发者传播与分享优质开源项目，挖掘其未来的技术应用前景。
+
+如果你想接收最新的 GitHub 开源项目资讯，可以关注一下👇
+
+- 公众号: [GitHubDaily](https://raw.githubusercontent.com/GitHubDaily/GitHubDaily/master/assets/weixin.png)
+- 微博: [@GitHubDaily](https://weibo.com/GitHubDaily)
+- 知乎: [@GitHubDaily](https://www.zhihu.com/people/githubdaily)
+- X (Twitter)：[@GitHubDaily](https://x.com/intent/follow?screen_name=GitHub_Daily)
+
+> 有不错的开源项目，也欢迎到本仓库的 [issues](https://github.com/GitHubDaily/GitHubDaily/issues/new) 推荐或自荐项目，我们期待你的分享。
+
+---
+
+## 2025 年复盘
+
+下面是对 GitHubDaily 在 2025 年所推荐的项目进行分类整理，方便大家查找以往分享过的内容。
+
+> 过往复盘 [2024](https://github.com/GitHubDaily/GitHubDaily/blob/master/2024.md)， [2023](https://github.com/GitHubDaily/GitHubDaily/blob/master/2023.md)， [2022](https://github.com/GitHubDaily/GitHubDaily/blob/master/2022.md)， [2021](https://github.com/GitHubDaily/GitHubDaily/blob/master/2021.md)，[2020](https://github.com/GitHubDaily/GitHubDaily/blob/master/2020.md)，[2019](https://github.com/GitHubDaily/GitHubDaily/blob/master/2019.md)，[2018](https://github.com/GitHubDaily/GitHubDaily/blob/master/2018.md)
+
+### 目录
+
+- [宗旨](#宗旨)
+- [2025 年复盘](#2025-年复盘)
+  - [AI 工具](#ai-工具)
+  - [学习教程](#学习教程)
+  - [资料集合](#资料集合)
+  - [实用工具](#实用工具)
+  - [实用插件](#实用插件)
+  - [媒体工具](#媒体工具)
+  - [开发工具](#开发工具)
+  - [内容创作](#内容创作)
+  - [编程语言/库](#编程语言库)
+  - [在线服务](#在线服务)
+  - [其他](#其他)
+- [声明](#声明)
+
+
+### AI 工具
+
+项目|简述
+---|---
+[ai-comic-factory](https://github.com/jbilcke-hf/ai-comic-factory)|一款开源免费的在线AI漫画生成工具，支持通过选择漫画风格、画面排版及输入文本提示词生成漫画面板，基于LLM和SDXL技术开发，可自定义选择LLM和图像生成模型，提供Hugging Face在线体验。
+[AI-Couplet](https://github.com/GitHubDaily/AI-Couplet)|一款基于Claude API开发的AI春联生成工具，只需输入关键词即可快速生成上下联和横批，界面简洁且喜庆，完全使用字节跳动AI编程工具Trae实现。
+[gptme](https://github.com/ErikBjare/gptme)|一款功能强大的开源终端AI助手，可在终端执行本地代码、读写文件、搜索浏览网页及视觉识别操作，支持OpenAI、Anthropic等主流LLM提供商，也能通过llama.cpp实现本地服务。
+[zerox](https://github.com/getomni-ai/zerox)|一款简单易用的OCR文档工具，能够将PDF、Docx等文件一键转换为图像，再通过OCR识别图像信息，返回Markdown格式文件，提供在线体验地址并支持自行部署使用。
+[note-gen](https://github.com/codexu/note-gen)|一款专注于记录和写作的跨端 AI 笔记应用，将记录、写作与 AI 结合以快速整理碎片化知识并辅助完成完整笔记，提供支持大纲、数学公式、图表及流程图等功能的 Markdown 编辑器。
+[RealtimeSTT](https://github.com/KoljaB/RealtimeSTT)|一款强大高效的语音转文本工具，支持开始和停止说话状态监测、指定唤醒词触发工作及实时语音转换文本，具有低延迟、转录速度快且准确率高的特点，兼容 Windows 和 macOS 系统。
+[LazyCat-Bookmark-Cleaner](https://github.com/Alanrk/LazyCat-Bookmark-Cleaner)|一款专注于书签管理的AI工具，支持一键清理失效、重复书签及空文件夹，提供分类统计、访问频率分析和整理建议，所有功能均在本地运行，无需上传数据到服务器以保障安全隐私。
+[fullmoon-ios](https://github.com/mainframecomputer/fullmoon-ios)|一款用于与本地大模型聊天对话的应用，无需注册直接使用，本地离线运行且响应速度快，聊天记录本地存储保障安全隐私，支持自定义主题、字体及提示词，目前兼容Llama 3.2 1B和Llama 3.2 3B模型。
+[openai-edge-tts](https://github.com/travisvn/openai-edge-tts)|一款利用微软Edge在线语音服务的开源免费文本转语音API。提供文本转语音功能，可像OpenAI语音一样使用，支持mp3、aac等多种音频格式，能自由调节播放速度。
+[agent-service-toolkit](https://github.com/JoshuaC215/agent-service-toolkit)|一款用于快速构建完善AI智能体服务的工具包，集成LangGraph Agent、FastAPI服务和Streamlit应用等工具，并提供模板，助力用户轻松构建和运行专属Agent。
+[company-researcher](https://github.com/exa-labs/company-researcher)|一款GitHub上的开源AI工具，输入公司网站链接即可从互联网全面收集该公司信息，包括组织架构、产品、融资情况及官方媒体账号等。
+[RTranslator](https://github.com/niedev/RTranslator)|一款可离线使用的实时翻译AI工具，支持将对方语言实时翻译成用户听懂的语言实现同声传译，提供对话、对讲及文本翻译三种方式，模型存储在本地。
+[nv-ingest](https://github.com/NVIDIA/nv-ingest)|一款用于大规模文档信息提取及结构化处理的工具，支持解析PDF、Word和PPT等格式，可提取文本、表格、图表及图像，通过OCR将内容转换为结构化JSON格式并存储到向量数据库。
+[Riona-AI-Agent](https://github.com/David-patrick-chuks/Riona-AI-Agent)|一款社交媒体自动化工具，可完成登录、点赞、转发、发布帖子及回复评论等日常运营操作，支持基于账号历史数据微调训练个性化角色。
+[Resume-Matcher](https://github.com/srbhr/Resume-Matcher)|一款基于AI的简历优化工具，根据职位描述定制优化简历、识别匹配关键词、提升简历可读性，并提供深度完善功能。
+[ebook2audiobookXTTS](https://github.com/DrewThomasson/ebook2audiobookXTTS)|一款电子书转有声书的开源AI工具，集成Calibre、XXTSv2等工具实现电子书一键转换，支持语音克隆和1107种语言，可处理epub、pdf、mobi等20种格式。
+[FitDiT](https://github.com/BoyuanJiang/FitDiT)|一款GitHub上的高保真AI虚拟试穿开源模型。支持控制上半身、下半身或全身虚拟更换服装，可自动生成区域蒙版实现一键试穿，服装细节保留较好。
+[Ollama-OCR](https://github.com/imanoop7/Ollama-OCR)|一款可离线使用的强大OCR工具，通过搭配Ollama在本地运行，支持LLaVA 7B、Llama 3.2 Vision等多种视觉模型，可输出Markdown、纯文本、JSON等多种文件格式并支持并行处理多个图像。
+[khoj](https://github.com/khoj-ai/khoj)|一款助力构建个人第二大脑的AI工具，能结合上传的本地文件与互联网信息提供准确相关回答，支持本地和在线LLM模型如Llama 3、Qwen、ChatGPT。
+[ai-renamer](https://github.com/ozgrozer/ai-renamer)|一款基于 Ollama 本地模型的文件批量重命名工具，可智能识别指定目录下文件、图像或视频内容并自动化重命名，支持 Gemma、Llama 等模型及语言、定制等自定义参数。
+[amurex](https://github.com/thepersonalaicompany/amurex)|一款提升会议效率的AI工具，支持实时建议、会议转录与总结、一键发送邮件等功能，可无缝集成现有工作流程，通过Chrome插件安装，目前仅适配Google Meet平台。
+[Gemini-Search](https://github.com/ammaarreshi/Gemini-Search)|一款基于 Google 搜索的开源搜索引擎，可实时获取搜索内容并利用 Gemini 进行总结，采用简洁界面清晰展示相关内容及来源。
+[PRIME](https://github.com/PRIME-RL/PRIME)|一个基于强化学习技术的AI项目PRIME，仅用8张显卡短时间内训练出7B模型，在数学推理能力上超越GPT-4o及Llama-3.1 70B，还提出能在不依赖高质量数据的情况下显著提升模型推理能力的算法。
+[browser-use-webui](https://github.com/warmshao/browser-use-webui)|一款基于Browser Use优化开发的AI智能体浏览器自动化工具，提供简单易用的可视化WebUI操作界面以实现与浏览器交互完成复杂自动化任务，支持Gemini、OpenAI、DeepSeek等更多大语言模型。
+[miniperplx](https://github.com/zaidmukaddam/miniperplx)|一款基于AI的开源搜索引擎，集成Claude/Grok AI及多种API，实现天气查询、代码运行、地图导航等功能，提供精简界面以清晰展示查找内容。
+[gitingest](https://github.com/cyclotruc/gitingest)|一款帮助快速了解开源项目的工具，输入GitHub链接即可自动总结并生成易于LLM读取的Markdown文本，包含项目概括、目录结构和README内容等。
+[GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents)|一份面向生成式AI智能体构建的学习指南，包含40+从基础到复杂场景的构建案例，如简单问答、旅程计划、合同分析和联网查询总结等，并提供详细文档及实现教程。
+[crawl4ai](https://github.com/unclecode/crawl4ai)|一款简单易用高效的网页爬虫开源工具。只需输入网页链接即可爬取并输出适合训练LLM的数据格式，速度快、反爬能力强，支持抓取多个URL及提取图像、音频、视频等媒体数据。
+[papermark](https://github.com/mfts/papermark)|一款DocSend的开源平替文档分享平台，提供安全的文档共享、AI分析、访问追踪及数据导出功能，支持自定义品牌展示与自部署，且开源无功能限制。
+[OpenHands](https://github.com/All-Hands-AI/OpenHands)|一个基于AI驱动的软件开发多智能体平台，由多个智能体组成“AI程序员”，能执行代码修改、命令运行、网页浏览、API调用及从StackOverflow复制代码片段等开发任务。
+[open-canvas](https://github.com/langchain-ai/open-canvas)|一款支持主流LLM与本地模型的开源AI交互界面，内置记忆功能以记住使用习惯与风格，兼容Claude、Gemini、ChatGPT及Ollama模型。
+[harbor](https://github.com/av/harbor)|一款容器化LLM工具箱，通过简单命令即可安装运行各类LLM后端、API、前端及相关服务，集成Open WebUI、ComfyUI、Ollama、Dify等工具，并支持自动下载模型与自定义配置。
+[VideoFusion](https://github.com/271374667/VideoFusion)|一款面向无经验视频创作者的一站式视频批量处理工具，实现视频预处理无需关心复杂参数，具有自动去黑边、智能拼接、补帧、调整分辨率、白平衡、AI音频降噪和批量处理多个视频功能。
+[prompt-optimizer](https://github.com/linshenkx/prompt-optimizer)|一款用于优化和测试AI提示词的工具，支持Web应用和Chrome插件两种使用方式，可一键优化提示词并进行多轮迭代改进，提升AI回复的准确度。
+[ai-trend-publish](https://github.com/OpenAISpace/ai-trend-publish)|一款基于 AI 的趋势发现和内容发布系统，支持多源数据采集（Twitter/X、网站内容）与 AI 智能处理，可将内容自动发布到微信公众号，适合自动化内容创作的运营者。
+[aibrix](https://github.com/vllm-project/aibrix)|一款企业级云原生 GenAI 推理基础设施构建工具，提供大型语言模型推理部署、管理和扩展的完整解决方案，具备高密度 LoRA 管理系统和 LLM 网关及路由功能。
+[EPLB](https://github.com/deepseek-ai/EPLB)|一款专注于解决MoE模型训练负载均衡问题的工具，通过复制高负载专家并启发式打包到不同GPU实现负载平衡，基于冗余专家策略，结合组限制专家路由技术减少节点间数据传输，提供层次化和全局两种负载均衡策略以适应不同场景。
+[DualPipe](https://github.com/deepseek-ai/DualPipe)|一款用于大规模AI模型训练的双向流水线并行算法，解决训练核心效率问题，通过创新调度策略完全重叠前向和后向计算-通信阶段，同时减少流水线气泡。
+[prompt-kit](https://github.com/ibelick/prompt-kit)|一款专为AI应用设计的高质量UI组件库，可快速构建聊天体验、AI智能体和自主助手等应用，提供美观且可自定义的界面组件，包含可自定义的AI提示输入组件和聊天消息展示组件。
+[Awesome-Ollama-Server](https://github.com/forrany/Awesome-Ollama-Server)|一款用于监控和检测Ollama服务的系统，支持批量检测服务、实时显示状态和结果、自动FOFA扫描功能，提供现代化Web可视化界面及中英文多语言支持。
+[claude-code](https://github.com/anthropics/claude-code)|一款在终端中运行的AI编程助手Claude Code，支持理解和操作本地代码库，能执行基本编码任务、解释代码逻辑、处理Git工作流程、回答架构问题、执行修复测试及代码格式化。
+[R1-Onevision](https://github.com/Fancy-MLLM/R1-Onevision)|一款开源的多模态大语言模型，能够进行深度推理，尤其擅长视觉推理任务，并在数学、科学、图像理解和逻辑推理等多个领域表现出色，在多项推理基准测试上超越了Qwen2。
+[SurveyX](https://github.com/IAAR-Shanghai/SurveyX)|一款基于大语言模型的GitHub开源学术工具，能根据论文标题或关键词生成高质量学术论文和调研，提供30+个涵盖计算机视觉、医学影像等领域的已生成论文示例。
+[deepchat](https://github.com/ThinkInAIXYZ/deepchat)|一款简洁易用的DeepSeek第三方开源客户端，支持DeepSeek、硅基流动、Ollama等多个模型云服务商及多路聊天并发，具备完整的Markdown渲染与代码高亮显示功能。
+[apple-mcp](https://github.com/Dhravya/apple-mcp)|一款适用于MCP协议的苹果原生工具集，通过少量代码添加到Claude桌面配置，即可授予访问苹果原生工具的权限，目前已支持联系人、消息和笔记等功能，未来将扩展日历、提醒实现等工具。
+[llm-scraper](https://github.com/mishushakov/llm-scraper)|一款基于 LLMs 的网页数据提取工具，能够从任何网页中提取结构化数据，支持 Ollama、OpenAI 等 LLM 提供商及 html、markdown、text、image 等多种输入格式，并支持流式传输对象。
+[DeepSeek](https://github.com/DargonLee/DeepSeek)|一款GitHub开源的第三方DeepSeek iOS客户端。集成DeepSeek模型能力，支持实时对话、多轮交互、历史记录管理和自定义提示词，还具备多主题、消息本地存储、实时输入及消息复制功能。
+[AstrBot](https://github.com/Soulter/AstrBot)|一个松耦合的多平台LLM聊天机器人及开发框架，支持OpenAI、Gemini等多种大语言模型接入，具备异步处理能力、多消息平台部署支持和易用的插件系统。
+[aigcpanel](https://github.com/modstart-lib/aigcpanel)|一款简单易用的一站式AI数字人系统，支持视频数字人合成、语音合成与克隆，可实现视频画面和声音换口型匹配，简化本地模型管理并支持一键导入和使用AI模型。
+[DeepSeek-RAG-Chatbot](https://github.com/SaiAkhil066/DeepSeek-RAG-Chatbot)|一款开源免费的离线高级RAG对话工具，能从PDF、DOCX和TXT文件中快速准确检索信息，集成DeepSeek、GraphRAG等技术，具备聊天历史记忆和改进的错误处理机制。
+[DeepEP](https://github.com/deepseek-ai/DeepEP)|一个用于混合专家模型训练和推理的专家并行通信库，提供高效优化的all-to-all通信能力，同时支持节点内NVLink和节点间RDMA通信，具备高吞吐量的训练与推理解预填充内核及低延迟的推理解内核。
+[anx-reader](https://github.com/Anxcye/anx-reader)|一款开源免费的电子书阅读器，支持EPUB、MOBI等主流格式，具备现代化界面设计和多种AI能力，可通过WebDAV实现跨设备同步阅读进度，提供智能专注的纯粹阅读体验。
+[mastra](https://github.com/mastra-ai/mastra)|一个用于快速构建AI应用的TypeScript开发框架，集成Agents、Tools、Workflow、RAG及评测等常用工具，可直接使用以提升开发效率。
+[arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server)|一款用于轻松访问和搜索arXiv论文的MCP服务器。支持按日期范围和类别筛选搜索论文，能下载并读取论文内容，为AI助手提供快速检索和完整访问能力。
+[paper_to_podcast](https://github.com/Azzedde/paper_to_podcast)|一款能将学术论文转换为AI播客的开源工具，只需提供PDF学术论文即可转化为三人对话的播客形式，部署简单，需配置OpenAI API密钥并运行Python脚本。
+[vibe-draw](https://github.com/martin226/vibe-draw)|一款简单易用的3D建模工具，支持自由绘制2D草图并一键转换为3D模型，具备AI辅助优化草图以提升细节与质量的技术特点。
+[ruoyi-ai](https://github.com/ageerle/ruoyi-ai)|一款一站式AI助手平台搭建的开源解决方案，包含前端应用、后台管理及小程序等全套系统，开箱即用，并基于MIT协议开源可自由商用。
+[ClaudeComputerCommander](https://github.com/wonderwhy-er/ClaudeComputerCommander)|一款让Claude桌面应用具备终端命令执行与文件编辑能力的MCP服务器。通过模型上下文协议让Claude执行终端命令、管理进程，提供文件编辑和搜索替换功能，可通过Smithery、npx一键使用。
+[star-vector](https://github.com/joanrod/star-vector)|一款专注于SVG图像生成的多模态视觉语言模型，支持通过文本或图像生成SVG代码，在图标、Logo、图表生成方面表现出色，提供1B和8B参数两种版本并发布于HuggingFace。
+[pdf-craft](https://github.com/oomol-lab/pdf-craft)|一款专注于扫描书籍处理的开源PDF转换工具，能提取正文、过滤页眉页脚并处理跨页连接，使用本地AI模型将PDF转换为Markdown或带结构的EPUB电子书，无需联网。
+[ClaraVerse](https://github.com/badboysm890/ClaraVerse)|一款隐私优先的AI助手和智能体构建开源工具，能在本地设备使用开源模型进行AI聊天、创建智能体并转换为功能完整的应用，所有数据在本地处理不离开设备以实现隐私保护。
+[gurubase](https://github.com/Gurubase/gurubase)|一款可基于任何内容创建的AI问答助手，支持添加网页、PDF、视频和GitHub仓库作为知识源，能构建专业问答助手并嵌入网站或与Slack、Discord集成，支持实时更新数据源。
+[docling](https://github.com/docling-project/docling)|一款文档处理开源框架，支持PDF、DOCX、XLSX、HTML、图片等多种格式解析，可与主流生成式AI框架无缝集成，支持本地执行以保护敏感数据。
+[XianyuAutoAgent](https://github.com/shaxiu/XianyuAutoAgent)|一款面向闲鱼店铺运营的开源工具，实现24小时自动化值守的AI智能客服系统，支持上下文感知对话、多专家协同决策和智能议价功能。
+[YT-Navigator](https://github.com/wassim249/YT-Navigator)|一款用于高效搜索和浏览 YouTube 频道内容的开源工具，通过聊天对话搜索视频特定信息并跳转相关时间点，支持对频道内容进行语义搜索以快速定位相关视频片段。
+[MagicQuill](https://github.com/magic-quill/MagicQuill)|一款GitHub上的交互式图像编辑AI工具，通过简单笔画和提示词实现添加元素、移除物体、画面调色等编辑任务，提供拖拽、旋转、调整画笔大小等画布工具集并支持不同绘画模型选择。
+[my-yt](https://github.com/christian-fei/my-yt)|一款基于 yt-dlp 开发的 YouTube 第三方 Web 客户端。界面干净简洁无广告，支持频道订阅、视频下载与离线播放、自动移除赞助内容，可集成本地 AI 模型对视频进行总结概要，通过 Node.js 或 Docker 部署。
+[mlx-lm](https://github.com/ml-explore/mlx-lm)|一款适用于Apple芯片的大模型处理Python工具包，支持文本生成和模型微调，与Hugging Face Hub集成，可通过单条命令调用数千个大语言模型。
+[easy-dataset](https://github.com/ConardLi/easy-dataset)|一款大模型微调数据集创建工具，提供直观界面支持文件上传与智能内容分割，可自动生成问题及高质量训练数据，支持导出Alpaca、JSON等多种格式并兼容OpenAI格式。
+[ReasonGraph](https://github.com/ZongqianLi/ReasonGraph)|一款大模型推理过程可视化工具，能直观展示和分析多种推理方法的执行过程，让模型推理变得透明可解释。
+[markpdfdown](https://github.com/jorben/markpdfdown)|一款基于多模态大语言模型的PDF转Markdown工具，支持PDF文档格式转换并完整保留表格、公式等复杂排版元素，利用AI技术理解文档结构，支持自定义模型参数配置和指定页码范围转换。
+[tools](https://github.com/simonw/tools)|一款由国外开发者Simon借助AI构建的前端工具集，包含多种实用的HTML+JavaScript小工具，开发者详细记录了利用LLM快速构建工具的过程。
+[SoftWhisper](https://github.com/NullMagic2/SoftWhisper)|一款高效便捷的音频转文字工具，基于Whisper.cpp实现，依赖极少且支持CPU+GPU加速，大幅提升转录速度，相比OpenAI的Whisper快数十倍，2小时音频仅需2-3分钟即可完成转录。
+[Coze-on-Wechat](https://github.com/JC0v0/Coze-on-Wechat)|一款将Coze平台AI机器人快速接入微信的开源工具，支持文本聊天、语音交互及插件功能，提供Web后台管理界面以便配置和管理机器人。
+[MaxKB](https://github.com/1Panel-dev/MaxKB)|一款开源的AI知识库问答系统，支持上传PDF、Word文档或输入网址一键爬取并自动处理生成问答能力，能精准理解问题并给出完整解答，可接入DeepSeek R1、Llama 3、OpenAI等多种大模型以满足隐私和成本需求。
+[Sidekick](https://github.com/johnbean393/Sidekick)|一款适用于 Mac 的本地 AI 助手，支持从文件、文件夹和网站中获取信息与本地 LLM 聊天，所有对话在离线环境中运行以保证数据安全。
+[local-deep-research](https://github.com/LearningCircuit/local-deep-research)|一款可本地运行的AI研究助手，能执行深度、迭代式研究分析，支持多种LLM和网络搜索，既保障隐私又提供强大研究能力。
+[mcp-playwright](https://github.com/executeautomation/mcp-playwright)|一款为大模型提供浏览器自动化能力的工具，实现智能AI网页浏览和操作，通过模型上下文协议（MCP）服务器让LLM可与网页交互、截取屏幕截图并在真实浏览器环境中执行JavaScript。
+[Open-Sora](https://github.com/hpcaitech/Open-Sora)|一款开源的SOTA视频生成大模型，可生成720p高分辨率和24 FPS流畅视频，采用3D全注意力机制与MMDiT架构，通过高效训练方法降低5-10倍成本，推理时间缩至单卡3分钟内，动作可控且场景切换效果丰富。
+[blender-mcp](https://github.com/ahujasid/blender-mcp)|一款基于MCP的AI辅助3D内容创作工具，可让Claude直接操控Blender自动进行3D建模、场景创建和模型操作，实现Claude AI与Blender的双向通信。
+[agents](https://github.com/cloudflare/agents)|一款用于构建智能有状态AI智能体的开发框架，支持状态管理和持久化内存，让AI智能体能够在网络边缘持久化存在、思考和进化。
+[hipixel](https://github.com/okooo5km/hipixel)|一款专注于工作流效率和macOS原生体验的AI图像超分辨率工具。提供高质量AI图像放大功能，支持多种图像格式，采用SwiftUI界面打造原生macOS应用程序。
+[rlama](https://github.com/dontizi/rlama)|一款本地文档智能问答工具，可无缝集成本地Ollama模型创建、管理和使用RAG系统，支持文本、代码及各类办公文档格式，实现对文档的智能问答。
+[story-flicks](https://github.com/alecm20/story-flicks)|一款基于AI技术的故事场景视频生成工具，根据输入的故事主题自动生成完整视频，包括故事内容、图片、音频和字幕，支持多种文本模型。
+[mcp-server-chatsum](https://github.com/chatmcp/mcp-server-chatsum)|一款结合MCP协议的微信群聊消息总结工具，通过wechaty实时收集并存储微信消息，支持查询和总结群聊历史记录，以Claude桌面版作为交互入口。
+[botgroup.chat](https://github.com/maojindao55/botgroup.chat)|一款基于 React 和 Cloudflare Pages 构建的 AI 聊天应用，支持多个 AI 角色同时参与对话，提供类似群聊的交互体验，可轻松创造多角色对话场景。
+[nanobrowser](https://github.com/nanobrowser/nanobrowser)|一款可作为OpenAI Operator开源平替的AI网页自动化工具，通过多智能体系统协作完成复杂网页操作，支持在浏览器本地运行并提供灵活的LLM选项。
+[autoMate](https://github.com/yuruotong1/autoMate)|一款AI驱动的本地自动化开源工具，通过自然语言描述任务实现电脑界面自动操作，完成复杂工作流程，无需编程知识，融合AI与RPA技术。
+[fastrtc](https://github.com/freddyaboulton/fastrtc)|一款用于实时通信的Python库，内置语音识别和自动对话管理功能，可一键生成用户界面并轻松接入网页通信技术，帮助开发者专注核心功能设计而无需处理底层通信细节。
+[ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)|一个用于教育目的的AI驱动对冲基金概念验证项目，通过11个不同角色的AI智能体协同工作模拟投资决策过程，包含知名投资者、技术分析、基本面分析等智能体。
+[klee-client](https://github.com/signerlabs/klee-client)|一款安全且本地化的AI桌面应用，内置RAG知识库和Markdown笔记支持，可在本地运行开源大模型，实现完全离线使用且零数据收集以保护隐私安全。
+[ComfyUI-RMBG](https://github.com/1038lab/ComfyUI-RMBG)|一款基于 ComfyUI 的背景移除插件，支持物体、人脸、服装和时尚元素精准分割，整合 RMBG-2.0、BiRefNet、SAM 等先进模型，可批量处理并自由调整敏感度、分辨率、模糊度等参数。
+[storm](https://github.com/stanford-oval/storm)|一款来自斯坦福大学开源的创新型AI写作工具，输入主题后可自动深挖资料、生成大纲，模拟资深专家问答对话并结合联网资源，逐步完成带引用的文章撰写且支持PDF一键下载，目前仅支持英文输入。
+[chat-with-audios](https://github.com/patchy631/ai-engineering-hub/tree/main/chat-with-audios)|一款基于音频文件构建的RAG应用项目，可快速将音频文件转为文本并支持AI问答，利用AssemblyAI和DeepSeek R1技术帮助从录音、播客等音频内容中提取所需信息。
+[composio](https://github.com/composiohq/composio)|一款用于快速构建AI智能体的工具包，集成GitHub、Notion等250余种工具及系统操作、全网搜索功能，支持OpenAI、Claude、LlamaIndex、Langchain等主流AI框架，提供Python和JavaScript支持。
+[paperless-ai](https://github.com/clusterzx/paperless-ai)|一款为Paperless-ngx文档管理系统提供AI支持的工具，可自动或手动分析文档并添加标题、标签和分类等元数据，支持与文档AI聊天提问及Ollam。
+[ollama-for-amd](https://github.com/likelovewant/ollama-for-amd)|一款基于官方 Ollama 修改的开源项目，增加对更多 AMD 显卡的支持，快速启动并运行 DeepSeek、Llama 3、Gemma 等大模型，兼容 gfx803、gfx908、gfx90c、gfx1011、gfx1032、gfx1100 等型号。
+[writing-helper](https://github.com/GeekyWizKid/writing-helper)|一款基于GitHub开源的AI写作助手，通过输入主题、关键词和字数控制生成符合要求的文章，支持自定义写作风格提示词、实时预览编辑及OpenAI、Claude、Gemini等主流AI模型。
+[yogu-chat-app](https://github.com/xiaozi/yogu-chat-app)|一款简洁且功能丰富的 AI 聊天桌面应用，支持网络搜索、聊天历史管理、多语言、文件上传及多主题切换，基于 Tauri 和 Vue 3 构建，已集成 Anthropic、OpenAI、Google 等 AI 模型提供商并处于快速迭代开发中。
+[viral-predictor](https://github.com/Azure-Vision/viral-predictor)|一款面向自媒体创作者的社交平台爆款帖子预测工具，能在发布前通过AI模拟大量用户对不同A/B版本内容的可能反应，给出点赞、评论、分享等互动指标及统计置信度评分。
+[MTranServer](https://github.com/xxnuo/MTranServer)|一款超低资源消耗的离线翻译服务器，支持全世界主要语言翻译且质量与Google翻译相当，仅需CPU加1G内存即可运行，无需GPU并提供Docker支持。
+[shandu](https://github.com/jolovicdev/shandu)|一款基于 LLM 和网络爬虫技术的 Deep Research 开源平替工具，对任意主题进行全面研究并自动生成包含完整引用的综合报告，具备迭代深入探索主题、智能评估信息源可靠性和多渠道信息整合分析能力。
+[instructor](https://github.com/instructor-ai/instructor)|一款帮助开发者从大语言模型获取结构化数据的 Python 库。可轻松管理 LLM 输出的验证、重试和流式响应，基于 Pydantic 构建，支持自定义输出结构及 OpenAI、Anthropic 和 Gemini 等多种 LLM。
+[code2prompt](https://github.com/mufeedvh/code2prompt)|一款用于代码库转换的开源工具，可快速遍历项目目录构建树结构并收集文件信息，自动生成格式化Markdown提示词文档，支持通过Handlebars模板自定义提示内容。
+[gitpodcast](https://github.com/BandarLabs/gitpodcast)|一款能将GitHub项目转换为播客的开源工具，只需提供GitHub URL链接即可一键生成有声解读以帮助快速理解代码库内容，支持通过Gemini Flash和Azure Speech SDK免费使用并快速生成和自定义语音。
+[AingDesk](https://github.com/aingdesk/AingDesk)|一款本地AI模型部署工具，能一键部署DeepSeek等上百款AI模型到本地电脑，内置聊天界面且可在线分享，支持网络搜索和动态数据获取，兼容Windows和macOS系统。
+[cognita](https://github.com/truefoundry/cognita)|一款基于 LangChain 和 LlamaIndex 构建的开源低代码 RAG 框架，提供数据上传、模型管理、联网和提示词模板功能，无需编写代码即可构建、调试和发布 RAG 应用，支持通过 Docker 快速部署及主流大模型。
+[langgraph-swarm](https://github.com/langchain-ai/langgraph-swarm)|一款用于实现多AI智能体协同工作的Python库，能让多个智能体根据自身专长自动接手对话，实现智能体间的动态切换与无缝衔接，支持短期和长期记忆功能以确保对话连贯性。
+[WhisperChain](https://github.com/chrischoy/WhisperChain)|一款GitHub上的实用工具，实现实时语音转文字并自动润色转录文本质量，可将转换后的文本复制到剪贴板，有助于节省打字时间、提升工作效率。
+[probly](https://github.com/PragmaticMachineLearning/probly)|一款面向数据分析的智能电子表格工具。能一站式完成数据处理全过程，通过AI自动分析数据并生成图表，功能比Excel更强大。
+[ai2-scholarqa-lib](https://github.com/allenai/ai2-scholarqa-lib)|一款专为科学查询和文献综述设计的RAG系统，帮助研究人员从多篇文档中检索证据并合成组织良好的报告以快速获取有依据答案，结合语义检索与关键词搜索构建高效检索组件。
+[mcp-obsidian](https://github.com/smithery-ai/mcp-obsidian)|一款连接Claude Desktop与Markdown笔记目录的工具，允许Claude Desktop或任何MCP客户端读取并搜索包含Markdown笔记的目录，特别适用于Obsidian知识库。
+[repomix](https://github.com/yamadashy/repomix)|一款将代码库打包成AI友好格式的高效工具，能一键将整个代码仓库打包成单个文件便于输入到大型语言模型中分析处理，支持遵循.gitignore规则、远程仓库处理和Token计数等功能。
+[manga-image-translator](https://github.com/zyddnys/manga-image-translator)|一款针对漫画图片的翻译工具，支持日语、汉语、英文和韩语一键翻译，具备图片修补和嵌字功能，特别适合处理大量漫画图片的文字翻译需求。
+[mcp-send-email](https://github.com/ykhli/mcp-send-email)|一个基于 Resend API 的模型上下文协议（MCP）案例，实现 Cursor 或 Claude 撰写邮件后一键发送功能，无需复制粘贴内容，适合 MCP 学习上手。
+[Leffa](https://github.com/franciszzj/Leffa)|一款来自Meta开源的可控人物图像生成框架，能够统一处理虚拟试衣和姿态迁移任务，实现精确控制人物外观和姿势并减少细节失真，支持float16推理加速且在A100 GPU上仅需6秒生成一张图像，提供Gradio界面。
+[screenpipe](https://github.com/mediar-ai/screenpipe)|一款面向企业管理者的开源监控工具，可24小时录制电脑屏幕、语音、键盘、鼠标及摄像头数据并保存至本地数据库，通过AI助手实现对话交互以总结和回顾电脑操作记录。
+[PageTalk](https://github.com/jeanchristophe13v/PageTalk)|一款便捷的浏览器AI插件，能自动提取当前网页内容作为上下文，支持一键总结关键信息和上下文对话提问，可自定义多种AI助手。
+[subtitle-translator](https://github.com/rockbenben/subtitle-translator)|一款开源的批量字幕翻译工具，具备秒级翻译能力，支持多种翻译接口和.srt、.ass、.vtt等格式，可将同一字幕文件同时翻译成多达35种语言。
+[mcp-gateway](https://github.com/mcp-ecosystem/mcp-gateway)|一款帮助现有 API 快速对接 MCP 协议的开源工具，无需改动代码即可将 API 转化为 MCP 服务，实现与 Claude 等 AI 助手的无缝对接。
+[bilive](https://github.com/timerring/bilive)|一款B站直播录制开源工具，支持7x24小时自动录制直播和弹幕，通过AI识别语音生成字幕、根据弹幕密度切片高能片段并生成标题和封面，全程无需人工干预且对电脑配置要求极低。
+[Step1X-Edit](https://github.com/stepfun-ai/Step1X-Edit)|一款功能强大的开源图像编辑模型，只需简单指令即可完成复杂编辑任务，能准确理解指令和参考图像，提供可媲美闭源模型的编辑效果。
+[Kimi-Audio](https://github.com/MoonshotAI/Kimi-Audio)|一款音频基础模型，能同时处理音频理解、生成和对话。基于Kwen 2.5 7B模型构建，实现高质量文本输出与自然语音生成，解决处理音频时来回切换不同工具的痛点。
+[open-codex](https://github.com/codingmoh/open-codex)|一款可完全离线运行的开源终端AI助手，通过自然语言生成Shell命令，使用phi-4-mini等本地模型，无需网络和API密钥，能有效保障数据安全。
+[mcp-containers](https://github.com/metorial/mcp-containers)|一款解决MCP服务器安装配置难题的Docker镜像打包项目，将数百个常用MCP服务器打包成即用即取的Docker镜像，支持一键部署、自动更新、安全隔离和丰富文档，可直接部署各种AI能力扩展的MCP工具。
+[mad-professor-public](https://github.com/LYiHub/mad-professor-public)|一款面向学术阅读的AI辅助工具，能自动处理PDF论文并提取、翻译、结构化内容，提供中英文对照阅读、智能问答、语音交互和分屏界面，以幽默风格提升阅读效率，需6GB以上显存运行。
+[suna](https://github.com/kortix-ai/suna)|一款通过自然对话完成信息处理的工具，整合浏览器自动化、文件管理、网络爬虫及API集成功能，支持复杂工作流程自动执行，所有操作在隔离Docker环境中进行以保障安全。
+[ElatoAI](https://github.com/akdeb/ElatoAI)|一款让玩具具备语音交互和情感能力的开源方案，基于ESP32微控制器和OpenAI Realtime API开发。支持10分钟以上连续自然对话，可自定义AI角色性格与声音，采用加密WebSocket传输和Deno Edge Functions实现全球低延迟响应。
+[droidrun](https://github.com/droidrun/droidrun)|一款Android自动化工具，通过自然语言命令控制设备。支持多种大模型作为决策大脑，提供命令行界面和Python API接口，具备截图分析功能，可实现UI测试和日常任务自动化。
+[exa-mcp-server](https://github.com/exa-labs/exa-mcp-server)|一款为AI助手提供实时信息获取能力的MCP服务器。让Claude等AI可直接进行网页、学术论文、Twitter等多类型搜索，提供结构化结果与实时内容爬取，支持特定网址内容提取及搜索缓存以提升响应速度。
+[claude-task-master](https://github.com/eyaltoledano/claude-task-master)|一款辅助开发者使用AI进行项目开发的工具，能让Claude像项目经理一样自动拆解PRD生成任务列表并追踪进度，管理任务依赖关系，支持在编辑器中通过自然语言沟通开发流程，可整合进现有开发工作流降低AI使用门槛。
+[LLPlayer](https://github.com/umlx5h/LLPlayer)|一款专为语言学习设计的视频播放器，提供双语字幕同屏显示、AI实时生成字幕、实时翻译和即时查词等功能，支持多种翻译引擎和上下文感知翻译，无需中断视频播放即可轻松学习外语。
+[secretary](https://github.com/zkd8907/secretary)|一款社交媒体内容分析AI工具，支持自动抓取监控Twitter和Truth Social指定账号最新内容，通过AI分析并将结果推送至企业/个人微信，可配置多个监控账号和分析参数。
+[hyprnote](https://github.com/fastrepl/hyprnote)|一款基于开源模型的会议笔记AI工具，可自动录音、转录会议内容并结合要点生成高质量总结，使用Whisper和Llama模型完全离线运行，所有数据本地存储保障安全隐私，并提供类似VSCode的扩展框架支持自定义需求。
+[austen](https://github.com/herol3oy/austen)|一款由AI驱动的书籍角色关系可视化工具，能自动分析书籍人物关系并生成交互式图谱，支持搜索Open Library书籍、生成Mermaid图表及保存下载功能，提供本地部署方式。
+[dia](https://github.com/nari-labs/dia)|一款超逼真的文本转语音生成模型，能直接从文本生成高度逼真的对话，支持控制情感和语调，可生成笑声、咳嗽等非语言声音，仅1.6B参数。
+[webvm](https://github.com/leaningtech/webvm)|一款运行在浏览器中的Linux虚拟机，无需安装软件即可使用完整Debian系统及原生开发工具链和图形环境。基于HTML5/WebAssembly构建，提供Linux ABI兼容、Tailscale网络支持、Dockerfile自定义部署、Claude AI集成和客户端安全沙盒环境。
+[mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase)|一款用于AI控制浏览器的MCP服务器，支持创建管理云浏览器会话、网页导航、内容爬取、截图及表单填写等操作，能让Claude等AI直接操控网页浏览器完成多种交互任务。
+[no-ocr](https://github.com/kyryl-opens-ml/no-ocr)|一款无需传统OCR技术的AI文档处理工具。用于上传和管理PDF文档集合，支持按"案例"分类组织，通过LanceDB实现基于向量的页面和图像搜索，借助Qwen2-VL进行视觉问答，具备文本与视觉查询的混合搜索能力。
+[langgraph-mcp-agents](https://github.com/teddynote-lab/langgraph-mcp-agents)|一款AI智能体开发工具，通过可视化界面动态配置MCP工具与数据源，支持实时流式响应显示、历史对话管理及多模型集成，提供Docker一键部署和Jupyter教程辅助理解集成原理。
+[BitNet](https://github.com/microsoft/BitNet)|一款微软开源的高效推理框架，可直接在CPU上运行1-bit模型推理，提供多种优化内核实现快速无损推理，使模型速度提升1.37-6.17倍且能耗降低高达82.2%，支持单CPU运行100B规模模型。
+[WatermarkRemover-AI](https://github.com/D-Ogi/WatermarkRemover-AI)|一款开源免费的AI水印移除工具，支持单张及文件夹批量处理图片水印。结合Florence-2精确水印检测与LaMA模型上下文感知修复技术，能智能识别并自然去除各类水印，可自定义检测参数及输出格式，提供GUI与命令行两种使用方式。
+[inbox-zero](https://github.com/elie222/inbox-zero)|一款基于AI的开源邮件管理工具。通过智能分类、自动处理功能帮助用户达成“零收件箱”目标，支持自定义提示词管理邮件、回复追踪、批量退订、冷邮件拦截及邮件活动统计分析，提供Vercel一键部署和自托管指南。
+[FramePack](https://github.com/lllyasviel/FramePack)|一款高效的视频生成框架，能从单张图像逐步生成视频，采用下一帧预测结构技术，使用13B模型在6GB显存下以30fps生成1分钟视频，RTX 4090上最高每帧生成速度1.5秒。
+[git-mcp](https://github.com/idosal/git-mcp)|一款用于项目开发的MCP服务器，能根据项目代码生成详细使用教程文档，通过主流MCP客户端获取开源项目部署教程和代码，防止原README文件内容未及时更新，完全开源免费且配置简单。
+[BiliNote](https://github.com/JefferyHcool/BiliNote)|一款开源的AI视频笔记助手，输入视频链接即可自动提取内容并生成结构清晰的Markdown笔记，支持插入视频截图和跳转指定进度，目前已兼容B站、YouTube等平台。
+[spotify-mcp](https://github.com/varunneal/spotify-mcp)|一款用于 Claude 控制 Spotify 的 MCP 服务器，支持播放、暂停、跳过音乐等操作，可搜索歌曲、获取播放列表及音乐专辑、艺术家信息，通过简单配置 API 密钥即可快速接入使用。
+[llama-4-researcher](https://github.com/AstraBert/llama-4-researcher)|一款基于Llama 4的AI研究助手，能快速将主题转化为结构完整的文章，支持自动扩展查询并深度搜索获取最新资料，具备安全检查和信息相关性评估功能。
+[codex](https://github.com/openai/codex)|一款轻量级的终端编码助手，允许在终端通过自然语言完成代码编写、文件操作和迭代开发，所有操作在版本控制下进行，具备全自动审批功能，运行于网络禁用和目录沙箱环境以确保安全。
+[mcp-scan](https://github.com/invariantlabs-ai/mcp-scan)|一款专为MCP服务器设计的安全扫描开源工具，能自动检测提示词注入、工具中毒和跨域提权攻击等常见安全漏洞，支持扫描Claude、Cursor、Windsurf等多种基于文件的MCP客户端，确保AI工具安全使用。
+[Tutorial-Codebase-Knowledge](https://github.com/The-Pocket/Tutorial-Codebase-Knowledge)|一款面向代码学习的开源AI工具，能爬取GitHub仓库构建知识库，分析代码识别核心概念及交互，将复杂代码转化为初学者友好教程并生成结构可视化，已成功应用于FastAPI、Flask等流行仓库。
+[index](https://github.com/lmnr-ai/index)|一款开源自动化浏览器智能体Index，无需编写代码脚本，简单描述任务需求即可执行复杂网页操作。基于Claude 3.7 Sonnet提供AI能力，后续将支持更多模型，提供API和可视化UI界面，支持自托管部署，能完成数据收集、表单填写和内容分析等任务，还可自定义浏览器窗口大小和远程CDP连接。
+[ableton-mcp](https://github.com/ahujasid/ableton-mcp)|一款连接Claude与Ableton Live的音乐制作工具，通过聊天对话方式实现音乐创作，支持轨道创建、修改和MID操作，能减少大量重复性编辑工作。
+[OmniSVG](https://github.com/OmniSVG/OmniSVG)|一款高质量SVG矢量图生成模型，实现从简单图标到复杂动漫角色的生成，支持文本到SVG、图片到SVG及角色参考SVG三种模式，相关论文介绍和训练数据集已发布。
+[aginews](https://github.com/ericciarla/aginews)|一款自动化收集前沿AI信息的开源工具，每天自动在网上搜索收集最新AI信息并整理总结成简报推送，基于Firecrawl构建。
+[sitemcp](https://github.com/ryoppippi/sitemcp)|一款用于简化网站内容交互的开源工具，能一键抓取整个网站内容并转化为MCP服务器，支持并发设置提高抓取速度、多种工具命名策略、路径匹配和内容选择器功能，可通过命令行安装并无缝集成到MCP客户端。
+[meeting-minutes](https://github.com/Zackriya-Solutions/meeting-minutes)|一款用于会议场景的AI助手，能实时捕获会议音频、进行转录并生成摘要，无需服务器所有处理在本地完成确保数据隐私安全。
+[WeClone](https://github.com/xming521/WeClone)|一款基于微信聊天记录微调大模型的数字人分身解决方案，可克隆个人对话风格，支持微信语音消息结合Spark-TTS实现高质量声音克隆，并能绑定微信机器人过滤敏感信息进行日常聊天。
+[Yuxi-Know](https://github.com/xerrors/Yuxi-Know)|一款强大的知识库与知识图谱问答系统，能通过自然对话智能检索文档知识并得到精准答案，结合了大模型RAG技术与知识图谱技术，支持多种大模型包括OpenAI及国内主流平台。
+[DevDocs](https://github.com/cyberagiinc/DevDocs)|一款专为程序员打造的文档爬取和处理工具。能够自动爬取、提取并组织技术文档，支持1-5层深度网站结构爬取、自动发现链接和子URL、并行处理与智能缓存，可干净提取内容并以MD和JSON格式导出，还内置MCP服务器便于集成AI应用实现对话查询文档。
+[5ire](https://github.com/nanbingxyz/5ire)|一款高颜值且功能强大的AI助手应用，支持多种主流AI模型和MCP工具数据源连接，具备本地知识库、提示词库及详细API使用分析功能。
+[KrillinAI](https://github.com/krillinai/KrillinAI)|一款本地化AI视频处理工具，集视频翻译、配音、语音克隆功能于一身，支持横竖屏格式适配多平台发布，具备一键启动和自动安装依赖的便捷特性。
+[nano-aha-moment](https://github.com/McGill-NLP/nano-aha-moment)|一款用于LLM强化学习的高效训练库，支持类似DeepSeek R1-zero风格的全参数微调，仅需单个80G GPU和3B基础模型，无需额外RL库且训练过程不到10小时。
+[Versatile-OCR-Program](https://github.com/ses4255/Versatile-OCR-Program)|一款专为机器学习优化的OCR工具，能精准提取复杂结构化数据，支持多语言文本、数学公式、表格、图表和示意图的识别，并为提取的元素添加语义标注和上下文解释。
+[mav](https://github.com/attentionmech/mav)|一款用于可视化大模型内部运作的开源工具，通过交互式终端界面实时展示LLM生成文本时的内部状态，包括注意力分布、MLP激活值和Token预测概率，支持插件扩展功能及多种模型。
+[onefilellm](https://github.com/jimmc414/onefilellm)|一款高效的数据聚合开源工具，能够自动提取并整合网页、GitHub仓库、ArXiv论文和YouTube视频等来源内容为单一文件并复制到剪贴板，支持多种文件格式处理、网页爬取、Sci-Hub集成及文本预处理以提高LLM处理效率。
+[BabelDOC](https://github.com/funstory-ai/BabelDOC)|一款用于PDF科学论文的翻译工具，能在保留原文排版的同时提供双语对照，支持复杂论文中的数学公式、表格和图形，安装使用简单。
+[meridian](https://github.com/iliane5/meridian)|一款专为筛选重要前沿AI信息设计的开源工具，能够从数百个新闻源抓取内容并分析信息，为用户提供个性化的每日简报。
+[OpenDeepSearch](https://github.com/sentient-agi/OpenDeepSearch)|一款高效的开源AI搜索工具，提供深度语义搜索服务，利用Crawl4AI和语义搜索重排模型增强搜索结果，在复杂查询场景中表现超越GPT-4o Search。
+[audiblez](https://github.com/santinic/audiblez)|一款开源免费的电子书转有声书工具，能将epub电子书快速转换成m4b格式有声书，支持9种语言、50多种语音选择、自定义朗读速度和章节，具备CUDA加速功能且兼容多系统。
+[DeeplxFile](https://github.com/infrost/DeeplxFile)|一款简单易用的文件翻译工具，支持超长文本和复杂文档翻译，尤其擅长处理超大Excel文件并正确显示引用公式，还能将翻译后的PDF一键转换为可编辑docx文档，提供开箱即用的安装包，支持Windows和macOS系统，基于Deeplx/playwright实现，可选用DeepL及主流大模型作为翻译源。
+[SpendSmart](https://github.com/madebyshaurya/SpendSmart)|一款由国外14岁学生开发的iOS应用SpendSmart，通过拍照自动识别收据上的店名、地址、商品详情、总金额、支付方式和时间等关键信息，基于Gemini 2.0 Flash模型实现自动记账功能。
+[oba-live-tool](https://github.com/qiutongxue/oba-live-tool)|一款专为直播电商打造的自动化助手，支持抖音、快手、小红书等主流平台，能多账号管理并为不同直播间配置差异化设置，具备自动发送消息、弹出商品讲解及AI智能回复功能。
+[japanese-analyzer](https://github.com/cokice/japanese-analyzer)|一款面向日语学习者的句子分析工具，能智能解析词汇词性、变形及释义，提供OCR图片识别、语音朗读和整句翻译对照功能，基于Gemini 2.5 Flash模型开发，具备流式响应处理能力和自定义API配置灵活性。
+[shotgun_code](https://github.com/glebkudr/shotgun_code)|一款辅助技术小白与AI协作的代码处理工具，能一键扫描项目文件夹生成结构化代码文本，支持交互式排除无关内容和标准化分隔符格式，提供跨平台安装包和可视化界面，无需数据库即可运行。
+[telegram-search](https://github.com/groupultra/telegram-search)|一款基于OpenAI语义向量技术的Telegram聊天记录搜索工具，支持智能语义匹配与模糊查找，具备聊天记录自动备份、多条件组合搜索功能，针对中文等CJK语言优化并提供友好Web界面。
+[RL-Factory](https://github.com/Simple-Efficient/RL-Factory)|一个用于智能体学习的强化学习后训练框架，采用环境解耦设计，只需提供工具配置和奖励函数即可开始训练，支持异步工具调用使训练速度提升2倍。
+[jules-awesome-list](https://github.com/google-labs-code/jules-awesome-list)|一款能独立工作的AI编程助手，基于Gemini 2.5 Pro模型在Google Cloud虚拟机中完成整个开发流程，从理解代码到制定计划再到提交代码全程无需监督，每天提供5个免费任务次数。
+[agenticSeek](https://github.com/Fosowl/agenticSeek)|一款100%本地替代Manus AI的开源解决方案，基于本地推理模型和智能代理系统，能够自主浏览网页、编写代码、规划任务并支持语音交互。
+[qlib](https://github.com/microsoft/qlib)|一款业内完整的AI量化投资平台，涵盖从想法到生产的完整量化研究流程，基于强大的数据处理引擎和丰富的模型库，支持监督学习、强化学习等多种范式。
+[DeepResearchAgent](https://github.com/SkyworkAI/DeepResearchAgent)|一款集成多个Agent的开源项目，能智能分解复杂任务并分配给专业代理执行深度分析、研究及浏览器自动化操作，采用分层架构实现多智能体动态协作，支持本地部署和扩展更多专业化代理。
+[opencode](https://github.com/sst/opencode)|一款面向开发者的终端AI助手工具，可在命令行直接提供AI帮助，无需切换环境。支持OpenAI、Claude等主流AI模型，集成文件操作、命令执行、代码分析和LSP智能诊断功能，基于Go语言开发并支持MCP协议扩展。
+[StreamingKokoroJS](https://github.com/rhulha/StreamingKokoroJS)|一款浏览器端文本转语音开源项目，基于Kokoro-82M模型实现本地实时生成高质量语音，支持多种语音风格、WebGPU加速和流式播放，保护隐私且完全免费。
+[Dolphin](https://github.com/bytedance/Dolphin)|一款专注于高效处理文档的多模态模型，能精准解析复杂文档元素。通过两阶段分析解析机制，先确定页面布局阅读顺序，再并行处理不同类型元素，保证准确性并大幅提升效率，输出结构化JSON和Markdown格式，支持Hugging Face框架集成及两种推理模式。
+[magentic-ui](https://github.com/microsoft/magentic-ui)|一款来自微软开源的人机协作网页自动化工具，支持与AI助手协作规划和编辑复杂网页任务，基于AutoGen框架的多智能体系统，兼顾自动化效率与人工控制权。
+[Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)|一款跨平台的文件下载工具，支持AI智能加速和多线程并发下载以提升速度与稳定性，具备智能分块下载无需合并文件、计划任务管理及浏览器插件优化功能，兼容Linux、Windows和macOS系统。
+[mcp-prompt-server](https://github.com/joeseesun/mcp-prompt-server)|一款用于管理和调用Prompt的MCP服务器。将常用Prompt模板注册为可参数化调用的工具，支持自然语言调用和组合工具实现复杂工作流，具备热加载功能和YAML扩展能力，适配Raycast、Cursor等主流编辑器。
+[codeflash](https://github.com/codeflash-ai/codeflash)|一款专注于Python代码优化的开源工具，能一键优化整个代码库并提升性能。通过大模型生成多种优化方案，自动测试正确性与性能基准，创建含最佳优化的拉取请求供审核。
+[nanoDeepResearch](https://github.com/liyuan24/nanoDeepResearch)|一个用于深入理解 OpenAI Deep Research 底层工作原理的开源项目。实现完整的 ReAct 代理系统和多专家协作机制，透明展示决策过程与生成内容，支持网络搜索、网页爬取及 Python 编程工具，无需依赖现有框架即可从零构建深度研究 Agents。
+[news-agents](https://github.com/eugeneyan/news-agents)|一款面向终端工作开发者的开源新闻信息聚合工具。自动从Hacker News等多源抓取最新技术与商业资讯，通过Amazon Q、MCP和tmux实现多智能体并行处理，生成来源单独摘要与完整总结，无需切换窗口即可直观高
+
+<!-- README_TRUNCATED -->
