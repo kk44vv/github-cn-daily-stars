@@ -30,11 +30,14 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from readme_store import save_readmes
+
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = Path(os.environ.get("OUTPUT_DIR", str(BASE_DIR / "data")))
 REPOS_FILE = DATA_DIR / "repos.json"
 RANK_JSON = DATA_DIR / "ranking.json"
 RANK_JS = DATA_DIR / "ranking.js"
+RANK_HISTORY = DATA_DIR / "ranking_history.json"
 SEARCH_API = "https://api.github.com/search/repositories"
 TOP_N = int(os.environ.get("RANKING_TOP_N", "100"))
 CST = timezone(timedelta(hours=8))
@@ -92,6 +95,10 @@ def log(msg):
 
 def text_has_chinese(text, min_count=3):
     return len(CJK_RE.findall(text or "")) >= min_count
+
+
+def num_stars(x):
+    return x if isinstance(x, (int, float)) else 0
 
 
 def api_get(url, accept="application/vnd.github+json", retries=2):
@@ -322,6 +329,19 @@ def main():
     for i, r in enumerate(top, 1):
         r["rank"] = i
 
+    # 每周 star 历史：用于详情页曲线图（榜单项目往往没出现在每日涨星里）
+    history = load_json(RANK_HISTORY, {})
+    week = datetime.now(CST).strftime("%Y-%m-%d")
+    for r in top:
+        rec = history.setdefault(r["name"], [])
+        if not rec or rec[-1].get("date") != week:
+            rec.append({"date": week, "stars": num_stars(r.get("stars"))})
+        history[r["name"]] = rec[-60:]
+    RANK_HISTORY.write_text(json.dumps(history, ensure_ascii=False), encoding="utf-8")
+
+    # 缓存 Top100 的 README（已缓存的自动跳过）
+    save_readmes([r["name"] for r in top], DATA_DIR, TOKEN)
+
     # 上周排名对比（用于「新上榜」标记）
     prev = load_json(RANK_JSON, {})
     prev_names = {r.get("name") for r in prev.get("repos", [])}
@@ -334,6 +354,7 @@ def main():
         "candidates": len(candidates),
         "chinese_found": len(ranked),
         "repos": top,
+        "history": {r["name"]: history.get(r["name"], []) for r in top},
     }
     RANK_JSON.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     RANK_JS.write_text(

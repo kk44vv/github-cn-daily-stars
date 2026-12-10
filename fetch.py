@@ -32,6 +32,8 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from readme_store import save_readmes
+
 # ----------------------------- 配置 -----------------------------
 DAILY_THRESHOLD = int(os.environ.get("DAILY_STAR_THRESHOLD", "100"))
 BASE_DIR = Path(__file__).resolve().parent
@@ -216,6 +218,8 @@ def simplify(item: dict, chinese_source: str, daily_stars: int) -> dict:
         "language": item.get("language") or "",
         "topics": item.get("topics", [])[:5],
         "chinese_source": chinese_source,
+        "created_at": item.get("created_at", ""),
+        "default_branch": item.get("default_branch", ""),
     }
 
 
@@ -400,6 +404,14 @@ def main() -> None:
     state["updated_at"] = datetime.now(CST).strftime("%Y-%m-%d %H:%M:%S")
     state["threshold"] = DAILY_THRESHOLD
     REPOS_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # 增量缓存 README：今日达标项目 + 尚未缓存的高星项目（每轮限量，逐步补全）
+    all_repos = [r for r in repos.values() if r.get("chinese_source")]
+    readme_targets = [r["name"] for r in final_found if r.get("name")]
+    readme_targets += [r["name"] for r in sorted(all_repos,
+                       key=lambda x: x.get("stars", 0), reverse=True)
+                       if r.get("name")][:60]
+    save_readmes(readme_targets, DATA_DIR, TOKEN)
 
     all_repos = [r for r in repos.values() if r.get("chinese_source")]
     all_repos.sort(key=lambda r: r.get("daily_stars", 0), reverse=True)
