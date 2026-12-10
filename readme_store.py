@@ -91,10 +91,28 @@ def readme_filename(full_name: str) -> str:
     return full_name.replace("/", "__", 1) + ".txt"
 
 
+def strip_front_matter(text: str) -> str:
+    """去掉开头的 YAML front matter；它会让 GitHub Pages 的 Jekyll 误处理并返回 404。"""
+    if not text or not text.startswith("---"):
+        return text
+    end = text.find("\n---", 3)
+    if end < 0:
+        return text
+    block = text[3:end]
+    # 只有确实像 YAML 键值块才当作 front matter，避免误删开头的水平分隔线
+    if not re.search(r"^\s*[\w\-]+\s*:", block, re.M):
+        return text
+    pos = end + 4
+    if pos < len(text) and text[pos] == "\n":
+        pos += 1
+    return text[pos:]
+
+
 def clean_readme(text: str) -> str:
     """把 README 清洗成纯文字（保留 Markdown 文本结构），去掉标签与图片。"""
     if not text:
         return ""
+    text = strip_front_matter(text)             # 去 YAML front matter，避免 Pages 404
     text = HTML_BLOCK_RE.sub("", text)          # 丢弃 script/style 整块
     text = HTML_COMMENT_RE.sub("", text)        # 丢弃 HTML 注释
     text = MD_IMAGE_INLINE_RE.sub("", text)     # 丢弃 Markdown 图片
