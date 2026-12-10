@@ -45,6 +45,7 @@
     background: var(--card); border: 1px solid var(--border); border-radius: 12px;
     padding: 18px 20px; box-shadow: 0 1px 3px rgba(0,0,0,.04);
   }
+  .stat[title] { cursor: help; }
   .stat .label { font-size: 13px; color: var(--muted); }
   .stat .value { font-size: 27px; font-weight: 700; margin-top: 2px; }
   .stat .value.star { color: var(--star); }
@@ -87,6 +88,7 @@
   .meta { display: flex; gap: 14px; align-items: center; font-size: 13px; flex-wrap: wrap; }
   .meta .stars { color: var(--star); font-weight: 700; }
   .meta .up { color: var(--green); font-weight: 700; }
+  .spark { margin-left: auto; flex-shrink: 0; opacity: .85; }
   .tag {
     font-size: 11px; padding: 2px 8px; border-radius: 999px;
     background: #f3f4f6; color: var(--muted);
@@ -147,7 +149,7 @@
   <div class="stats">
     <div class="stat"><div class="label">上榜项目</div><div class="value" id="r-count">-</div></div>
     <div class="stat"><div class="label">榜首收藏量</div><div class="value star" id="r-top">-</div></div>
-    <div class="stat"><div class="label">候选池</div><div class="value" id="r-candidates">-</div></div>
+    <div class="stat" title="参与总收藏榜排序的候选项目总数（含未上榜）"><div class="label">候选池 ⓘ</div><div class="value" id="r-candidates">-</div></div>
     <div class="stat"><div class="label">本次新上榜</div><div class="value" id="r-new">-</div></div>
   </div>
   <div class="toolbar">
@@ -158,34 +160,66 @@
   <div class="grid rank-grid" id="rank-grid"><div class="empty">正在加载排名数据…</div></div>
 </div>
 
-<script src="data.js"></script>
-<script src="ranking.js"></script>
+<script src="data.js" defer onerror="window.__dataLoadError=true"></script>
+<script src="ranking.js" defer onerror="window.__rankLoadError=true"></script>
 <script>
-(function () {
+window.addEventListener('DOMContentLoaded', function () {
   const D = window.GH_CN_DATA;
   const R = window.GH_RANKING;
   const grid = document.getElementById('grid');
   const rankGrid = document.getElementById('rank-grid');
-  const fmtStars = n => n >= 10000 ? (n / 10000).toFixed(1) + ' 万' : String(n || 0);
+  const num = x => (typeof x === 'number' && isFinite(x)) ? x : 0;
+  const fmtStars = n => num(n) >= 10000 ? (num(n) / 10000).toFixed(1) + ' 万' : String(num(n));
   const esc = s => String(s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };
+  function syncURL(params) {
+    const u = new URL(location.href);
+    Object.entries(params).forEach(([k, v]) => { if (v) u.searchParams.set(k, v); else u.searchParams.delete(k); });
+    history.replaceState(null, '', u);
+  }
+  const qs = new URLSearchParams(location.search);
+  const fDate = document.getElementById('f-date');
+  const fLang = document.getElementById('f-lang');
+  const fSearch = document.getElementById('f-search');
+  const rLang = document.getElementById('r-lang');
+  const rSearch = document.getElementById('r-search');
+  const dailyDesc = `每天 00:30 自动抓取 · 过去 24 小时新增 star ≥ ${D ? (num(D.threshold) || 100) : 100} · README 或描述含中文`;
+  const rankDesc = '每周一 00:35 更新 · 按总收藏量排序的前 100 个中文项目';
+
+  function switchView(view) {
+    document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.view === view));
+    document.getElementById('daily-view').style.display = view === 'daily' ? '' : 'none';
+    document.getElementById('ranking-view').style.display = view === 'ranking' ? '' : 'none';
+    document.getElementById('subtitle').textContent = view === 'daily' ? dailyDesc : rankDesc;
+    syncURL({ view: view === 'daily' ? '' : view });
+  }
+  document.querySelectorAll('.tab').forEach(tab => {
+    tab.addEventListener('click', () => switchView(tab.dataset.view));
+  });
 
   // ---------- 每日涨星 ----------
-  if (!D || !D.repos) {
-    grid.innerHTML = '<div class="empty">未找到 daily 数据文件。请先运行 python fetch.py</div>';
+  if (window.__dataLoadError) {
+    grid.innerHTML = '<div class="empty">数据文件加载失败，请检查网络或稍后重试</div>';
+  } else if (!D || !D.repos) {
+    grid.innerHTML = '<div class="empty">未找到数据文件。请先运行 python fetch.py</div>';
   } else {
     const latest = D.daily.length ? D.daily[D.daily.length - 1].date : '';
 
-    // 「全部日期」= 各天达标项目的去重汇总；不能用 D.repos（那是包含所有候选的累积库）
+    // 「全部日期」= 各天达标项目的去重汇总；不能用 D.repos（那是累积库）
     const allMap = new Map();
+    const firstSeen = new Map();   // 项目名 -> 首次上榜日期（用于「新」标签）
+    const allLangs = new Set();    // 只从实际可筛选的 daily 数据提取语言
     (D.daily || []).forEach(day => {
       (day.repos || []).forEach(r => {
         if (!r || !r.name) return;
+        if (!firstSeen.has(r.name)) firstSeen.set(r.name, day.date);
+        if (r.language) allLangs.add(r.language);
         const prev = allMap.get(r.name);
         if (!prev) {
           allMap.set(r.name, Object.assign({}, r, { days: 1 }));
         } else {
           prev.days = (prev.days || 1) + 1;
-          if ((r.daily_stars || 0) > (prev.daily_stars || 0)) {
+          if (num(r.daily_stars) > num(prev.daily_stars)) {
             Object.assign(prev, r, { days: prev.days });
           }
         }
@@ -195,24 +229,70 @@
     const PAGE_SIZE = 40;
     let visibleCount = PAGE_SIZE;
 
+    // 累积库按 name 索引：补 created_at / daily_history（daily 卡片本身没有这两个字段）
+    const repoByName = {};
+    (D.repos || []).forEach(r => { if (r.name) repoByName[r.name] = r; });
+
     document.getElementById('s-total').textContent = allDaily.length;
-    document.getElementById('s-today').textContent = D.daily.length ? D.daily[D.daily.length - 1].count : 0;
-    document.getElementById('s-top').textContent = D.repos.length ? '+' + fmtStars(D.repos[0].daily_stars || 0) : '-';
+    document.getElementById('s-today').textContent = D.daily.length ? num(D.daily[D.daily.length - 1].count) : 0;
+    // 「本次最高涨星」必须取最新一天的当日数据，不能取累积库 D.repos[0]
+    const todayList = D.daily.length ? (D.daily[D.daily.length - 1].repos || []) : [];
+    const topDaily = todayList.reduce((m, r) => Math.max(m, num(r.daily_stars)), 0);
+    document.getElementById('s-top').textContent = todayList.length ? '+' + fmtStars(topDaily) : '-';
     document.getElementById('s-days').textContent = D.daily.length;
     document.getElementById('updated').textContent = '数据更新：' + (D.generated_at || '-');
 
-    const fDate = document.getElementById('f-date');
     fDate.innerHTML = '<option value="__all">全部日期（去重汇总）</option>' +
-      D.daily.slice().reverse().map(d => `<option value="${d.date}">${d.date}（${d.count} 个）</option>`).join('');
+      D.daily.slice().reverse().map(d => `<option value="${esc(d.date)}">${esc(d.date)}（${num(d.count)} 个）</option>`).join('');
     fDate.value = latest || '__all';
-    const langs = [...new Set(D.repos.map(r => r.language).filter(Boolean))].sort();
-    document.getElementById('f-lang').innerHTML += langs.map(l => `<option value="${esc(l)}">${esc(l)}</option>`).join('');
+    const urlDate = qs.get('date');
+    if (urlDate && [...fDate.options].some(o => o.value === urlDate)) fDate.value = urlDate;
+    const urlLang = qs.get('lang');
+    if (urlLang) fLang.value = urlLang;
+    const urlQ = qs.get('q');
+    if (urlQ) fSearch.value = urlQ;
 
+    fLang.innerHTML += [...allLangs].sort().map(l => `<option value="${esc(l)}">${esc(l)}</option>`).join('');
+
+    function sparkline(name, w = 80, h = 24) {
+      const rec = repoByName[name];
+      const hist = rec && rec.daily_history;
+      if (!hist || hist.length < 2) return '';
+      const vals = hist.slice(-7).map(x => num(x.daily_stars));
+      const max = Math.max(...vals, 1);
+      const pts = vals.map((v, i) => `${(i / (vals.length - 1)) * w},${h - (v / max) * h}`).join(' ');
+      return `<svg class="spark" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-label="近 ${vals.length} 次涨星趋势"><polyline points="${pts}" fill="none" stroke="var(--primary)" stroke-width="1.5"/></svg>`;
+    }
+    function cardHTML(r, i, dateVal) {
+      // 只在选中某一天时标「新」：该项目首次上榜日 == 选中日。全部日期汇总下不标。
+      const isNew = dateVal !== '__all' && r.name && firstSeen.get(r.name) === dateVal;
+      const created = (repoByName[r.name] || {}).created_at || '';
+      return `<div class="card">
+        <div class="card-head">
+          <span class="rank">#${i + 1}</span>
+          <h3><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a></h3>
+        </div>
+        <div class="desc">${esc(r.description) || '<i>暂无描述</i>'}</div>
+        <div class="meta">
+          <span class="up">↑ +${fmtStars(r.daily_stars)} / 24h</span>
+          <span class="stars">★ ${fmtStars(r.stars)}</span>
+          ${num(r.forks) ? `<span>🍴 ${fmtStars(r.forks)}</span>` : ''}
+          ${r.language ? `<span class="tag">${esc(r.language)}</span>` : ''}
+          <span class="tag cn">${r.chinese_source === 'readme' ? 'README 中文' : '描述中文'}</span>
+          ${num(r.days) > 1 ? `<span class="tag">上榜 ${num(r.days)} 天</span>` : ''}
+          ${isNew ? '<span class="tag new">新</span>' : ''}
+          ${created ? `<span class="tag" title="创建于 ${esc(created.slice(0, 10))}">🕐 ${esc(created.slice(0, 7))}</span>` : ''}
+          ${sparkline(r.name)}
+        </div>
+      </div>`;
+    }
     function renderDaily(resetPage) {
       if (resetPage !== false) visibleCount = PAGE_SIZE;
       const dateVal = fDate.value;
-      const lang = document.getElementById('f-lang').value;
-      const kw = document.getElementById('f-search').value.trim().toLowerCase();
+      const lang = fLang.value;
+      const rawKw = fSearch.value.trim();
+      const kw = rawKw.toLowerCase();
+      syncURL({ date: dateVal === '__all' ? '' : dateVal, lang, q: rawKw });
       let list = dateVal === '__all'
         ? allDaily.slice()
         : (D.daily.find(d => d.date === dateVal) || {}).repos?.slice() || [];
@@ -220,31 +300,21 @@
       if (kw) list = list.filter(r =>
         (r.name + ' ' + (r.description || '') + ' ' + (r.topics || []).join(' ')).toLowerCase().includes(kw)
       );
-      list.sort((a, b) => (b.daily_stars || 0) - (a.daily_stars || 0));
+      list.sort((a, b) => num(b.daily_stars) - num(a.daily_stars));
+      const moreWrap = document.getElementById('more-wrap');
       if (!list.length) {
         grid.innerHTML = '<div class="empty">没有符合条件的项目，换个筛选条件试试</div>';
+        moreWrap.style.display = 'none';
         return;
       }
       const shown = list.slice(0, visibleCount);
-      grid.innerHTML = shown.map((r, i) => {
-        const isNew = r.name && !D.daily.slice(0, -1).some(d => (d.repos || []).some(x => x.name === r.name));
-        return `<div class="card">
-          <div class="card-head">
-            <span class="rank">#${i + 1}</span>
-            <h3><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a></h3>
-          </div>
-          <div class="desc">${esc(r.description) || '<i>暂无描述</i>'}</div>
-          <div class="meta">
-            <span class="up">↑ +${fmtStars(r.daily_stars || 0)} / 24h</span>
-            <span class="stars">★ ${fmtStars(r.stars)}</span>
-            ${r.language ? `<span class="tag">${esc(r.language)}</span>` : ''}
-            <span class="tag cn">${r.chinese_source === 'readme' ? 'README 中文' : '描述中文'}</span>
-            ${r.days > 1 ? `<span class="tag">上榜 ${r.days} 天</span>` : ''}
-            ${isNew ? '<span class="tag new">新</span>' : ''}
-          </div>
-        </div>`;
-      }).join('');
-      const moreWrap = document.getElementById('more-wrap');
+      if (resetPage === false) {
+        // 「显示更多」只追加新卡片，不重建整个网格
+        const start = Math.max(0, visibleCount - PAGE_SIZE);
+        grid.insertAdjacentHTML('beforeend', shown.slice(start).map((r, j) => cardHTML(r, start + j, dateVal)).join(''));
+      } else {
+        grid.innerHTML = shown.map((r, i) => cardHTML(r, i, dateVal)).join('');
+      }
       if (list.length > visibleCount) {
         moreWrap.style.display = '';
         document.getElementById('more-hint').textContent = `已显示 ${visibleCount} / ${list.length} 个`;
@@ -253,8 +323,8 @@
       }
     }
     fDate.addEventListener('change', renderDaily);
-    document.getElementById('f-lang').addEventListener('change', renderDaily);
-    document.getElementById('f-search').addEventListener('input', renderDaily);
+    fLang.addEventListener('change', renderDaily);
+    fSearch.addEventListener('input', debounce(renderDaily, 200));
     document.getElementById('btn-more').addEventListener('click', () => {
       visibleCount += PAGE_SIZE;
       renderDaily(false);
@@ -263,8 +333,10 @@
   }
 
   // ---------- 总收藏榜 ----------
-  if (!R || !R.repos) {
-    rankGrid.innerHTML = '<div class="empty">未找到 ranking 数据文件。请先运行 python ranking.py</div>';
+  if (window.__rankLoadError) {
+    rankGrid.innerHTML = '<div class="empty">排名数据加载失败，请检查网络或稍后重试</div>';
+  } else if (!R || !R.repos) {
+    rankGrid.innerHTML = '<div class="empty">未找到排名数据文件。请先运行 python ranking.py</div>';
   } else {
     const list = R.repos;
     document.getElementById('r-count').textContent = list.length;
@@ -272,12 +344,17 @@
     document.getElementById('r-candidates').textContent = R.candidates || '-';
     document.getElementById('r-new').textContent = list.filter(r => r.is_new).length;
     document.getElementById('r-updated').textContent = '更新：' + (R.updated_at || '-');
-    const langs = [...new Set(list.map(r => r.language).filter(Boolean))].sort();
-    document.getElementById('r-lang').innerHTML += langs.map(l => `<option value="${esc(l)}">${esc(l)}</option>`).join('');
+    const urlRLang = qs.get('rlang');
+    const urlRQ = qs.get('rq');
+    if (urlRLang) rLang.value = urlRLang;
+    if (urlRQ) rSearch.value = urlRQ;
+    rLang.innerHTML += [...new Set(list.map(r => r.language).filter(Boolean))].sort().map(l => `<option value="${esc(l)}">${esc(l)}</option>`).join('');
 
     function renderRank() {
-      const lang = document.getElementById('r-lang').value;
-      const kw = document.getElementById('r-search').value.trim().toLowerCase();
+      const lang = rLang.value;
+      const rawKw = rSearch.value.trim();
+      const kw = rawKw.toLowerCase();
+      syncURL({ rlang: lang, rq: rawKw });
       let items = list.slice();
       if (lang) items = items.filter(r => r.language === lang);
       if (kw) items = items.filter(r =>
@@ -289,38 +366,28 @@
       }
       rankGrid.innerHTML = items.map(r => `<div class="card">
         <div class="card-head">
-          <span class="rank ${r.rank <= 10 ? 'top' : ''}">#${r.rank}</span>
+          <span class="rank ${num(r.rank) <= 10 ? 'top' : ''}">#${r.rank}</span>
           <h3><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a></h3>
         </div>
         <div class="desc">${esc(r.description) || '<i>暂无描述</i>'}</div>
         <div class="meta">
           <span class="stars">★ ${fmtStars(r.stars)}</span>
-          ${r.forks ? `<span>🍴 ${fmtStars(r.forks)}</span>` : ''}
+          ${num(r.forks) ? `<span>🍴 ${fmtStars(r.forks)}</span>` : ''}
           ${r.language ? `<span class="tag">${esc(r.language)}</span>` : ''}
           <span class="tag cn">${r.chinese_source === 'readme' ? 'README 中文' : '描述中文'}</span>
           ${r.is_new ? '<span class="tag new">新上榜</span>' : ''}
+          ${r.created_at ? `<span class="tag" title="创建于 ${esc(r.created_at.slice(0, 10))}">🕐 ${esc(r.created_at.slice(0, 7))}</span>` : ''}
         </div>
       </div>`).join('');
     }
-    document.getElementById('r-lang').addEventListener('change', renderRank);
-    document.getElementById('r-search').addEventListener('input', renderRank);
+    rLang.addEventListener('change', renderRank);
+    rSearch.addEventListener('input', debounce(renderRank, 200));
     renderRank();
   }
 
-  // ---------- 标签切换 ----------
-  document.querySelectorAll('.tab').forEach(tab => {
-    tab.addEventListener('click', () => {
-      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
-      tab.classList.add('active');
-      const view = tab.dataset.view;
-      document.getElementById('daily-view').style.display = view === 'daily' ? '' : 'none';
-      document.getElementById('ranking-view').style.display = view === 'ranking' ? '' : 'none';
-      document.getElementById('subtitle').textContent = view === 'daily'
-        ? '每天 00:30 自动抓取 · 过去 24 小时新增 star ≥ 100 · README 或描述含中文'
-        : '每周一 00:35 更新 · 按总收藏量排序的前 100 个中文项目';
-    });
-  });
-})();
+  // 初始化视图（URL 可分享）
+  switchView(qs.get('view') === 'ranking' ? 'ranking' : 'daily');
+});
 </script>
 </body>
 </html>
