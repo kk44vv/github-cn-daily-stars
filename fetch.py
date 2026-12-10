@@ -92,6 +92,9 @@ def api_get(url: str, accept: str = "application/vnd.github+json",
                 content = resp.read()
                 if not content:
                     return None, dict(resp.headers)
+                # README 接口用 raw Accept，返回纯文本，不能按 JSON 解析
+                if accept == "application/vnd.github.raw":
+                    return content.decode("utf-8", errors="replace"), dict(resp.headers)
                 return json.loads(content), dict(resp.headers)
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", errors="replace")[:150]
@@ -300,6 +303,17 @@ def main() -> None:
     by_name = {i.get("full_name"): i for i in candidates if i.get("full_name")}
     state = load_json(REPOS_FILE, {"updated_at": "", "repos": {}})
     repos = state.setdefault("repos", {})
+
+    # 一次性迁移：此前 README 接口被误当 JSON 解析而失败，
+    # 失败结果被写成「已检测、非中文」缓存，导致这些项目永久被跳过。
+    if state.get("readme_cache_version") != 2:
+        cleared = 0
+        for rec in repos.values():
+            if isinstance(rec, dict) and rec.get("readme_checked") and not rec.get("chinese_source"):
+                rec.pop("readme_checked", None)
+                cleared += 1
+        state["readme_cache_version"] = 2
+        log(f"清理历史误标记的 README 缓存 {cleared} 条")
 
     found = []
     need_readme = []

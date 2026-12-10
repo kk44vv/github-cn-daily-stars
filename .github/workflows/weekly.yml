@@ -9,6 +9,11 @@ on:
 permissions:
   contents: write
 
+# daily 与 weekly 都写 docs/ 数据，必须串行，避免 push 时非快进被拒
+concurrency:
+  group: github-data-update
+  cancel-in-progress: false
+
 jobs:
   ranking:
     runs-on: ubuntu-latest
@@ -37,6 +42,9 @@ jobs:
           git add -A
           if ! git diff --staged --quiet; then
             git commit -m "每周排名更新 $(date +%Y-%m-%d)"
+            # 兜底：若运行期间远端被其他任务推进，先 rebase 再 push
+            git fetch origin main
+            git rebase origin/main
             git push
           else
             echo "无数据变化，跳过提交"

@@ -20,10 +20,12 @@ GitHub 中文项目「总收藏量」排名（Top 100），每周更新一次。
 import json
 import os
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections import deque
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -36,6 +38,27 @@ RANK_JS = DATA_DIR / "ranking.js"
 SEARCH_API = "https://api.github.com/search/repositories"
 TOP_N = int(os.environ.get("RANKING_TOP_N", "100"))
 CST = timezone(timedelta(hours=8))
+
+# 搜索接口独立限流：GitHub 官方认证 30 次/分钟，这里留余量按 25 次/分钟。
+# 用滑动窗口精确控制，线程安全（search 由 4 个并发线程共同发出）。
+SEARCH_RATE = int(os.environ.get("SEARCH_RATE_LIMIT", "25"))
+SEARCH_WINDOW_SEC = 60.0
+_search_times = deque()
+_search_lock = threading.Lock()
+
+
+def throttle_search():
+    """滑动窗口限流：任意 60 秒窗口内最多 SEARCH_RATE 次搜索请求。"""
+    while True:
+        with _search_lock:
+            now = time.monotonic()
+            while _search_times and now - _search_times[0] >= SEARCH_WINDOW_SEC:
+                _search_times.popleft()
+            if len(_search_times) < SEARCH_RATE:
+                _search_times.append(now)
+                return
+            wait = SEARCH_WINDOW_SEC - (now - _search_times[0]) + 0.05
+        time.sleep(max(wait, 0.05))
 
 # 与 fetch.py 保持一致的语言批次和中文判定
 LANGUAGES = ["python", "javascript", "typescript", "java", "go", "rust",
@@ -83,7 +106,11 @@ def api_get(url, accept="application/vnd.github+json", retries=2):
         try:
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=25) as resp:
-                return json.loads(resp.read()), dict(resp.headers)
+                content = resp.read()
+                # README 接口用 raw Accept，返回纯文本，不能按 JSON 解析
+                if accept == "application/vnd.github.raw":
+                    return content.decode("utf-8", errors="replace"), dict(resp.headers)
+                return json.loads(content), dict(resp.headers)
         except urllib.error.HTTPError as e:
             if e.code in (403, 429):
                 reset = e.headers.get("X-RateLimit-Reset")
@@ -108,6 +135,7 @@ def api_get(url, accept="application/vnd.github+json", retries=2):
 
 
 def gh_search(query, page=1, per_page=100):
+    throttle_search()
     params = urllib.parse.urlencode({
         "q": query, "sort": "stars", "order": "desc",
         "per_page": per_page, "page": page,
@@ -215,6 +243,18 @@ def main():
     # 复用 fetch.py 的中文判定缓存
     state = load_json(REPOS_FILE, {"updated_at": "", "repos": {}})
     cache = state.setdefault("repos", {})
+
+    # 一次性迁移：此前 README 接口被误当 JSON 解析而失败，
+    # 失败结果被写成「已检测、非中文」缓存，导致这些项目永久被跳过。
+    # 清掉这类误标记，让修复后的检测重新覆盖它们。
+    if state.get("readme_cache_version") != 2:
+        cleared = 0
+        for rec in cache.values():
+            if isinstance(rec, dict) and rec.get("readme_checked") and not rec.get("chinese_source"):
+                rec.pop("readme_checked", None)
+                cleared += 1
+        state["readme_cache_version"] = 2
+        log(f"清理历史误标记的 README 缓存 {cleared} 条")
 
     found = []
     need_readme = []
