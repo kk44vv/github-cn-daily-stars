@@ -1,0 +1,138 @@
+🌐 [English](README.md) · **简体中文** · [日本語](README.ja.md)
+
+**[🗺️ 学习路线](zh-CN/learning-map/README.md)**  ·
+**[📈 策略](zh-CN/strategies/README.md)**  ·
+**[🧪 代码](zh-CN/code/README.md)**  ·
+**[🤖 Claude](zh-CN/claude/README.md)**  ·
+**[🧯 回测](zh-CN/backtesting/README.md)**  ·
+**[🪙 链上](zh-CN/onchain/README.md)**  ·
+**[🎯 面试](zh-CN/interview-prep/README.md)**
+
+⭐ 如果对你有帮助，请给仓库点个 Star，让更多人看到；并在 X 上关注 @RitOnchain，几乎每天都有新的免费资源。
+
+> [!NOTE]
+> 本仓库的每个页面都有完整的简体中文版本。每个页面上的「Ask Claude」按钮都会让 Claude 用中文回答。
+
+---
+
+## ⚡ 这是什么？
+
+一套免费、开源的**课程 + 工具包**，带你从「什么是夏普比率？」一路走到设计、测试并安全运行系统化交易策略。全部在 **GitHub 上**完成，每一页都能一键调用 **Claude**。
+
+- 🗺️ **学习路线**：7 个阶段、30 天计划和检查点，让你始终知道下一步学什么
+- 📈 **44 个策略**：来自已发表的研究，用通俗语言重写：思路 → 原理 → 规则 → 失效方式 → 原始论文
+- 🧪 **13 个可运行的 Python 回测**：无未来函数、计入真实交易成本、保留样本外检验（还能离线运行）
+- 🤖 **用 Claude 做交易研究**：提示词、工作流、Claude Code 配置、MCP 服务器、技能、智能体和安全护栏
+- 🧯 **诚实的回测与风控**：避免自欺欺人、避免爆仓的关键知识
+- 🪙 **链上与加密量化**：资金费率、基差、AMM、MEV、预测市场
+- 📘 **交互式 3D 数学讲解**：在 **[hft.md](https://hft.md)** 上，链接放在你最需要的地方
+
+> [!TIP]
+> 每个 **Ask Claude** 按钮都会打开 [claude.ai](https://claude.ai) 并预填好提示词。阅读、修改，然后按回车即可。每个 **Open in Claude Code** 按钮会在 Claude Code 中打开本仓库并预填任务。
+
+---
+
+## 🧭 从这里开始：选择你的路径
+
+| 我是…… | 从这里开始 | 然后 |
+|---|---|---|
+| 🌱 **完全新手** | [学习路线 → 第 0 阶段](zh-CN/learning-map/README.md#第-0-阶段--入门第-1-天) | [30 天计划](zh-CN/learning-map/30-day-plan.md) |
+| 🧑‍💻 **会编程但不懂市场** | [基础知识](zh-CN/foundations/README.md) | [运行你的第一个回测](zh-CN/code/README.md) |
+| 📊 **交易员但不懂量化** | [策略库](zh-CN/strategies/README.md) | [回测陷阱](zh-CN/backtesting/pitfalls.md) |
+| 🤖 **为 Claude + 交易而来** | [用 Claude 做交易](zh-CN/claude/README.md) | [Claude Code 配置](zh-CN/claude/getting-started.md) |
+| 🎯 **准备量化面试** | [面试准备](zh-CN/interview-prep/README.md) | [hft.md 题库](https://hft.md/questions/) |
+| 🪙 **加密 / 链上原住民** | [链上量化](zh-CN/onchain/README.md) | [加密策略](zh-CN/strategies/crypto/README.md) |
+
+☝️ 在 Claude Code 中打开整个仓库并附带导师提示词。Claude 可以阅读每一页、运行每一个脚本。
+
+---
+
+## 🗺️ 学习地图
+
+```mermaid
+flowchart LR
+    A[0 · 入门] --> B[1 · 数学概率与统计]
+    B --> C[2 · 市场与数据]
+    C --> D[3 · 策略44 个思路]
+    D --> E[4 · 不自欺的回测]
+    E --> F[5 · 风险与仓位管理]
+    F --> G[6 · Claude Code研究台]
+    G --> H[7 · 模拟盘 → 实盘配合安全护栏]
+    B -.-> I[🎯 面试准备]
+    D -.-> J[🪙 链上量化]
+```
+
+完整细节、检查点和链接：**[🗺️ learning-map/README.md](zh-CN/learning-map/README.md)**
+
+---
+
+## 📚 仓库内容一览
+
+### 🗺️ 学习
+- [学习路线](zh-CN/learning-map/README.md)：7 个阶段：学什么、在哪学、怎样算学完
+- [30 天计划](zh-CN/learning-map/30-day-plan.md)：每天专注一小时
+- [基础知识](zh-CN/foundations/README.md)：[概率](zh-CN/foundations/probability.md) · [统计](zh-CN/foundations/statistics.md) · [时间序列](zh-CN/foundations/time-series.md) · [机器学习](zh-CN/foundations/machine-learning.md) · [期权数学](zh-CN/foundations/options-math.md)
+- [术语表](zh-CN/glossary.md)：90+ 个术语的通俗解释，每个都链接到 hft.md 上的公式
+
+### 📈 策略（[完整策略库](zh-CN/strategies/README.md)）
+| | | |
+|---|---|---|
+| [📊 股票](zh-CN/strategies/equities/README.md) (20) | [🌍 多资产](zh-CN/strategies/multi-asset/README.md) (7) | [🛢️ 大宗商品](zh-CN/strategies/commodities/README.md) (3) |
+| [💱 外汇](zh-CN/strategies/currencies/README.md) (4) | [🎢 期权与波动率](zh-CN/strategies/options-volatility/README.md) (3) | [🪙 加密货币](zh-CN/strategies/crypto/README.md) (3) |
+| [⚡ 市场微观结构与高频](zh-CN/strategies/market-microstructure/README.md) (4) | [🧪 可运行代码](zh-CN/code/README.md) (13) | |
+
+### 🧯 别骗自己
+- [回测](zh-CN/backtesting/README.md)：[12 个陷阱](zh-CN/backtesting/pitfalls.md) · [真正重要的指标](zh-CN/backtesting/metrics.md) · [上线前检查清单](zh-CN/backtesting/checklist.md)
+- [风险](zh-CN/risk/README.md)：[仓位管理](zh-CN/risk/position-sizing.md) · [凯利公式](zh-CN/risk/kelly.md) · [回撤与崩盘](zh-CN/risk/drawdowns-and-crashes.md)
+
+### 🤖 用 Claude 做交易
+- [概览](zh-CN/claude/README.md) · [Claude Code 入门](zh-CN/claude/getting-started.md) · [100 个可直接复制的提示词](zh-CN/claude/prompts.md)
+- [研究工作流](zh-CN/claude/workflows.md)：想法 → 规格 → 回测 → 滚动前推 → 模拟盘 → 实盘
+- [MCP 服务器、技能与智能体](zh-CN/claude/mcp-skills-agents.md) · [安全护栏](zh-CN/claude/guardrails.md) · [CLAUDE.md 模板](zh-CN/claude/templates/CLAUDE.md)
+- 在 Claude Code 中打开本仓库后可用的斜杠命令：`/learn` `/explain` `/backtest` `/quiz` `/critique`
+
+### 🪙 链上与加密
+- [链上量化概览](zh-CN/onchain/README.md) · [DeFi 与 AMM](zh-CN/onchain/defi-and-amms.md) · [链上数据](zh-CN/onchain/onchain-data.md) · [预测市场](zh-CN/onchain/prediction-markets.md)
+
+### 🧰 工具与资源
+- [开源库](zh-CN/tools/README.md) · [数据源](zh-CN/tools/data-sources.md) · [券商与 API](zh-CN/tools/brokers-and-apis.md) · [付费终端的免费替代](zh-CN/tools/free-alternatives.md)
+- [书籍](zh-CN/learn/books.md) · [课程与视频](zh-CN/learn/courses-and-videos.md) · [博客、通讯与播客](zh-CN/learn/blogs-and-podcasts.md)
+- [🎯 量化面试准备](zh-CN/interview-prep/README.md)
+
+---
+
+## 🌐 配套网站
+
+| | 是什么 | 推荐页面 |
+|---|---|---|
+| **[hft.md](https://hft.md)** | 交互式 3D 量化金融：从概率到高频交易，21 节课、94 个公式、面试题库 | [课程](https://hft.md/learn/) · [公式](https://hft.md/formulas/) · [题库](https://hft.md/questions/) · [量化书架（216 本）](https://hft.md/quant-books/) · [Quant Tube](https://hft.md/quant-tube/) · [1,569 个 AI 交易提示词](https://hft.md/prompts/) |
+| **[quants.md](https://quants.md)** | 面向交易者的 Claude Code 组件库：MCP 服务器、技能、智能体、钩子、命令，并标注是否会动用真金白银 | [MCP 服务器](https://quants.md/mcps/) · [技能](https://quants.md/skills/) · [智能体](https://quants.md/agents/) · [钩子](https://quants.md/hooks/) · [入门组合](https://quants.md/collections/) · [券商](https://quants.md/brokers/) |
+| **[The Claude Quant Playbook](https://hft.md/claude-quant/)** | 电子书 + 代码：用 Claude 构建、测试和运行交易系统。118 页、经过测试的 Python 项目、150 个提示词、3 个 Claude 技能、交易日志 | [获取](https://hft.md/claude-quant/) |
+
+> [!TIP]
+> **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。
+>  · 3D 数学讲解见 **[hft.md](https://hft.md)** · Claude Code 工具见 **[quants.md](https://quants.md)**
+
+---
+
+## 🙌 参与贡献
+
+发现了好论文、好工具或错误？请看 [CONTRIBUTING.md](zh-CN/CONTRIBUTING.md)。非常欢迎新增策略页面、修正事实、补充可运行示例，也欢迎改进中文翻译。
+
+## ⭐ 支持
+
+如果这对你有帮助，请**给仓库点 Star**（能帮更多人发现它），并**[在 𝕏 上关注 @RitOnchain](https://x.com/intent/follow?screen_name=RitOnchain)**。
+
+## ⚖️ 许可与免责声明
+
+代码：MIT。文字内容：CC BY 4.0。欢迎分享和改编，只需注明 **@RitOnchain** 并附上链接。详见 [LICENSE](LICENSE) 和 [DISCLAIMER.md](zh-CN/DISCLAIMER.md)。**本仓库内容不构成任何投资建议。** 交易有亏损风险，请先用模拟盘。
+
+非官方社区项目，与 Anthropic 无关联，也未获其背书。Claude 及 Claude 标志是 Anthropic, PBC 的商标。
+
+---
+
+**[🗺️ 学习路线](zh-CN/learning-map/README.md)** · **[🏠 首页](README.zh-CN.md)** · **[📈 策略](zh-CN/strategies/README.md)** · **[🤖 用 Claude 做交易](zh-CN/claude/README.md)**
+
+🌐 [English](README.md) · **简体中文** · [日本語](README.ja.md)
+
+作者 @RitOnchain · 数学讲解见 hft.md · Claude Code 交易工具见 quants.md · 仅供学习，不构成投资建议
