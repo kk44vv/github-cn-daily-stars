@@ -325,14 +325,16 @@
 
   /* ---------- README 渲染 ---------- */
   .readme {
-    font-size: 14px; line-height: 1.78; color: #3a4250; max-width: 82ch;
+    font-size: 14.5px; line-height: 1.82; color: #3a4250;
+    max-width: 100%; /* 曾经限制 82ch，导致右侧留出约 230px 空白，与满宽的图表/分隔线不齐 */
     overflow-wrap: anywhere; word-break: break-word;
   }
-  .readme h1, .readme h2, .readme h3, .readme h4 { margin: 22px 0 10px; line-height: 1.35; color: var(--ink); }
+  .readme > :first-child { margin-top: 0; }
+  .readme h1, .readme h2, .readme h3, .readme h4 { margin: 24px 0 10px; line-height: 1.35; color: var(--ink); }
   .readme h1 { font-size: 21px; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
   .readme h2 { font-size: 17px; border-bottom: 1px solid var(--line-soft); padding-bottom: 6px; }
   .readme h3 { font-size: 15.5px; }
-  .readme p { margin: 10px 0; }
+  .readme p { margin: 11px 0; }
   .readme ul, .readme ol { margin: 10px 0 10px 22px; }
   .readme li { margin: 4px 0; }
   .readme a { color: var(--accent); text-decoration: none; }
