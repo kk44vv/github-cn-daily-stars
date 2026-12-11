@@ -43,7 +43,28 @@ DAILY_DIR = DATA_DIR / "daily"
 SNAPSHOT_DIR = DATA_DIR / "snapshots"
 REPOS_FILE = DATA_DIR / "repos.json"
 DASHBOARD_DATA = DATA_DIR / "data.js"
+# 累积库单独输出，首屏不加载，详情打开时才按需请求（约 500KB，占原 data.js 的 85%）
+REPOS_DATA = DATA_DIR / "repos.js"
 SEARCH_API = "https://api.github.com/search/repositories"
+
+# 描述超长会显著撑大体积（实测最长一条 5.5 万字符），列表只展示两行，统一截断
+DESC_MAX = 300
+# 只输出前端真正用到的字段，剔除抓取状态类字段（readme_checked 等）
+REPO_FIELDS = ("name", "url", "description", "stars", "daily_stars", "language",
+               "topics", "forks", "created_at", "chinese_source", "default_branch",
+               "daily_history")
+
+
+def clip_desc(text) -> str:
+    s = (text or "").strip()
+    return s if len(s) <= DESC_MAX else s[:DESC_MAX - 1] + "…"
+
+
+def slim_repo(r: dict) -> dict:
+    """裁剪成前端所需字段，并截断描述。源文件不动，避免影响抓取时的中文判定。"""
+    out = {k: r[k] for k in REPO_FIELDS if k in r}
+    out["description"] = clip_desc(r.get("description"))
+    return out
 
 # Token：优先环境变量（兼容 GH_PAT / GITHUB_TOKEN），其次同目录 github_token.txt
 TOKEN = (os.environ.get("GH_PAT") or os.environ.get("GITHUB_TOKEN") or "").strip()
@@ -431,14 +452,24 @@ def main() -> None:
         except Exception:
             continue
 
+    # 首屏数据：只含每日列表与元信息，不再带累积库
     payload = {
         "generated_at": state["updated_at"],
         "threshold": DAILY_THRESHOLD,
-        "repos": all_repos,
-        "daily": daily_list,
+        "daily": [dict(day, repos=[slim_repo(r) for r in day.get("repos", [])])
+                  for day in daily_list],
     }
     DASHBOARD_DATA.write_text(
         "window.GH_CN_DATA = " + json.dumps(payload, ensure_ascii=False) + ";\n",
+        encoding="utf-8",
+    )
+    # 累积库：供详情页趋势图按需加载
+    repos_payload = {
+        "generated_at": state["updated_at"],
+        "repos": [slim_repo(r) for r in all_repos],
+    }
+    REPOS_DATA.write_text(
+        "window.GH_CN_REPOS = " + json.dumps(repos_payload, ensure_ascii=False) + ";\n",
         encoding="utf-8",
     )
 

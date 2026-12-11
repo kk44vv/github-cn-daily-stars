@@ -3,7 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GitHub 中文项目看板</title>
+<title>GitHub 中文项目看板 · 每日涨星与总收藏榜</title>
+<meta name="description" content="每天自动抓取过去 24 小时新增 star 达标的 GitHub 中文开源项目，另有每周更新的中文项目总收藏 Top 100。">
+<meta property="og:title" content="GitHub 中文项目看板 · 每日涨星与总收藏榜">
+<meta property="og:description" content="每天自动抓取过去 24 小时新增 star 达标的 GitHub 中文开源项目，另有每周更新的中文项目总收藏 Top 100。">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
 <style>
   :root {
     --bg: #f5f7fa;
@@ -16,6 +21,7 @@
     --star: #f59e0b;
     --green: #10b981;
     --readmes: readmes/;
+    --repos-src: repos.js;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
@@ -23,6 +29,7 @@
     background: var(--bg); color: var(--text); line-height: 1.6;
   }
   .wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px 60px; }
+  :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 
   header {
     background: linear-gradient(135deg, #1e3a8a, #2563eb);
@@ -63,6 +70,7 @@
   select:focus, input[type=text]:focus { border-color: var(--primary); }
   input[type=text] { flex: 1; min-width: 200px; }
   .seed { margin-left: auto; font-size: 12px; color: var(--muted); }
+  .hint { font-size: 12px; color: var(--muted); }
 
   .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .grid.rank-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -70,6 +78,7 @@
     background: var(--card); border: 1px solid var(--border); border-radius: 12px;
     padding: 18px 20px; box-shadow: 0 1px 3px rgba(0,0,0,.04);
     transition: box-shadow .15s, transform .15s; min-width: 0; cursor: pointer;
+    scroll-margin-top: 24px;
   }
   .card:hover { box-shadow: 0 6px 18px rgba(0,0,0,.08); transform: translateY(-1px); }
   .card-head { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
@@ -81,9 +90,10 @@
   .card h3 { font-size: 16px; font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
   .card h3 a { color: var(--text); text-decoration: none; }
   .card h3 a:hover { color: var(--primary); }
+  /* 固定高度而非最小高度：中英文折行不同也不会让卡片高度抖动 */
   .desc {
-    font-size: 13px; color: var(--muted); margin: 10px 0 14px;
-    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 42px;
+    font-size: 13px; color: var(--muted); margin: 10px 0 14px; height: 42px;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
     overflow-wrap: anywhere; word-break: break-word;
   }
   .meta { display: flex; gap: 14px; align-items: center; font-size: 13px; flex-wrap: wrap; }
@@ -103,17 +113,32 @@
     font-size: 14px; background: var(--card); color: var(--text); cursor: pointer; font-family: inherit;
   }
   .more-wrap button:hover { border-color: var(--primary); color: var(--primary); }
-  .hint { font-size: 12px; color: var(--muted); margin-left: 8px; }
+
+  /* ---------- 骨架屏 ---------- */
+  .skel {
+    background: linear-gradient(90deg, #eef2f7 25%, #f7fafc 50%, #eef2f7 75%);
+    background-size: 200% 100%; animation: skel 1.3s ease-in-out infinite;
+    border-radius: 6px;
+  }
+  @keyframes skel { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+  .skel-card { cursor: default; }
+  .skel-card:hover { box-shadow: 0 1px 3px rgba(0,0,0,.04); transform: none; }
+  .skel-title { height: 18px; width: 55%; margin-bottom: 12px; }
+  .skel-desc { height: 42px; margin-bottom: 14px; }
+  .skel-meta { height: 14px; width: 70%; }
+  .skel-line { height: 14px; margin-bottom: 10px; }
+  .skel-line.short { width: 60%; }
+  @media (prefers-reduced-motion: reduce) { .skel { animation: none; } }
 
   /* ---------- 项目详情弹层 ---------- */
   .overlay {
     position: fixed; inset: 0; background: rgba(15,23,42,.55);
     z-index: 100; display: flex; justify-content: center; align-items: flex-start;
-    padding: 4vh 20px; overflow-y: auto;
+    padding: 4vh 20px; overflow-y: auto; overscroll-behavior: contain;
   }
   .detail {
     background: var(--card); border-radius: 16px; width: min(1000px, 100%);
-    max-height: 92vh; overflow: hidden; display: flex; flex-direction: column;
+    max-height: 92dvh; overflow: hidden; display: flex; flex-direction: column;
     box-shadow: 0 24px 70px rgba(0,0,0,.3);
   }
   .detail-head {
@@ -133,14 +158,19 @@
   .btn:hover { border-color: var(--primary); color: var(--primary); }
   .btn.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
   .btn.primary:hover { opacity: .9; color: #fff; }
-  .detail-body { overflow-y: auto; padding: 22px 28px 32px; }
+  .btn.nav { padding: 8px 10px; line-height: 1; }
+  .btn:disabled { opacity: .4; cursor: not-allowed; border-color: var(--border); color: var(--muted); }
+  .detail-body {
+    overflow-y: auto; padding: 22px 28px 32px;
+    -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
+  }
   .section-title { font-size: 15px; font-weight: 700; margin: 4px 0 14px; display: flex; align-items: center; gap: 10px; }
   .section-title .rule { flex: 1; height: 1px; background: var(--border); }
   .chart-box {
     border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px 10px;
     background: linear-gradient(180deg, #fbfdff, #fff); margin-bottom: 26px;
   }
-  .chart-toolbar { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .chart-toolbar { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
   .chart-tabs { display: flex; background: #eef2f7; border-radius: 8px; padding: 3px; }
   .chart-tab {
     border: 0; background: transparent; color: var(--muted); font-size: 12px;
@@ -210,6 +240,13 @@
     .detail-head { flex-direction: column; }
     .detail-actions { margin-left: 0; }
   }
+  /* 窄屏：图表改为横向可滚动，避免 11px 坐标轴文字被等比缩到 4px */
+  @media (max-width: 640px) {
+    #chart-host { overflow-x: auto; }
+    #chart-host svg { min-width: 560px; }
+    .chart-note { margin-left: 0; width: 100%; }
+    .detail-head, .detail-body { padding-left: 18px; padding-right: 18px; }
+  }
 </style>
 </head>
 <body>
@@ -217,9 +254,9 @@
   <div class="wrap">
     <h1>GitHub 中文项目看板</h1>
     <div class="subtitle" id="subtitle">两个维度看中文开源项目：每日涨星看趋势，总收藏榜看沉淀</div>
-    <div class="tabs">
-      <button class="tab active" data-view="daily">每日涨星</button>
-      <button class="tab" data-view="ranking">总收藏榜 Top 100</button>
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-view="daily" role="tab" aria-selected="true">每日涨星</button>
+      <button class="tab" data-view="ranking" role="tab" aria-selected="false">总收藏榜 Top 100</button>
     </div>
   </div>
 </header>
@@ -232,12 +269,18 @@
     <div class="stat"><div class="label">已抓取天数</div><div class="value" id="s-days">-</div></div>
   </div>
   <div class="toolbar">
-    <label>日期</label><select id="f-date"></select>
-    <label>语言</label><select id="f-lang"><option value="">全部</option></select>
-    <input type="text" id="f-search" placeholder="搜索项目名、描述或话题…">
+    <label for="f-date">日期</label><select id="f-date"></select>
+    <span class="hint" id="date-hint"></span>
+    <label for="f-lang">语言</label><select id="f-lang"><option value="">全部</option></select>
+    <input type="text" id="f-search" placeholder="搜索项目名、描述或话题…" aria-label="搜索项目">
     <span class="seed" id="updated"></span>
   </div>
-  <div class="grid" id="grid"><div class="empty">正在加载数据…</div></div>
+  <div class="grid" id="grid">
+    <div class="card skel-card"><div class="skel skel-title"></div><div class="skel skel-desc"></div><div class="skel skel-meta"></div></div>
+    <div class="card skel-card"><div class="skel skel-title"></div><div class="skel skel-desc"></div><div class="skel skel-meta"></div></div>
+    <div class="card skel-card"><div class="skel skel-title"></div><div class="skel skel-desc"></div><div class="skel skel-meta"></div></div>
+    <div class="card skel-card"><div class="skel skel-title"></div><div class="skel skel-desc"></div><div class="skel skel-meta"></div></div>
+  </div>
   <div class="more-wrap" id="more-wrap" style="display:none">
     <button id="btn-more">显示更多</button><span class="hint" id="more-hint"></span>
   </div>
@@ -251,16 +294,20 @@
     <div class="stat"><div class="label">本次新上榜</div><div class="value" id="r-new">-</div></div>
   </div>
   <div class="toolbar">
-    <label>语言</label><select id="r-lang"><option value="">全部</option></select>
-    <input type="text" id="r-search" placeholder="搜索项目名、描述或话题…">
+    <label for="r-lang">语言</label><select id="r-lang"><option value="">全部</option></select>
+    <input type="text" id="r-search" placeholder="搜索项目名、描述或话题…" aria-label="搜索榜单项目">
     <span class="seed" id="r-updated"></span>
   </div>
-  <div class="grid rank-grid" id="rank-grid"><div class="empty">正在加载排名数据…</div></div>
+  <div class="grid rank-grid" id="rank-grid">
+    <div class="card skel-card"><div class="skel skel-title"></div><div class="skel skel-desc"></div><div class="skel skel-meta"></div></div>
+    <div class="card skel-card"><div class="skel skel-title"></div><div class="skel skel-desc"></div><div class="skel skel-meta"></div></div>
+    <div class="card skel-card"><div class="skel skel-title"></div><div class="skel skel-desc"></div><div class="skel skel-meta"></div></div>
+  </div>
 </div>
 
 <!-- 项目详情：曲线图 + README -->
 <div class="overlay" id="detail-overlay" style="display:none">
-  <div class="detail" role="dialog" aria-modal="true" aria-label="项目详情">
+  <div class="detail" role="dialog" aria-modal="true" aria-labelledby="d-name">
     <div class="detail-head">
       <div style="min-width:0">
         <h2 id="d-name">-</h2>
@@ -268,24 +315,34 @@
         <div class="detail-stats" id="d-stats"></div>
       </div>
       <div class="detail-actions">
+        <button class="btn nav" id="d-prev" aria-label="上一个项目" title="上一个项目（当前列表内）">←</button>
+        <button class="btn nav" id="d-next" aria-label="下一个项目" title="下一个项目（当前列表内）">→</button>
         <a class="btn primary" id="d-github" href="#" target="_blank" rel="noopener">GitHub ↗</a>
-        <button class="btn" id="d-close" aria-label="关闭">✕ 关闭</button>
+        <button class="btn" id="d-close" aria-label="关闭详情">✕ 关闭</button>
       </div>
     </div>
     <div class="detail-body">
       <div class="section-title">star 趋势<span class="rule"></span></div>
       <div class="chart-box">
         <div class="chart-toolbar">
-          <div class="chart-tabs">
+          <div class="chart-tabs" id="metric-tabs">
             <button class="chart-tab active" data-metric="daily">每日新增</button>
             <button class="chart-tab" data-metric="stars">总收藏量</button>
+          </div>
+          <div class="chart-tabs" id="range-tabs">
+            <button class="chart-tab" data-range="7">7 天</button>
+            <button class="chart-tab" data-range="14">14 天</button>
+            <button class="chart-tab" data-range="30">30 天</button>
+            <button class="chart-tab active" data-range="0">全部</button>
           </div>
           <span class="chart-note" id="chart-note"></span>
         </div>
         <div id="chart-host"></div>
       </div>
       <div class="section-title">README<span class="rule"></span></div>
-      <div class="readme" id="readme-host"><div class="chart-empty">正在加载 README…</div></div>
+      <div class="readme" id="readme-host">
+        <div class="skel skel-line"></div><div class="skel skel-line"></div><div class="skel skel-line short"></div>
+      </div>
     </div>
   </div>
 </div>
@@ -317,8 +374,16 @@ window.addEventListener('DOMContentLoaded', function () {
   const dailyDesc = `每天 00:30 自动抓取 · 过去 24 小时新增 star ≥ ${D ? (num(D.threshold) || 100) : 100} · README 或描述含中文 · 点击卡片看详情`;
   const rankDesc = '每周一 00:35 更新 · 按总收藏量排序的前 100 个中文项目 · 点击卡片看详情';
 
+  // 当前视图排序后的项目名，供详情「上一个 / 下一个」使用
+  let currentNames = [];
+  let currentIdx = -1;
+
   function switchView(view) {
-    document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.view === view));
+    document.querySelectorAll('.tab').forEach(t => {
+      const on = t.dataset.view === view;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
     document.getElementById('daily-view').style.display = view === 'daily' ? '' : 'none';
     document.getElementById('ranking-view').style.display = view === 'ranking' ? '' : 'none';
     document.getElementById('subtitle').textContent = view === 'daily' ? dailyDesc : rankDesc;
@@ -328,7 +393,7 @@ window.addEventListener('DOMContentLoaded', function () {
     tab.addEventListener('click', () => switchView(tab.dataset.view));
   });
 
-  // 所有可点开的项目索引（每日 + 榜单）
+  // 可点开的项目索引（每日 + 榜单），不依赖累积库
   const projectByName = new Map();
   function indexProject(r, extra) {
     if (!r || !r.name) return;
@@ -336,10 +401,32 @@ window.addEventListener('DOMContentLoaded', function () {
     projectByName.set(r.name, Object.assign(prev, r, extra || {}));
   }
 
+  // 累积库按需加载：只有打开详情画曲线时才需要（约 300KB），首屏不加载
+  let reposPromise = null;
+  function ensureRepos() {
+    if (window.GH_CN_REPOS) return Promise.resolve(window.GH_CN_REPOS);
+    if (reposPromise) return reposPromise;
+    const src = getComputedStyle(document.documentElement).getPropertyValue('--repos-src').trim() || 'repos.js';
+    reposPromise = new Promise(resolve => {
+      const s = document.createElement('script');
+      s.src = src;
+      s.onload = () => resolve(window.GH_CN_REPOS || null);
+      s.onerror = () => { reposPromise = null; resolve(null); };
+      document.head.appendChild(s);
+    });
+    return reposPromise;
+  }
+
+  function emptyMessage(lang, kw) {
+    if (kw) return `没有匹配「${esc(kw)}」的项目，换个关键词试试`;
+    if (lang) return `「${esc(lang)}」语言下暂无项目，试试其他语言`;
+    return '暂无符合条件的数据';
+  }
+
   // ---------- 每日涨星 ----------
   if (window.__dataLoadError) {
     grid.innerHTML = '<div class="empty">数据文件加载失败，请检查网络或稍后重试</div>';
-  } else if (!D || !D.repos) {
+  } else if (!D || !D.daily) {
     grid.innerHTML = '<div class="empty">未找到数据文件。请先运行 python fetch.py</div>';
   } else {
     const latest = D.daily.length ? D.daily[D.daily.length - 1].date : '';
@@ -366,13 +453,6 @@ window.addEventListener('DOMContentLoaded', function () {
     const PAGE_SIZE = 40;
     let visibleCount = PAGE_SIZE;
 
-    const repoByName = {};
-    (D.repos || []).forEach(r => {
-      if (!r.name) return;
-      repoByName[r.name] = r;
-      indexProject(r);
-    });
-
     document.getElementById('s-total').textContent = allDaily.length;
     document.getElementById('s-today').textContent = D.daily.length ? num(D.daily[D.daily.length - 1].count) : 0;
     const todayList = D.daily.length ? (D.daily[D.daily.length - 1].repos || []) : [];
@@ -394,7 +474,7 @@ window.addEventListener('DOMContentLoaded', function () {
 
     function cardHTML(r, i, dateVal) {
       const isNew = dateVal !== '__all' && r.name && firstSeen.get(r.name) === dateVal;
-      const created = (repoByName[r.name] || {}).created_at || '';
+      const created = r.created_at || '';
       return `<div class="card" data-detail="${esc(r.name)}">
         <div class="card-head">
           <span class="rank">#${i + 1}</span>
@@ -421,6 +501,8 @@ window.addEventListener('DOMContentLoaded', function () {
       const rawKw = fSearch.value.trim();
       const kw = rawKw.toLowerCase();
       syncURL({ date: dateVal === '__all' ? '' : dateVal, lang, q: rawKw });
+      document.getElementById('date-hint').textContent =
+        dateVal === '__all' ? '按历史单日最高涨星排序' : '按当日新增 star 排序';
       let list = dateVal === '__all'
         ? allDaily.slice()
         : (D.daily.find(d => d.date === dateVal) || {}).repos?.slice() || [];
@@ -429,9 +511,10 @@ window.addEventListener('DOMContentLoaded', function () {
         (r.name + ' ' + (r.description || '') + ' ' + (r.topics || []).join(' ')).toLowerCase().includes(kw)
       );
       list.sort((a, b) => num(b.daily_stars) - num(a.daily_stars));
+      currentNames = list.map(r => r.name);
       const moreWrap = document.getElementById('more-wrap');
       if (!list.length) {
-        grid.innerHTML = '<div class="empty">没有符合条件的项目，换个筛选条件试试</div>';
+        grid.innerHTML = `<div class="empty">${emptyMessage(lang, rawKw)}</div>`;
         moreWrap.style.display = 'none';
         return;
       }
@@ -453,8 +536,13 @@ window.addEventListener('DOMContentLoaded', function () {
     fLang.addEventListener('change', renderDaily);
     fSearch.addEventListener('input', debounce(renderDaily, 200));
     document.getElementById('btn-more').addEventListener('click', () => {
+      const before = visibleCount;
       visibleCount += PAGE_SIZE;
       renderDaily(false);
+      // 追加后滚动到新增内容的第一张卡片
+      const cards = grid.querySelectorAll('.card');
+      const target = cards[before];
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
     renderDaily();
   }
@@ -488,8 +576,9 @@ window.addEventListener('DOMContentLoaded', function () {
       if (kw) items = items.filter(r =>
         (r.name + ' ' + (r.description || '') + ' ' + (r.topics || []).join(' ')).toLowerCase().includes(kw)
       );
+      currentNames = items.map(r => r.name);
       if (!items.length) {
-        rankGrid.innerHTML = '<div class="empty">没有符合条件的项目</div>';
+        rankGrid.innerHTML = `<div class="empty">${emptyMessage(lang, rawKw)}</div>`;
         return;
       }
       rankGrid.innerHTML = items.map(r => `<div class="card" data-detail="${esc(r.name)}">
@@ -521,20 +610,26 @@ window.addEventListener('DOMContentLoaded', function () {
   const chartNote = document.getElementById('chart-note');
   let currentName = '';
   let currentMetric = 'daily';
+  let rangeDays = 0;         // 0 = 全部
+  let chartSeq = 0;          // 防止慢返回覆盖新内容
 
   function getHistory(name, metric) {
-    const repo = (D && D.repos || []).find(r => r.name === name);
+    const repos = (window.GH_CN_REPOS && window.GH_CN_REPOS.repos) || [];
+    const repo = repos.find(r => r.name === name);
     const dailyHist = (repo && repo.daily_history) || [];
     const rankHist = (R && R.history && R.history[name]) || [];
+    let rows;
     if (metric === 'daily') {
-      return dailyHist.map(x => ({ date: x.date, v: num(x.daily_stars) })).filter(x => x.date).slice(-40);
+      rows = dailyHist.map(x => ({ date: x.date, v: num(x.daily_stars) })).filter(x => x.date);
+    } else {
+      const byDate = new Map();
+      dailyHist.forEach(x => { if (x.date) byDate.set(x.date, num(x.stars)); });
+      rankHist.forEach(x => { if (x.date && !byDate.has(x.date)) byDate.set(x.date, num(x.stars)); });
+      rows = [...byDate.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([date, v]) => ({ date, v }));
     }
-    // 总收藏：合并每日快照与每周榜单快照，按日期去重
-    const byDate = new Map();
-    dailyHist.forEach(x => { if (x.date) byDate.set(x.date, num(x.stars)); });
-    rankHist.forEach(x => { if (x.date && !byDate.has(x.date)) byDate.set(x.date, num(x.stars)); });
-    return [...byDate.entries()].sort((a, b) => a[0].localeCompare(b[0]))
-      .map(([date, v]) => ({ date, v })).slice(-60);
+    // 区间：选了天数就取最近 N 天；「全部」也限制 60 点以内保证可读
+    const limit = rangeDays || 60;
+    return rows.slice(-limit);
   }
 
   function smoothPath(pts) {
@@ -549,10 +644,20 @@ window.addEventListener('DOMContentLoaded', function () {
     return d;
   }
 
-  function renderChart(name, metric) {
+  async function renderChart(name, metric) {
+    const seq = ++chartSeq;
+    chartHost.innerHTML = '<div class="skel" style="height:220px"></div>';
+    chartNote.textContent = '';
+    const ok = await ensureRepos();
+    if (seq !== chartSeq) return;
+    if (!ok) {
+      chartHost.innerHTML = '<div class="chart-empty">历史数据加载失败，请稍后重试</div>';
+      return;
+    }
     const rows = getHistory(name, metric);
     const label = metric === 'daily' ? '每日新增 star' : '总收藏 star';
-    chartNote.textContent = rows.length ? `${rows.length} 个数据点 · ${rows[0].date} ~ ${rows[rows.length-1].date}` : '';
+    chartNote.textContent = rows.length
+      ? `${rows.length} 个数据点 · ${rows[0].date} ~ ${rows[rows.length - 1].date}` : '';
     if (rows.length < 2) {
       chartHost.innerHTML = `<div class="chart-empty">暂无足够的${label}历史数据（至少 2 个数据点）<br>
         <span style="font-size:12px">每日曲线在每天抓取后累积，总收藏曲线每周一更新</span></div>`;
@@ -580,15 +685,22 @@ window.addEventListener('DOMContentLoaded', function () {
       grid += `<line class="chart-grid" x1="${pad.l}" y1="${gy.toFixed(1)}" x2="${W - pad.r}" y2="${gy.toFixed(1)}"/>`;
       grid += `<text class="chart-axis" x="${pad.l - 10}" y="${(gy + 4).toFixed(1)}" text-anchor="end">${fmtStars(Math.max(0, Math.round(gv)))}</text>`;
     }
-    const step = Math.max(1, Math.ceil(rows.length / 7));
+    // 等距取样，并避免最后一个标签与前一个挤在一起
+    const maxLabels = 7;
+    const step = Math.max(1, Math.ceil(rows.length / maxLabels));
+    const labelIdx = [];
+    for (let i = 0; i < rows.length; i += step) labelIdx.push(i);
+    const lastIdx = rows.length - 1;
+    if (labelIdx[labelIdx.length - 1] !== lastIdx) {
+      if (lastIdx - labelIdx[labelIdx.length - 1] < step * 0.6) labelIdx[labelIdx.length - 1] = lastIdx;
+      else labelIdx.push(lastIdx);
+    }
     let xlabels = '';
-    rows.forEach((r, i) => {
-      if (i % step === 0 || i === rows.length - 1) {
-        xlabels += `<text class="chart-axis" x="${X(i).toFixed(1)}" y="${H - 10}" text-anchor="middle">${esc(r.date.slice(5))}</text>`;
-      }
+    labelIdx.forEach(i => {
+      xlabels += `<text class="chart-axis" x="${X(i).toFixed(1)}" y="${H - 10}" text-anchor="middle">${esc(rows[i].date.slice(5))}</text>`;
     });
     const line = smoothPath(pts);
-    const area = line + ` L ${pts[pts.length-1][0].toFixed(1)} ${(pad.t + ih).toFixed(1)} L ${pts[0][0].toFixed(1)} ${(pad.t + ih).toFixed(1)} Z`;
+    const area = line + ` L ${pts[pts.length - 1][0].toFixed(1)} ${(pad.t + ih).toFixed(1)} L ${pts[0][0].toFixed(1)} ${(pad.t + ih).toFixed(1)} Z`;
     const peakIdx = vals.indexOf(Math.max(...vals));
     let dots = '';
     pts.forEach((p, i) => {
@@ -596,8 +708,12 @@ window.addEventListener('DOMContentLoaded', function () {
       dots += `<circle class="${cls}" data-i="${i}" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${i === peakIdx ? 5 : 3.5}"/>`;
     });
     const peakLabel = `<text class="chart-peak-label" x="${pts[peakIdx][0].toFixed(1)}" y="${(pts[peakIdx][1] - 12).toFixed(1)}" text-anchor="middle">${fmtStars(vals[peakIdx])}</text>`;
+    // 读屏可读的数据摘要
+    const desc = `${label}趋势，共 ${rows.length} 个数据点，从 ${rows[0].date} 的 ${fullNum(rows[0].v)} 到 ${rows[rows.length - 1].date} 的 ${fullNum(rows[rows.length - 1].v)}，最高 ${fullNum(Math.max(...vals))} 出现在 ${rows[peakIdx].date}。`;
 
     chartHost.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${label}趋势图">
+      <title>${esc(label)}趋势图</title>
+      <desc>${esc(desc)}</desc>
       <defs>
         <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.32"/>
@@ -612,7 +728,7 @@ window.addEventListener('DOMContentLoaded', function () {
 
     const tip = document.getElementById('chart-tooltip');
     chartHost.querySelectorAll('.chart-dot').forEach(dot => {
-      dot.addEventListener('mouseenter', ev => {
+      dot.addEventListener('mouseenter', () => {
         const i = +dot.dataset.i;
         tip.innerHTML = `${esc(rows[i].date)}<br><b>${label}：${fullNum(rows[i].v)}</b>`;
         tip.style.display = 'block';
@@ -651,14 +767,14 @@ window.addEventListener('DOMContentLoaded', function () {
       s = s.replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>');
       return s;
     };
-    let out = '', i = 0, inCode = false, codeBuf = [], codeLang = '', para = [];
+    let out = '', i = 0, inCode = false, codeBuf = [], para = [];
     const flush = () => { if (para.length) { out += '<p>' + inline(para.join(' ')) + '</p>'; para = []; } };
     while (i < lines.length) {
       const line = lines[i];
       const fence = line.trim().match(/^```(.*)$/);
       if (fence) {
         if (inCode) { out += `<pre><code>${esc(codeBuf.join('\n'))}</code></pre>`; codeBuf = []; inCode = false; }
-        else { flush(); inCode = true; codeLang = fence[1]; }
+        else { flush(); inCode = true; }
         i++; continue;
       }
       if (inCode) { codeBuf.push(line); i++; continue; }
@@ -694,7 +810,7 @@ window.addEventListener('DOMContentLoaded', function () {
   function loadReadme(info) {
     const url = info.url || ('https://github.com/' + info.name);
     const branch = info.default_branch || 'HEAD';
-    readmeHost.innerHTML = '<div class="chart-empty">正在加载 README…</div>';
+    readmeHost.innerHTML = '<div class="skel skel-line"></div><div class="skel skel-line"></div><div class="skel skel-line short"></div>';
     const path = getComputedStyle(document.documentElement).getPropertyValue('--readmes').trim() || 'readmes/';
     const file = path + info.name.replace('/', '__') + '.txt';
     fetch(file, { cache: 'no-cache' })
@@ -712,10 +828,19 @@ window.addEventListener('DOMContentLoaded', function () {
       });
   }
 
-  function openDetail(name, updateUrl) {
+  function updateNav() {
+    document.getElementById('d-prev').disabled = currentIdx <= 0;
+    document.getElementById('d-next').disabled = currentIdx < 0 || currentIdx >= currentNames.length - 1;
+  }
+
+  function openDetail(name, updateUrl, keepMetric) {
     const info = projectByName.get(name) || { name };
     currentName = name;
-    currentMetric = 'daily';
+    currentIdx = currentNames.indexOf(name);
+    if (!keepMetric) {
+      currentMetric = 'daily';
+      document.querySelectorAll('#metric-tabs .chart-tab').forEach(t => t.classList.toggle('active', t.dataset.metric === 'daily'));
+    }
     document.getElementById('d-name').textContent = name;
     document.getElementById('d-desc').textContent = info.description || '暂无描述';
     const items = [];
@@ -725,20 +850,20 @@ window.addEventListener('DOMContentLoaded', function () {
     if (info.language) items.push(`💻 ${esc(info.language)}`);
     if (info.created_at) items.push(`🕐 创建于 ${esc(info.created_at.slice(0, 10))}`);
     document.getElementById('d-stats').innerHTML = items.map(x => `<span>${x}</span>`).join('');
-    const url = info.url || ('https://github.com/' + name);
-    const gh = document.getElementById('d-github');
-    gh.href = url;
-    document.querySelectorAll('.chart-tab').forEach(t => t.classList.toggle('active', t.dataset.metric === 'daily'));
+    document.getElementById('d-github').href = info.url || ('https://github.com/' + name);
+    updateNav();
     overlay.style.display = 'flex';
     document.body.style.overflow = 'hidden';
-    renderChart(name, 'daily');
+    renderChart(name, currentMetric);
     loadReadme(info);
     if (updateUrl !== false) syncURL({ repo: name });
+    document.getElementById('d-close').focus({ preventScroll: true });
   }
   function closeDetail(updateUrl) {
     overlay.style.display = 'none';
     document.body.style.overflow = '';
     currentName = '';
+    chartSeq++;                        // 让在途加载作废
     if (updateUrl !== false) syncURL({ repo: '' });
   }
 
@@ -753,16 +878,47 @@ window.addEventListener('DOMContentLoaded', function () {
     if (card) openDetail(card.dataset.detail);
   });
   document.getElementById('d-close').addEventListener('click', () => closeDetail());
+  document.getElementById('d-prev').addEventListener('click', () => {
+    if (currentIdx > 0) openDetail(currentNames[currentIdx - 1], true, true);
+  });
+  document.getElementById('d-next').addEventListener('click', () => {
+    if (currentIdx >= 0 && currentIdx < currentNames.length - 1) openDetail(currentNames[currentIdx + 1], true, true);
+  });
   overlay.addEventListener('click', ev => { if (ev.target === overlay) closeDetail(); });
-  document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && overlay.style.display !== 'none') closeDetail(); });
-  document.querySelectorAll('.chart-tab').forEach(tab => {
+  document.addEventListener('keydown', ev => {
+    if (overlay.style.display === 'none') return;
+    if (ev.key === 'Escape') { closeDetail(); return; }
+    if (ev.key === 'ArrowLeft' && currentIdx > 0) { openDetail(currentNames[currentIdx - 1], true, true); return; }
+    if (ev.key === 'ArrowRight' && currentIdx >= 0 && currentIdx < currentNames.length - 1) {
+      openDetail(currentNames[currentIdx + 1], true, true); return;
+    }
+    // 焦点陷阱：Tab 只在弹层内循环
+    if (ev.key === 'Tab') {
+      const focusables = overlay.querySelectorAll('a[href], button:not([disabled]), input, select, [tabindex]:not([tabindex="-1"])');
+      if (!focusables.length) return;
+      const first = focusables[0], last = focusables[focusables.length - 1];
+      if (ev.shiftKey && document.activeElement === first) { ev.preventDefault(); last.focus(); }
+      else if (!ev.shiftKey && document.activeElement === last) { ev.preventDefault(); first.focus(); }
+      else if (!overlay.contains(document.activeElement)) { ev.preventDefault(); first.focus(); }
+    }
+  });
+  document.querySelectorAll('#metric-tabs .chart-tab').forEach(tab => {
     tab.addEventListener('click', () => {
-      document.querySelectorAll('.chart-tab').forEach(t => t.classList.toggle('active', t === tab));
+      document.querySelectorAll('#metric-tabs .chart-tab').forEach(t => t.classList.toggle('active', t === tab));
       currentMetric = tab.dataset.metric;
       if (currentName) renderChart(currentName, currentMetric);
     });
   });
-  // 支持通过 ?repo=owner/name 直接打开详情
+  document.querySelectorAll('#range-tabs .chart-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('#range-tabs .chart-tab').forEach(t => t.classList.toggle('active', t === tab));
+      rangeDays = +tab.dataset.range || 0;
+      if (currentName) renderChart(currentName, currentMetric);
+    });
+  });
+
+  // 恢复上次视图（榜单），再处理 ?repo= 直达详情
+  if (qs.get('view') === 'ranking') switchView('ranking');
   const repoParam = qs.get('repo');
   if (repoParam) openDetail(repoParam, false);
 });
