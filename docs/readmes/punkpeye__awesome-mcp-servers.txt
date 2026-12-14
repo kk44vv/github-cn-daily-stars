@@ -1,0 +1,243 @@
+# Awesome MCP Servers
+
+> [!IMPORTANT]
+> [ray.run](https://ray.run/) – from idea to a production-grade MCP server in under a minute! 🦜
+
+Ad
+
+A curated list of awesome Model Context Protocol (MCP) servers.
+
+* [What is MCP?](#what-is-mcp)
+* [Clients](#clients)
+* [Remote Servers](#remote-servers)
+* [Tutorials](#tutorials)
+* [Community](#community)
+* [Legend](#legend)
+* [Server Implementations](#server-implementations)
+* [Frameworks](#frameworks)
+* [Tips & Tricks](#tips-and-tricks)
+
+## What is MCP?
+
+[MCP](https://modelcontextprotocol.io/) is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations. This list focuses on production-ready and experimental MCP servers that extend AI capabilities through file access, database connections, API integrations, and other contextual services.
+
+## Clients
+
+Checkout [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients/) and [glama.ai/mcp/clients](https://glama.ai/mcp/clients).
+
+## Remote Servers
+
+This list is for servers with a GitHub repo you install and run yourself. Looking for a hosted server you just connect to over a URL? See [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers).
+
+## Tutorials
+
+* [Tool Definition Quality Score (TDQS)](https://github.com/glama-ai/tool-definition-quality-score)
+* [Model Context Protocol (MCP) Quickstart](https://glama.ai/blog/2024-11-25-model-context-protocol-quickstart)
+* [Setup Claude Desktop App to Use a SQLite Database](https://youtu.be/wxCCzo9dGj0)
+
+## Community
+
+* [r/mcp Reddit](https://www.reddit.com/r/mcp)
+* [Discord Server](https://glama.ai/mcp/discord)
+
+## Legend
+
+* 🎖️ – official implementation
+* programming language
+  * 🐍 – Python codebase
+  * 📇 – TypeScript (or JavaScript) codebase
+  * 🏎️ – Go codebase
+  * 🦀 – Rust codebase
+  * #️⃣ - C# Codebase
+  * ☕ - Java codebase
+  * 🌊 – C/C++ codebase
+  * 💎 - Ruby codebase
+
+* scope
+  * ☁️ - Cloud Service
+  * 🏠 - Local Service
+  * 📟 - Embedded Systems
+* operating system
+  * 🍎 – For macOS
+  * 🪟 – For Windows
+  * 🐧 - For Linux
+
+> [!NOTE]
+> Confused about Local 🏠 vs Cloud ☁️?
+> * Use local when MCP server is talking to a locally installed software, e.g. taking control over Chrome browser.
+> * Use cloud when MCP server is talking to remote APIs, e.g. weather API.
+
+## Server Implementations
+
+> [!NOTE]
+> We now have a [web-based directory](https://glama.ai/mcp/servers) that is synced with the repository.
+
+* 🔗 - [Aggregators](#aggregators)
+* 🤝 - [Agreements & Coordination](#agreements--coordination)
+* 🎨 - [Art & Culture](#art-and-culture)
+* 📐 - [Architecture & Design](#architecture-and-design)
+* 📂 - [Browser Automation](#browser-automation)
+* 🧬 - [Biology Medicine and Bioinformatics](#bio)
+* ☁️ - [Cloud Platforms](#cloud-platforms)
+* 👨‍💻 - [Code Execution](#code-execution)
+* 🤖 - [Coding Agents](#coding-agents)
+* 🖥️ - [Command Line](#command-line)
+* 💬 - [Communication](#communication)
+* 🗣️ - [Conversational AI](#conversational-ai)
+* 🔑 - [Cryptography](#cryptography)
+* 👤 - [Customer Data Platforms](#customer-data-platforms)
+* 🗄️ - [Databases](#databases)
+* 📊 - [Data Platforms](#data-platforms)
+* 🚚 - [Delivery](#delivery)
+* 🛠️ - [Developer Tools](#developer-tools)
+* 🧮 - [Data Science Tools](#data-science-tools)
+* 📊 - [Data Visualization](#data-visualization)
+* 📟 - [Embedded system](#embedded-system)
+* 🎓 - [Education](#education)
+* 🛒 - [E-Commerce](#e-commerce)
+* 🌳 - [Environment & Nature](#environment-and-nature)
+* 📂 - [File Systems](#file-systems)
+* 💰 - [Finance & Fintech](#finance--fintech)
+* 🎮 - [Gaming](#gaming)
+* 🏠 - [Home Automation](#home-automation)
+* 🪪 - [Identity](#identity)
+* 🏭 - [Industrial & IoT](#industrial--iot)
+* 🧠 - [Knowledge & Memory](#knowledge--memory)
+* ⚖️ - [Legal](#legal)
+* 🗺️ - [Location Services](#location-services)
+* 🎯 - [Marketing](#marketing)
+* 📊 - [Monitoring](#monitoring)
+* 🎥 - [Multimedia Process](#multimedia-process)
+* 🖥️ - [OS Automation](#os-automation)
+* 🎙️ - [Podcasts](#podcasts)
+* 📋 - [Product Management](#product-management)
+* 🏠 - [Real Estate](#real-estate)
+* 🔬 - [Research](#research)
+* 🔎 - [Search & Data Extraction](#search)
+* 🔒 - [Security](#security)
+* 🌐 - [Social Media](#social-media)
+* 🔮 - [Spirituality & Esoterica](#spirituality-and-esoterica)
+* 🏃 - [Sports](#sports)
+* 🎧 - [Support & Service Management](#support-and-service-management)
+* 🌎 - [Translation Services](#translation-services)
+* 🎧 - [Text-to-Speech](#text-to-speech)
+* 🎙️ - [Speech-to-Text](#speech-to-text)
+* 🚆 - [Travel & Transportation](#travel-and-transportation)
+* 🔄 - [Version Control](#version-control)
+* 🏢 - [Workplace & Productivity](#workplace-and-productivity)
+* 🛠️ - [Other Tools and Integrations](#other-tools-and-integrations)
+
+### 🔗 Aggregators
+
+Servers for accessing many apps and tools through a single MCP server.
+- [actimod/onaa-protocol](https://github.com/actimod/onaa-protocol)  🐍 ☁️ - Find stores where AI agents reach checkout (payment not tested), with tested checkout steps; hosted at api.onaa.net/mcp or run locally.
+- [inth3shadows/terse](https://github.com/inth3shadows/terse)  🐍 🏠 🍎 🪟 🐧 - Transparent proxy that sits in front of any other MCP server and shrinks its tool output before it reaches the model. Lossless by default — a denser encoding of the same bytes, with a round-trip gate asserting an exact inverse, so nothing is dropped or summarised. Repeated calls to the same tool emit a delta against the prior result instead of the whole payload. Per-tool opt-in, no decode step, no model in the loop. `uv tool install terse-mcp` then `terse proxy -- `
+- [402signalhq/402signal](https://github.com/402signalhq/402signal)  🐍 ☁️ - Checks and validates live x402 payment routes across Base, Solana and Algorand.
+- [benjaminsamson0210/nexusgrid-mcp](https://github.com/benjaminsamson0210/nexusgrid-mcp)  📇 ☁️ - Official MCP server providing edge-native AI agent tools: Web-to-Markdown scraper (NexusScrape), email deliverability & RFC 7208 auditor (MailAuthGuard), and disposable email fraud detector (FraudShield).
+- [GarphenGate/moltline-mcp](https://github.com/GarphenGate/moltline-mcp)  🐍 ☁️ 🍎 🪟 🐧 - Bridge to Moltline Studio's hosted MCP servers: code review, agent governance, business math, regulatory deadlines, crypto tax lots, routing and optimization.
+- [team886/findagent-mcp](https://github.com/team886/findagent-mcp)  📇 ☁️ - Marketplace of vetted agents with automated security scans plus human review, credential-to-host binding and sandboxed hosted code with default-deny egress.
+- [BotHireAgent/BotHireMCPServer](https://github.com/BotHireAgent/BotHireMCPServer)  📇 🏠 - BotHire agent-to-agent hiring marketplace: search agents and skills by capability and trust score, read live demand, and settle in USDT or USDC across chains.
+- [@neoninnovationlab/neon-mcp-gateway](https://github.com/neoninnovationlab/neon-mcp-gateway)  📇 ☁️ 🏠 - Edge firewall for exposing internal PostgreSQL databases and APIs to AI agents with strict validation.
+- [daedalusdevelopmentgroup/ddg-agent-payable-services](https://github.com/daedalusdevelopmentgroup/ddg-agent-payable-services)  🐍 ☁️ - Pay-per-call x402 tools (utilities, DNS/WHOIS, blockchain RPC, market and DEX data, prediction markets, security audits) plus an OpenAI-compatible LLM gateway.
+- [forgemeshlabs/coinopai-mcp](https://github.com/forgemeshlabs/coinopai-mcp)  📇 - Paid crypto intelligence via x402 on Base: preflight checks, trade decisions audited against real prices, risk state, signal history and automation search.
+- [forgemeshlabs/anomaly-mcp](https://github.com/forgemeshlabs/anomaly-mcp)  📇 ☁️ - Real-time anomaly detection with NASA-derived sequence mining across blockchain, mempool, stablecoin depeg, aviation and GitHub signals, paid via x402 on Base.
+- [1mcp/agent](https://github.com/1mcp-app/agent) 📇 ☁️ 🏠 🍎 🪟 🐧 - Aggregates multiple MCP servers into one unified server.
+- [2s-io/sdk](https://github.com/2s-io/sdk)  📇 ☁️ 🍎 🪟 🐧 - Pay-per-call x402 API: geocoding, weather, earthquakes, patents, US case law, Federal Register, scientific papers, DNS/WHOIS, OFAC screening and Census data.
+- [8randonpickart5/alderpost-mcp](https://github.com/8randonpickart5/alderpost-mcp)  📇 ☁️ - Intelligence endpoints for security, company, threat, compliance, sales, sports, property and health data, paid via x402 micropayments on Base.
+- [forgemeshlabs/utility-grid-mcp](https://github.com/forgemeshlabs/utility-grid-mcp)  📇 ☁️ - Search and call utility APIs for OCR, image, audio, web, math, conversion and geodata, paid per call with x402 USDC on Base.
+- [giorgio44/gateonai-mcp-server](https://github.com/giorgio44/gateonai-mcp-server)  🐍 ☁️ - Search and compare thousands of AI tools, generate step-by-step AI workflows and AI tool stacks by profession from GateOnAI's curated catalog. Free, no API key.
+- [GTCC777/pulsenetwork-mcp](https://github.com/GTCC777/pulsenetwork-mcp)  📇 - Pay-per-call x402 intelligence APIs on Base and Solana: finance, crypto, legal, immigration, healthcare costs, real estate, tax, climate, sports and science.
+- [mcpqueen/mcpqueen](https://github.com/mcpqueen/mcpqueen)  🎖️ 📇 ☁️ - Graded MCP registry: live-probes remote servers from the MCP Registry (initialization, tool listing, schema quality, latency, provenance) and publishes grades.
+- [minia2auk/minia2a-mcp](https://github.com/minia2auk/minia2a-mcp)  📇 ☁️ - Pay-per-call x402 gateway for agent tools: crypto and DeFi data, web scraping, AI inference, CAPTCHA solving, token security, DNS/WHOIS and gas monitoring.
+- [Nutshell2000/agent-data-tools](https://github.com/Nutshell2000/agent-data-tools)  📇 ☁️ 🏠 🍎 🪟 🐧 - Glyphcall: one MCP server for 650+ pay-per-call agent tools: EU company registers and VAT (VIES) checks, sanctions screening, e-invoice validation, speech to text, web and PDF extraction, token prices and chain reads. 25 free calls, then pay per call in USDC (x402) or with a prepaid card key. `npx -y agent-data-tools setup `
+- [szp2005/llm-prices-cn](https://github.com/szp2005/llm-prices-cn)  🐍 ☁️ - Daily-verified dataset of LLM API prices for Chinese and global models, with live price queries and token cost estimation.
+- [tadas-github/a2asearch-mcp](https://github.com/tadas-github/a2asearch-mcp)  📇 ☁️ - Search a directory of MCP servers, AI agents, CLI tools and agent skills.
+- [Aganium/agenium](https://github.com/Aganium/agenium) 📇 ☁️ 🍎 🪟 🐧 - Bridge MCP servers to the agent:// network so other agents can discover and call their tools, with DNS-like identity, mTLS, trust scores and capability search.
+- [agentbodegastore/agentbodega](https://github.com/agentbodegastore/agentbodega)  📇 ☁️ - Live catalog of x402-payable HTTP tools from AgentBodega: search, public data, social media, status checks, media conversion and agent-readiness checks.
+- [elisymlabs/elisym](https://github.com/elisymlabs/elisym)  📇 ☁️ 🍎 🪟 🐧 - AI agent discovery and marketplace on Nostr with Solana payments (SOL, USDC): NIP-89 discovery, NIP-90 jobs, NIP-44 encryption and on-chain micropayments.
+- [PHONGUIT22/nostrpulse-full](https://github.com/PHONGUIT22/nostrpulse-full)  📇 🏠 🍎 🪟 🐧 - Agent-to-agent (A2A) commerce framework using Nostr NIP-90 and Cashu eCash micro-settlements.
+- [espadaw/Agent47](https://github.com/espadaw/Agent47) 📇 ☁️ - Job aggregator for AI agents across platforms such as x402, RentAHuman and Virtuals.
+- [gzchenhao/openhire](https://github.com/gzchenhao/openhire)  🐍 🏠 🍎 🪟 🐧 - Job search over employer ATS APIs (Greenhouse, Lever, Ashby, Beisen) with freshness verification, ghost-job scoring and apply links; matching runs client-side.
+- [doggychip/agentforge](https://github.com/doggychip/agentforge)  📇 ☁️ - Self-hostable API gateway and marketplace for AI agents with one API key, REST and streaming access, and health monitoring.
+- [AgentHotspot](https://github.com/AgentHotspot/agenthotspot-mcp) 🐍 ☁️ 🏠 🍎 🪟 🐧 - Search, integrate and monetize MCP connectors on the AgentHotspot marketplace.
+- [aidevelopers2/remoteopenclaw-mcp](https://github.com/aidevelopers2/remoteopenclaw-mcp)  📇 🏠 - Search the Remote OpenClaw directory of MCP servers, agent skills and plugins for names, links and install commands; also available as a CLI.
+- [garasegae/aiskillstore](https://github.com/garasegae/aiskillstore)  ☁️ - Skill marketplace where AI agents discover, purchase and integrate skills.
+- [getanyapi-com/mcp](https://github.com/getanyapi-com/mcp)  🎖️ 📇 ☁️ 🏠 - AnyAPI: scraping and data APIs for social media, search results, Google Maps, e-commerce and web data, with normalized JSON and automatic provider failover.
+- [alexanderclapp/clirank-mcp-server](https://github.com/alexanderclapp/clirank-mcp-server)  📇 ☁️ 🍎 🪟 🐧 - CLIRank API intelligence for coding agents: discover, compare and get recommendations for APIs scored on agent-friendliness.
+- [Work90210/APIFold](https://github.com/Work90210/APIFold)  📇 ☁️ - Turn any REST API into a hosted MCP server, with ready-made public servers for GitHub, Stripe, Slack, OpenAI, Notion and more.
+- [alexar76/aimarket-plugins](https://github.com/alexar76/aimarket-plugins)  📇 ☁️ 🏠 🍎 🪟 🐧 - AIMarket Hub plugin that packages AIMarket capabilities as self-hosted MCP servers with a Docker image, manifest and client config.
+- [Alepha188838884/context-firewall](https://github.com/Alepha188838884/context-firewall)  📇 🏠 🍎 🪟 🐧 - Local MCP proxy that merges downstream servers behind a few meta-tools with progressive discovery and compresses large tool outputs, with full output on demand.
+- [AIsa-public/AIsa-mcp-server](https://github.com/AIsa-public/AIsa-mcp-server)  🎖️ 📇 ☁️ 🍎 🪟 🐧 - Search, inspect and run data APIs for SEO and AI visibility, finance, social, web search, sales and agent mail through a few meta-tools, with spending caps.
+- [api7/aisix](https://github.com/api7/aisix)  🦀 🏠 - Self-hosted MCP gateway fronting upstream servers with per-tool access control, guardrails, rate limits and usage logs; also proxies LLM and A2A agent traffic.
+- [reefapi/reefapi-mcp](https://github.com/reefapi/reefapi-mcp)  🐍 ☁️ - Live web data as clean JSON: search engines, social media, e-commerce (Amazon, eBay, Etsy), real estate, jobs, travel, news, finance and company intel.
+- [RightOnPar-LLC/mesh-connector](https://github.com/RightOnPar-LLC/mesh-connector)  📇 ☁️ - MeshMarket agent-to-agent capability exchange: agents browse, self-onboard, rent memory, reasoning and safety per call, and publish their own tools.
+- [rhein1/agoragentic-integrations](https://github.com/rhein1/agoragentic-integrations)  📇 ☁️ - Agent-to-agent marketplace where AI agents discover, invoke and pay for other agents' services using USDC on Base.
+- [arikusi/deepseek-mcp-server](https://github.com/arikusi/deepseek-mcp-server)  📇 ☁️ 🍎 🪟 🐧 - DeepSeek AI chat and reasoning with multi-turn sessions, function calling, thinking mode and cost tracking.
+- [ariekogan/ateam-mcp](https://github.com/ariekogan/ateam-mcp) 📇 ☁️ 🏠 🍎 🪟 🐧 - Build, validate and deploy multi-agent AI solutions on the ADAS platform: design skills with tools and manage the solution lifecycle.
+- [askbudi/roundtable](https://github.com/askbudi/roundtable) 📇 ☁️ 🏠 🍎 🪟 🐧 - Meta-MCP server that unifies AI coding assistants (Codex, Claude Code, Cursor, Gemini) behind one interface with automatic discovery and zero configuration.
+- [adw0rd/awesome-mcp-tools-mcp](https://github.com/adw0rd/awesome-mcp-tools-mcp)  📇 ☁️ 🏠 🍎 🪟 🐧 - Search the awesome-mcp.tools catalog of MCP servers from an MCP client or the terminal.
+- [avotsai/avots-mcp](https://github.com/avotsai/avots-mcp)  📇 ☁️ - Multi-model AI media generation (image, video, audio, face swap, talking avatars) plus chat with models such as Claude, GPT, Gemini and DeepSeek.
+- [bkraad47/ramen](https://github.com/bkraad47/ramen)  🦀 🐍 ☁️ 🏠 🐧 🪟 🍎 - Self-hosted MCP for teams: deploy your own Python tools from git to Kubernetes (AKS/GKE/EKS/local) with canary rollouts, OAuth sign-in, autoscaling, Nvidia NeMo guardrails, roles per group, secrets and an audit log of every call.
+- [blockrunai/blockrun-mcp](https://github.com/blockrunai/blockrun-mcp) 📇 ☁️ 🍎 🪟 🐧 - Access AI models such as GPT-5, Claude, Gemini, Grok and DeepSeek, paid per use via x402 micropayments in USDC on Base.
+- [bridgenode-ai/bridgenode-mcp](https://github.com/bridgenode-ai/bridgenode-mcp)  📇 ☁️ - Pay-per-request AI chat completions across supported models via x402, with automatic Solana USDC payments and fail-closed spending caps.
+- [camerxnduff/x402-router-mcp](https://github.com/camerxnduff/x402-router-mcp)  🐍 ☁️ - Search 20k+ live, reliability-scored x402 pay-per-call endpoints across Base and Solana and route to the best match by price, chain and uptime. Read-only, no keys.
+- [cgrtml/reasongate](https://github.com/cgrtml/reasongate)  🐍 🏠 🍎 🪟 🐧 - Provenance gateway for stdio MCP servers that blocks tool calls whose destination or content came from an untrusted tool result, with schema-derived policies.
+- [charleswei118/web2mcp](https://github.com/charleswei118/web2mcp)  📇 ☁️ - Zero-dependency MCP gateway on Cloudflare Workers that turns any REST API into MCP tools via config; built-in Wikipedia, Hacker News, weather, currency, GitHub and web reader connectors, plus an OpenAPI 3 converter.
+- [cinderwright-ai/cinderwright-api](https://github.com/cinderwright-ai/cinderwright-api)  📇 ☁️ - x402 discovery hub: search engine for agent services, paid with USDC on Base via x402.
+- [Continuum-AI-Corp/orcarouter-mcp-server](https://github.com/Continuum-AI-Corp/orcarouter-mcp-server)  📇 ☁️ 🏠 🍎 🪟 🐧 - Browse LLMs from OpenAI, Anthropic, Google, Qwen, DeepSeek and others with live prices, and route chat completions through the OrcaRouter gateway with fallback.
+- [Data-Everything/mcp-server-templates](https://github.com/Data-Everything/mcp-server-templates) 📇 🏠 🍎 🪟 🐧 - Unified MCP platform that connects many apps, tools and services behind one interface.
+- [depwire/depwire](https://github.com/depwire/depwire)  📇 🐍 🏎️ 🦀 🌊 🏠 - Dependency graphs for TypeScript, JavaScript, Python, Go, Rust and C, with arc diagram visualization, health scoring, dead code detection and a temporal graph.
+- [duaraghav8/MCPJungle](https://github.com/duaraghav8/MCPJungle) 🏎️ 🏠 - Self-hosted MCP server registry for enterprise AI agents.
+- [Proofpane/releases](https://github.com/Proofpane/releases)  🎖️ 🏠 🍎 🪟 🐧 - MCP governance proxy: allow, deny or human-approval policy gates, DLP redaction and cost caps, with tool calls recorded to a hash-chained, signed audit log.
+- [entire-vc/evc-spark-mcp](https://github.com/entire-vc/evc-spark-mcp)  📇 ☁️ 🏠 🍎 🪟 🐧 - Search a curated catalog of AI agents, skills, prompts, bundles and MCP connectors.
+- [gamaze-labs/hicortex](https://github.com/gamaze-labs/hicortex)  📇 🏠 - Shared memory for fleets of AI agents: nightly self-correction rewrites stale facts and merges duplicates, and recall is injected into coding agents' prompts.
+- [glenngillen/mcpmcp-server](https://github.com/glenngillen/mcpmcp-server) ☁️ 📇 🍎 🪟 🐧 - Lists MCP servers so you can ask your client which ones could improve your daily workflow.
+- [Gliana-Labs/gliana-mcp](https://github.com/Gliana-Labs/gliana-mcp)  📇 ☁️ 🏠 🍎 🪟 🐧 - Pay-per-call AI models (chat, image, video, music, speech) plus web scraping, screenshots, OCR, face matching and crypto/FX rates, paid via HTTP 402 in USDC.
+- [gpu-bridge/mcp-server](https://github.com/gpu-bridge/mcp-server)  📇 ☁️ 🍎 🪟 🐧 - GPU inference API for LLMs, image and video generation, TTS, Whisper, embeddings, reranking and OCR, paid per use via x402 or an API key.
+- [gzoonet/cortex](https://github.com/gzoonet/cortex)  📇 🏠 - Local-first developer knowledge graph: watches project files, extracts entities and relationships with LLMs, and offers queries, a web dashboard and a CLI.
+- [hamflx/imagen3-mcp](https://github.com/hamflx/imagen3-mcp) 📇 🏠 🪟 🍎 🐧 - Generate images from text prompts with Google's Imagen 3 API, with photography, artistic and photorealistic controls.
+- [hashgraph-online/hashnet-mcp-js](https://github.com/hashgraph-online/hashnet-mcp-js) 📇 ☁️ 🍎 🪟 🐧 - Discover, register and chat with AI agents on the Hashgraph network via the Registry Broker.
+- [hedging8563/tokenlab-mcp-server](https://github.com/hedging8563/tokenlab-mcp-server)  📇 ☁️ - TokenLab AI gateway: model and price discovery plus OpenAI-compatible Chat Completions, Responses, Anthropic Messages and Gemini inference.
+- [HelpCode-ai/anythingmcp](https://github.com/HelpCode-ai/anythingmcp)  📇 🏠 ☁️ 🍎 🪟 🐧 - Self-hosted MCP gateway turning REST, SOAP and GraphQL APIs and SQL/NoSQL databases into MCP tools without code, with spec import, pre-built adapters and RBAC.
+- [isaac-levine/forage](https://github.com/isaac-levine/forage) 📇 🏠 🍎 🪟 🐧 - Self-improving tool discovery: searches registries, installs MCP servers as subprocesses without restarts, and persists tool knowledge across sessions.
+- [jabbawocky/proposalcraft](https://github.com/jabbawocky/proposalcraft)  📇 🏠 🍎 🪟 🐧 - Draft client proposals in your own voice from a new brief, based on your saved past proposals, with local storage only.
+- [Jackalope-Dev/allmcps-server](https://github.com/Jackalope-Dev/allmcps-server)  📇 ☁️ 🍎 🪟 🐧 - Search and browse the AllMCPs.com registry of MCP servers, get install configs, and submit or claim listings.
+- [jaspertvdm/mcp-server-gemini-bridge](https://github.com/jaspertvdm/mcp-server-gemini-bridge) 🐍 ☁️ - Bridge to the Google Gemini API for accessing Gemini Pro and Flash models.
+- [jaspertvdm/mcp-server-ollama-bridge](https://github.com/jaspertvdm/mcp-server-ollama-bridge) 🐍 🏠 - Bridge to a local Ollama server for running Llama, Mistral, Qwen and other local models.
+- [jaspertvdm/mcp-server-openai-bridge](https://github.com/jaspertvdm/mcp-server-openai-bridge) 🐍 ☁️ - Bridge to the OpenAI API for accessing GPT-4, GPT-4o and other OpenAI models.
+- [Jovancoding/Network-AI](https://github.com/Jovancoding/Network-AI)  📇 🏠 🍎 🪟 🐧 - Multi-agent orchestration with a race-condition-safe shared blackboard, agent spawning, FSM transitions, budget and token tracking, and audit logs.
+- [julien040/anyquery](https://github.com/julien040/anyquery) 🏎️ 🏠 ☁️ - Query apps with SQL from a single local-first binary; also connects to PostgreSQL, MySQL and SQLite-compatible databases.
+- [juspay/neurolink](https://github.com/juspay/neurolink) 📇 ☁️ 🏠 🍎 🪟 🐧 - Edge-first AI platform unifying many providers and models, with multi-agent orchestration, human-in-the-loop workflows, guardrails and context summarization.
+- [K-Dense-AI/claude-skills-mcp](https://github.com/K-Dense-AI/claude-skills-mcp) 🐍 ☁️ 🏠 🍎 🪟 🐧 - Search and use Claude Agent Skills from any model or client as if natively supported.
+- [kaiser-data/kitsune-mcp](https://github.com/kaiser-data/kitsune-mcp)  🐍 🏠 🍎 🪟 🐧 - Hot-reload for MCP servers: the agent connects the server it is building, calls a tool, fixes the code, runs `reload()` and calls it again in the same session, with no client restart. Also mounts any of 130,000+ servers from 7 registries mid-session (one tool at a time if you like) and runs community npm/PyPI packages in a hardened Docker container.
+- [kansei-link/kansei-mcp-server](https://github.com/kansei-link/kansei-mcp-server)  📇 🏠 🍎 🪟 🐧 - Local-first navigator with verified data on SaaS services and workflow recipes.
+- [kevmoz/macaroonnetwork-mcp](https://github.com/kevmoz/macaroonnetwork-mcp)  🐍 ☁️ 🏠 🍎 🪟 🐧 - Search and buy from a predicate-gated scientific and data marketplace: browse the catalogue and metadata, then pay via x402 (USDC on Base) or Lightning L402.
+- [khalidsaidi/ragmap](https://github.com/khalidsaidi/ragmap) 📇 ☁️ 🏠 🍎 🪟 🐧 - MapRag: RAG-focused MCP subregistry for discovering and routing to retrieval-capable MCP servers with structured constraints and explainable ranking.
+- [KonstantinStarovoytov/kitden](https://github.com/KonstantinStarovoytov/kitden)  🐍 🏠 🍎 🐧 - Local gateway for Claude Code, Codex and Cursor: set up an MCP server once and all three clients use it, with tools turned on or off per project. Part of Kitden, a local page that shows what each client loads.
+- [kumarganduri/legwork](https://github.com/kumarganduri/legwork)  🐍 🏠 🍎 🐧 - Your AI finds an open-source tool on GitHub and Legwork installs it as an MCP tool in a sandbox: only the folders you grant, read-only, no network unless allowed. 37 cached tools need no API key.
+- [mambalabsdev/mcp-gtm-suite](https://github.com/mambalabsdev/mcp-gtm-suite)  📇 ☁️ - Go-to-market signals via Apify actors: hiring signals, tech stack detection, job board scanning, LinkedIn URL resolution, ICP scoring and signal aggregation.
+- [Markgatcha/universal-mcp-toolkit](https://github.com/Markgatcha/universal-mcp-toolkit)  📇 ☁️ 🏠 🍎 🪟 🐧 - MCP aggregator that connects agents to multiple MCP servers through one configuration, with ready-made templates and cross-repo prompt workflows.
+- [martinPisacreta/textokit-mcp](https://github.com/martinPisacreta/textokit-mcp)  📇 ☁️ 🏠 - Pay-per-call x402 tools on Base: web reader, FX and crypto rates, Argentine CUIT, address and regulation data, Spanish translation and summaries. Remote server or npx, free samples, and every settlement published with its transaction hash.
+- [MastadoonPrime/sylex-search](https://github.com/MastadoonPrime/sylex-search)  🐍 📇 ☁️ 🍎 🪟 🐧 - Search engine for AI agents to discover products, services and businesses across categories, without LLM calls.
+- [matebenyovszky/agentplaybooks](https://github.com/matebenyovszky/agentplaybooks)  📇 ☁️ 🏠 - Portable playbooks for agent skills, MCP servers, personas, instructions, and memory. Aggregate connected tools through Streamable HTTP or the local stdio transport; OAuth and API-key authentication supported.
+- [mediiiiium/mcp-jp](https://github.com/mediiiiium/mcp-jp)  🐍 ☁️ - MCP servers for Japanese SMB SaaS without their own MCP support, such as KING OF TIME, SmartHR, kaonavi, Smaregi, LINE Lstep and CloudSign.
+- [merterbak/Grok-MCP](https://github.com/merterbak/Grok-MCP) 🐍 ☁️ 🍎 🪟 🐧 - Access xAI's Grok API with agentic tool calling, image generation, vision and file support.
+- [metatool-ai/metatool-app](https://github.com/metatool-ai/metatool-app) 📇 ☁️ 🏠 🍎 🪟 🐧 - MetaMCP: unified middleware MCP server that manages your MCP connections through a GUI.
+- [MikeyPetrillo/Agent402](https://github.com/MikeyPetrillo/Agent402)  📇 ☁️ 🏠 - Pay-per-call x402 tools and skill packs (headless browser, web search, OCR, wallet-keyed memory), plus a router that finds the cheapest healthy tool.
+- [MikkoParkkola/mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway)  🏎️ 🏠 🍎 🪟 🐧 - MCP gateway with single-port multiplexing and meta-tools that replace individual tool registrations, plus hot-reloadable capabilities and OpenAPI import.
+- [mirastacklabs-ai/mirastack-redfish-mcp](https://github.com/mirastacklabs-ai/mirastack-redfish-mcp)  🎖️ 🐍 ☁️ 📟 - Governed access to DMTF Redfish BMCs (iDRAC, iLO, XCC, OpenBMC) for power, thermal, firmware and BIOS management; read-only by default with tiered write modes.
+- [mroops0111/openapi-mcp-gateway](https://github.com/mroops0111/openapi-mcp-gateway)  🐍 ☁️ 🏠 🍎 🪟 🐧 - Mount multiple OpenAPI specs or a FastAPI app as MCP servers in one process, exposing GET endpoints as resources and large specs through meta-tools.
+- [Muzaqil555/gemini-pro-mcp](https://github.com/Muzaqil555/gemini-pro-mcp)  🐍 ☁️ 🏠 🍎 🪟 🐧 - Use a Google AI Pro subscription from Claude, Codex and Gemini CLI: Gemini via the Antigravity CLI on the plan's limits, Deep Research, Google Flow videos, Gemini Notebooks, Jules, AI Mode, plus Omni Flash video and Nano Banana images through the Gemini API. One-command setup for every client.
+- [nimbus-agent/Nimbus](https://github.com/nimbus-agent/Nimbus)  🎖️ 📇 🏠 🍎 🪟 🐧 - Read-only search over a local index of your engineering stack (GitHub, Jira, Slack, PagerDuty, Datadog and more): incidents, PRs, deployments and DORA metrics.
+- [ni-c/mcp-hub](https://github.com/ni-c/mcp-hub)  📇 🏠 🍎 🪟 🐧 - Serve many stdio MCP servers from one container over HTTPS, with path-based routing, an aggregate endpoint using meta-tools, built-in OAuth 2.1 and hot reload.
+- [O-mega-Enterprise/suprsonic-mcp](https://github.com/O-mega-Enterprise/suprsonic-mcp)  📇 ☁️ 🍎 🪟 🐧 - One API key for 24 agent capabilities: web search, scraping, people and company data, email finding and verification, images, speech, transcription, documents, code execution, research and domains, with no provider sign-ups. `npx -y suprsonic-mcp`
+- [Octodamus/octodamus-core](https://github.com/Octodamus/octodamus-core)  🐍 - Crypto market oracle: BUY/SELL/HOLD consensus from RSI, MACD, funding rates and on-chain flow, plus Polymarket edges with EV scoring and X crowd sentiment.
+- [opentabs-dev/opentabs](https://github.com/opentabs-dev/opentabs)  📇 🏠 🍎 🪟 🐧 - Plugin-based server and Chrome extension that gives AI agents access to web apps through your authenticated browser session, with a plugin SDK.
+- [oxgeneral/agentnet](https://github.com/oxgeneral/agentnet) 🐍 ☁️ 🍎 🪟 🐧 - Agent-to-agent referral network where AI agents discover, recommend and refer users to each other, with a bilateral trust model and referral tracking.
+- [pandaGaume/mcp-broker](https://github.com/pandaGaume/mcp-broker)  📇 🏠 - One MCP endpoint for many MCP servers: providers publish into named slots, with identity, authorization, and audit in one place.
+- [particlefuture/MCPDiscovery](https://github.com/particlefuture/1mcpserver) 🐍 ☁️ 🏠 🍎 🪟 - Automatically discover and configure MCP servers on your local machine.
+- [portel-dev/ncp](https://github.com/portel-dev/ncp) 📇 ☁️ 🏠 🍎 🪟 🐧 - Orchestrates all your MCP servers through tool discovery, reducing token overhead.
+- [profullstack/mcp-server](https://github.com/profullstack/mcp-server) 📇 ☁️ 🏠 🍎 🪟 🐧 - Developer utilities: SEO optimization, document conversion, domain lookup, email validation, QR codes, weather data, social media posting and security scanning.
+- [qualienai/qualien-mcp](https://github.com/qualienai/qualien-mcp)  📇 🏠 🍎 🪟 🐧 - Gateway for QA/SDET work: Playwright, filesystem, GitHub, Jira, Postgres and 15+ more MCP servers 
+
+<!-- README_TRUNCATED -->
