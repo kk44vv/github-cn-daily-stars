@@ -194,6 +194,7 @@
   }
   .tag.plain { border-color: transparent; background: transparent; color: var(--faint); padding-left: 0; padding-right: 0; }
   .tag.cn { color: var(--green); border-color: #cfe9dd; background: var(--green-soft); }
+  .tag.warn { color: var(--warm); border-color: #f3ddb4; background: var(--warm-soft); }
   .tag.new { color: var(--warm); border-color: #f3ddb4; background: var(--warm-soft); font-weight: 600; }
   /* 右下角箭头：悬停浮现，避免每张卡都重复一行“详情” */
   .card::after {
@@ -528,6 +529,32 @@ window.addEventListener('DOMContentLoaded', function () {
   const fullNum = n => num(n).toLocaleString('en-US');
   const esc = s => String(s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };
+  // 中文判定来源标签：S/A/B/readme_zh_file（兼容旧值 description/readme）
+  function cnSourceLabel(src) {
+    switch (src) {
+      case 'S': return '含中文文档';
+      case 'A': case 'description': return '描述含中文';
+      case 'B': case 'readme': return 'README 含中文片段';
+      case 'readme_zh_file': return '中文 README';
+      default: return '';
+    }
+  }
+  function cnTags(r) {
+    if (!r) return '';
+    let out = '';
+    const label = cnSourceLabel(r.chinese_source);
+    if (label) out += `<span class="tag cn" title="中文判定来源：${esc(r.chinese_source)}">${esc(label)}</span>`;
+    if (r.readme_lang === 'en') out += '<span class="tag warn" title="未探测到中文 README，正文为默认英文">中文版未找到</span>';
+    return out;
+  }
+  // 旧缓存记录没有 readme_lang 时，按正文实际语言兜底判断（与后端 C 级阈值一致）
+  function readmeIsEnglish(text) {
+    const t = String(text || '').replace(/```[\s\S]*?```/g, ' ').slice(0, 20000);
+    const han = (t.match(/[\u4e00-\u9fff\u3400-\u4dbf]/g) || []).length;
+    const latin = (t.match(/[A-Za-z]/g) || []).length;
+    const total = han + latin;
+    return total > 0 && han / total < 0.15;
+  }
   function syncURL(params) {
     const u = new URL(location.href);
     Object.entries(params).forEach(([k, v]) => { if (v) u.searchParams.set(k, v); else u.searchParams.delete(k); });
@@ -654,7 +681,7 @@ window.addEventListener('DOMContentLoaded', function () {
           <span class="stars">★ ${fmtStars(r.stars)}</span>
           ${num(r.forks) ? `<span class="fork">Fork ${fmtStars(r.forks)}</span>` : ''}
           ${r.language ? `<span class="tag">${esc(r.language)}</span>` : ''}
-          ${r.chinese_source === 'readme' ? '<span class="tag cn">README 中文</span>' : ''}
+          ${cnTags(r)}
           ${num(r.days) > 1 ? `<span class="tag">上榜 ${num(r.days)} 天</span>` : ''}
           ${isNew ? '<span class="tag new">新</span>' : ''}
           ${created ? `<span class="tag plain" title="创建于 ${esc(created.slice(0, 10))}">${esc(created.slice(0, 7))}</span>` : ''}
@@ -758,7 +785,7 @@ window.addEventListener('DOMContentLoaded', function () {
           <span class="stars">★ ${fmtStars(r.stars)}</span>
           ${num(r.forks) ? `<span class="fork">Fork ${fmtStars(r.forks)}</span>` : ''}
           ${r.language ? `<span class="tag">${esc(r.language)}</span>` : ''}
-          ${r.chinese_source === 'readme' ? '<span class="tag cn">README 中文</span>' : ''}
+          ${cnTags(r)}
           ${r.is_new ? '<span class="tag new">新上榜</span>' : ''}
         </div>
       </div>`).join('');
@@ -1042,6 +1069,10 @@ window.addEventListener('DOMContentLoaded', function () {
       .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
       .then(text => {
         let note = '';
+        const bodyEn = info.readme_lang === 'en' || (!info.readme_lang && readmeIsEnglish(text));
+        if (bodyEn) {
+          note += `<div class="readme-note">中文版未找到，以下为默认（英文）README。可到 <a href="${esc(url)}" target="_blank" rel="noopener">GitHub</a> 查看该项目是否另有中文文档。</div>`;
+        }
         if (text.includes('<!-- README_TRUNCATED -->')) {
           text = text.replace('<!-- README_TRUNCATED -->', '');
           note = `<div class="readme-note">README 较长，仅展示前 30000 字符。完整内容请到 <a href="${esc(url)}" target="_blank" rel="noopener">GitHub</a> 查看。</div>`;
@@ -1075,7 +1106,9 @@ window.addEventListener('DOMContentLoaded', function () {
     if (num(info.daily_stars)) kv('24h 新增', `<span class="up">+${fullNum(info.daily_stars)}</span>`);
     if (info.language) kv('语言', esc(info.language));
     if (info.created_at) kv('创建于', esc(info.created_at.slice(0, 10)));
-    if (info.chinese_source) kv('中文来源', info.chinese_source === 'readme' ? 'README' : '描述');
+    const srcLabel = cnSourceLabel(info.chinese_source);
+    if (srcLabel) kv('中文来源', esc(srcLabel));
+    if (info.readme_lang === 'en') kv('正文', '中文版未找到（默认英文）');
     document.getElementById('d-stats').innerHTML = items.join('');
     document.getElementById('d-github').href = info.url || ('https://github.com/' + name);
     updateNav();

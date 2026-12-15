@@ -6,7 +6,10 @@ GitHub 中文项目「总收藏量」排名（Top 100），每周更新一次。
 策略：
   1. 按星数区间分片完整覆盖 >= 10000 星的项目（GitHub 搜索单次上限 1000 条，
      因此每片控制在 1000 以内并翻页取全）；另外按 13 种语言各抓前 100 作补充
-  2. 中文判定复用 fetch.py 的逻辑（描述 >= 3 个汉字 / README >= 8 个汉字）
+  2. 中文判定与 fetch.py 共用同一入口 chinese_detector.detect_chinese_signal
+     （经 readme_store.inspect_repo 调用），本文件不再维护汉字阈值；
+     缓存字段语义一致：chinese_source=S/A/B/readme_zh_file，readme_check_status=
+     positive/negative/retry_pending，负缓存带 checked_at + retry_after（30 天 TTL）
   3. 只读复用 data/repos.json 里 fetch.py 的中文判定缓存，本任务自己的判定结果
      单独存 data/ranking_cache.json（各写各的文件，并发时不会互相覆盖）
   4. 按总 star 降序取前 100，产出 data/ranking.js
@@ -32,7 +35,15 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from readme_store import save_readmes
+from readme_store import save_readmes, inspect_repo
+from chinese_detector import (
+    CACHE_VERSION,
+    cache_decision,
+    has_continuous_zh,
+    migrate_records,
+    normalize_source,
+    update_check_record,
+)
 
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = Path(os.environ.get("OUTPUT_DIR", str(BASE_DIR / "data")))
@@ -77,8 +88,6 @@ STAR_SHARDS = [
     "stars:17500..20000", "stars:15000..17500", "stars:12500..15000",
     "stars:11250..12500", "stars:10000..11250",
 ]
-CJK_RE = __import__("re").compile(r"[\u4e00-\u9fff\u3400-\u4dbf]")
-
 TOKEN = (os.environ.get("GH_PAT") or os.environ.get("GITHUB_TOKEN") or "").strip()
 if not TOKEN:
     for _name in ("github_token.txt", "token.txt"):
@@ -94,10 +103,6 @@ if not TOKEN:
 
 def log(msg):
     print(f"[rank {datetime.now(CST).strftime('%H:%M:%S')}] {msg}", file=sys.stderr, flush=True)
-
-
-def text_has_chinese(text, min_count=3):
-    return len(CJK_RE.findall(text or "")) >= min_count
 
 
 def num_stars(x):
@@ -201,16 +206,6 @@ def collect_candidates():
     return results
 
 
-def readme_has_chinese(full_name):
-    text, _ = api_get(
-        f"https://api.github.com/repos/{full_name}/readme",
-        accept="application/vnd.github.raw",
-    )
-    if not isinstance(text, str):
-        return (full_name, False)
-    return (full_name, text_has_chinese(text[:12000], min_count=8))
-
-
 def load_json(path, default):
     if path.exists():
         try:
@@ -220,10 +215,11 @@ def load_json(path, default):
     return default
 
 
-# 写入 ranking_cache.json 时只保留判定结果本身（谁缓存过、判定来源、是否已查），
+# 写入 ranking_cache.json 时只保留判定结果本身（来源等级、检测状态、时间戳、正文语言），
 # 不复制 stars / description 等展示字段：一是避免与 repos.json 各存一份互相过期，
 # 二是让周榜缓存文件保持很小（几百条判定仅几十 KB，每天 daily 任务都要读它）
-CACHE_FIELDS = ("name", "chinese_source", "readme_checked")
+CACHE_FIELDS = ("name", "chinese_source", "readme_check_status", "checked_at",
+                "retry_after", "readme_lang")
 
 
 def simplify(item, source):
@@ -283,14 +279,20 @@ def main():
         own_cache = {}
         own_state["repos"] = own_cache
 
+    # ranking_cache 自己的字段也迁到 v3（旧负缓存失效重查，旧正缓存来源归一为 A/B）
+    if own_state.get("readme_cache_version") != CACHE_VERSION:
+        pos_n, neg_n = migrate_records(own_cache)
+        own_state["readme_cache_version"] = CACHE_VERSION
+        log(f"ranking 缓存迁移到 v{CACHE_VERSION}：正缓存归一 {pos_n} 条，旧负缓存清除重查 {neg_n} 条")
+
     cache = {}
     daily = state.get("repos") if isinstance(state.get("repos"), dict) else {}
-    # 旧版 repos.json 若尚未完成误标记清理（版本 != 2），其中「已查非中文」不可信，跳过负缓存
-    trusted_daily = state.get("readme_cache_version") == 2
+    # 日榜 repos.json 若还是旧版本（!= 3），其中「无 chinese_source 的负缓存」不可信，直接忽略重查
+    trusted_daily = state.get("readme_cache_version") == CACHE_VERSION
     for name, rec in daily.items():
         if not isinstance(rec, dict):
             continue
-        if not trusted_daily and rec.get("readme_checked") and not rec.get("chinese_source"):
+        if not trusted_daily and not normalize_source(rec.get("chinese_source")):
             continue
         cache[name] = dict(rec)
     for name, rec in own_cache.items():
@@ -298,53 +300,77 @@ def main():
             cache.setdefault(name, {}).update(rec)
     touched = set()
 
-    found = []
-    need_readme = []
+    now_dt = datetime.now(CST)
+    det_stats = {"S": 0, "A": 0, "B": 0, "C_primary": 0,
+                 "negative": 0, "retry_pending": 0, "ja_ko": 0, "degraded": 0}
+    found = []          # (item, source)
+    need_detect = []
     for item in candidates:
         name = item.get("full_name")
         if not name:
             continue
-        desc = item.get("description") or ""
+        # description 每轮免费新数据：A 级命中直接入选，不被旧负缓存阻挡
+        if has_continuous_zh(item.get("description") or ""):
+            found.append((item, "A"))
+            det_stats["A"] += 1
+            continue
         cached = cache.get(name)
-        if text_has_chinese(desc):
-            found.append((item, "description"))
-        elif cached and cached.get("chinese_source"):
-            found.append((item, cached["chinese_source"]))
-        elif cached and cached.get("readme_checked"):
-            continue  # 已查过且非中文
+        kind, src = cache_decision(cached, now_dt)
+        if kind == "positive":
+            found.append((item, src))
+        elif kind == "negative":
+            continue                       # 负缓存仍在 TTL 内
         else:
-            need_readme.append(item)
+            need_detect.append(item)
 
-    log(f"description 命中 {len(found)} 个；待查 README {len(need_readme)} 个")
+    log(f"缓存命中中文 {len(found)} 个；待检测 {len(need_detect)} 个")
 
-    # README 检测：只查高星项目、限量、低并发，避免触发代理限流
-    # description 通常已命中大部分高星中文项目，这里只做少量补充
-    need_readme.sort(key=lambda r: r.get("stargazers_count", 0), reverse=True)
-    to_check = need_readme[:60]
-    checked = set()
+    # 待检测名额：优先缺失 / retry_pending / 负缓存过期（cache_decision=priority），
+    # 按星数降序取前 60（只查高星项目，控制 API 用量）
+    need_detect.sort(key=lambda r: -(r.get("stargazers_count") or 0))
+    to_check = need_detect[:60]
+    log(f"待检测 README {len(need_detect)} 个，本轮检测 {len(to_check)} 个")
+
+    def _inspect(item):
+        name = item.get("full_name")
+        detail = inspect_repo(name, item.get("description") or "", TOKEN,
+                              item.get("default_branch") or "")
+        return (name, detail, item)
+
     if to_check:
         with ThreadPoolExecutor(max_workers=3) as pool:
-            futures = [pool.submit(readme_has_chinese, i["full_name"]) for i in to_check]
+            futures = [pool.submit(_inspect, it) for it in to_check]
             for future in as_completed(futures):
                 try:
-                    name, is_cn = future.result()
-                except Exception:
+                    name, detail, item = future.result()
+                except Exception as e:
+                    log(f"中文检测异常（不写负缓存，留待下次）: {e}")
                     continue
-                checked.add(name)
-                if is_cn:
-                    item = next((i for i in to_check if i.get("full_name") == name), None)
-                    if item:
-                        found.append((item, "readme"))
-        log(f"README 检测完成：{len(checked)}/{len(to_check)} 成功")
-
-    # 更新缓存（把查过但非中文的也记下来，下周不重复查）
-    for item in to_check:
-        name = item.get("full_name")
-        if name in checked and not any(f[0].get("full_name") == name for f in found):
-            rec = cache.setdefault(name, {})
-            rec.setdefault("name", name)
-            rec["readme_checked"] = True
-            touched.add(name)
+                res = detail["result"]
+                source = detail["source"]
+                rec = cache.setdefault(name, {})
+                rec["name"] = name
+                touched.add(name)
+                status = res.get("status")
+                if status == "positive":
+                    update_check_record(rec, "positive", source, now_dt)
+                    found.append((item, source))
+                    lvl = res.get("signal_level") or source
+                    if lvl in ("S", "A", "B"):
+                        det_stats[lvl] += 1
+                elif status == "negative":
+                    update_check_record(rec, "negative", None, now_dt)
+                    det_stats["negative"] += 1
+                else:
+                    update_check_record(rec, "retry_pending", None, now_dt)
+                    det_stats["retry_pending"] += 1
+                if res.get("is_zh_primary"):
+                    det_stats["C_primary"] += 1
+                if res.get("language_guess") in ("ja", "ko"):
+                    det_stats["ja_ko"] += 1
+                if res.get("degraded"):
+                    det_stats["degraded"] += 1
+        log(f"README 检测完成：{len(touched)}/{len(to_check)} 成功")
 
     # 按总 star 降序取前 N
     ranked = []
@@ -356,8 +382,14 @@ def main():
         seen_names.add(name)
         rec = simplify(item, source)
         cached = cache.setdefault(name, {})
+        prev_lang = cached.get("readme_lang")
         cached.update(rec)
-        cached["readme_checked"] = True
+        cached["chinese_source"] = source
+        if cached.get("readme_check_status") != "positive":
+            update_check_record(cached, "positive", source, now_dt)
+        if prev_lang:
+            rec["readme_lang"] = prev_lang
+            cached["readme_lang"] = prev_lang
         touched.add(name)
         ranked.append(rec)
 
@@ -376,8 +408,20 @@ def main():
         history[r["name"]] = rec[-60:]
     RANK_HISTORY.write_text(json.dumps(history, ensure_ascii=False), encoding="utf-8")
 
-    # 缓存 Top100 的 README（已缓存的自动跳过）
-    save_readmes([r["name"] for r in top], DATA_DIR, TOKEN)
+    # 缓存 Top100 的 README（已缓存的自动跳过）；回写正文语言标记（zh/en）供前端标注
+    readme_stats = save_readmes([r["name"] for r in top], DATA_DIR, TOKEN)
+    langs = readme_stats.get("langs") or {}
+    for r in top:
+        lang = langs.get(r["name"])
+        if not lang:
+            cached_rec = cache.get(r["name"]) or {}
+            lang = cached_rec.get("readme_lang")
+        if lang:
+            r["readme_lang"] = lang
+            rec = cache.get(r["name"])
+            if rec is not None:
+                rec["readme_lang"] = lang
+                touched.add(r["name"])
 
     # 上周排名对比（用于「新上榜」标记）
     prev = load_json(RANK_JSON, {})
@@ -406,6 +450,9 @@ def main():
     own_state["updated_at"] = now_str
     RANK_CACHE_FILE.write_text(json.dumps(own_state, ensure_ascii=False, indent=2), encoding="utf-8")
 
+    log("中文判定统计: S=%d A=%d B=%d C_primary=%d negative=%d retry_pending=%d ja_ko=%d degraded=%d" % (
+        det_stats["S"], det_stats["A"], det_stats["B"], det_stats["C_primary"],
+        det_stats["negative"], det_stats["retry_pending"], det_stats["ja_ko"], det_stats["degraded"]))
     log(f"完成：候选 {len(candidates)} → 中文 {len(ranked)} → 取前 {len(top)}")
     print(json.dumps({
         "updated_at": now_str,
