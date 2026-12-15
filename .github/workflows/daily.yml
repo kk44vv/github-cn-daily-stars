@@ -9,7 +9,8 @@ on:
 permissions:
   contents: write
 
-# daily 与 weekly 都写 docs/ 数据，必须串行，避免 push 时非快进被拒
+# daily 与 weekly 都写 docs/ 数据，尽量串行；但 GitHub 定时任务延迟释放时该组不一定能拦住，
+# 真正的兜底在「提交结果」步骤里的重试：冲突就基于最新 main 重新生成。
 concurrency:
   group: github-data-update
   cancel-in-progress: false
@@ -36,16 +37,37 @@ jobs:
           cp index.html docs/index.html
 
       - name: 提交结果
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          OUTPUT_DIR: ${{ github.workspace }}/docs
+          DAILY_STAR_THRESHOLD: '100'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if ! git diff --staged --quiet; then
-            git commit -m "每日数据更新 $(date +%Y-%m-%d)"
-            # 兜底：若运行期间远端被其他任务推进，先 rebase 再 push
-            git fetch origin main
-            git rebase origin/main
-            git push
-          else
-            echo "无数据变化，跳过提交"
-          fi
+          try_commit() {
+            git add -A
+            if git diff --staged --quiet; then
+              echo "无数据变化，跳过提交"
+              return 0
+            fi
+            git commit -m "每日数据更新 $(date +%Y-%m-%d)" || return 1
+            git fetch origin main || return 1
+            if git rebase origin/main && git push; then
+              return 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            return 1
+          }
+          # 与 weekly 同时起跑时，docs/repos.json 等文件会被两边同时改写，
+          # rebase 必然冲突；此时放弃本次生成结果，重置到最新 main 重新抓取再提交。
+          for i in 1 2 3; do
+            if try_commit; then
+              exit 0
+            fi
+            echo "::warning::第 $i 次提交与远端冲突，重置到最新 main 后重新生成数据"
+            git reset --hard origin/main
+            python fetch.py
+            cp index.html docs/index.html
+          done
+          echo "::error::连续 3 次提交均与远端冲突，放弃"
+          exit 1

@@ -275,24 +275,38 @@ def main() -> None:
 
     # 日增计算主路径：快照差值，覆盖全部候选项目，无分页截断
     daily_map = {}
-    prev_snap = load_json(SNAPSHOT_DIR / f"{yesterday}.json", {})
-    prev_stars = prev_snap.get("stars", {}) if isinstance(prev_snap, dict) else {}
+    prev_stars = {}
+    span_days = 1
+    # 优先取昨日快照；若昨日缺失（例如前一天任务失败未提交），
+    # 回溯最近一份历史快照，并按间隔天数折算成日均，避免整轮退化成 events 补漏。
+    for back in range(1, 15):
+        base_day = (datetime.now(CST) - timedelta(days=back)).strftime("%Y-%m-%d")
+        snap = load_json(SNAPSHOT_DIR / f"{base_day}.json", {})
+        if isinstance(snap, dict) and snap.get("stars"):
+            prev_stars = snap["stars"]
+            span_days = back
+            break
 
-    # 固定用「昨天 00:30 北京时间」为统计起点，与每天 00:30 的定时对齐。
+    # 固定用「基期 00:30 北京时间」为统计起点，与每天 00:30 的定时对齐。
     # 不能沿用快照的 captured_at：改时间后的过渡期快照可能是晚上抓的，
     # 会导致窗口只有几小时、差值几乎全为 0。
-    since_utc = (datetime.now(CST) - timedelta(days=1)) \
+    since_utc = (datetime.now(CST) - timedelta(days=span_days)) \
         .replace(hour=0, minute=30, second=0, microsecond=0).astimezone(timezone.utc)
 
     if prev_stars:
         for name, stars in today_snap.items():
             if name in prev_stars:
-                daily_map[name] = max(0, stars - prev_stars[name])
-        log(f"快照差值算日增（起点 00:30），覆盖 {len(daily_map)} 个项目（无分页上限）")
-        method = "24h 快照差值 + events 补漏"
+                diff = max(0, stars - prev_stars[name])
+                daily_map[name] = int(round(diff / span_days)) if span_days > 1 else diff
+        if span_days > 1:
+            log(f"近 {span_days} 天无快照，改以 {base_day} 为基线并按日均折算；覆盖 {len(daily_map)} 个项目")
+            method = f"{span_days} 日快照差值（日均）+ events 补漏"
+        else:
+            log(f"快照差值算日增（起点 00:30），覆盖 {len(daily_map)} 个项目（无分页上限）")
+            method = "24h 快照差值 + events 补漏"
     else:
         method = "events 补漏（首次运行）"
-        log("无昨日快照，改用 events 统计（截断项目会被丢弃，次日快照补上）")
+        log("无历史快照，改用 events 统计（截断项目会被丢弃，次日快照补上）")
 
     # 补漏路径：昨日快照里不存在的项目（新上榜项目），用 events 统计
     missing = [i for i in candidates
