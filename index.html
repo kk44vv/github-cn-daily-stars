@@ -400,8 +400,6 @@
     .seed { order: 4; margin-left: auto; width: auto; font-size: 10.5px; }
     .card { padding: 14px 15px 12px; }
     .card::after { opacity: .4; }
-    #chart-host { overflow-x: auto; }
-    #chart-host svg { min-width: 520px; }
     .chart-note { margin-left: 0; width: 100%; }
     .detail { border-radius: 16px; }
     .detail-head, .detail-body { padding-left: 16px; padding-right: 16px; }
@@ -779,6 +777,7 @@ window.addEventListener('DOMContentLoaded', function () {
   let currentMetric = 'daily';
   let rangeDays = 0;         // 0 = 全部
   let chartSeq = 0;          // 防止慢返回覆盖新内容
+  let lastChartW = 0;        // 上次画图时的容器宽度，用于 resize 后按需重画
 
   function getHistory(name, metric) {
     const repos = (window.GH_CN_REPOS && window.GH_CN_REPOS.repos) || [];
@@ -830,7 +829,14 @@ window.addEventListener('DOMContentLoaded', function () {
         <span style="font-size:12px">每日曲线在每天抓取后累积，总收藏曲线每周一更新</span></div>`;
       return;
     }
-    const W = 900, H = 300, pad = { l: 54, r: 26, t: 30, b: 32 };
+    // 画布宽度跟随容器：viewBox 与显示像素 1:1（不再固定 900 宽被整体缩小），
+    // 轴标签按真实字号渲染，手机上也能看清；窄屏改用更高的 236 比例保证纵向可读性
+    const hostW = Math.round(chartHost.clientWidth || 0);
+    lastChartW = hostW;
+    const narrow = hostW > 0 && hostW < 560;
+    const W = hostW > 0 ? Math.max(200, Math.min(1100, hostW)) : 900;
+    const H = narrow ? 236 : Math.round(W * 300 / 900);
+    const pad = narrow ? { l: 50, r: 16, t: 28, b: 30 } : { l: 54, r: 26, t: 30, b: 32 };
     const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
     const baseY = pad.t + ih;
     const vals = rows.map(r => num(r.v));
@@ -862,8 +868,8 @@ window.addEventListener('DOMContentLoaded', function () {
       grid += `<line class="${g === ticks ? 'chart-base' : 'chart-grid'}" x1="${pad.l}" y1="${gy.toFixed(1)}" x2="${W - pad.r}" y2="${gy.toFixed(1)}"/>`;
       grid += `<text class="chart-axis" x="${pad.l - 10}" y="${(gy + 3.5).toFixed(1)}" text-anchor="end">${fmtStars(Math.max(0, Math.round(gv)))}</text>`;
     }
-    // 等距取样，并避免最后一个标签与前一个挤在一起
-    const maxLabels = 7;
+    // 等距取样，并避免最后一个标签与前一个挤在一起（窄屏画布短，最多 4 个）
+    const maxLabels = narrow ? 4 : 7;
     const step = Math.max(1, Math.ceil(rows.length / maxLabels));
     const labelIdx = [];
     for (let i = 0; i < rows.length; i += step) labelIdx.push(i);
@@ -1106,6 +1112,17 @@ window.addEventListener('DOMContentLoaded', function () {
     if (currentIdx >= 0 && currentIdx < currentNames.length - 1) openDetail(currentNames[currentIdx + 1], true, true);
   });
   overlay.addEventListener('click', ev => { if (ev.target === overlay) closeDetail(); });
+  // 窗口尺寸变化（手机横竖屏 / 桌面缩放）后按新宽度重画曲线，避免窄屏布局被拉伸或反向留白
+  let chartResizeTimer = 0;
+  window.addEventListener('resize', () => {
+    clearTimeout(chartResizeTimer);
+    chartResizeTimer = setTimeout(() => {
+      if (!currentName || overlay.style.display === 'none') return;
+      const w = chartHost.clientWidth || 0;
+      if (Math.abs(w - lastChartW) < 24) return;
+      renderChart(currentName, currentMetric);
+    }, 180);
+  });
   document.addEventListener('keydown', ev => {
     if (overlay.style.display === 'none') return;
     if (ev.key === 'Escape') { closeDetail(); return; }
