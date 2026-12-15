@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-15 19:36:23",
+  "updated_at": "2026-12-15 19:44:29",
   "top_n": 100,
-  "candidates": 6038,
-  "chinese_found": 691,
+  "candidates": 6037,
+  "chinese_found": 696,
   "repos": [
     {
       "name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 500040,
-      "forks": 119983,
+      "stars": 500045,
+      "forks": 119980,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -48,7 +48,7 @@
       "name": "donnemartin/system-design-primer",
       "url": "https://github.com/donnemartin/system-design-primer",
       "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
-      "stars": 380417,
+      "stars": 380419,
       "forks": 59537,
       "language": "Python",
       "topics": [
@@ -68,8 +68,8 @@
       "name": "jwasham/coding-interview-university",
       "url": "https://github.com/jwasham/coding-interview-university",
       "description": "A complete computer science study plan to become a software engineer.",
-      "stars": 365750,
-      "forks": 85223,
+      "stars": 365751,
+      "forks": 85222,
       "language": "",
       "topics": [
         "algorithm",
@@ -88,7 +88,7 @@
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 323130,
+      "stars": 323135,
       "forks": 47275,
       "language": "JavaScript",
       "topics": [
@@ -109,7 +109,7 @@
       "url": "https://github.com/anomalyco/opencode",
       "description": "The open source coding agent.",
       "stars": 233204,
-      "forks": 32010,
+      "forks": 32009,
       "language": "Rust",
       "topics": [],
       "chinese_source": "readme",
@@ -142,7 +142,7 @@
       "name": "521xueweihan/HelloGitHub",
       "url": "https://github.com/521xueweihan/HelloGitHub",
       "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-      "stars": 195342,
+      "stars": 195345,
       "forks": 13530,
       "language": "Python",
       "topics": [
@@ -215,8 +215,8 @@
       "name": "clash-verge-rev/clash-verge-rev",
       "url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "stars": 164669,
-      "forks": 11802,
+      "stars": 164670,
+      "forks": 11801,
       "language": "TypeScript",
       "topics": [
         "clash",
@@ -235,8 +235,8 @@
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 163952,
-      "forks": 17217,
+      "stars": 163958,
+      "forks": 17218,
       "language": "Python",
       "topics": [
         "ai-skills",
@@ -255,7 +255,7 @@
       "name": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 163097,
+      "stars": 163099,
       "forks": 25832,
       "language": "Python",
       "topics": [
@@ -315,8 +315,8 @@
       "name": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 161168,
-      "forks": 15562,
+      "stars": 161174,
+      "forks": 15563,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -375,7 +375,7 @@
       "name": "harry0703/MoneyPrinterTurbo",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stars": 149247,
+      "stars": 149248,
       "forks": 24094,
       "language": "Python",
       "topics": [
@@ -435,8 +435,8 @@
       "name": "debpalash/VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "stars": 128222,
-      "forks": 14425,
+      "stars": 128225,
+      "forks": 14426,
       "language": "Python",
       "topics": [
         "ai",
@@ -475,7 +475,7 @@
       "name": "2dust/v2rayN",
       "url": "https://github.com/2dust/v2rayN",
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
-      "stars": 122862,
+      "stars": 122863,
       "forks": 16510,
       "language": "C#",
       "topics": [
@@ -515,7 +515,7 @@
       "name": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "stars": 120474,
+      "stars": 120477,
       "forks": 10931,
       "language": "Python",
       "topics": [
@@ -555,7 +555,7 @@
       "name": "nexu-io/open-design",
       "url": "https://github.com/nexu-io/open-design",
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-      "stars": 112310,
+      "stars": 112312,
       "forks": 12611,
       "language": "TypeScript",
       "topics": [
@@ -575,7 +575,7 @@
       "name": "ruanyf/weekly",
       "url": "https://github.com/ruanyf/weekly",
       "description": "科技爱好者周刊，每周五发布",
-      "stars": 110088,
+      "stars": 110090,
       "forks": 4619,
       "language": "",
       "topics": [],
@@ -589,7 +589,7 @@
       "name": "D4Vinci/Scrapling",
       "url": "https://github.com/D4Vinci/Scrapling",
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-      "stars": 109480,
+      "stars": 109483,
       "forks": 11540,
       "language": "Python",
       "topics": [
@@ -630,7 +630,7 @@
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
       "description": "A collection of MCP servers.",
       "stars": 99195,
-      "forks": 22716,
+      "forks": 22717,
       "language": "",
       "topics": [
         "ai",
@@ -646,7 +646,7 @@
       "name": "Ebony-Vinyl/dsh-our-free-model",
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "stars": 98570,
+      "stars": 98576,
       "forks": 2855,
       "language": "JavaScript",
       "topics": [
@@ -726,7 +726,7 @@
       "name": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-      "stars": 94179,
+      "stars": 94180,
       "forks": 14948,
       "language": "TypeScript",
       "topics": [
@@ -767,7 +767,7 @@
       "url": "https://github.com/datawhalechina/hello-agents",
       "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
       "stars": 89984,
-      "forks": 11240,
+      "forks": 11241,
       "language": "Python",
       "topics": [
         "agent",
@@ -825,7 +825,7 @@
       "name": "career-ops-hq/career-ops",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
-      "stars": 88657,
+      "stars": 88659,
       "forks": 16095,
       "language": "JavaScript",
       "topics": [
@@ -953,7 +953,7 @@
       "name": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-      "stars": 83277,
+      "stars": 83278,
       "forks": 15009,
       "language": "Python",
       "topics": [
@@ -1040,7 +1040,7 @@
       "owner": "chrislgarry",
       "created_at": "2014-04-03T15:45:02Z",
       "rank": 54,
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "ZhuLinsen/daily_stock_analysis",
@@ -1080,7 +1080,7 @@
       "owner": "nestjs",
       "created_at": "2017-02-04T20:12:52Z",
       "rank": 56,
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "PKUFlyingPig/cs-self-learning",
@@ -1188,6 +1188,26 @@
       "is_new": false
     },
     {
+      "name": "apache/echarts",
+      "url": "https://github.com/apache/echarts",
+      "description": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
+      "stars": 67956,
+      "forks": 19886,
+      "language": "TypeScript",
+      "topics": [
+        "apache",
+        "canvas",
+        "charting-library",
+        "charts",
+        "data-visualization"
+      ],
+      "chinese_source": "readme",
+      "owner": "apache",
+      "created_at": "2013-04-03T03:18:59Z",
+      "rank": 63,
+      "is_new": true
+    },
+    {
       "name": "2dust/v2rayNG",
       "url": "https://github.com/2dust/v2rayNG",
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
@@ -1204,7 +1224,7 @@
       "chinese_source": "readme",
       "owner": "2dust",
       "created_at": "2019-05-15T02:15:31Z",
-      "rank": 63,
+      "rank": 64,
       "is_new": false
     },
     {
@@ -1224,14 +1244,14 @@
       "chinese_source": "readme",
       "owner": "HKUDS",
       "created_at": "2025-12-28T15:35:54Z",
-      "rank": 64,
+      "rank": 65,
       "is_new": false
     },
     {
       "name": "ayghri/i-have-adhd",
       "url": "https://github.com/ayghri/i-have-adhd",
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-      "stars": 66545,
+      "stars": 66547,
       "forks": 3932,
       "language": "Python",
       "topics": [
@@ -1244,28 +1264,61 @@
       "chinese_source": "readme",
       "owner": "ayghri",
       "created_at": "2026-05-13T20:42:06Z",
-      "rank": 65,
+      "rank": 66,
       "is_new": false
+    },
+    {
+      "name": "upstash/context7",
+      "url": "https://github.com/upstash/context7",
+      "description": "Context7 Platform -- Up-to-date docs for AI agents",
+      "stars": 66444,
+      "forks": 3380,
+      "language": "TypeScript",
+      "topics": [
+        "llm",
+        "mcp",
+        "mcp-server",
+        "vibe-coding"
+      ],
+      "chinese_source": "readme",
+      "owner": "upstash",
+      "created_at": "2025-03-26T23:40:39Z",
+      "rank": 67,
+      "is_new": true
     },
     {
       "name": "tashfeenahmed/freellmapi",
       "url": "https://github.com/tashfeenahmed/freellmapi",
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-      "stars": 65710,
+      "stars": 65712,
       "forks": 9862,
       "language": "TypeScript",
       "topics": [],
       "chinese_source": "readme",
       "owner": "tashfeenahmed",
       "created_at": "2026-04-21T13:38:59Z",
-      "rank": 66,
+      "rank": 68,
       "is_new": false
+    },
+    {
+      "name": "lydiahallie/javascript-questions",
+      "url": "https://github.com/lydiahallie/javascript-questions",
+      "description": "A long list of (advanced) JavaScript questions, and their explanations :sparkles:  ",
+      "stars": 65227,
+      "forks": 9155,
+      "language": "",
+      "topics": [],
+      "chinese_source": "readme",
+      "owner": "lydiahallie",
+      "created_at": "2019-06-12T08:26:27Z",
+      "rank": 69,
+      "is_new": true
     },
     {
       "name": "Gathin23/cleanyourtv",
       "url": "https://github.com/Gathin23/cleanyourtv",
       "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-      "stars": 64897,
+      "stars": 64898,
       "forks": 8616,
       "language": "Python",
       "topics": [
@@ -1278,8 +1331,28 @@
       "chinese_source": "readme",
       "owner": "Gathin23",
       "created_at": "2026-10-17T08:12:35Z",
-      "rank": 67,
+      "rank": 70,
       "is_new": false
+    },
+    {
+      "name": "bilibili/GPT-SoVITS",
+      "url": "https://github.com/bilibili/GPT-SoVITS",
+      "description": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
+      "stars": 64621,
+      "forks": 6847,
+      "language": "Python",
+      "topics": [
+        "text-to-speech",
+        "tts",
+        "vits",
+        "voice-clone",
+        "voice-cloneai"
+      ],
+      "chinese_source": "readme",
+      "owner": "bilibili",
+      "created_at": "2024-01-14T18:05:21Z",
+      "rank": 71,
+      "is_new": true
     },
     {
       "name": "sansan0/TrendRadar",
@@ -1298,7 +1371,7 @@
       "chinese_source": "description",
       "owner": "sansan0",
       "created_at": "2025-04-28T11:42:16Z",
-      "rank": 68,
+      "rank": 72,
       "is_new": false
     },
     {
@@ -1318,7 +1391,7 @@
       "chinese_source": "description",
       "owner": "youngyangyang04",
       "created_at": "2019-12-14T12:05:42Z",
-      "rank": 69,
+      "rank": 73,
       "is_new": false
     },
     {
@@ -1326,7 +1399,7 @@
       "url": "https://github.com/1c7/chinese-independent-developer",
       "description": "👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么",
       "stars": 62729,
-      "forks": 5720,
+      "forks": 5721,
       "language": "",
       "topics": [
         "china",
@@ -1336,21 +1409,21 @@
       "chinese_source": "description",
       "owner": "1c7",
       "created_at": "2017-09-21T11:08:23Z",
-      "rank": 70,
+      "rank": 74,
       "is_new": false
     },
     {
       "name": "Lordog/dive-into-llms",
       "url": "https://github.com/Lordog/dive-into-llms",
       "description": "《动手学大模型Dive into LLMs》系列编程实践教程",
-      "stars": 62377,
+      "stars": 62376,
       "forks": 7509,
       "language": "Jupyter Notebook",
       "topics": [],
       "chinese_source": "description",
       "owner": "Lordog",
       "created_at": "2024-04-08T13:11:40Z",
-      "rank": 71,
+      "rank": 75,
       "is_new": false
     },
     {
@@ -1370,7 +1443,7 @@
       "chinese_source": "description",
       "owner": "bojieli",
       "created_at": "2025-09-09T02:41:44Z",
-      "rank": 72,
+      "rank": 76,
       "is_new": false
     },
     {
@@ -1384,7 +1457,7 @@
       "chinese_source": "description",
       "owner": "xingshaocheng",
       "created_at": "2018-04-06T13:30:58Z",
-      "rank": 73,
+      "rank": 77,
       "is_new": false
     },
     {
@@ -1404,7 +1477,7 @@
       "chinese_source": "readme",
       "owner": "router-for-me",
       "created_at": "2025-07-01T19:43:27Z",
-      "rank": 74,
+      "rank": 78,
       "is_new": false
     },
     {
@@ -1424,7 +1497,7 @@
       "chinese_source": "description",
       "owner": "bannedbook",
       "created_at": "2015-01-14T00:34:25Z",
-      "rank": 75,
+      "rank": 79,
       "is_new": false
     },
     {
@@ -1438,7 +1511,7 @@
       "chinese_source": "description",
       "owner": "scutan90",
       "created_at": "2018-06-27T06:36:45Z",
-      "rank": 76,
+      "rank": 80,
       "is_new": false
     },
     {
@@ -1456,14 +1529,14 @@
       "chinese_source": "description",
       "owner": "Yuan1z0825",
       "created_at": "2026-04-24T03:11:46Z",
-      "rank": 77,
+      "rank": 81,
       "is_new": false
     },
     {
       "name": "lyswhut/lx-music-desktop",
       "url": "https://github.com/lyswhut/lx-music-desktop",
       "description": "一个基于 Electron 的音乐软件",
-      "stars": 56405,
+      "stars": 56406,
       "forks": 7219,
       "language": "TypeScript",
       "topics": [
@@ -1475,7 +1548,7 @@
       "chinese_source": "description",
       "owner": "lyswhut",
       "created_at": "2019-08-14T14:31:08Z",
-      "rank": 78,
+      "rank": 82,
       "is_new": false
     },
     {
@@ -1495,15 +1568,15 @@
       "chinese_source": "description",
       "owner": "azl397985856",
       "created_at": "2018-03-30T09:13:51Z",
-      "rank": 79,
+      "rank": 83,
       "is_new": false
     },
     {
       "name": "ccch1mneyyy/dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "stars": 55640,
-      "forks": 2231,
+      "stars": 55661,
+      "forks": 2232,
       "language": "Dart",
       "topics": [
         "ai-agent",
@@ -1515,7 +1588,7 @@
       "chinese_source": "description",
       "owner": "ccch1mneyyy",
       "created_at": "2026-10-25T08:09:52Z",
-      "rank": 80,
+      "rank": 84,
       "is_new": false
     },
     {
@@ -1535,21 +1608,21 @@
       "chinese_source": "description",
       "owner": "chinese-poetry",
       "created_at": "2016-09-02T03:32:25Z",
-      "rank": 81,
+      "rank": 85,
       "is_new": false
     },
     {
       "name": "storytold/craft-anything",
       "url": "https://github.com/storytold/craft-anything",
       "description": "Craft Anything: understand how any software works, and craft your own.",
-      "stars": 52884,
+      "stars": 52887,
       "forks": 10430,
       "language": "Rust",
       "topics": [],
       "chinese_source": "readme",
       "owner": "storytold",
       "created_at": "2026-10-31T14:50:00Z",
-      "rank": 82,
+      "rank": 86,
       "is_new": false
     },
     {
@@ -1569,7 +1642,7 @@
       "chinese_source": "description",
       "owner": "justjavac",
       "created_at": "2016-09-22T20:04:48Z",
-      "rank": 83,
+      "rank": 87,
       "is_new": false
     },
     {
@@ -1589,7 +1662,7 @@
       "chinese_source": "description",
       "owner": "AlistGo",
       "created_at": "2020-12-23T17:40:29Z",
-      "rank": 84,
+      "rank": 88,
       "is_new": false
     },
     {
@@ -1609,7 +1682,7 @@
       "chinese_source": "description",
       "owner": "hiroi-sora",
       "created_at": "2022-03-28T04:01:46Z",
-      "rank": 85,
+      "rank": 89,
       "is_new": false
     },
     {
@@ -1629,7 +1702,7 @@
       "chinese_source": "description",
       "owner": "jeecgboot",
       "created_at": "2018-11-26T10:40:00Z",
-      "rank": 86,
+      "rank": 90,
       "is_new": false
     },
     {
@@ -1649,7 +1722,7 @@
       "chinese_source": "description",
       "owner": "GitHubDaily",
       "created_at": "2018-12-30T13:56:58Z",
-      "rank": 87,
+      "rank": 91,
       "is_new": false
     },
     {
@@ -1669,7 +1742,7 @@
       "chinese_source": "description",
       "owner": "siyuan-note",
       "created_at": "2020-08-30T09:21:35Z",
-      "rank": 88,
+      "rank": 92,
       "is_new": false
     },
     {
@@ -1689,14 +1762,14 @@
       "chinese_source": "description",
       "owner": "chatanywhere",
       "created_at": "2023-04-23T12:42:08Z",
-      "rank": 89,
+      "rank": 93,
       "is_new": false
     },
     {
       "name": "Wei-Shaw/sub2api",
       "url": "https://github.com/Wei-Shaw/sub2api",
       "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
-      "stars": 47492,
+      "stars": 47493,
       "forks": 10349,
       "language": "Go",
       "topics": [
@@ -1709,7 +1782,7 @@
       "chinese_source": "description",
       "owner": "Wei-Shaw",
       "created_at": "2025-12-18T02:26:18Z",
-      "rank": 90,
+      "rank": 94,
       "is_new": false
     },
     {
@@ -1723,7 +1796,7 @@
       "chinese_source": "description",
       "owner": "gedoor",
       "created_at": "2019-05-22T04:18:58Z",
-      "rank": 91,
+      "rank": 95,
       "is_new": false
     },
     {
@@ -1737,7 +1810,7 @@
       "chinese_source": "description",
       "owner": "zhongyang219",
       "created_at": "2017-07-30T02:51:17Z",
-      "rank": 92,
+      "rank": 96,
       "is_new": false
     },
     {
@@ -1757,7 +1830,7 @@
       "chinese_source": "description",
       "owner": "vnpy",
       "created_at": "2015-03-02T03:36:58Z",
-      "rank": 93,
+      "rank": 97,
       "is_new": false
     },
     {
@@ -1777,7 +1850,7 @@
       "chinese_source": "description",
       "owner": "gkd-kit",
       "created_at": "2023-07-04T03:59:15Z",
-      "rank": 94,
+      "rank": 98,
       "is_new": false
     },
     {
@@ -1791,14 +1864,14 @@
       "chinese_source": "description",
       "owner": "zhaoxuya520",
       "created_at": "2026-05-13T14:37:57Z",
-      "rank": 95,
+      "rank": 99,
       "is_new": false
     },
     {
       "name": "Predidit/Kazumi",
       "url": "https://github.com/Predidit/Kazumi",
       "description": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "stars": 46167,
+      "stars": 46168,
       "forks": 1618,
       "language": "Dart",
       "topics": [
@@ -1811,85 +1884,6 @@
       "chinese_source": "description",
       "owner": "Predidit",
       "created_at": "2024-05-09T01:56:22Z",
-      "rank": 96,
-      "is_new": false
-    },
-    {
-      "name": "NaiboWang/EasySpider",
-      "url": "https://github.com/NaiboWang/EasySpider",
-      "description": "A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。",
-      "stars": 44848,
-      "forks": 5389,
-      "language": "JavaScript",
-      "topics": [
-        "batch-processing",
-        "batch-script",
-        "code-free",
-        "crawler",
-        "data-collection"
-      ],
-      "chinese_source": "description",
-      "owner": "NaiboWang",
-      "created_at": "2020-07-18T02:41:27Z",
-      "rank": 97,
-      "is_new": false
-    },
-    {
-      "name": "freefq/free",
-      "url": "https://github.com/freefq/free",
-      "description": "翻墙、免费翻墙、免费科学上网、免费节点、免费梯子、免费ss/v2ray/trojan节点、蓝灯、谷歌商店、翻墙梯子",
-      "stars": 43907,
-      "forks": 5638,
-      "language": "",
-      "topics": [
-        "bulink",
-        "fanqiang",
-        "freefq",
-        "gfw",
-        "lantern"
-      ],
-      "chinese_source": "description",
-      "owner": "freefq",
-      "created_at": "2020-06-07T02:48:33Z",
-      "rank": 98,
-      "is_new": false
-    },
-    {
-      "name": "Light-City/CPlusPlusThings",
-      "url": "https://github.com/Light-City/CPlusPlusThings",
-      "description": "C++那些事",
-      "stars": 43652,
-      "forks": 8776,
-      "language": "C++",
-      "topics": [
-        "cplusplus",
-        "cpp",
-        "cpp11",
-        "cpp14"
-      ],
-      "chinese_source": "description",
-      "owner": "Light-City",
-      "created_at": "2019-07-14T08:45:45Z",
-      "rank": 99,
-      "is_new": false
-    },
-    {
-      "name": "hmjz100/LinkSwift",
-      "url": "https://github.com/hmjz100/LinkSwift",
-      "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
-      "stars": 43508,
-      "forks": 3101,
-      "language": "JavaScript",
-      "topics": [
-        "123pan",
-        "aliyun-drive",
-        "aliyunpan",
-        "aria2",
-        "baidu"
-      ],
-      "chinese_source": "description",
-      "owner": "hmjz100",
-      "created_at": "2022-08-10T11:59:44Z",
       "rank": 100,
       "is_new": false
     }
@@ -2691,6 +2685,12 @@
         "stars": 71486
       }
     ],
+    "apache/echarts": [
+      {
+        "date": "2026-12-15",
+        "stars": 67956
+      }
+    ],
     "2dust/v2rayNG": [
       {
         "date": "2026-12-14",
@@ -2721,6 +2721,12 @@
         "stars": 66545
       }
     ],
+    "upstash/context7": [
+      {
+        "date": "2026-12-15",
+        "stars": 66444
+      }
+    ],
     "tashfeenahmed/freellmapi": [
       {
         "date": "2026-12-14",
@@ -2731,6 +2737,12 @@
         "stars": 65710
       }
     ],
+    "lydiahallie/javascript-questions": [
+      {
+        "date": "2026-12-15",
+        "stars": 65227
+      }
+    ],
     "Gathin23/cleanyourtv": [
       {
         "date": "2026-12-14",
@@ -2739,6 +2751,12 @@
       {
         "date": "2026-12-15",
         "stars": 64897
+      }
+    ],
+    "bilibili/GPT-SoVITS": [
+      {
+        "date": "2026-12-15",
+        "stars": 64621
       }
     ],
     "sansan0/TrendRadar": [
@@ -3137,62 +3155,6 @@
       {
         "date": "2026-12-15",
         "stars": 46167
-      }
-    ],
-    "NaiboWang/EasySpider": [
-      {
-        "date": "2026-12-10",
-        "stars": 44834
-      },
-      {
-        "date": "2026-12-14",
-        "stars": 44845
-      },
-      {
-        "date": "2026-12-15",
-        "stars": 44848
-      }
-    ],
-    "freefq/free": [
-      {
-        "date": "2026-12-10",
-        "stars": 43767
-      },
-      {
-        "date": "2026-12-14",
-        "stars": 43850
-      },
-      {
-        "date": "2026-12-15",
-        "stars": 43907
-      }
-    ],
-    "Light-City/CPlusPlusThings": [
-      {
-        "date": "2026-12-10",
-        "stars": 43653
-      },
-      {
-        "date": "2026-12-14",
-        "stars": 43650
-      },
-      {
-        "date": "2026-12-15",
-        "stars": 43652
-      }
-    ],
-    "hmjz100/LinkSwift": [
-      {
-        "date": "2026-12-10",
-        "stars": 43014
-      },
-      {
-        "date": "2026-12-14",
-        "stars": 43396
-      },
-      {
-        "date": "2026-12-15",
-        "stars": 43508
       }
     ]
   }
