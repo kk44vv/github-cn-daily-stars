@@ -220,10 +220,10 @@ def load_json(path, default):
     return default
 
 
-# 写入 ranking_cache.json 时保留的字段（只存判定相关，不复制 daily 任务独有的
-# daily_stars / daily_history 等字段，避免两份缓存各存一份互相过期）
-CACHE_FIELDS = ("name", "chinese_source", "readme_checked", "stars", "url",
-                "description", "language", "topics", "forks", "owner", "created_at")
+# 写入 ranking_cache.json 时只保留判定结果本身（谁缓存过、判定来源、是否已查），
+# 不复制 stars / description 等展示字段：一是避免与 repos.json 各存一份互相过期，
+# 二是让周榜缓存文件保持很小（几百条判定仅几十 KB，每天 daily 任务都要读它）
+CACHE_FIELDS = ("name", "chinese_source", "readme_checked")
 
 
 def simplify(item, source):
