@@ -69,9 +69,9 @@ jobs:
             git rebase --abort 2>/dev/null || true
             return 1
           }
-          # 与 weekly 同时起跑时，docs/repos.json 等文件会被两边同时改写，
-          # rebase 必然冲突；此时放弃本次生成结果，重置到最新 main 重新抓取再提交。
-          # 若对方已把当天数据推上去，重跑会被幂等闸门跳过并正常结束。
+          # 累积库已按任务拆分：daily 独占 docs/repos.json，weekly 独占 docs/ranking_cache.json，
+          # 正常不再互相覆盖；万一仍撞上（如两边同时写入同一份 README 缓存），放弃本次结果，
+          # 重置到最新 main 后重新抓取再提交。若对方已把当天数据推上去，重跑会被幂等闸门跳过并正常结束。
           for i in 1 2 3 4; do
             if try_commit; then
               exit 0

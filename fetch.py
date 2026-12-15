@@ -14,7 +14,7 @@ GitHub 中文「每日新增 star」项目抓取器
 产出：
   data/snapshots/YYYY-MM-DD.json  当天所有候选项目的 star 快照（供次日算差值）
   data/daily/YYYY-MM-DD.json      当天达标的中文项目
-  data/repos.json                 累积库
+  data/repos.json                 累积库（本任务独占写入；只读合并 ranking_cache.json 的判定缓存）
   data/data.js                    看板数据
 
 仅使用 Python 标准库。需要 GitHub Token（放在 token.txt 或环境变量 GITHUB_TOKEN）。
@@ -42,6 +42,9 @@ DATA_DIR = Path(os.environ.get("OUTPUT_DIR", str(BASE_DIR / "data")))
 DAILY_DIR = DATA_DIR / "daily"
 SNAPSHOT_DIR = DATA_DIR / "snapshots"
 REPOS_FILE = DATA_DIR / "repos.json"
+# 周榜任务（ranking.py）独占的中文判定缓存。这里只读合并用于复用判定结果，
+# 绝不写回：daily / weekly 各写各的文件，并发时不会再整份互相覆盖 repos.json。
+RANK_CACHE_FILE = DATA_DIR / "ranking_cache.json"
 DASHBOARD_DATA = DATA_DIR / "data.js"
 # 累积库单独输出，首屏不加载，详情打开时才按需请求（约 500KB，占原 data.js 的 85%）
 REPOS_DATA = DATA_DIR / "repos.js"
@@ -351,6 +354,12 @@ def main() -> None:
     by_name = {i.get("full_name"): i for i in candidates if i.get("full_name")}
     state = load_json(REPOS_FILE, {"updated_at": "", "repos": {}})
     repos = state.setdefault("repos", {})
+    # 只读叠加周榜的判定缓存（ranking.py 独占写 ranking_cache.json），
+    # 让两个任务共享中文判定结果而不用同时改写同一个文件
+    rank_cache = load_json(RANK_CACHE_FILE, {})
+    rank_cache = rank_cache.get("repos") if isinstance(rank_cache, dict) else None
+    if not isinstance(rank_cache, dict):
+        rank_cache = {}
 
     # 一次性迁移：此前 README 接口被误当 JSON 解析而失败，
     # 失败结果被写成「已检测、非中文」缓存，导致这些项目永久被跳过。
@@ -371,6 +380,10 @@ def main() -> None:
             continue
         desc = item.get("description") or ""
         existing = repos.get(name)
+        if not (isinstance(existing, dict) and existing.get("chinese_source")):
+            alt = rank_cache.get(name)
+            if isinstance(alt, dict):
+                existing = alt
         if text_has_chinese(desc):
             found.append((item, "description", delta))
         elif existing and existing.get("chinese_source"):

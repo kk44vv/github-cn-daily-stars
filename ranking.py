@@ -7,12 +7,14 @@ GitHub 中文项目「总收藏量」排名（Top 100），每周更新一次。
   1. 按星数区间分片完整覆盖 >= 10000 星的项目（GitHub 搜索单次上限 1000 条，
      因此每片控制在 1000 以内并翻页取全）；另外按 13 种语言各抓前 100 作补充
   2. 中文判定复用 fetch.py 的逻辑（描述 >= 3 个汉字 / README >= 8 个汉字）
-  3. 复用 data/repos.json 的中文判定缓存，避免重复拉 README
+  3. 只读复用 data/repos.json 里 fetch.py 的中文判定缓存，本任务自己的判定结果
+     单独存 data/ranking_cache.json（各写各的文件，并发时不会互相覆盖）
   4. 按总 star 降序取前 100，产出 data/ranking.js
 
 产出：
-  data/ranking.json   完整排名快照（含抓取时间）
-  data/ranking.js     看板数据 window.GH_RANKING
+  data/ranking.json        完整排名快照（含抓取时间）
+  data/ranking.js          看板数据 window.GH_RANKING
+  data/ranking_cache.json  本任务独占的中文判定缓存（daily 任务只读合并）
 
 仅用 Python 标准库。Token 读取方式与 fetch.py 一致。
 """
@@ -34,7 +36,8 @@ from readme_store import save_readmes
 
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = Path(os.environ.get("OUTPUT_DIR", str(BASE_DIR / "data")))
-REPOS_FILE = DATA_DIR / "repos.json"
+REPOS_FILE = DATA_DIR / "repos.json"            # daily 任务独占写入，本脚本只读
+RANK_CACHE_FILE = DATA_DIR / "ranking_cache.json"  # 本脚本独占读写的中文判定缓存
 RANK_JSON = DATA_DIR / "ranking.json"
 RANK_JS = DATA_DIR / "ranking.js"
 RANK_HISTORY = DATA_DIR / "ranking_history.json"
@@ -217,6 +220,12 @@ def load_json(path, default):
     return default
 
 
+# 写入 ranking_cache.json 时保留的字段（只存判定相关，不复制 daily 任务独有的
+# daily_stars / daily_history 等字段，避免两份缓存各存一份互相过期）
+CACHE_FIELDS = ("name", "chinese_source", "readme_checked", "stars", "url",
+                "description", "language", "topics", "forks", "owner", "created_at")
+
+
 def simplify(item, source):
     return {
         "name": item.get("full_name", ""),
@@ -263,21 +272,31 @@ def main():
         sys.exit(1)
     log(f"候选池 {len(candidates)} 个（去重后）")
 
-    # 复用 fetch.py 的中文判定缓存
+    # 中文判定缓存：只读合并 fetch.py 的 repos.json，读写本任务独占的 ranking_cache.json。
+    # 两个任务各写各的文件，避免同时起跑时整份重写 repos.json 互相覆盖（rebase 冲突源头）。
     state = load_json(REPOS_FILE, {"updated_at": "", "repos": {}})
-    cache = state.setdefault("repos", {})
+    own_state = load_json(RANK_CACHE_FILE, {"updated_at": "", "repos": {}})
+    if not isinstance(own_state, dict):
+        own_state = {"updated_at": "", "repos": {}}
+    own_cache = own_state.setdefault("repos", {})
+    if not isinstance(own_cache, dict):
+        own_cache = {}
+        own_state["repos"] = own_cache
 
-    # 一次性迁移：此前 README 接口被误当 JSON 解析而失败，
-    # 失败结果被写成「已检测、非中文」缓存，导致这些项目永久被跳过。
-    # 清掉这类误标记，让修复后的检测重新覆盖它们。
-    if state.get("readme_cache_version") != 2:
-        cleared = 0
-        for rec in cache.values():
-            if isinstance(rec, dict) and rec.get("readme_checked") and not rec.get("chinese_source"):
-                rec.pop("readme_checked", None)
-                cleared += 1
-        state["readme_cache_version"] = 2
-        log(f"清理历史误标记的 README 缓存 {cleared} 条")
+    cache = {}
+    daily = state.get("repos") if isinstance(state.get("repos"), dict) else {}
+    # 旧版 repos.json 若尚未完成误标记清理（版本 != 2），其中「已查非中文」不可信，跳过负缓存
+    trusted_daily = state.get("readme_cache_version") == 2
+    for name, rec in daily.items():
+        if not isinstance(rec, dict):
+            continue
+        if not trusted_daily and rec.get("readme_checked") and not rec.get("chinese_source"):
+            continue
+        cache[name] = dict(rec)
+    for name, rec in own_cache.items():
+        if isinstance(rec, dict):
+            cache.setdefault(name, {}).update(rec)
+    touched = set()
 
     found = []
     need_readme = []
@@ -325,6 +344,7 @@ def main():
             rec = cache.setdefault(name, {})
             rec.setdefault("name", name)
             rec["readme_checked"] = True
+            touched.add(name)
 
     # 按总 star 降序取前 N
     ranked = []
@@ -338,6 +358,7 @@ def main():
         cached = cache.setdefault(name, {})
         cached.update(rec)
         cached["readme_checked"] = True
+        touched.add(name)
         ranked.append(rec)
 
     ranked.sort(key=lambda r: r.get("stars", 0), reverse=True)
@@ -378,9 +399,12 @@ def main():
         encoding="utf-8",
     )
 
-    # 同步更新累积库的中文判定缓存
-    state["updated_at"] = now_str
-    REPOS_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
+    # 只回写本任务独占的中文判定缓存；repos.json 归 daily 任务写，这里不碰
+    for name in touched:
+        src = cache.get(name) or {}
+        own_cache[name] = {k: src[k] for k in CACHE_FIELDS if k in src}
+    own_state["updated_at"] = now_str
+    RANK_CACHE_FILE.write_text(json.dumps(own_state, ensure_ascii=False, indent=2), encoding="utf-8")
 
     log(f"完成：候选 {len(candidates)} → 中文 {len(ranked)} → 取前 {len(top)}")
     print(json.dumps({
