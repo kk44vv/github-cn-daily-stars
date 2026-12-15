@@ -377,19 +377,19 @@ def main() -> None:
             alt = rank_cache.get(name)
             if isinstance(alt, dict) and normalize_source(alt.get("chinese_source")):
                 rec = alt
+        kind, src = cache_decision(rec, now_dt)
+        if kind == "positive":
+            found.append((item, src, delta))           # 正缓存直接复用，不计入本轮统计
+            continue
         # description 是每轮免费新数据：A 级命中（连续中文）直接入选，
         # 不受旧 README 负缓存约束——否则 description 后补中文会被 30 天负缓存挡住
         if has_continuous_zh(item.get("description") or ""):
             found.append((item, "A", delta))
             det_stats["A"] += 1
             continue
-        kind, src = cache_decision(rec, now_dt)
-        if kind == "positive":
-            found.append((item, src, delta))
-        elif kind == "negative":
+        if kind == "negative":
             continue                                   # 负缓存仍在 TTL 内
-        else:
-            need_detect.append(item)                   # 无记录 / retry_pending / 负缓存过期
+        need_detect.append(item)                       # 无记录 / retry_pending / 负缓存过期
 
     # 名额分配：优先需要（重新）检测的（缺失 / retry_pending / 负缓存过期），按星数降序取前 120
     need_detect.sort(key=lambda r: r.get("stargazers_count", 0), reverse=True)

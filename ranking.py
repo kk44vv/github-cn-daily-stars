@@ -309,19 +309,19 @@ def main():
         name = item.get("full_name")
         if not name:
             continue
+        cached = cache.get(name)
+        kind, src = cache_decision(cached, now_dt)
+        if kind == "positive":
+            found.append((item, src))      # 正缓存直接复用，不计入本轮统计
+            continue
         # description 每轮免费新数据：A 级命中直接入选，不被旧负缓存阻挡
         if has_continuous_zh(item.get("description") or ""):
             found.append((item, "A"))
             det_stats["A"] += 1
             continue
-        cached = cache.get(name)
-        kind, src = cache_decision(cached, now_dt)
-        if kind == "positive":
-            found.append((item, src))
-        elif kind == "negative":
+        if kind == "negative":
             continue                       # 负缓存仍在 TTL 内
-        else:
-            need_detect.append(item)
+        need_detect.append(item)
 
     log(f"缓存命中中文 {len(found)} 个；待检测 {len(need_detect)} 个")
 
