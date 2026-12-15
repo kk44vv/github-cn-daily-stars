@@ -1,0 +1,131 @@
+name: 数据健康检查与自动补救
+
+on:
+  schedule:
+    # UTC 02:00 / 14:00 = 北京 10:00 / 22:00
+    - cron: '0 2 * * *'
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 检查数据新鲜度与 GH_PAT 有效期
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          REPO: kk44vv/github-cn-daily-stars
+        run: |
+          python - <<'PY'
+          import json, os, re, sys, urllib.request
+          from datetime import datetime, timedelta, timezone
+
+          REPO = os.environ["REPO"]
+          TOKEN = os.environ["GH_PAT"]
+          OWNER, NAME = REPO.split("/")
+          PAGES = f"https://{OWNER}.github.io/{NAME}/"
+          CST = timezone(timedelta(hours=8))
+          NOW = datetime.now(CST)
+          problems = []
+
+
+          def http_get(url, headers=None):
+              h = {"User-Agent": "health-check", "Cache-Control": "no-cache"}
+              if headers:
+                  h.update(headers)
+              req = urllib.request.Request(url, headers=h)
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return r.read().decode("utf-8", "replace"), r.headers
+
+
+          def dispatch(wf, why):
+              url = f"https://api.github.com/repos/{REPO}/actions/workflows/{wf}/dispatches"
+              req = urllib.request.Request(
+                  url, data=json.dumps({"ref": "main"}).encode(), method="POST",
+                  headers={
+                      "Authorization": "Bearer " + TOKEN,
+                      "Accept": "application/vnd.github+json",
+                      "Content-Type": "application/json",
+                      "User-Agent": "health-check",
+                  },
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      print(f"[dispatch] {wf} 已触发（原因：{why}），HTTP {r.status}")
+                      return True
+              except Exception as e:
+                  print(f"[dispatch] {wf} 触发失败：{e}")
+                  return False
+
+
+          def parse_ts(s):
+              try:
+                  return datetime.strptime(s, "%Y-%m-%d %H:%M:%S").replace(tzinfo=CST)
+              except Exception:
+                  return None
+
+
+          # 1) 日榜新鲜度
+          try:
+              raw, _ = http_get(PAGES + f"data.js?t={int(NOW.timestamp())}")
+              m = re.search(r'"generated_at"\s*:\s*"([^"]+)"', raw)
+              t = parse_ts(m.group(1)) if m else None
+              if not t:
+                  problems.append("data.js 中解析不到 generated_at")
+              else:
+                  age = NOW - t
+                  print(f"[daily] generated_at={t:%Y-%m-%d %H:%M} CST，距今 {age.total_seconds() / 3600:.1f} 小时")
+                  if age > timedelta(hours=36):
+                      if dispatch("daily.yml", f"日榜已 {age.total_seconds() / 3600:.1f} 小时未更新"):
+                          print("        已派发补跑，稍后自动生效")
+                      else:
+                          problems.append("日榜数据超过 36 小时未更新，且自动补跑触发失败")
+          except Exception as e:
+              problems.append(f"拉取线上 data.js 失败：{e}")
+
+          # 2) 周榜新鲜度
+          try:
+              raw, _ = http_get(PAGES + f"ranking.js?t={int(NOW.timestamp())}")
+              m = re.search(r'"updated_at"\s*:\s*"([^"]+)"', raw)
+              t = parse_ts(m.group(1)) if m else None
+              if t:
+                  age = NOW - t
+                  print(f"[weekly] updated_at={t:%Y-%m-%d %H:%M} CST，距今 {age.total_seconds() / 86400:.1f} 天")
+                  if age > timedelta(days=9):
+                      if not dispatch("weekly.yml", f"周榜已 {age.days} 天未更新"):
+                          problems.append("周榜数据超过 9 天未更新，且自动补跑触发失败")
+              else:
+                  print("[weekly] 解析不到 updated_at，跳过周榜检查")
+          except Exception as e:
+              problems.append(f"拉取线上 ranking.js 失败：{e}")
+
+          # 3) GH_PAT 有效期（响应头 github-authentication-token-expiration）
+          try:
+              _, h = http_get("https://api.github.com/user", {"Authorization": "Bearer " + TOKEN})
+              exp = h.get("github-authentication-token-expiration")
+              print(f"[token] expiration header: {exp}")
+              if exp:
+                  try:
+                      dt = datetime.strptime(exp.strip(), "%Y-%m-%d %H:%M:%S UTC").replace(tzinfo=timezone.utc)
+                      left = dt - datetime.now(timezone.utc)
+                      print(f"[token] 距过期还有 {left.days} 天 {left.seconds // 3600} 小时")
+                      if left < timedelta(days=10):
+                          problems.append(
+                              f"GH_PAT 将于 {dt.astimezone(CST):%Y-%m-%d} 过期，请重新签发并更新仓库 secret GH_PAT"
+                          )
+                  except ValueError:
+                      print(f"[token] 无法解析过期时间：{exp}")
+          except Exception as e:
+              problems.append(f"无法用 GH_PAT 调用 GitHub API（令牌可能已失效）：{e}")
+
+          if problems:
+              print()
+              for p in problems:
+                  print("[FAIL] " + p)
+              sys.exit(1)
+          print("\n[OK] 数据新鲜、令牌有效")
+          PY

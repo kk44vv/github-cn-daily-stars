@@ -253,6 +253,15 @@ def main() -> None:
     yesterday = (datetime.now(CST) - timedelta(days=1)).strftime("%Y-%m-%d")
     log(f"开始抓取（{today}，日增门槛 >= {DAILY_THRESHOLD}）")
 
+    # 幂等闸门：同一天已经产出过日榜与快照就直接退出（配合「双 cron 兜底」，
+    # 第二次触发空跑结束；也避免延迟补跑/手动重复触发把当天数据反复覆盖）。
+    force = os.environ.get("FORCE", "").strip() in ("1", "true", "True")
+    today_daily = DAILY_DIR / f"{today}.json"
+    today_snap_file = SNAPSHOT_DIR / f"{today}.json"
+    if not force and today_daily.exists() and today_snap_file.exists():
+        log(f"{today} 的日榜与快照已存在，跳过本次运行（强制重抓请设 FORCE=1）")
+        return
+
     for d in (DAILY_DIR, SNAPSHOT_DIR):
         d.mkdir(parents=True, exist_ok=True)
 

@@ -238,8 +238,24 @@ def main():
         sys.exit(1)
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
-    now_str = datetime.now(CST).strftime("%Y-%m-%d %H:%M:%S")
+    now = datetime.now(CST)
+    now_str = now.strftime("%Y-%m-%d %H:%M:%S")
     log(f"开始抓取中文项目总收藏榜（Top {TOP_N}）")
+
+    # 幂等闸门：同一 ISO 周已更新过榜单就跳过（配合周二兜底 cron，
+    # 周榜被延迟/丢弃时由备选触发补上；正常时第二次触发空跑结束）。
+    force = os.environ.get("FORCE", "").strip() in ("1", "true", "True")
+    prev_payload = load_json(RANK_JSON, {})
+    prev_updated = prev_payload.get("updated_at", "") if isinstance(prev_payload, dict) else ""
+    if not force and prev_updated:
+        try:
+            prev_dt = datetime.strptime(prev_updated, "%Y-%m-%d %H:%M:%S").replace(tzinfo=CST)
+            if (prev_dt.isocalendar()[:2] == now.isocalendar()[:2]
+                    and timedelta(0) <= now - prev_dt < timedelta(days=6)):
+                log(f"本周榜单已在 {prev_updated} 更新过，跳过本次运行（强制重跑请设 FORCE=1）")
+                return
+        except Exception:
+            pass
 
     candidates = collect_candidates()
     if not candidates:
