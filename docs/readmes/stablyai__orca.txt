@@ -1,0 +1,163 @@
+Orca
+
+  English · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский
+
+  面向 100x 构建者的 AI 编排器。
+  并排运行 Codex、Claude Code、OpenCode 或 Pi — 每个都在自己的 worktree 中运行，并在一个地方统一跟踪。
+
+下载 Orca
+
+## 特性
+
+### 移动 Companion 应用
+
+用手机监控并指挥你的智能体 — 智能体完成时收到通知，随时随地发送后续指令。
+
+[iOS App Store](https://apps.apple.com/us/app/orca-ide/id6766130217) · [Android APK](https://orca.dev/download/android) · [文档 →](https://orca.dev/docs/mobile)
+
+### 并行 Worktree
+
+把一个提示同时分发给五个智能体，每个都在自己隔离的 git worktree 中运行 — 比较结果，合并最佳方案。
+
+[文档 →](https://orca.dev/docs/model/worktrees)
+
+### 终端分屏
+
+Ghostty 级终端，支持 WebGL 渲染、无限分屏，以及重启后依然保留的滚动历史。
+
+[文档 →](https://orca.dev/docs/terminal)
+
+### 设计模式
+
+在真实的 Chromium 窗口中点击任意 UI 元素，把它的 HTML、CSS 和裁剪好的截图直接发送到智能体的提示中。
+
+[文档 →](https://orca.dev/docs/browser/design-mode)
+
+### GitHub & Linear 原生集成
+
+在应用内浏览 PR、issue 和项目看板 — 从任意任务打开 worktree，无需切换上下文即可完成评审。
+
+[文档 →](https://orca.dev/docs/review/linear)
+
+### SSH Worktree
+
+在高性能远程机器上运行智能体，完整支持文件编辑、git 和终端 — 自动重连与端口转发一应俱全。
+
+[文档 →](https://orca.dev/docs/ssh)
+
+### 标注 AI Diff
+
+在任意 diff 行上添加评论并发回给智能体 — 评审、编辑、提交，全程无需离开 Orca。
+
+[文档 →](https://orca.dev/docs/review/annotate-ai-diff)
+
+### 拖文件给智能体
+
+VS Code 的编辑器，处处自动保存 — 把文件或图片直接拖入智能体提示。
+
+[文档 →](https://orca.dev/docs/editing/file-explorer)
+
+### Orca CLI
+
+智能体也能驱动 Orca — 用 `orca worktree create`、`snapshot`、`click` 和 `fill` 把每个工作流脚本化。
+
+[文档 →](https://orca.dev/docs/cli/overview)
+
+**开箱即用的还有：**
+
+- **[快速打开](https://orca.dev/docs/model/quick-open)** — 在 worktree、文件、智能体、命令和仓库上下文之间搜索，不打断你的心流。
+- **[账号切换与用量追踪](https://orca.dev/docs/agents/usage-tracking)** — 查看 Claude 和 Codex 的用量与限额重置时间，并且无需重新登录即可热切换账号。
+- **[丰富仓库预览](https://orca.dev/docs/editing/markdown)** — 在工作区中预览 Markdown、图片、PDF 和仓库文档。
+- **[Computer Use](https://orca.dev/docs/cli/computer-use)** — 当工作流需要真实交互时，让智能体操作桌面应用和可见 UI。
+- **[通知与未读状态](https://orca.dev/docs/notifications)** — 第一时间知道智能体何时完成或需要关注，并可将会话标记为未读，稍后再回来处理。
+- **还有很多很多** — 我们每天发布新功能，这个列表永远跟不上。[更新日志](https://github.com/stablyai/orca/releases)才是真正的功能列表。
+
+---
+
+## 支持的智能体
+
+适配**任何 CLI 智能体** — 只要能在终端里运行，就能在 Orca 里运行。
+
+   Claude Code
+   Codex
+   Grok
+   Cursor
+   GitHub Copilot
+   Muse
+   DeepSeek Harness
+   ZCode
+   OpenCode
+   Amp
+   OpenClaude
+   Antigravity
+   Pi
+   oh-my-pi
+   Hermes Agent
+   Goose
+   Auggie
+   Autohand Code
+   Charm
+   Cline
+   Codebuff
+   Freebuff
+   Command Code
+   Continue
+   Droid
+   Kilocode
+   Kimi
+   Kiro
+   Mistral Vibe
+   Qwen Code
+   Rovo Dev
+  + 任何 CLI 智能体
+
+---
+
+## 安装
+
+### 桌面端 — macOS、Windows、Linux
+
+- **[从 orca.dev 下载](https://orca.dev/download)**
+- 或直接获取安装包：[macOS Apple Silicon](https://github.com/stablyai/orca/releases/latest/download/orca-macos-arm64.dmg) · [macOS Intel](https://github.com/stablyai/orca/releases/latest/download/orca-macos-x64.dmg) · [Windows (.exe)](https://github.com/stablyai/orca/releases/latest/download/orca-windows-setup.exe) · [Linux AppImage](https://github.com/stablyai/orca/releases/latest/download/orca-linux.AppImage) · [全部构建](https://github.com/stablyai/orca/releases/latest)
+
+_也可以通过包管理器安装：_
+
+```bash
+# macOS (Homebrew)
+# 请始终使用完整名称；单独的 `orca` 是无关的 Plotly cask。
+brew install --cask stablyai/orca/orca
+# 升级已有安装
+brew upgrade --cask stablyai/orca/orca
+
+# Arch Linux (AUR) — or stably-orca-git to build from source
+yay -S stably-orca-bin
+```
+
+### 移动 Companion 应用 — iOS、Android
+
+与桌面应用配对，用手机监控并指挥你的智能体。
+
+- **iOS:** [从 App Store 下载](https://apps.apple.com/us/app/orca-ide/id6766130217)
+- **Android:** [下载 APK](https://orca.dev/download/android)
+
+---
+
+## 社区与支持
+
+- **Discord:** 加入 **[Discord](https://discord.gg/fzjDKHxv8Q)** 社区。
+- **Twitter / X:** 关注 **[@orca_build](https://x.com/orca_build)** 获取更新和公告。
+- **微信:** 扫码加入 Orca 社区微信群。
+
+- **反馈与想法:** 我们发布很快。缺少什么功能？[提交功能请求](https://github.com/stablyai/orca/issues)。
+- **隐私:** 查看[隐私与遥测文档](https://orca.dev/docs/telemetry)，了解 Orca 收集哪些匿名使用数据以及如何退出。
+- **支持我们:** 给这个仓库点 [Star](https://github.com/stablyai/orca)，关注我们的日常发布。
+
+---
+
+## 开发
+
+想要贡献代码或在本地运行？请参阅我们的 [CONTRIBUTING.md](../../.github/CONTRIBUTING.md) 指南。
+
+## 许可证
+
+Orca 是自由且开源的软件，遵循 [MIT 许可证](../../LICENSE)。
