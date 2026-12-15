@@ -1,0 +1,29 @@
+## Description
+
+欢迎来到freeCodeCamp的HTML编码挑战。这些将逐步引导您完成Web开发。首先，您将首先使用HTML构建一个简单的网页。您可以在code editor编辑code ，该code editor嵌入到此网页中。您是否在代码编辑器中看到<h1>Hello</h1> ？这是一个HTML element 。大多数HTML元素都有一个opening tag和一个closing tag 。打开标记如下所示： <h1>结束标记如下所示： </h1>开始标记和结束标记之间的唯一区别是结束标记的左括号后面的正斜杠。每个挑战都有可以随时单击“运行测试”按钮运行的测试。当您通过所有测试时，系统会提示您提交解决方案并转到下一个编码挑战。
+
+## Instructions
+
+要通过此挑战的测试，请将h1元素的文本更改为“Hello World”。
+
+## Tests
+
+```yml
+tests:
+  - text: 你的h1元素应该有“Hello World”文本。
+    testString: 'assert.isTrue((/hello(\s)+world/gi).test($("h1").text()), "Your h1 element should have the text "Hello World".");'
+
+```
+
+## Challenge Seed
+
+```js
+/* Add your code below this line */
+// Add your code above this line */
+```
+
+## Solution
+
+```html
+Hello World
+```
