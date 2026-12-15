@@ -1,10 +1,10 @@
 [website]
 
-An AI language-learning extension for browsers, and an open-source alternative to Immersive Translate.
-Translate web pages, the sentences you select, and subtitles on YouTube, X, and Netflix. Then save the words you meet and review them as flashcards on an FSRS schedule.
-Master languages effortlessly and deeply with AI, right in your browser.
+一款用 AI 学语言的浏览器扩展，也是沉浸式翻译的开源替代品。
+翻译网页、选中的句子，以及 YouTube、X 和 Netflix 上的视频字幕，再把遇到的生词存下来，按 FSRS 记忆算法做成闪卡复习。
+在浏览器中利用 AI 轻松深入地掌握语言。
 
-[Official Website](https://www.readfrog.app/en?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=en) · [All Features](https://www.readfrog.app/en/features?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=en) · [Tutorial](https://www.readfrog.app/en/docs?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=en) · [Changelog][github-release-link] · [Blog](https://www.readfrog.app/en/blog?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=en) · [vs Immersive Translate](https://www.readfrog.app/en/compare/immersive-translate?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=en)
+[官方网站](https://www.readfrog.app/zh?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=zh-CN) · [全部功能](https://www.readfrog.app/zh/features?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=zh-CN) · [教程](https://www.readfrog.app/zh/docs?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=zh-CN) · [更新日志][github-release-link] · [博客](https://www.readfrog.app/zh/blog?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=zh-CN) · [vs 沉浸式翻译](https://www.readfrog.app/zh/compare/immersive-translate?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=zh-CN)
 
 [github-release-link]
 [chrome-store-link]
@@ -20,177 +20,175 @@ Master languages effortlessly and deeply with AI, right in your browser.
 [issues-link]
 [sponsor-link]
 
-Table of contents
+目录
 
-#### TOC
+#### 目录
 
-- [📺 Demo](#-demo)
-- [👋🏻 Getting Started \& Join Our Community](#-getting-started--join-our-community)
-  - [Download](#download)
-  - [Community](#community)
-- [✨ Features](#-features)
-  - [🪄 Custom AI Actions](#-custom-ai-actions)
-  - [🧠 Flashcards \& Spaced Repetition](#-flashcards--spaced-repetition)
-  - [🔄 Bilingual / Translation Only](#-bilingual--translation-only)
-  - [✨ Selection Translation](#-selection-translation)
-  - [📝 Word Annotation](#-word-annotation)
-  - [🧠 Context-Aware Translation](#-context-aware-translation)
-  - [🎬 Subtitle Translation](#-subtitle-translation)
-  - [📄 PDF Translation](#-pdf-translation)
-  - [📚 EPUB Translation](#-epub-translation)
-  - [🔊 Text-to-Speech (TTS)](#-text-to-speech-tts)
-  - [🤖 20+ AI Providers](#-20-ai-providers)
-- [🤝 Contribute](#-contribute)
-  - [Contribute Code](#contribute-code)
-- [📜 Commercial License Grant](#-commercial-license-grant)
-- [❤️ Sponsors](#️-sponsors)
+- [📺 演示](#-演示)
+- [👋🏻 快速开始 \& 加入我们的社区](#-快速开始--加入我们的社区)
+  - [下载](#下载)
+  - [社区](#社区)
+- [✨ 功能](#-功能)
+  - [🪄 自定义 AI 指令](#-自定义-ai-指令)
+  - [🧠 闪卡与间隔重复](#-闪卡与间隔重复)
+  - [🔄 双语 / 仅译文](#-双语--仅译文)
+  - [✨ 划词翻译](#-划词翻译)
+  - [📝 划词标注](#-划词标注)
+  - [🧠 上下文感知翻译](#-上下文感知翻译)
+  - [🎬 字幕翻译](#-字幕翻译)
+  - [📄 PDF 翻译](#-pdf-翻译)
+  - [📚 EPUB 翻译](#-epub-翻译)
+  - [🔊 文字转语音 (TTS)](#-文字转语音-tts)
+  - [🤖 20+ AI 服务商](#-20-ai-服务商)
+- [🤝 贡献](#-贡献)
+  - [贡献代码](#贡献代码)
+- [📜 商业授权](#-商业授权)
+- [❤️ 赞助者](#️-赞助者)
 
-## 📺 Demo
+## 📺 演示
 
-🔊 The player starts muted — turn the sound on.
+🔊 播放器默认静音，记得打开声音。
 
-https://github.com/user-attachments/assets/c000c3e7-40af-4621-8a7f-72a685732c31
+https://github.com/user-attachments/assets/2556f7bb-f6d4-45ac-845b-975be8572d68
 
-## 👋🏻 Getting Started & Join Our Community
+## 👋🏻 快速开始 & 加入我们的社区
 
-Read Frog's vision is to provide an easy-to-use, intelligent, and personalized language learning experience for language learners of all levels. This has become possible in the AI era, but there are few products on the market that meet this demand. Therefore, we decided to take matters into our own hands and ultimately make the world no longer reliant on human language instructors.
+Read Frog 的愿景是为各个级别的语言学习者提供易于使用、智能化和个性化的语言学习体验。这在 AI 时代已成为可能，但市场上很少有产品满足这一需求。因此，我们决定自己动手，最终让世界不再依赖人类语言教师。
 
-Whether you are a user or a developer, Read Frog will be an important part of your journey toward this vision. Please be aware that Read Frog is currently under active development, and feedback is welcome for any [issues][issues-link] encountered.
+无论您是用户还是开发者，Read Frog 都将是您实现这一愿景的方式。请注意，Read Frog 目前正在积极开发中，欢迎对遇到的任何[问题][issues-link]提供反馈。
 
-### Download
+### 下载
 
-| Browser | Version                                                                | Download                                                          |
-| ------- | ---------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| Chrome  | [chrome-store-link]    | [Chrome Web Store][chrome-store-link] or [中国镜像][crxsoso-link] |
-| Edge    | [edge-store-link]          | [Microsoft Edge Addons][edge-store-link]                          |
-| Firefox | [firefox-store-link] | [Firefox Add-ons][firefox-store-link]                             |
+| 浏览器  | 版本                                                                   | 下载                                                             |
+| ------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| Chrome  | [chrome-store-link]    | [Chrome 应用商店][chrome-store-link] 或 [中国镜像][crxsoso-link] |
+| Edge    | [edge-store-link]          | [Microsoft Edge 插件商店][edge-store-link]                       |
+| Firefox | [firefox-store-link] | [Firefox 附加组件][firefox-store-link]                           |
 
-### Community
+### 社区
 
-| [discord-link] | In Discord ask questions, and connect with developers.                                 |
-| :----------------------------------------------------- | :------------------------------------------------------------------------------------- |
-| [wechat-link]    | If you are in mainland China, you can add the WeChat account to join the WeChat group. |
+| [discord-link] | 在 Discord 中提问，与开发者交流。              |
+| :----------------------------------------------------- | :--------------------------------------------- |
+| [wechat-link]    | 如果您在中国大陆，可以添加微信账号加入微信群。 |
 
 > \[!IMPORTANT]
 >
-> **⭐️ Star Us**, You will receive all release notifications from GitHub without any delay \~
+> **⭐️ 给我们点星**, 您将及时收到来自 GitHub 的所有发布通知 \~
 
 [github-star-link]
 
-  Star History
+  Star 历史
 
-## ✨ Features
+## ✨ 功能
 
-Transform your everyday web reading into an immersive language learning journey with Read Frog's powerful features.
+借助 Read Frog 的强大功能，将您的日常网页阅读转变为沉浸式语言学习之旅。
 
 [docs-custom-actions]
 
-### 🪄 [Custom AI Actions][docs-custom-actions]
+### 🪄 [自定义 AI 指令][docs-custom-actions]
 
-Turn selected text into reusable AI tools that match the way you read and learn. Define your own prompts and structured output fields, choose a provider, model, and icon, then run the action directly from the selection toolbar for dictionary lookups, rewriting, summaries, explanations, or any workflow you design.
+把选中的文字变成符合你阅读和学习习惯的可复用 AI 工具。你可以自定义提示词和结构化输出字段，选择提供商、模型与图标，然后直接从划词工具栏运行，用于查词、改写、总结、解释或任何自定义工作流。
 
-Start with the built-in **Dictionary** and **Improve Writing** templates, or build an action from scratch. Structured results can also be mapped and saved to Notebase for later study.
+可以从内置的**词典**和**改进写作**模板开始，也可以从零创建。结构化结果还可以映射并保存到 Notebase，方便之后学习。
 
 [docs-learning]
 
-### 🧠 [Flashcards & Spaced Repetition][docs-learning]
+### 🧠 [闪卡与间隔重复][docs-learning]
 
-Save vocabulary, definitions, example sentences, translations, and reading notes to Notebase, then turn them into flashcards with customizable card templates. Content you discover while reading becomes study material without interrupting your flow.
+将阅读中遇到的词汇、释义、例句、翻译和笔记保存到 Notebase，再通过可自定义的卡片模板生成闪卡。阅读时发现的内容可以自然地变成学习材料，不会打断阅读流程。
 
-Review due cards online and rate each one **Again**, **Hard**, **Good**, or **Easy**. Read Frog's spaced-repetition scheduler uses your feedback to decide when each card should appear again—right before you are likely to forget it.
+在线复习到期卡片，并选择**重来**、**困难**、**良好**或**简单**。Read Frog 的间隔重复调度器会根据你的反馈安排下一次复习，让卡片在你即将遗忘之前再次出现。
 
 [docs-page-translation]
 
-### 🔄 [Bilingual / Translation Only][docs-page-translation]
+### 🔄 [双语 / 仅译文][docs-page-translation]
 
-Switch seamlessly between two translation display modes. **Bilingual mode** shows the original text alongside its translation, perfect for learning and comparison. **Translation-only mode** replaces the original text entirely for a cleaner reading experience.
+在两种翻译显示模式之间无缝切换。**双语模式**将原文与译文并排显示，非常适合学习和对比。**仅译文模式**完全替换原文，提供更简洁的阅读体验。
 
-The extension automatically re-translates all visible content when you switch modes while translation is active, ensuring a smooth transition without needing to refresh the page.
+当翻译处于激活状态时切换模式，扩展会自动重新翻译所有可见内容，确保平滑过渡，无需刷新页面。
 
 [docs-selection-translation]
 
-### ✨ [Selection Translation][docs-selection-translation]
+### ✨ [划词翻译][docs-selection-translation]
 
-Select any text on a webpage to reveal a smart toolbar with powerful options. **Translate** streams the translation in real-time. **Explain** provides detailed explanations tailored to your language level. **Speak** reads the text aloud using text-to-speech.
+在网页上选择任何文本即可显示智能工具栏。**翻译**实时流式输出翻译结果。**解释**根据您的语言水平提供详细解释。**朗读**使用文字转语音功能朗读文本。
 
-The toolbar intelligently positions itself to stay within the viewport, supports drag interactions, and works across all websites. Perfect for quick lookups while reading.
+工具栏会智能定位以保持在视口内，支持拖拽交互，并可在所有网站上使用。非常适合阅读时快速查词。
 
 [docs-annotation]
 
-### 📝 [Word Annotation][docs-annotation]
+### 📝 [划词标注][docs-annotation]
 
-Select a word or phrase and click the pen in the selection toolbar: Read Frog underlines it and writes its meaning between the lines, right under the word, so the page stays readable. Turn on **Annotation mode** with Alt + Shift + P and every word you select is annotated, so you can mark up a whole article as you read. Annotations use your selection translation provider.
+选中一个词或短语，点划词工具栏里的笔：Read Frog 会在它下面画线，把意思写在行间、紧贴着这个词，页面照样好读。按 Alt + Shift + P 打开**标注模式**后，选中的每个词都会自动标注，边读边把整篇文章标完。标注使用划词翻译的服务商。
 
 [docs-context-translation]
 
-### 🧠 [Context-Aware Translation][docs-context-translation]
+### 🧠 [上下文感知翻译][docs-context-translation]
 
-Enable AI to understand the full context of what you're reading. When activated, Read Frog extracts the page title and a concise Markdown version of the page content, providing this context to the AI for more accurate, contextually-appropriate translations.
+让 AI 理解您正在阅读内容的完整上下文。启用后，Read Frog 会提取页面标题和简洁的 Markdown 页面内容，将此上下文提供给 AI，以获得更准确、更符合语境的翻译。
 
-This means technical terms get translated correctly within their domain, literary expressions maintain their nuance, and ambiguous phrases are interpreted based on the surrounding content rather than in isolation.
+这意味着技术术语会在其领域内被正确翻译，文学表达会保持其韵味，歧义短语会根据周围内容而非孤立地进行解释。
 
 [video-subtitles]
 
-### 🎬 [Subtitle Translation][video-subtitles]
+### 🎬 [字幕翻译][video-subtitles]
 
-Translate subtitles on YouTube, Netflix, X, Bilibili, Prime Video, Udemy, and edX right in the video player. The translation appears with the original line, in sync with the video. For YouTube videos without captions, AI can transcribe the audio and show the result as the same bilingual subtitles (included in Pro and Ultra). Select any word in the subtitles to look it up and save it for review.
+直接在播放器里翻译 YouTube、Netflix、X、哔哩哔哩、Prime Video、Udemy 和 edX 的视频字幕，译文与原文字幕一起显示，跟视频同步。没有字幕的 YouTube 视频，也可以让 AI 转写音频，生成同样的双语字幕（Pro 和 Ultra 套餐包含）。在字幕里选中任意单词，就能查词并存下来复习。
 
 [web-pdf-translation]
 
-### 📄 [PDF Translation][web-pdf-translation]
+### 📄 [PDF 翻译][web-pdf-translation]
 
-Upload a PDF on the Read Frog website and get the whole document translated, with headings, columns, formulas, tables and images left where they were. Read it side by side online, then download a side-by-side or translation-only PDF. A free account can translate one PDF; downloading and translating more need Pro or Ultra.
+在 Read Frog 网站上传 PDF，整份文档都会被翻译，标题、分栏、公式、表格和图片留在原位。可以在线左右对照阅读，再下载双语对照或仅译文的 PDF。免费账号可以翻译一份 PDF；下载和翻译更多需要 Pro 或 Ultra。
 
 [web-epub-reader]
 
-### 📚 [EPUB Translation][web-epub-reader]
+### 📚 [EPUB 翻译][web-epub-reader]
 
-Open an EPUB in the online reader, with nothing to install. With the Read Frog extension, turn on page translation to show each paragraph's translation under it, or select a word to look it up and save it for review. Your place is saved, so a book opens where you left off on any device.
+在在线阅读器里打开 EPUB，无需安装任何软件。装上 Read Frog 扩展后打开网页翻译，每段下方都会显示译文；也可以选中单词查词，并存下来复习。阅读进度会保存，换台设备也能从上次的位置接着读。
 
 [docs-tts]
 
-### 🔊 [Text-to-Speech (TTS)][docs-tts]
+### 🔊 [文字转语音 (TTS)][docs-tts]
 
-Listen to any selected text with high-quality AI voices. It is completely free, with 300+ voices across 70+ languages including Chinese, English, Japanese, Korean, and many more. Adjust rate, pitch, and volume to your preference.
+使用高质量 AI 语音朗读任何选中的文本。完全免费，提供 300+ 种语音，覆盖 70+ 种语言，包括中文、英文、日文、韩文等。可自由调节语速、音调和音量。
 
-Automatic language detection (basic or LLM-powered) with per-language voice mapping ensures the right voice for every language. Smart sentence-aware chunking handles long text by splitting at natural boundaries and prefetching the next chunk for seamless playback. Perfect for pronunciation practice and auditory learning.
+自动语言检测（基础模式或 LLM 驱动）与按语言映射语音，确保每种语言使用最合适的语音。智能的句子感知分块功能处理长文本时会在自然边界处分割，并预取下一个片段以实现无缝播放。非常适合发音练习和听力学习。
 
 [docs-providers]
 
-### 🤖 [20+ AI Providers][docs-providers]
+### 🤖 [20+ AI 服务商][docs-providers]
 
-Connect to 20+ AI providers through Vercel AI SDK: OpenAI, DeepSeek, Anthropic Claude, Google Gemini, xAI Grok, Groq, Mistral, Ollama, and many more. Configure custom endpoints, API keys, and model settings for each provider.
+通过 Vercel AI SDK 连接 20+ AI 服务商：OpenAI、DeepSeek、Anthropic Claude、Google Gemini、xAI Grok、Groq、Mistral、Ollama 等。为每个服务商配置自定义端点、API 密钥和模型设置。
 
-Plus free translation options: Google Translate, Microsoft Translate, and DeepLX for cost-free basic translations.
+此外还有免费翻译选项：Google 翻译、微软翻译和 DeepLX，提供零成本的基础翻译。
 
-## 🤝 Contribute
+## 🤝 贡献
 
-Contributions of all types are more than welcome.
+我们欢迎各种类型的贡献。
 
-1. Promote Read Frog to your friends and family.
-2. Report [issues][issues-link] and feedback.
-3. Contribute code.
+1. 向您的朋友和家人推广 Read Frog。
+2. 报告[问题][issues-link]和反馈。
+3. 贡献代码。
 
-### Contribute Code
+### 贡献代码
 
-Project Structure: [DeepWiki](https://deepwiki.com/mengxi-ream/read-frog)
+通过 AI 了解项目：[DeepWiki](https://deepwiki.com/mengxi-ream/read-frog)
 
-Ask AI to understand the project: [Dosu](https://app.dosu.dev/29569286-71ba-47dd-b038-c7ab1b9d0df7/documents)
+查看[贡献指南](https://www.readfrog.app/zh/docs/contributing?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=zh-CN)了解更多详情。
 
-Check out the [Contribution Guide](https://www.readfrog.app/en/docs/contributing?utm_source=github&utm_medium=readme&utm_campaign=read-frog&utm_content=en) for more details.
+ReadFrog 采用 GPLv3 和商业许可双重授权。
 
-ReadFrog is dual-licensed under GPLv3 and a commercial license.
-
-See [CONTRIBUTING.md](./CONTRIBUTING.md) for contributor licensing terms.
+贡献者许可条款请参阅 [CONTRIBUTING.md](../CONTRIBUTING.md)。
 
 Made with [contrib.rocks](https://contrib.rocks).
 
-## 📜 Commercial License Grant
+## 📜 商业授权
 
- **Meituan Tabbit Browser Team**: Free license (at no cost) for closed-source commercial use, limited to v1.21.3 and earlier versions (commit [`724863f`](https://github.com/mengxi-ream/read-frog/commit/724863fdbc2d777766cada6c111235534ee03ca0)). Granted on March 3, 2026, 9:00 AM (Vancouver Time, UTC-8).
+ **美团 Tabbit 浏览器团队**：**免费**授权闭源商业使用，授权范围限于 v1.21.3 及之前的版本（commit [`724863f`](https://github.com/mengxi-ream/read-frog/commit/724863fdbc2d777766cada6c111235534ee03ca0)）。授权日期：2026 年 3 月 3 日上午 9:00（温哥华时间，UTC-8）。
 
-## ❤️ Sponsors
+## ❤️ 赞助者
 
-Every donation helps us build a better language learning experience. Thank you for supporting our mission!
+每一笔捐赠都帮助我们构建更好的语言学习体验。感谢您支持我们的使命！
 
 [sponsor-link]

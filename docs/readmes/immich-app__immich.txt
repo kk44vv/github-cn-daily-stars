@@ -1,5 +1,6 @@
-High performance self-hosted photo and video management solution
+高性能的照片和视频自托管解决方案
 
+  English
   Català
   Español
   Français
@@ -9,7 +10,6 @@ High performance self-hosted photo and video management solution
   Deutsch
   Nederlands
   Türkçe
-  简体中文
   正體中文
   Українська
   Русский
@@ -23,72 +23,72 @@ High performance self-hosted photo and video management solution
   മലയാളം
 
 > [!WARNING]
-> ⚠️ Always follow [3-2-1](https://www.backblaze.com/blog/the-3-2-1-backup-strategy/) backup plan for your precious photos and videos!
+> ⚠️ 为了您宝贵的照片与视频，请始终遵守 [3-2-1](https://www.backblaze.com/blog/the-3-2-1-backup-strategy/) 备份方案！
 >
 
 > [!NOTE]
-> You can find the main documentation, including installation guides, at https://immich.app/.
+> 完整的项目文档以及安装教程请参见：。
 
-## Links
+## 目录
 
-- [Documentation](https://docs.immich.app/)
-- [About](https://docs.immich.app/overview/introduction)
-- [Installation](https://docs.immich.app/install/requirements)
-- [Roadmap](https://immich.app/roadmap)
-- [Demo](#demo)
-- [Features](#features)
-- [Translations](https://docs.immich.app/developer/translations)
-- [Contributing](https://docs.immich.app/overview/support-the-project)
+- [官方文档](https://docs.immich.app/)
+- [项目总览](https://docs.immich.app/overview/introduction)
+- [安装教程](https://docs.immich.app/install/requirements)
+- [路线图](https://immich.app/roadmap)
+- [在线演示](#示例)
+- [功能特性](#功能特性)
+- [多语言](https://docs.immich.app/developer/translations)
+- [贡献者](https://docs.immich.app/overview/support-the-project)
 
-## Demo
+## 示例
 
-Access the demo [here](https://demo.immich.app). For the mobile app, you can use `https://demo.immich.app` for the `Server Endpoint URL`.
+您可以在[此处](https://demo.immich.app)访问在线演示网站。在移动端，您可以使用 `https://demo.immich.app` 作为 `服务终端链接`
 
-### Login credentials
+### 登录认证信息
 
-| Email           | Password |
+| 邮箱            | 密码     |
 | --------------- | -------- |
 | demo@immich.app | demo     |
 
-## Features
+## 功能特性
 
-| Features                                     | Mobile | Web |
-| :------------------------------------------- | ------ | --- |
-| Upload and view videos and photos            | Yes    | Yes |
-| Auto backup when the app is opened           | Yes    | N/A |
-| Prevent duplication of assets                | Yes    | Yes |
-| Selective album(s) for backup                | Yes    | N/A |
-| Download photos and videos to local device   | Yes    | Yes |
-| Multi-user support                           | Yes    | Yes |
-| Album and Shared albums                      | Yes    | Yes |
-| Scrubbable/draggable scrollbar               | Yes    | Yes |
-| Support raw formats                          | Yes    | Yes |
-| Metadata view (EXIF, map)                    | Yes    | Yes |
-| Search by metadata, objects, faces, and CLIP | Yes    | Yes |
-| Administrative functions (user management)   | No     | Yes |
-| Background backup                            | Yes    | N/A |
-| Virtual scroll                               | Yes    | Yes |
-| OAuth support                                | Yes    | Yes |
-| API Keys                                     | N/A    | Yes |
-| LivePhoto/MotionPhoto backup and playback    | Yes    | Yes |
-| Support 360 degree image display             | No     | Yes |
-| User-defined storage structure               | Yes    | Yes |
-| Public Sharing                               | Yes    | Yes |
-| Archive and Favorites                        | Yes    | Yes |
-| Global Map                                   | Yes    | Yes |
-| Partner Sharing                              | Yes    | Yes |
-| Facial recognition and clustering            | Yes    | Yes |
-| Memories (x years ago)                       | Yes    | Yes |
-| Offline support                              | Yes    | No  |
-| Read-only gallery                            | Yes    | Yes |
-| Stacked Photos                               | Yes    | Yes |
-| Tags                                         | No     | Yes |
-| Folder View                                  | Yes    | Yes |
+| 功能特性                                    | 移动端 | 网页端 |
+| :------------------------------------------ | ------ | ------ |
+| 上传并查看照片和视频                        | 是     | 是     |
+| 软件运行时自动备份                          | 是     | N/A    |
+| 忽略重复的项目                              | 是     | 是     |
+| 选择需要备份的相册                          | 是     | N/A    |
+| 下载照片和视频到本地                        | 是     | 是     |
+| 多用户支持                                  | 是     | 是     |
+| 相册与共享相册                              | 是     | 是     |
+| 可拖动的快速滚动条                          | 是     | 是     |
+| 支持RAW格式                                 | 是     | 是     |
+| 元数据视图（EXIF、地图）                    | 是     | 是     |
+| 通过元数据、对象、人脸和标签进行搜索        | 是     | 是     |
+| 管理功能（用户管理）                        | 否     | 是     |
+| 后台备份                                    | 是     | N/A    |
+| 虚拟滚动                                    | 是     | 是     |
+| OAuth 支持                                  | 是     | 是     |
+| API Keys                                    | N/A    | 是     |
+| 实况照片备份和查看                          | 是     | 是     |
+| 支持360度全景图显示                         | 否     | 是     |
+| 用户自定义存储结构                          | 是     | 是     |
+| 公共分享                                    | 是     | 是     |
+| 归档与收藏功能                              | 是     | 是     |
+| 足迹地图                                    | 是     | 是     |
+| 好友分享                                    | 是     | 是     |
+| 人脸识别与分组                              | 是     | 是     |
+| 回忆（那年今日）                            | 是     | 是     |
+| 离线支持                                    | 是     | 否     |
+| 只读相册                                    | 是     | 是     |
+| 照片堆叠                                    | 是     | 是     |
+| 标签                                        | 否     | 是     |
+| 文件夹浏览                                  | 否     | 是     |
 
-## Translations
+## 多语言
 
-Read more about translations [here](https://docs.immich.app/developer/translations).
+关于翻译的更多信息请参见[此处](https://docs.immich.app/developer/translations)。
 
-## Repository activity
+## 活跃度
 
-## Contributors
+## 贡献者

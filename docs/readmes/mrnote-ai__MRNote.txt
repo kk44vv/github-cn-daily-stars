@@ -2,69 +2,69 @@
 
 🌐 English · English (UK) · 简体中文 · 繁體中文 · 日本語 · 한국어 · Deutsch · Français · Español · Español (Latinoamérica) · Português (Brasil) · Italiano · Nederlands · Svenska · Dansk · Norsk · Suomi · Bahasa Indonesia · ไทย · Tiếng Việt
 
-Write, Draw, Plan and Edit Office Files All at Once
+写作、绘图、规划、编辑 Office 文件，一处完成
 
-A ready-to-use alternative to Notion, Miro & Microsoft Office, built on open-source editors.One AI workspace for notes, a canvas, databases and real Word, Excel, PowerPoint and PDF files.
+开箱即用的 Notion、Miro 与 Microsoft Office 替代方案，基于开源编辑器构建。一个 AI 工作空间，放得下笔记、画布、数据库，以及真正的 Word、Excel、PowerPoint 和 PDF 文件。
 
-▶ Try online · ⬇ Download · 🌐 mr-note.com🧑‍💻 Developers · 🧩 Embed · 🤖 MCP for AI apps · 📦 npm SDK
+▶ 在线试用 · ⬇ 下载 · 🌐 mr-note.com🧑‍💻 开发者 · 🧩 嵌入 · 🤖 给 AI 应用的 MCP · 📦 npm SDK
 
-One canvas: notes, diagrams and real Word, Excel and PowerPoint files side by side.
+一块画布：笔记、图示和真正的 Word、Excel、PowerPoint 文件并排放在一起。
 
-▶ Watch the 34-second tourRecorded on the running product: five people on one canvas — two write in the same report, one rewords a slide, one updates the sales figures and one adds a note to the board.
+▶ 观看 34 秒产品导览在运行中的产品上实录：五个人在同一块画布上，两人同时写同一份报告，一人改幻灯片，一人更新销售数字，一人在画布上加便签。
 
-Notes and pictures
-Files as windows
+笔记与图片
+文件即窗口
 
-Edited together, live
-Diagrams and SmartArt
+实时协同编辑
+图示与 SmartArt
 
-The editors
+编辑器
 
-Documents
-Spreadsheets
+文档
+表格
 
-Presentations
+演示
 PDF
 
-Code
+代码
 
-Docs, a canvas, databases and office files in one workspace, with an AI that works inside them.
+文档、画布、数据库和办公文件合在一个工作空间里，AI 直接在其中干活。
 
-## What is MRNote
+## MRNote 是什么
 
-[MRNote](https://mr-note.com) is an all-in-one AI workspace, built on open-source editors, for the building blocks of real work: notes and wikis, an edgeless canvas, databases, a calendar, and documents, spreadsheets, presentations and PDFs that open and save as real Word, Excel and PowerPoint files. It is an alternative to Notion, Miro and Microsoft Office in one place. MRNote grew out of [MR Office](https://github.com/XinaTian/MROffice), whose open-source editors have 5,000+ stars on GitHub. **MR Office is now part of MRNote**: its editors, its desktop app and its developer platform continue here, and mroffice.ai moves to mr-note.com. This repository publishes the source of MRNote's editors and of its workspace front-end.
+[MRNote](https://mr-note.com/zh) 是基于开源编辑器构建的一体化 AI 工作空间，把真实工作要用的东西放在一起：笔记与知识库、无边界画布、数据库、日历，以及能按真正的 Word、Excel、PowerPoint 文件打开和保存的文档、表格、演示和 PDF。它在一个地方替代 Notion、Miro 和 Microsoft Office。MRNote 的前身是 [MR Office](https://github.com/XinaTian/MROffice)，其开源编辑器在 GitHub 上已有 5,000+ 星。**MR Office 现在是 MRNote 的一部分**：它的编辑器、桌面版和开发者平台都在这里继续，mroffice.ai 迁移到 mr-note.com。本仓库公开 MRNote 编辑器和工作区前端的源代码。
 
-## Features
+## 功能
 
-**A true canvas for files in any form. Notes, whiteboard and office editors are merged.**
+**真正的画布，任何形式的文件都能放。笔记、白板和办公编辑器合为一体。**
 
-- Put pages, files and live editor windows on an infinite canvas next to ink, shapes, sticky notes and SmartArt. A Word document, a spreadsheet, a deck and a PDF can sit side by side with your notes, each one fully editable where it stands.
+- 页面、文件和可编辑的窗口放在无限画布上，旁边是手写墨迹、形状、便签和 SmartArt。Word 文档、表格、演示和 PDF 可以和笔记并排，每一个都能原地编辑。
 
-**Real office editors, not look-alikes**
+**真正的办公编辑器，不是长得像而已**
 
-- Documents, spreadsheets, presentations, PDF and code, built to open and save real Word, Excel and PowerPoint files the way Microsoft Office lays them out.
+- 文档、表格、演示、PDF 和代码，按微软 Office 的排版打开和保存真正的 Word、Excel、PowerPoint 文件。
 
-**Databases and a calendar for planning**
+**用来规划的数据库和日历**
 
-- Tables with typed properties and table, board, calendar, timeline, gallery and list views, forms, relations and automations. Plans, events and what the AI remembers share one calendar.
+- 带类型属性的表格，有表格、看板、日历、时间线、画廊、列表等视图，还有表单、关联和自动化。计划、事件和 AI 记住的事放在同一张日历上。
 
-**An AI partner that works inside your files**
+**在文件里干活的 AI 伙伴**
 
-- Select or circle what you mean and say what you want: the AI edits paragraphs, cells, formulas, shapes and slides in place, shows you the change before it lands, and every change can be undone. Answers come with charts, tables, checklists and small tools you can use right in the conversation. Agents carry out multi-step work in your notebooks, and a memory graph of the people, projects and decisions that matter means the AI does not start from zero.
+- 选中或圈出要改的地方，说出想要的结果。AI 直接改段落、单元格、公式、形状和幻灯片，落下之前先给你看改动，每一处都能撤销。回答里还能带图表、表格、清单和可以直接操作的小工具。智能体在笔记本里完成多步工作；记忆图谱记住重要的人、项目和决定，AI 不用每次从零开始。
 
-**Real-time collaborative**
+**实时协作**
 
-- Share a notebook and edit together: pages, canvas and office files, with live presence.
+- 共享笔记本，一起编辑页面、画布和办公文件，能看到彼此在哪里。
 
-**Open to your own tools**
+**向你自己的工具开放**
 
-- Embed the editors in your web app, or let Claude, ChatGPT, Cursor and Codex edit Office files through the MCP server. See below.
+- 把编辑器嵌入你的网页应用，或者让 Claude、ChatGPT、Cursor 和 Codex 通过 MCP 服务器编辑 Office 文件，见下文。
 
-**[Try MRNote free →](https://mr-note.com/en)** · [Plans and pricing](https://mr-note.com/en/pricing)
+**[免费试用 MRNote →](https://mr-note.com/zh)** · [方案与价格](https://mr-note.com/zh/pricing)
 
-## Let your AI agent edit Office files (MCP)
+## 让你的 AI 智能体编辑 Office 文件（MCP）
 
-Claude, ChatGPT, Cursor, Codex, VS Code and any other MCP client can create, open, edit, read back, picture and export documents and spreadsheets through the MCP server (`create_document`, `open_document`, `update_document`, `get_document`, `render_page`, `export_document` to docx, xlsx, pptx, pdf, md, html or csv). You and the AI edit the same document; an update made on top of edits it has not seen is refused rather than lost.
+Claude、ChatGPT、Cursor、Codex、VS Code 等任何 MCP 客户端，都能通过 MCP 服务器新建、打开、编辑、读回、截图和导出文档与表格（`create_document`、`open_document`、`update_document`、`get_document`、`render_page`、`export_document`，可导出 docx、xlsx、pptx、pdf、md、html 或 csv）。你和 AI 编辑的是同一份文档；AI 在没看到你的修改时提交的更新会被拒绝，不会把你的内容盖掉。
 
 ```bash
 # Claude Code
@@ -73,66 +73,66 @@ claude mcp add mroffice -- npx -y mroffice-mcp
 codex mcp add mroffice -- npx -y mroffice-mcp
 ```
 
-No install: connect the hosted endpoint `https://mcp.mroffice.ai/mcp` and sign in with your account. The MCP server's source is in `apps/mcp`. [MCP guide →](https://mr-note.com/en/developers/mcp)
+不想安装：连接托管地址 `https://mcp.mroffice.ai/mcp`，用你的账号登录即可。MCP 服务器源码在 `apps/mcp`。[MCP 指南 →](https://mr-note.com/zh/developers/mcp)
 
-## For developers
+## 开发者
 
-Everything for developers is at **[Developers](https://mr-note.com/en/developers)** — self-serve: sign in with any account and start.
+开发者需要的都在 **[开发者](https://mr-note.com/zh/developers)**，自助开通：用任意账号登录就能开始。
 
-- **Embed the editors in your web app** — your server signs a short-lived session token and your page opens the editor; it edits real .docx, .xlsx, .pptx and .pdf files with the full formula engine, co-editing, every export format and the automation API. The Free plan includes it all (1,000 sessions a month on localhost, 100 on your own domains, up to 2 apps, no card); Starter is US$29 a month with 5,000 sessions and Pro US$149 a month with 40,000. As a hosted service it puts no AGPL obligations on your own app. [Embed guide](https://mr-note.com/en/developers/embed) · [Pricing and limits](https://mr-note.com/en/developers/pricing)
-- **Sign in with your users' accounts (OAuth 2.1)** — PKCE, client ID metadata documents and dynamic registration. [OAuth guide →](https://mr-note.com/en/developers/oauth)
-- **npm** — `npm i mroffice-embed` for the embed SDK; the editors as React components: `mroffice-docs`, `mroffice-sheets`, `mroffice-slides`, `mroffice-pdf`, `mroffice-code` with `mroffice-core`.
+- **把编辑器嵌入你的网页应用**：你的服务器签发一个短期会话令牌，页面打开编辑器。可编辑真正的 .docx、.xlsx、.pptx 和 .pdf，带完整公式引擎、协作编辑、全部导出格式和自动化 API。免费版全部包含（localhost 每月 1,000 次会话、自有域名每月 100 次、最多 2 个应用、无需绑卡）；Starter 每月 29 美元含 5,000 次会话，Pro 每月 149 美元含 40,000 次。作为托管服务，不会给你自己的应用带来 AGPL 义务。[嵌入指南](https://mr-note.com/zh/developers/embed) · [价格与限额](https://mr-note.com/zh/developers/pricing)
+- **用用户的账号登录（OAuth 2.1）**：支持 PKCE、客户端 ID 元数据文档和动态注册。[OAuth 指南 →](https://mr-note.com/zh/developers/oauth)
+- **npm**：嵌入 SDK 用 `npm i mroffice-embed`；编辑器的 React 组件：`mroffice-docs`、`mroffice-sheets`、`mroffice-slides`、`mroffice-pdf`、`mroffice-code`，配合 `mroffice-core`。
 
-## What this repository holds
+## 本仓库包含什么
 
-| Part | Where | Notes |
+| 部分 | 位置 | 说明 |
 |---|---|---|
-| The five editors and their shared core | `packages/` | Documents, Spreadsheets, Presentations, PDF and Code; run together in `apps/playground` |
-| The workspace front-end | `workspace/web` | The workspace front-end's source: sidebar, library, canvas, databases, calendar and the AI panels. |
-| The desktop shell | `apps/desktop` | Electron shell of the MRNote desktop app |
-| The MCP server | `apps/mcp` | For AI apps |
+| 五个编辑器及共用核心 | `packages/` | 文档、表格、演示、PDF、代码；在 `apps/playground` 中一起运行 |
+| 工作区前端 | `workspace/web` | 工作区前端的源代码：侧栏、库、画布、数据库、日历和 AI 面板。 |
+| 桌面外壳 | `apps/desktop` | MRNote 桌面版的 Electron 外壳 |
+| MCP 服务器 | `apps/mcp` | 供 AI 应用使用 |
 
-**Open source.** The editors and their shared core, the workspace front-end (sidebar, library, canvas and whiteboard, databases, calendar and the AI panels), the desktop shell and the MCP server are all here under AGPL-3.0. Try the whole workspace free at [mr-note.com](https://mr-note.com).
+**开源内容。** 编辑器及其共用核心、工作区前端（侧栏、文件库、画布与白板、数据库、日历和 AI 面板）、桌面外壳和 MCP 服务器都在这里，以 AGPL-3.0 开源。在 [mr-note.com](https://mr-note.com) 免费体验完整的工作空间。
 
-## Run the editors
+## 运行编辑器
 
-**▶ [Try it online — no install](https://mr-note.com/en)**
+**▶ [在线试用，无需安装](https://mr-note.com/zh)**
 
 ```bash
 npm install
-npm run fonts     # the open substitutes for Office's fonts
+npm run fonts     # Office 字体的开源替代字体
 npm run build
 npm run preview   # http://localhost:5178
 ```
 
-`npm run dev` starts a development server at the same address, and `npm run smoke` checks a build. Each package's README lists what it does and shows how to embed it. The editors open their own formats (.mrdoc, .mrsheet, .mrslides), CSV, HTML, Markdown and PDF on their own; Word, Excel and PowerPoint files, functions in formulas and saving PDF edits come with the free component in the desktop app and with the hosted embed.
+`npm run dev` 在同一地址启动开发服务器，`npm run smoke` 检查构建。每个包的 README 写了它能做什么、怎么嵌入。编辑器单独运行时能打开自有格式（.mrdoc、.mrsheet、.mrslides）、CSV、HTML、Markdown 和 PDF；Word、Excel、PowerPoint 文件、公式里的函数以及把 PDF 修改存回文件，由桌面版里的免费组件和托管嵌入提供。
 
-## Desktop app
+## 桌面版
 
-[`apps/desktop`](apps/desktop) holds the source of the MRNote desktop app's shell. With the free component from Releases it opens Word, Excel, PowerPoint and PDF files with sign-in and AI; without it, it runs the open-source editors on their own. After `npm run build`: `npm run desktop`. **[Download the desktop app (free) →](https://mr-note.com/en/office/download)**
+[`apps/desktop`](../apps/desktop) 是 MRNote 桌面版外壳的源代码。装上 Releases 里的免费组件，就能打开 Word、Excel、PowerPoint 和 PDF，并支持登录和 AI；不装组件，则单独运行开源编辑器。`npm run build` 之后执行 `npm run desktop`。**[免费下载桌面版 →](https://mr-note.com/zh/office/download)**
 
-## How the pieces fit
+## 各部分如何组合
 
 ```mermaid
 flowchart LR
-  subgraph OSS["Open source · AGPL-3.0"]
+  subgraph OSS["开源 · AGPL-3.0"]
     direction LR
-    core["@mrnote/core"] --> E["Five editorsDocuments · Spreadsheets · Presentations · PDF · Code"]
+    core["@mrnote/core"] --> E["五个编辑器文档 · 表格 · 演示 · PDF · 代码"]
     E --> PG["apps/playground"]
     E --> DS["apps/desktop"]
-    E --> WS["workspace/webWorkspace front-end"]
+    E --> WS["workspace/web工作区前端"]
     MCP["apps/mcp"]
   end
-  COMP["Free components: Office files · formula engine · pagination · PDF rewrite"] -.-> DS
-  SVC["MRNote service: AI · agents · collaboration · accounts"] -.-> WS
+  COMP["免费组件：Office 文件 · 公式引擎 · 分页 · PDF 改写"] -.-> DS
+  SVC["MRNote 服务：AI · 智能体 · 协作 · 账号"] -.-> WS
 ```
 
-## License
+## 许可
 
-Open source under the GNU Affero General Public License v3.0 (LICENSE), with the additional terms in NOTICE.md: keep the "MRNote" attribution and link to https://mr-note.com; the MRNote and MR Office names and logos are not licensed. Contributions need the contributor license agreement in CONTRIBUTING.md. A commercial license is available from support@mr-note.com. Third-party software and data are listed in THIRD_PARTY_NOTICES.md.
+以 GNU Affero 通用公共许可证 v3.0（LICENSE）开源，附加条款见 NOTICE.md：保留「MRNote」署名并链接到 https://mr-note.com；不授予 MRNote 和 MR Office 名称及标志的使用权。贡献代码需签署 CONTRIBUTING.md 中的贡献者许可协议。商业许可请联系 support@mr-note.com。第三方软件和数据列在 THIRD_PARTY_NOTICES.md。
 
-## More
+## 更多
 
-Website: **https://mr-note.com** · Questions and feedback: support@mr-note.com
+网站：**https://mr-note.com** · 问题与反馈：support@mr-note.com
 
-If MRNote is useful to you, a ⭐ on GitHub helps other people find it.
+如果 MRNote 对你有用，在 GitHub 上点个 ⭐，能帮更多人找到它。

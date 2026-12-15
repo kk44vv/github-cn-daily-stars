@@ -1,49 +1,47 @@
-Website: graphify.com  ·  Docs: docs.graphify.com
-
 Read this in other languages
 
 English | 简体中文 | 日本語 | 한국어 | Deutsch | Français | Español | हिन्दी | Português | Русский | العربية | فارسی | Italiano | Polski | Nederlands | Türkçe | Українська | Tiếng Việt | Bahasa Indonesia | Svenska | Ελληνικά | Română | Čeština | Suomi | Dansk | Norsk | Magyar | ภาษาไทย | Oʻzbekcha | 繁體中文 | Filipino | עברית
 
-  Shared codebase context for agents and humans.
+  为代理与人类共享的代码库上下文。
 
-  Turn your codebase into a queryable knowledge graph. Trace dependencies, understand how components connect, and give your coding agent reusable context across sessions.
+  将你的代码库变成一张可查询的知识图谱。追踪依赖关系，理解各组件如何连接，并为你的编码代理提供跨会话复用的上下文。
 
-  Start free, no card required →  ·  Graphify keeps that graph always-on across your whole SDLC.
+  免费开始，无需信用卡 →  ·  Graphify Cloud 让这张图谱在你的整个 SDLC 中保持常驻在线。
 
-Type `/graphify` in your AI coding assistant and it maps your entire project (code, docs, PDFs, images, videos) into a **knowledge graph** you can **query instead of grepping** through files.
+在你的 AI 编码助手中输入 `/graphify`，它就会把你的整个项目（代码、文档、PDF、图片、视频）映射成一张**知识图谱**，让你可以**用查询取代逐文件 grep**。
 
-- **Code maps for free, fully local.** Code is parsed with tree-sitter AST: deterministic, no LLM, nothing leaves your machine. (Docs, PDFs, images and video use your assistant's model, or a configured API key, for a semantic pass.)
-- **Every edge is explained.** Each connection is tagged `EXTRACTED` (explicit in the source) or `INFERRED` (resolved by graphify), so you can tell what was read directly from what was inferred.
-- **Not a vector index.** No embeddings, no vector store: a real graph you traverse. Ask a question, trace the path between two things, or explain one concept.
+- **代码映射免费，完全在本地进行。** 代码以 tree-sitter AST 解析：具确定性、不使用 LLM、没有任何东西离开你的机器。（文档、PDF、图片与视频会使用你助手的模型，或你所配置的 API key，进行一次语义处理。）
+- **每条边都有解释。** 每个连接都会被标记为 `EXTRACTED`（源代码中明确存在）或 `INFERRED`（由 graphify 推断得出），所以你能分辨哪些是直接读到的、哪些是推断出来的。
+- **不是向量索引。** 没有嵌入、没有向量存储：这是一张你可以真正遍历的图。问一个问题、追踪两个事物之间的路径，或解释某一个概念。
 
 > [!NOTE]
-> **Want this always-on?** [Graphify](https://app.graphify.com/signup?utm_source=github&utm_medium=readme&utm_campaign=oss) keeps the graph live across your entire SDLC: monorepo and cross-repo support, formal verification, and code review with a bird's-eye view of your SDLC, plus connectors for Sentry, Jira, and more so incidents and tickets sit in the same graph as your code. **[Start free, no card required](https://app.graphify.com/signup?utm_source=github&utm_medium=readme&utm_campaign=oss)**.
+> **想让它常驻在线吗？** [Graphify Cloud](https://app.graphify.com/signup?utm_source=github&utm_medium=readme&utm_campaign=oss) 会在你整个 SDLC 中保持图谱实时更新：支持 monorepo 与跨 repo、形式化验证，以及以鸟瞰视角审视 SDLC 的代码审查，还有 Sentry、Jira 等连接器，让事故与工单和你的代码落在同一张图谱中。**[免费开始，无需信用卡](https://app.graphify.com/signup?utm_source=github&utm_medium=readme&utm_campaign=oss)**。
 
-  The FastAPI codebase mapped by graphify. Every node is a concept, colors are detected subsystems, and the whole thing is clickable in graph.html.
+  由 graphify 映射出的 FastAPI 代码库。每个节点都是一个概念，颜色代表检测到的子系统，而整张图在 graph.html 中都可点击。
 
-**Get started** (30 seconds). Needs Python 3.11.5–3.14 and uv (or pipx):
+**开始使用**（30 seconds）。需要 Python 3.11.5–3.14 与 uv（或 pipx）：
 
 ```bash
 uv tool install graphifyy      # install the CLI (or: pipx install graphifyy)
-graphify install               # sets up Claude Code (the default)
+graphify install               # 设置 Claude Code（默认）
 ```
 
-Using a different assistant? Name it explicitly:
+使用其他助手？请明确指定它：
 
 ```bash
 graphify cursor install              # Cursor
-graphify install --platform codex    # Codex (invoke with $graphify, not /graphify)
+graphify install --platform codex    # Codex（用 $graphify 调用，而非 /graphify）
 ```
 
-See [pick your platform](#install) for all 20+ assistants.
+查看[挑选你的平台](#install)了解全部 20+ 助手。
 
-Then, in your AI assistant:
+然后，在你的 AI 助手中：
 
 ```
 /graphify .
 ```
 
-That's it. You get **three files**:
+就这样。你会得到**三个文件**：
 
 ```
 graphify-out/
@@ -52,17 +50,15 @@ graphify-out/
 └── graph.json       the full graph: query it anytime without re-reading your files
 ```
 
-The persisted graph includes `graph.schema_version` so integrations can detect
-incompatible format changes, plus `graph.graphify_version` identifying the
-Graphify release that produced it.
+持久化的图谱包含 `graph.schema_version`，让集成方可以检测不兼容的格式变更，另外还有 `graph.graphify_version`，用来标识生成它的 Graphify 版本。
 
-**One install, any assistant, any OS.** Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, and 20+ more, on macOS, Linux, and Windows: [pick your platform](#install).
+**一次安装，适用任何助手、任何操作系统。** Claude Code、Cursor、Codex、Gemini CLI、GitHub Copilot，以及 20+ 更多，涵盖 macOS、Linux 与 Windows：[挑选你的平台](#install)。
 
 ---
 
-## See it in action
+## 实际演示
 
-Once the graph is built you query it instead of reading files. Real output, graphify run on the FastAPI codebase shown above:
+图谱建好后，你就用查询取代读文件。这是真实输出，graphify 在上面展示的 FastAPI 代码库上运行：
 
 ```text
 $ graphify explain "APIRouter"
@@ -78,43 +74,43 @@ Connections (47):
    DefaultPlaceholder  ModelField
 ```
 
-Every edge carries a **confidence tag** (`EXTRACTED` = explicit in the source, `INFERRED` = derived by resolution), so you can tell what was read directly from what was inferred. `graphify query ""` returns a scoped subgraph for a plain-language question, and `graphify path A B` traces how any two things connect, ending with the path's overall confidence: that of its weakest hop.
+每条边都带有一个**置信度标记**（`EXTRACTED` = 源代码中明确存在，`INFERRED` = 由解析推导得出），所以你能分辨哪些是直接读到的、哪些是推断出来的。`graphify query ""` 会针对一个以自然语言表达的问题返回一个限定范围的子图，而 `graphify path A B` 则会追踪任意两个事物如何相连。
 
 ---
 
-## What it does
+## 它能做什么
 
-What you get out of the box:
+你开箱即得的内容：
 
-| Capability | What you get |
+| 能力 | 你会得到什么 |
 |---|---|
-| **Most-connected components** | The concepts everything flows through, the hubs of the graph (also called *god nodes*) |
-| **Subsystems** | The graph split into cohesive groups (Leiden *communities*), each with an LLM-free label |
-| **Cross-file links** | `calls` / `imports` / `inherits` / `mixes_in` resolved across ~40 languages via tree-sitter AST |
-| **Query, path, explain** | Ask a question, trace the path between two things, or explain one concept, all against `graph.json` |
-| **Rationale + doc refs** | `# NOTE:` / `# WHY:` comments and ADR/RFC citations become first-class nodes linked to the code |
-| **Beyond code** | Docs, PDFs, images, and video/audio all map into the same graph |
-| **Local-first** | Code is parsed locally with tree-sitter (no LLM, nothing leaves your machine); only the semantic pass over docs/media calls a backend, and only if you configure one |
+| **连接最多的组件** | 一切都流经的概念 —— 图谱的枢纽（也称 *god nodes*） |
+| **子系统** | 将图谱拆分为内聚的分组（Leiden *communities*），每组都附带一个不需 LLM 的标签 |
+| **Cross-file links** | `calls` / `imports` / `inherits` / `mixes_in` 通过 tree-sitter AST 在 ~40 languages 间解析 |
+| **Query, path, explain** | 问一个问题、追踪两个事物之间的路径，或解释某一个概念，全都针对 `graph.json` 进行 |
+| **Rationale + doc refs** | `# NOTE:` / `# WHY:` 注释以及 ADR/RFC 引用会成为一等节点，并链接到代码 |
+| **Beyond code** | 文档、PDF、图片以及视频/音频都会映射进同一张图谱 |
+| **Local-first** | 代码在本地以 tree-sitter 解析（不使用 LLM，没有任何东西离开你的机器）；只有针对文档/媒体的语义处理会调用后端，而且仅在你有配置时 |
 
 > [!TIP]
-> Running this across many repos or a monorepo? [Graphify](https://app.graphify.com/signup?utm_source=github&utm_medium=readme&utm_campaign=oss) does it continuously, with cross-repo links, SDLC-wide code review, formal verification, and Sentry/Jira connectors. [Start free, no card required →](https://app.graphify.com/signup?utm_source=github&utm_medium=readme&utm_campaign=oss)
+> 要在许多 repo 或 monorepo 上运行吗？[Graphify Cloud](https://app.graphify.com/signup?utm_source=github&utm_medium=readme&utm_campaign=oss) 会持续不断地执行此事，并将代理的 token 花费削减 80%，提供跨 repo 链接、覆盖整个 SDLC 的代码审查、形式化验证，以及 Sentry/Jira 连接器。[免费开始，无需信用卡 →](https://app.graphify.com/signup?utm_source=github&utm_medium=readme&utm_campaign=oss)
 
 ---
 
-## When to reach for Graphify
+## 何时该使用 Graphify
 
-Reach for the graph when you need to understand a codebase, not just read through it:
+当你需要理解一个代码库，而不仅仅是逐文件读完它时，就该使用这张图谱：
 
-| Situation | What to ask Graphify |
+| 场景 | 该问 Graphify 什么 |
 |---|---|
-| Joining an unfamiliar project | "Explain how the main components connect." |
-| Changing a shared component | "Trace its callers and dependencies." |
-| Investigating a bug | "Show the path between this endpoint and storage." |
-| Revisiting previous work | "Find the relevant design decisions and notes." |
+| 加入一个不熟悉的项目 | “解释各主要组件如何连接。” |
+| 修改一个共享组件 | “追踪它的调用方与依赖关系。” |
+| 调查一个 bug | “展示这个端点与存储之间的路径。” |
+| 回顾此前的工作 | “找出相关的设计决策与笔记。” |
 
 ---
 
-## Benchmarks: 0.497 recall@10, 0 LLM credits
+## 基准测试：0.497 recall@10，0 LLM credits
 
 | Benchmark | Metric | graphify | Field |
 |---|---|---|---|
@@ -124,48 +120,47 @@ Reach for the graph when you need to understand a codebase, not just read throug
 | ERPNext cross-tool (n=6) | key-fact coverage | **82.0%** | grep/read baseline 70.8% |
 | Graph build | LLM credits | **0** | per-token for most systems |
 
-Every system ran on the same harness with the same model and budgets, scored by a judge blind-validated against a second judge (90.6% agreement, Cohen's kappa 0.81). Full per-system tables, the code-intelligence result, and reproduction commands: **[BENCHMARKS.md](./BENCHMARKS.md)**.
+每个系统都在同一个测试框架上、使用相同的模型与预算运行，并由一位评审评分，该评审经过与第二位评审盲测验证（90.6% agreement，Cohen's kappa 0.81）。完整的逐系统表格、代码智能结果，以及复现命令：**[BENCHMARKS.md](../../BENCHMARKS.md)**。
 
 ---
 
-## Documentation
+## 文档
 
-Full guides and reference live at **[docs.graphify.com](https://docs.graphify.com)**:
+完整的指南与参考文档位于 **[docs.graphify.com](https://docs.graphify.com)**：
 
-- **[Quickstart](https://docs.graphify.com/quickstart)**: build your first graph
-- **[CLI reference](https://docs.graphify.com/reference/overview)**: every command and flag
-- **[Ask better graph questions](https://docs.graphify.com/guides/querying)**: querying patterns
-- **[Configuration](https://docs.graphify.com/reference/configuration)**: environment variables and tuning
-- **[Supported inputs](https://docs.graphify.com/concepts/supported-inputs)**: languages and file types
-- **[Team workflows](https://docs.graphify.com/guides/team-workflows)** and **[PR review](https://docs.graphify.com/guides/pull-requests)**
-- **[Troubleshooting](https://docs.graphify.com/troubleshooting)** and **[How it works](https://docs.graphify.com/concepts/architecture)**
+- **[Quickstart](https://docs.graphify.com/quickstart)**：构建你的第一张图谱
+- **[CLI reference](https://docs.graphify.com/reference/overview)**：每一个命令与标志
+- **[Ask better graph questions](https://docs.graphify.com/guides/querying)**：查询模式
+- **[Configuration](https://docs.graphify.com/reference/configuration)**：环境变量与调优
+- **[Supported inputs](https://docs.graphify.com/concepts/supported-inputs)**：语言与文件类型
+- **[Team workflows](https://docs.graphify.com/guides/team-workflows)** 与 **[PR review](https://docs.graphify.com/guides/pull-requests)**
+- **[Troubleshooting](https://docs.graphify.com/troubleshooting)** 与 **[How it works](https://docs.graphify.com/concepts/architecture)**
 
 ---
 
-## Prerequisites
+## 前置条件
 
-| Requirement | Minimum | Check | Install |
+| 需求 | 最低版本 | 检查 | 安装 |
 |---|---|---|---|
 | Python | 3.11.5–3.14 | `python --version` | [python.org](https://www.python.org/downloads/) |
 | uv *(recommended)* | any | `uv --version` | `curl -LsSf https://astral.sh/uv/install.sh \| sh` |
 | pipx *(alternative)* | any | `pipx --version` | `pip install pipx` |
 
-**macOS quick install (Homebrew):**
+**macOS 快速安装（Homebrew）：**
 ```bash
 brew install python@3.12 uv
 ```
 
-**Windows quick install:**
+**Windows 快速安装：**
 ```powershell
 winget install astral-sh.uv
 ```
 
-**Ubuntu/Debian:**
+**Ubuntu/Debian：**
 ```bash
-# uv manages its own Python, so this is the only step you need:
-curl -LsSf https://astral.sh/uv/install.sh | sh
-# or use the system Python with pipx:
 sudo apt install python3 python3-pip pipx
+# or install uv:
+curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
 ---
@@ -173,13 +168,13 @@ sudo apt install python3 python3-pip pipx
 ## Install
 
 > [!IMPORTANT]
-> **Official package:** The PyPI package is `graphifyy` (double-y). Other `graphify*` packages on PyPI are not affiliated. The CLI command is still `graphify`.
+> **官方包：** PyPI 包是 `graphifyy`（双 y）。PyPI 上其他的 `graphify*` 包与本项目无关。CLI 命令仍然是 `graphify`。
 
-The official source repository is [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify).
+官方源代码仓库是 [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)。
 
-The two-command quickstart is at the top of this README. This section covers the install methods, project-scoped installs, and every supported platform.
+两个命令的快速上手位于本 README 的最上方。本节涵盖安装方式、以项目为范围的安装，以及每一个支持的平台。
 
-**Install methods** (pick one):
+**安装方式**（择一）：
 
 ```bash
 uv tool install graphifyy   # recommended, isolated env (if 'graphify' isn't found after, run: uv tool update-shell)
@@ -187,25 +182,19 @@ pipx install graphifyy      # alternative
 pip install graphifyy       # may need PATH setup, see Troubleshooting below
 ```
 
-Then run `graphify install` once. It detects which assistant you run and registers the skill, so there is no per-assistant setup. Open your AI assistant and type `/graphify .`
+然后运行一次 `graphify install`。它会检测你运行的是哪个助手并注册该技能，因此不需要针对每个助手单独配置。打开你的 AI 助手并输入 `/graphify .`
 
-To install the assistant skill into the current repository instead of your user
-profile, add `--project`:
+若要把助手技能安装到当前仓库，而不是你的用户配置文件，请加上 `--project`：
 
 ```bash
 graphify install --project
 graphify install --project --platform codex
 ```
 
-Project-scoped installs write under the current directory, for example
-`.claude/skills/graphify/SKILL.md` or `.agents/skills/graphify/SKILL.md` (plus a
-`references/` sidecar the skill loads on demand), and
-print a `git add` hint for files that can be committed.
-Per-platform commands that support project-scoped installs accept the same flag,
-for example `graphify claude install --project` or `graphify codex install --project`.
+以项目为范围的安装会写入当前目录之下，例如 `.claude/skills/graphify/SKILL.md` 或 `.agents/skills/graphify/SKILL.md`（外加一个技能会按需加载的 `references/` 附属文件），并会针对可提交的文件打印一条 `git add` 提示。支持以项目为范围安装的各平台命令都接受同一个标志，例如 `graphify claude install --project` 或 `graphify codex install --project`。
 
 > [!TIP]
-> Hitting `command not found`, a `pip`-on-Mac/Windows issue, PowerShell quoting, `uvx` usage, git-hook PATH quirks, or strict mode? See **[Installation](https://docs.graphify.com/installation)** and **[Troubleshooting](https://docs.graphify.com/troubleshooting)**.
+> 遇到 `command not found`、Mac/Windows 上的 `pip` 问题、PowerShell 引号问题、`uvx` 用法、git-hook 的 PATH 怪象，或严格模式吗？请见 **[Installation](https://docs.graphify.com/installation)** 与 **[Troubleshooting](https://docs.graphify.com/troubleshooting)**。
 
 Pick your platform (20+ assistants, click to expand)
 
@@ -214,7 +203,7 @@ Pick your platform (20+ assistants, click to expand)
 | Claude Code (Linux/Mac) | `graphify install` |
 | Claude Code (Windows) | `graphify install` (auto-detected) or `graphify install --platform windows` |
 | CodeBuddy | `graphify install --platform codebuddy` |
-| Codex | `graphify install --platform codex` (invoke with `$graphify`) |
+| Codex | `graphify install --platform codex` （用 `$graphify` 调用） |
 | OpenCode | `graphify install --platform opencode` |
 | Kilo Code | `graphify install --platform kilo` |
 | GitHub Copilot CLI | `graphify install --platform copilot` |
@@ -227,7 +216,6 @@ Pick your platform (20+ assistants, click to expand)
 | Gemini CLI | `graphify install --platform gemini` |
 | Hermes | `graphify install --platform hermes` |
 | Kimi Code | `graphify install --platform kimi` |
-| MiniMax Code | `graphify install --platform minimax` |
 | Amp | `graphify amp install` |
 | Agent Skills (cross-framework) | `graphify install --platform agents` (alias `--platform skills`) |
 | Kiro IDE/CLI | `graphify kiro install` |
@@ -235,17 +223,14 @@ Pick your platform (20+ assistants, click to expand)
 | Cursor | `graphify cursor install` |
 | Devin CLI | `graphify devin install` |
 | Google Antigravity | `graphify antigravity install` |
-| Google Antigravity (Windows) | `graphify antigravity install` (auto-detected on Windows) |
 
-Codex users also need `multi_agent = true` under `[features]` in `~/.codex/config.toml` for parallel extraction. CodeBuddy uses the same Agent tool and PreToolUse hook mechanism as Claude Code. Factory Droid uses the `Task` tool for parallel subagent dispatch. OpenClaw and Aider use sequential extraction (parallel agent support is still early on those platforms). Trae uses the Agent tool for parallel subagent dispatch and does **not** support `PreToolUse` hooks, so AGENTS.md is the always-on mechanism.
+Codex 用户还需要在 `~/.codex/config.toml` 的 `[features]` 下设置 `multi_agent = true` 以进行并行提取。CodeBuddy 使用与 Claude Code 相同的 Agent tool 与 PreToolUse hook 机制。Factory Droid 使用 `Task` tool 进行并行子代理派发。OpenClaw 与 Aider 使用顺序提取（这些平台上的并行代理支持仍处于早期阶段）。Trae 使用 Agent tool 进行并行子代理派发，且**不**支持 `PreToolUse` hook，因此 AGENTS.md 是常驻在线的机制。
 
-`--platform agents` (alias `--platform skills`) targets the generic cross-framework [Agent-Skills](https://github.com/anthropics/skills) locations: the spec's user-global `~/.agents/skills/` (read by `npx skills` and spec-compliant frameworks) for a global install, and `./.agents/skills/` for a project (`--project`) install. The bare `graphify install` stays single-platform (Claude Code) by design: use the named `agents` platform when you want the skill discoverable by any framework that reads `.agents/skills`.
+`--platform agents`（别名 `--platform skills`）会指向通用的跨框架 [Agent-Skills](https://github.com/anthropics/skills) 位置：规范中以用户为全局的 `~/.agents/skills/`（由 `npx skills` 与符合规范的框架读取）用于全局安装，而 `./.agents/skills/` 用于项目（`--project`）安装。裸运行的 `graphify install` 按设计保持单一平台（Claude Code）：当你希望该技能可被任何读取 `.agents/skills` 的框架发现时，请使用具名的 `agents` 平台。
 
-Claude Code's `graphify install --project --strict` makes Read and dedicated Grep share one denial per session unless a recent graph query has oriented the agent (default 30 minutes). A Grep over a directory needs no indexed-file match; a Grep pinned to a single file is denied only when the graph indexes that file, as with Read. External and graph-output Grep targets produce neither a deny nor a nudge, in soft mode as well as strict mode, matching Read's scope. A graph marked `needs_update` never triggers a Grep denial. Bash searches and Glob stay advisory. `GRAPHIFY_HOOK_STRICT=1` enables the policy without reinstalling; `GRAPHIFY_HOOK_STRICT=0` disables it even when installed with `--strict`. Existing strict installs need a reinstall to add the search hook's `--strict` flag, or the environment override. Soft nudges are capped per session (`GRAPHIFY_HOOK_NUDGE_CAP`, default 5). After a context compaction, a `SessionStart` hook (matcher `compact`) resets that budget, the subagents' budgets and the strict denial, since the compacted context no longer holds the earlier nudges.
+Pi 没有 `PreToolUse` hook，因此 `graphify pi guard install` 会注册一个原生 Pi 扩展（通过 Pi 自己的 `pi install `），它会在 Pi 的 `read`、`grep`、`find` 以及搜索式 `bash` 调用之前运行已安装的 `graphify hook-guard`。新鲜/陈旧图谱的判定，以及 `GRAPHIFY_HOOK_STRICT=1` 每会话一次的已索引读取拒绝，都来自同一套策略，因此 Pi 与 Claude Code 的 hook 行为一致；指引会以 `` 引导消息送达。它需要 Pi 0.58.4 或更新版本：较早的版本会让一条引导消息跳过并行工具调用批次中其余的部分。该包随附在 Graphify 安装中，因此请持久安装 Graphify（`uv tool install graphifyy` 或 `pipx install graphifyy`，而非 `uvx`），在安装或升级后重启 Pi，并以 `graphify pi guard uninstall` 移除它。只有本地文件目标会被检查；该 hook 需要 `graphify` 位于项目外部的绝对 `PATH` 条目上，被限定在两秒、256 KiB 输入/64 KiB 输出的调用范围内，并会在失败时放行。同一个包也会加载到 [Oh My Pi](https://github.com/can1357/oh-my-pi)：`omp plugin install "$(graphify pi guard path)"`。所注册的路径包含 Python 版本与 venv，因此在变更任一者之后请重新运行 `graphify pi guard install`，并以 `pi remove ` 移除旧条目。
 
-Pi has no `PreToolUse` hook, so `graphify pi guard install` registers a native Pi extension (via Pi's own `pi install `) that runs the installed `graphify hook-guard` before Pi's `read`, `grep`, `find` and search-style `bash` calls. Fresh/stale graph decisions and the `GRAPHIFY_HOOK_STRICT=1` once-per-session denial shared by indexed Read and dedicated Grep come from that same policy, so Pi matches Claude Code's hook behavior; Bash and file listing remain advisory. Guidance arrives as a `` steering message. It needs Pi 0.58.4 or newer: earlier versions let a steering message skip the rest of a parallel tool-call batch. The package ships inside the Graphify installation, so install Graphify persistently (`uv tool install graphifyy` or `pipx install graphifyy`, not `uvx`), restart Pi after installing or upgrading, and remove it with `graphify pi guard uninstall`. Only local file targets are inspected; the hook needs `graphify` on an absolute `PATH` entry outside the project, is bounded to a two-second, 256 KiB-in/64 KiB-out call, and fails open. The same package also loads in [Oh My Pi](https://github.com/can1357/oh-my-pi): `omp plugin install "$(graphify pi guard path)"`. The registered path contains the Python version and venv, so re-run `graphify pi guard install` after changing either, and remove the old entry with `pi remove `.
-
-> Codex uses `$graphify` instead of `/graphify`.
+> Codex 使用 `$graphify` 而非 `/graphify`。
 
 Optional extras (install only what you need)
 
@@ -256,7 +241,6 @@ Optional extras (install only what you need)
 | `google` | Google Sheets rendering | `uv tool install "graphifyy[google]"` |
 | `video` | Video/audio transcription (faster-whisper + yt-dlp) | `uv tool install "graphifyy[video]"` |
 | `mcp` | MCP stdio server | `uv tool install "graphifyy[mcp]"` |
-| `watch` | Auto-rebuild on file changes (`graphify watch`) | `uv tool install "graphifyy[watch]"` |
 | `neo4j` | Neo4j push support | `uv tool install "graphifyy[neo4j]"` |
 | `falkordb` | FalkorDB push support | `uv tool install "graphifyy[falkordb]"` |
 | `svg` | SVG graph export | `uv tool install "graphifyy[svg]"` |
@@ -264,41 +248,41 @@ Optional extras (install only what you need)
 
 ---
 
-## Make your assistant always use the graph
+## 让你的助手始终使用图谱
 
-Run this once in your project after building a graph:
+在构建图谱之后，在你的项目中运行一次这个：
 
-Run `graphify  install` once in your project, for example `graphify claude install` or `graphify codex install` (or `graphify install --platform `).
+在你的项目中运行一次 `graphify  install`，例如 `graphify claude install` 或 `graphify codex install`（或 `graphify install --platform `）。
 
-This writes a small config file that tells your assistant to consult the knowledge graph for codebase questions, preferring scoped queries like `graphify query ""` over reading the full report or grepping raw files.
+这会写入一个小型配置文件，告诉你的助手在回答代码库问题时去查询知识图谱，偏好像 `graphify query ""` 这类限定范围的查询，而非读取整份报告或 grep 原始文件。
 
-- **Hook platforms** (Claude Code, Gemini CLI): a hook fires automatically before search-style tool calls (and, on Claude Code, before reading source files one by one via the Read/Glob tools, or via `cat`, `head`, `tail`, `sed -n` and similar readers in Bash) and nudges your assistant toward the graph path.
-- **Instruction-file platforms** (Codex, OpenCode, Cursor, etc.): persistent instruction files (`AGENTS.md`, `.cursor/rules/`, etc.) provide the same query-first guidance.
+- **Hook 平台**（Claude Code、Gemini CLI）：一个 hook 会在搜索式工具调用之前（在 Claude Code 上，还会在通过 Read/Glob 工具逐一读取源文件之前）自动触发，将你的助手推向图谱路径。
+- **指令文件平台**（Codex、OpenCode、Cursor 等）：持久化的指令文件（`AGENTS.md`、`.cursor/rules/` 等）提供相同的「查询优先」指引。
 
-`GRAPH_REPORT.md` is still available for broad architecture review.
+`GRAPH_REPORT.md` 仍可用于广泛的架构审查。
 
-Exactly which files each platform writes (CodeBuddy's `CODEBUDDY.md` + `PreToolUse` hooks, Codex's `AGENTS.md`, Kilo's native `.kilo` plugin, Cursor's `alwaysApply` rule, and so on) is covered in **[Always-on setup](https://docs.graphify.com/open-source/vibe-coding)**.
+各平台究竟会写入哪些文件（CodeBuddy 的 `CODEBUDDY.md` + `PreToolUse` hooks、Codex 的 `AGENTS.md`、Kilo 的原生 `.kilo` 插件、Cursor 的 `alwaysApply` 规则等），在 **[Always-on setup](https://docs.graphify.com/open-source/vibe-coding)** 中有说明。
 
-To remove graphify from all platforms at once: `graphify uninstall` (add `--purge` to also delete `graphify-out/`). Or use the per-platform command (e.g. `graphify claude uninstall`).
+若要一次从所有平台移除 graphify：`graphify uninstall`（加上 `--purge` 也会删除 `graphify-out/`）。或使用各平台的命令（例如 `graphify claude uninstall`）。
 
-### CLI skills or MCP instructions?
+### 用 CLI 技能还是 MCP 说明？
 
-The instructions installed by `graphify install` and those supplied with a Graphify MCP connection describe different ways to query a graph:
+由 `graphify install` 安装的指令，与随 Graphify MCP 连接所提供的指令，描述的是查询图谱的不同方式：
 
 | Setup | Guidance to use | Query access |
 |---|---|---|
-| Local CLI and installed assistant skill | The platform instructions written by `graphify install` | Run `graphify query`, `graphify path`, and `graphify explain` against the local graph (`graphify-out/` by default). |
-| Connected Graphify MCP server | The connection's instructions and the tools listed by that server | Call the listed MCP tools against the graph served by that connection. Tool names and descriptions come from the server. |
+| 本地 CLI 与已安装的助手技能 | 由 `graphify install` 写入的平台指令 | 对本地图谱（默认为 `graphify-out/`）运行 `graphify query`、`graphify path` 与 `graphify explain`。 |
+| 已连接的 Graphify MCP 服务器 | 该连接的指令与该服务器所列出的工具 | 针对该连接所服务的图谱调用所列出的 MCP 工具。工具名称与说明来自该服务器。 |
 
-Both encourage scoped graph queries before broad source searches. Choose the instructions that match the tools your assistant can actually access; neither block establishes a universal precedence rule for your assistant's instruction files. If you use both integrations, identify which graph each queries and choose a primary query path instead of copying two unconditional instruction blocks into `AGENTS.md`.
+两者都鼓励在广泛的源代码搜索之前先进行限定范围的图谱查询。请选择与你助手实际可访问之工具相符的指令；两个区块都没有为你助手的指令文件建立一条普适的优先级规则。如果你同时使用这两种集成，请辨明各自查询的是哪张图谱，并选定一条主要查询路径，而不是把两个无条件的指令区块都复制进 `AGENTS.md`。
 
-`graphify install` installs the local assistant integration; it does not establish an MCP connection. An MCP client does not need to run local CLI queries to use its connected server. A locally hosted server still needs its own Graphify installation and graph, while a hosted connection may serve a graph that is not present in the client's working directory. If the expected tools are missing, check the relevant CLI installation or MCP connection rather than treating the other setup's instructions as interchangeable.
+`graphify install` 安装的是本地助手集成；它并不会建立 MCP 连接。一个 MCP 客户端不需要运行本地 CLI 查询即可使用其所连接的服务器。本地托管的服务器仍需要它自己的 Graphify 安装与图谱，而托管的连接所服务的图谱可能并不存在于客户端的工作目录中。如果预期的工具不见了，请检查相关的 CLI 安装或 MCP 连接，而不是把另一种设置的指令当成可互换的来用。
 
 ---
 
-## Connect your agent over MCP
+## 通过 MCP 连接你的代理
 
-Point any MCP-capable agent at a Graphify graph and it queries the graph directly instead of grepping files. Connect to the hosted graph (Graphify, free plan, no card):
+把任何支持 MCP 的代理指向一个 Graphify 图谱，它就会直接查询图谱，而不是 grep 文件。连接到托管图谱（Graphify Cloud，免费方案，无需信用卡）：
 
 ```bash
 # Claude Code
@@ -311,44 +295,43 @@ codex mcp add graphify --url https://api.graphify.com/mcp
 gemini extensions install https://github.com/Graphify-Labs/Graphify-gemini-extension
 ```
 
-Prefer to stay local? Install the stdio server with `uv tool install "graphifyy[mcp]"` and run `graphify-mcp` against your own `graph.json` — no account needed.
+想留在本地？用 `uv tool install "graphifyy[mcp]"` 安装 stdio 服务器，针对你自己的 `graph.json` 运行 `graphify-mcp` 即可，无需账户。
 
-Once connected, your agent gets these tools:
+连接之后，你的代理会获得以下工具：
 
-| Tool | What it does |
+| 工具 | 它的作用 |
 |---|---|
-| `query_graph` | Ask a question in natural language, get back the relevant subgraph; pass `seeds` to start from known nodes |
-| `affected` | Reverse traversal: what breaks if you change a node, symbol, or file |
-| `shortest_path` | Trace how two nodes connect |
-| `get_node` / `get_neighbors` | Look up a node and what it touches |
-| `get_community` / `god_nodes` | Detected clusters and the most-connected hubs |
-| `get_section` | Read a labeled region of the graph |
-| `graph_stats` | Size, languages, and edge breakdown of the graph |
+| `query_graph` | 用自然语言提一个问题，取回相关的子图 |
+| `shortest_path` | 追踪两个节点如何相连 |
+| `get_node` / `get_neighbors` | 查找一个节点以及它所接触的内容 |
+| `get_community` / `god_nodes` | 检测到的社区，以及连接最多的枢纽 |
+| `get_section` | 读取图谱中一个带标签的区域 |
+| `graph_stats` | 图谱的规模、语言以及边的细分 |
 
-The server also exposes PR tooling (`list_prs`, `get_pr_impact`, `triage_prs`) so your agent can review pull requests with graph context.
-
----
-
-## What's in the report
-
-`GRAPH_REPORT.md` summarizes the most-connected components, subsystems, and key paths for broad architecture review. How the graph is built and what it contains: **[How graphify works](https://docs.graphify.com/concepts/architecture)**.
+该服务器还暴露了 PR 工具（`list_prs`、`get_pr_impact`、`triage_prs`），让你的代理能够在带有图谱上下文的情况下审查 pull request。
 
 ---
 
-## What files it handles: ~40 languages
+## 报告里有什么
 
-graphify parses ~40 programming languages locally with tree-sitter AST, and maps docs, PDFs, images, and audio/video through an optional semantic pass. Full list: **[Supported inputs](https://docs.graphify.com/concepts/supported-inputs)**.
+`GRAPH_REPORT.md` 汇总了连接最多的组件、子系统与关键路径，供广泛的架构审查之用。图谱如何构建以及它包含什么：**[How graphify works](https://docs.graphify.com/concepts/architecture)**。
 
 ---
 
-## Common commands
+## 它能处理哪些文件：~40 languages
+
+graphify 在本地以 tree-sitter AST 解析 ~40 programming languages，并通过一次可选的语义处理映射文档、PDF、图片与音频/视频。完整清单：**[Supported inputs](https://docs.graphify.com/concepts/supported-inputs)**。
+
+---
+
+## 常用命令
 
 ```bash
 /graphify .                        # build graph for current folder
 /graphify ./docs --update          # re-extract only changed files
 /graphify . --cluster-only         # rerun clustering without re-extracting
-/graphify . --cluster-only --resolution 1.5      # more granular subsystems
-/graphify . --cluster-only --exclude-hubs 99     # suppress utility super-hubs from most-connected-component rankings
+/graphify . --cluster-only --resolution 1.5      # 更细粒度的子系统
+/graphify . --cluster-only --exclude-hubs 99     # 从连接最多的组件排名中抑制工具类超级枢纽
 /graphify . --no-viz               # skip the HTML, just the report + JSON
 /graphify . --wiki                 # build a markdown wiki from the graph
 graphify export callflow-html      # Mermaid architecture/call-flow HTML (auto-regenerates on every git commit if hook is installed)
@@ -366,49 +349,22 @@ graphify merge-graphs a.json b.json              # combine two graphs
 graphify prs                       # PR dashboard: CI state, review status, worktree mapping
 graphify prs 42                    # deep dive on PR #42 with graph impact
 graphify prs --triage              # AI ranks your review queue (uses whatever backend is configured)
-graphify prs --conflicts           # PRs sharing graph subsystems: merge-order risk
+graphify prs --conflicts           # 共享图谱子系统的 PR：合并顺序风险
 ```
 
-See the [full command reference](#full-command-reference) below.
+请见下方的[完整命令参考](#完整命令参考)。
 
 ---
 
-## Labeling and rendering limits
+## 忽略文件
 
-- **`--batch-size`**: 100 communities per labeling call by default, sized for a ~16k-token context (~150 tokens/community). Use `--batch-size 40` for an 8k window. Context overflow is not split-retried; failed batches keep hub-derived names.
-- **`--missing-only`**: `label --missing-only` keeps existing labels and names only unnamed / `Community N` entries. Use `label` (full relabel) to refresh names after the community set changes.
-- **`.graphify_labels.json.sig`**: records the community membership signature; labels survive a re-cluster only while it matches.
-- **`export html`**: 5,000-node default; above it graphify renders an aggregated community view. Use `--node-limit N`. `GRAPHIFY_VIZ_NODE_LIMIT` / `.graphifyrc` `viz_node_limit=N` apply to `cluster-only`, `update`, `watch`, and hooks, not `export html`.
-- **Leiden fallback**: without the `leiden` extra, clustering silently uses networkx Louvain. Switching later reshuffles every community, so plan a full relabel.
+graphify 会遵循 `.gitignore`，并支持 `--exclude` 模式以及项目级别的 `.graphifyignore`。细节：**[Configuration](https://docs.graphify.com/reference/configuration)**。
 
----
+## 项目配置
 
-## Ignoring files
+在扫描根目录创建一个 `.graphifyrc`，用来存放属于项目而非单次运行的设置。每行一个 `key=value`；以 `#` 开头的行是注释。
 
-graphify honors `.gitignore` and supports `--exclude` patterns and a project `.graphifyignore`. Details: **[Configuration](https://docs.graphify.com/reference/configuration)**.
-
-`graphify extract` reports paths skipped by ignore rules, with up to three sorted examples relative to
-the scan root. Each pruned directory counts once; its contents are not enumerated. Default noise
-directories such as `node_modules` are excluded from this summary. If source is missing, review the
-ignore rules. `--no-gitignore` bypasses VCS ignore rules only; `.graphifyignore` and `--exclude`
-remain effective.
-
-In an npm monorepo, each scanned `package.json` can contribute dependency nodes
-to the graph, including in code-only mode. To leave those manifests out of the
-graph while keeping workspace source files, run
-`graphify extract . --code-only --exclude 'package.json'`. For a shared project
-rule, add `package.json` on its own line in the root `.graphifyignore`.
-The basename matches both the root manifest and manifests in nested packages.
-Graphify already skips `package-lock.json`, `pnpm-lock.yaml`, and `yarn.lock` as graph inputs.
-
-## Project configuration
-
-Create a `.graphifyrc` in the scan root for settings that belong to the project rather than to one run. One `key=value` per line; lines beginning with `#` are comments.
-
-Smarty templates (`.tpl`) enter the document pipeline by default. If your project
-uses that suffix for source code, set its language as shown below.
-
-**Ambiguous extensions.** Some extensions mean different languages in different projects: `.inc` is PHP on pfSense, Pascal in a Delphi tree, SQL or assembly elsewhere; `.h` is C or C++; `.m` is Objective-C or MATLAB. graphify has to pick one global default, and when it picks wrong the file does not fail: it parses as the wrong language and yields a handful of incidental nodes, so the graph looks populated while the real symbols are missing. Declare what the extension means in your repo:
+**有歧义的扩展名。** 有些扩展名在不同项目中代表不同语言：`.inc` 在 pfSense 上是 PHP、在 Delphi 树中是 Pascal、在别处则是 SQL 或汇编；`.h` 是 C 或 C++；`.m` 是 Objective-C 或 MATLAB。graphify 必须选定一个全局默认值，而当它选错时，文件并不会失败：它会以错误的语言解析并产生少数附带的节点，因此图谱看起来像是有内容，但真正的符号却缺失了。请声明该扩展名在你 repo 中的含义：
 
 ```
 # .graphifyrc
@@ -420,55 +376,100 @@ language.tpl=.ts
 viz_node_limit=0
 ```
 
-The declaration flows through classification, extractor selection, grammar and resolution, imports, `graphify watch`, and the AST cache (a file re-parsed under a different language never reuses the old entry), and the same `.graphifyrc` is read by `extract`, `update`, the hooks, the MCP server, and the `/graphify` skill. A typo is reported once on stderr and the scan continues with the defaults. How declarations interact with caching, incremental rebuilds, and import resolution: **[Configuration](https://docs.graphify.com/reference/configuration)**.
-
-**Query defaults.** Set `query_budget` to a positive integer and `query_depth` to an integer from 1 to 6:
-
-```ini
-query_budget=4000
-query_depth=3
-```
-
-For `graphify query`, explicit `--budget N` / `--budget=N` and `--depth N` / `--depth=N` override these settings independently. Without a project setting or explicit option, the defaults remain budget 2000 and depth 2. These keys do not change the MCP server's defaults.
-
-Set `demote_docs=false` (alias `query_demote_docs`; accepts `true`/`false`, `1`/`0`, `yes`/`no`, `on`/`off`) to turn off document demotion in `graphify query` by default. `--demote-docs` / `--no-doc-demotion` on the command line override it.
-
-To exclude test files and generated sources from a traversal, run
-`graphify query "transport" --no-tests --exclude '^src/generated/'`.
-`--no-tests` uses Graphify's test-path conventions. Each `--exclude` is a
-regular expression matched against the source path with forward slashes.
-Excluded nodes cannot serve as seeds or connect other results.
-
-Settings come from the project owning the selected `--graph`, even when the command runs from another directory. An existing absolute directory in the graph's sibling `.graphify_root` marker identifies that project. Otherwise a matching relative `GRAPHIFY_OUT` suffix identifies it; absolute, empty, traversal-containing or nonmatching output paths fall back to the graph file's directory. Relative markers are ignored.
-
-The query command always reads that project's `.graphifyrc`. An invalid recognized setting or an unreadable file produces one stderr warning and discards all project settings for that query; explicit options still apply. The settings parser stays strict for its other callers. Existing explicit budget values retain their behavior; persisted `query_budget` values must be positive.
+这项声明会贯穿分类、提取器选择、文法与解析、导入、`graphify watch` 以及 AST 缓存（在不同语言下重新解析的文件绝不会重用旧条目），而 `extract`、`update`、hooks、MCP 服务器以及 `/graphify` 技能都会读取同一份 `.graphifyrc`。输入错误会在 stderr 上被报告一次，然后扫描会以默认值继续进行。声明如何与缓存、增量重建以及导入解析交互：**[Configuration](https://docs.graphify.com/reference/configuration)**。
 
 ---
 
-## Team setup
+## 团队设置
 
-Commit or share the graph so your whole team queries the same context, and review pull requests with graph context. See **[Share context with your team](https://docs.graphify.com/guides/team-workflows)** and **[Review pull requests](https://docs.graphify.com/guides/pull-requests)**.
-
----
-
-## Using the graph directly
-
-Beyond your AI assistant, query `graph.json` straight from the CLI with `graphify query`, `graphify path`, and `graphify explain`. A name that matches several nodes is refused with the candidates listed rather than guessed. Scripts can read the outcome from the exit code: `0` an answer, `3` an ambiguous name, `4` no matching node. See **[Ask better graph questions](https://docs.graphify.com/guides/querying)** and the **[query reference](https://docs.graphify.com/reference/query)**.
-
-For precise `file:line` structural lookups (tens of tokens instead of a full subgraph), use the terse lookup subcommands (`--graph path` supported on all of them; same `0`/`3`/`4` exit codes):
-
-- `graphify def NAME` — where a symbol is defined
-- `graphify callers NAME [--depth N]` — call sites of `NAME`, cross-checked against `rg`
-- `graphify callees NAME` — symbols called by `NAME`
-- `graphify chain FROM TO` — shortest directed call path between two symbols
-- `graphify importers FILE_OR_MODULE` — files importing a module or file
-- `graphify tests NAME` — test functions exercising `NAME`
-- `graphify outline FILE` — symbols defined in `FILE` in line order
+提交或分享图谱，让你的整个团队查询相同的上下文，并在有图谱上下文的情况下审查 pull request。请见 **[Share context with your team](https://docs.graphify.com/guides/team-workflows)** 与 **[Review pull requests](https://docs.graphify.com/guides/pull-requests)**。
 
 ---
 
-## Environment variables
+## 直接使用图谱
 
-Bac
+除了你的 AI 助手之外，你也可以用 `graphify query`、`graphify path` 与 `graphify explain` 直接从 CLI 查询 `graph.json`。一个符合多个节点的名称会被拒绝，并列出候选项而非擅自猜测。脚本可以从退出码读取结果：`0` 代表有答案，`3` 代表名称有歧义，`4` 代表没有符合的节点。请见 **[Ask better graph questions](https://docs.graphify.com/guides/querying)** 与 **[query reference](https://docs.graphify.com/reference/query)**。
 
-<!-- README_TRUNCATED -->
+---
+
+## 环境变量
+
+后端、API key、hook 行为与调优都由环境变量控制。完整表格：**[Configuration](https://docs.graphify.com/reference/configuration)**。
+
+---
+
+## 隐私
+
+- **代码文件**：通过 tree-sitter 在本地处理。没有任何东西离开你的机器。纯代码的语料不需要 API key：`graphify extract` 会完全离线运行。在混合的 repo 上，加上 `--code-only` 就能只索引代码，并跳过那些原本会需要 LLM 的文档/PDF/图片。
+- **视频 / 音频**：以 faster-whisper 在本地转录。没有任何东西离开你的机器。
+- **文档、PDF、图片**：会送往你的 AI 助手做语义提取（通过 `/graphify` 技能，使用你 IDE 会话所运行的任何模型）。无头的 `graphify extract` 需要 `GEMINI_API_KEY` / `GOOGLE_API_KEY`（Gemini）、`MOONSHOT_API_KEY`（Kimi）、`ANTHROPIC_API_KEY`（Claude）、`OPENAI_API_KEY`（OpenAI）、`DEEPSEEK_API_KEY`（DeepSeek）、一个运行中的 Ollama 实例（`OLLAMA_BASE_URL`）、通过标准提供者链获取的 AWS 凭证（Bedrock，不需 API key，使用 IAM），或是 `claude` CLI 二进制文件（Claude Code，不需 API key，使用你的 Claude 订阅）。`--dedup-llm` 标志使用同一把 key。
+- **数据驻留**：`graphify extract` 会根据设置了哪一把 API key 自动检测要使用哪个提供者（优先级：Gemini → Kimi → Claude → OpenAI → DeepSeek → Azure → Bedrock → Ollama）。对于有数据驻留要求的代码，请使用 `--backend ollama`（完全在本地）或传入一个明确的 `--backend` 标志。Kimi（`MOONSHOT_API_KEY`）会路由到位于中国的 Moonshot AI 服务器。
+- **没有遥测**，没有使用情况追踪，没有分析。
+- **查询日志**：每一次 `graphify query`、`graphify path`、`graphify explain` 以及 MCP `query_graph` 调用都会以 JSON Lines 格式记录到 `~/.cache/graphify-queries.log`（时间戳、问题、语料、返回的节点、耗时）。完整的子图响应默认**不会**被存储。设置 `GRAPHIFY_QUERY_LOG_DISABLE=1` 以退出，或设置 `GRAPHIFY_QUERY_LOG=/dev/null` 以在不停用代码路径的情况下静音。
+
+---
+
+## 疑难解答
+
+常见的安装与提取问题及其修正：**[Troubleshooting](https://docs.graphify.com/troubleshooting)**。
+
+---
+
+## 完整命令参考
+
+每一个命令与标志，附带示例：**[CLI reference](https://docs.graphify.com/reference/overview)**。
+
+---
+
+## 了解更多
+
+- [docs.graphify.com](https://docs.graphify.com)：完整文档：指南、命令参考与集成
+- [How it works](../how-it-works.md)：提取流程、社区检测、置信度评分、基准测试
+- [ARCHITECTURE.md](../../ARCHITECTURE.md)：模块拆解、如何新增一种语言
+- [Optional integrations](../docker-mcp-sqlite.md)：Docker MCP Toolkit + SQLite
+- [The Memory Layer](https://safishamsi.gumroad.com/l/qetvlo)：这本书讲述 graphify 背后的构想，以及端到端的架构
+
+---
+
+## Graphify Cloud
+
+[**Graphify Cloud**](https://app.graphify.com/signup?utm_source=github&utm_medium=readme&utm_campaign=oss) 是构建在 graphify 之上、常驻在线的那一层。它不是一张你按文件夹、按需重建的图，而是在你整个软件开发生命周期中保持一张实时的图：
+
+- **减少 80% 的 token**：常驻在线的记忆层意味着你的代理不再在每个会话都重新读取与重新解释代码库。
+- **Monorepo 与跨 repo**：一张横跨每一个服务与仓库的连通图，而不是每个文件夹一张图。
+- **形式化验证**：针对实时的图检查架构与依赖不变式。
+- **以鸟瞰视角审视 SDLC 的代码审查**：在你合并之前，就看出一项变更如何在整个系统中扩散。
+- **SDLC 连接器**：拉入 Sentry、Jira 等，让事故、工单与代码存在于同一张图中。
+- **常驻在线**：在后台横跨代码、文档与会议持续更新。
+
+**[免费开始，无需信用卡 →](https://app.graphify.com/signup?utm_source=github&utm_medium=readme&utm_campaign=oss)**
+
+---
+
+## 贡献
+
+欢迎贡献。请见 **[CONTRIBUTING.md](../../CONTRIBUTING.md)** 以了解开发环境设置、测试与 CI-parity 命令、git 工作流，以及什么构成一次出色的贡献（可运行的示例与提取错误报告是最有用的）。架构与如何新增一种语言：[ARCHITECTURE.md](../../ARCHITECTURE.md)。
+
+刚来吗？在 [Discord](https://discord.gg/graphify) 或 [GitHub Discussions](https://github.com/Graphify-Labs/graphify/discussions) 打声招呼。
+
+---
+
+## 贡献者
+
+Made with [contrib.rocks](https://contrib.rocks).
+
+---
+
+## 翻译
+
+本 README 提供 32 种语言版本。请使用本文件最上方的语言切换器以你的语言阅读，或浏览 [`docs/translations/`](./)。若要改善某个翻译或新增一个翻译，请针对那里对应的文件开启一个 pull request。
+
+---
+
+## 基于 graphify 构建
+
+在 graphify 生态系中打造某些东西吗？这是受到鼓励的。如果你的项目在名称中使用「graphify」（例如 `graphify-dashboard` 或 `graphify-action`），请在你的 README 中加上一条简短说明，阐明它是社区打造、与 Graphify Labs 并无关联也未获其背书。「graphify」与 graphify 标志是 Graphify Labs 的标记；请勿以暗示官方身份的方式使用它们。
+
+---
+
+## 社区与链接
