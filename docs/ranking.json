@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-15 20:47:22",
+  "updated_at": "2026-12-21 04:14:36",
   "top_n": 100,
-  "candidates": 6038,
-  "chinese_found": 728,
+  "candidates": 6060,
+  "chinese_found": 745,
   "repos": [
     {
       "name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 500089,
-      "forks": 119984,
+      "stars": 505545,
+      "forks": 120768,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -29,8 +29,8 @@
       "name": "freeCodeCamp/freeCodeCamp",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "stars": 460262,
-      "forks": 47275,
+      "stars": 460426,
+      "forks": 46908,
       "language": "TypeScript",
       "topics": [
         "careers",
@@ -42,16 +42,16 @@
       "chinese_source": "S",
       "owner": "freeCodeCamp",
       "created_at": "2014-12-24T17:49:19Z",
-      "rank": 2,
       "readme_lang": "zh",
-      "is_new": true
+      "rank": 2,
+      "is_new": false
     },
     {
       "name": "EbookFoundation/free-programming-books",
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
-      "stars": 403816,
-      "forks": 67359,
+      "stars": 404034,
+      "forks": 67365,
       "language": "Python",
       "topics": [
         "books",
@@ -71,8 +71,8 @@
       "name": "donnemartin/system-design-primer",
       "url": "https://github.com/donnemartin/system-design-primer",
       "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
-      "stars": 380420,
-      "forks": 59537,
+      "stars": 380888,
+      "forks": 59562,
       "language": "Python",
       "topics": [
         "design",
@@ -92,8 +92,8 @@
       "name": "nilbuild/developer-roadmap",
       "url": "https://github.com/nilbuild/developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-      "stars": 373855,
-      "forks": 45505,
+      "stars": 374190,
+      "forks": 45512,
       "language": "TypeScript",
       "topics": [
         "angular-roadmap",
@@ -105,16 +105,16 @@
       "chinese_source": "S",
       "owner": "nilbuild",
       "created_at": "2017-03-15T13:45:52Z",
+      "readme_lang": "en",
       "rank": 5,
-      "readme_lang": "zh",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "jwasham/coding-interview-university",
       "url": "https://github.com/jwasham/coding-interview-university",
       "description": "A complete computer science study plan to become a software engineer.",
-      "stars": 365752,
-      "forks": 85220,
+      "stars": 365900,
+      "forks": 85221,
       "language": "",
       "topics": [
         "algorithm",
@@ -134,8 +134,8 @@
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 323161,
-      "forks": 47276,
+      "stars": 325666,
+      "forks": 47609,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -155,8 +155,8 @@
       "name": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
-      "stars": 295428,
-      "forks": 37159,
+      "stars": 297930,
+      "forks": 37531,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -169,29 +169,29 @@
       "created_at": "2026-08-13T11:56:32Z",
       "readme_lang": "zh",
       "rank": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "996icu/996.ICU",
       "url": "https://github.com/996icu/996.ICU",
       "description": "Repo for counting stars and contributing. Press F to pay respect to glorious developers.",
-      "stars": 277220,
-      "forks": 20572,
+      "stars": 277199,
+      "forks": 20564,
       "language": "",
       "topics": [],
       "chinese_source": "S",
       "owner": "996icu",
       "created_at": "2019-03-26T07:31:14Z",
-      "rank": 9,
       "readme_lang": "zh",
-      "is_new": true
+      "rank": 9,
+      "is_new": false
     },
     {
       "name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 272632,
-      "forks": 62503,
+      "stars": 274821,
+      "forks": 62817,
       "language": "Python",
       "topics": [
         "ai",
@@ -205,29 +205,29 @@
       "created_at": "2025-07-22T22:22:28Z",
       "readme_lang": "zh",
       "rank": 10,
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "multica-ai/andrej-karpathy-skills",
       "url": "https://github.com/multica-ai/andrej-karpathy-skills",
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-      "stars": 241348,
-      "forks": 24005,
+      "stars": 242204,
+      "forks": 24105,
       "language": "",
       "topics": [],
       "chinese_source": "S",
       "owner": "multica-ai",
       "created_at": "2026-01-27T03:53:13Z",
-      "rank": 11,
       "readme_lang": "zh",
-      "is_new": true
+      "rank": 11,
+      "is_new": false
     },
     {
       "name": "anomalyco/opencode",
       "url": "https://github.com/anomalyco/opencode",
       "description": "The open source coding agent.",
-      "stars": 233214,
-      "forks": 32011,
+      "stars": 234761,
+      "forks": 32304,
       "language": "Rust",
       "topics": [],
       "chinese_source": "B",
@@ -241,8 +241,8 @@
       "name": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 213550,
-      "forks": 12663,
+      "stars": 217126,
+      "forks": 12791,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -256,14 +256,35 @@
       "created_at": "2026-06-12T00:52:37Z",
       "readme_lang": "zh",
       "rank": 13,
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 198630,
+      "forks": 12856,
+      "language": "TypeScript",
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot"
+      ],
+      "chinese_source": "S",
+      "owner": "stablyai",
+      "created_at": "2026-03-17T03:28:57Z",
+      "readme_lang": "zh",
+      "rank": 14,
+      "is_new": false
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "url": "https://github.com/trekhleb/javascript-algorithms",
       "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196761,
-      "forks": 30939,
+      "stars": 196762,
+      "forks": 30929,
       "language": "JavaScript",
       "topics": [
         "algorithm",
@@ -276,15 +297,15 @@
       "owner": "trekhleb",
       "created_at": "2018-03-24T07:47:04Z",
       "readme_lang": "zh",
-      "rank": 14,
+      "rank": 15,
       "is_new": false
     },
     {
       "name": "521xueweihan/HelloGitHub",
       "url": "https://github.com/521xueweihan/HelloGitHub",
       "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-      "stars": 195358,
-      "forks": 13530,
+      "stars": 196674,
+      "forks": 13570,
       "language": "Python",
       "topics": [
         "awesome",
@@ -296,30 +317,30 @@
       "owner": "521xueweihan",
       "created_at": "2016-05-04T06:24:11Z",
       "readme_lang": "zh",
-      "rank": 15,
+      "rank": 16,
       "is_new": false
     },
     {
       "name": "ultraworkers/claw-code",
       "url": "https://github.com/ultraworkers/claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-      "stars": 194470,
-      "forks": 106712,
+      "stars": 194259,
+      "forks": 106546,
       "language": "Rust",
       "topics": [],
       "chinese_source": "S",
       "owner": "ultraworkers",
       "created_at": "2026-03-31T08:58:08Z",
-      "rank": 16,
       "readme_lang": "zh",
-      "is_new": true
+      "rank": 17,
+      "is_new": false
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "stars": 188519,
-      "forks": 45786,
+      "stars": 188648,
+      "forks": 45770,
       "language": "Python",
       "topics": [
         "agentic-ai",
@@ -331,31 +352,31 @@
       "chinese_source": "S",
       "owner": "Significant-Gravitas",
       "created_at": "2023-03-16T09:21:07Z",
-      "rank": 17,
       "readme_lang": "zh",
-      "is_new": true
+      "rank": 18,
+      "is_new": false
     },
     {
       "name": "jackfrued/Python-100-Days",
       "url": "https://github.com/jackfrued/Python-100-Days",
       "description": "Python - 100天从新手到大师",
-      "stars": 188212,
-      "forks": 55603,
+      "stars": 188229,
+      "forks": 55583,
       "language": "Jupyter Notebook",
       "topics": [],
       "chinese_source": "A",
       "owner": "jackfrued",
       "created_at": "2018-03-01T16:05:52Z",
       "readme_lang": "zh",
-      "rank": 18,
+      "rank": 19,
       "is_new": false
     },
     {
       "name": "CyC2018/CS-Notes",
       "url": "https://github.com/CyC2018/CS-Notes",
       "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
-      "stars": 186698,
-      "forks": 50523,
+      "stars": 186721,
+      "forks": 50501,
       "language": "JavaScript",
       "topics": [
         "algorithm",
@@ -368,36 +389,15 @@
       "owner": "CyC2018",
       "created_at": "2018-02-13T14:56:24Z",
       "readme_lang": "zh",
-      "rank": 19,
-      "is_new": false
-    },
-    {
-      "name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 184869,
-      "forks": 11889,
-      "language": "TypeScript",
-      "topics": [
-        "agent-ide",
-        "ai-agents",
-        "automation",
-        "bot",
-        "claude-code"
-      ],
-      "chinese_source": "S",
-      "owner": "stablyai",
-      "created_at": "2026-03-17T03:28:57Z",
-      "readme_lang": "zh",
       "rank": 20,
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "msitarzewski/agency-agents",
       "url": "https://github.com/msitarzewski/agency-agents",
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-      "stars": 175650,
-      "forks": 28716,
+      "stars": 177048,
+      "forks": 28952,
       "language": "Shell",
       "topics": [],
       "chinese_source": "S",
@@ -405,14 +405,14 @@
       "created_at": "2025-10-13T12:12:29Z",
       "readme_lang": "zh",
       "rank": 21,
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "huggingface/transformers",
       "url": "https://github.com/huggingface/transformers",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-      "stars": 169851,
-      "forks": 35506,
+      "stars": 170057,
+      "forks": 35547,
       "language": "Python",
       "topics": [
         "audio",
@@ -432,9 +432,9 @@
       "name": "clash-verge-rev/clash-verge-rev",
       "url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "stars": 164697,
-      "forks": 11801,
-      "language": "TypeScript",
+      "stars": 166195,
+      "forks": 11887,
+      "language": "Rust",
       "topics": [
         "clash",
         "clash-meta",
@@ -453,8 +453,8 @@
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 163970,
-      "forks": 17218,
+      "stars": 166019,
+      "forks": 17395,
       "language": "Python",
       "topics": [
         "ai-skills",
@@ -474,8 +474,8 @@
       "name": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 163100,
-      "forks": 25835,
+      "stars": 163404,
+      "forks": 25904,
       "language": "Python",
       "topics": [
         "agent",
@@ -492,53 +492,11 @@
       "is_new": false
     },
     {
-      "name": "jlevy/the-art-of-command-line",
-      "url": "https://github.com/jlevy/the-art-of-command-line",
-      "description": "Master the command line, in one page",
-      "stars": 162956,
-      "forks": 14842,
-      "language": "",
-      "topics": [
-        "bash",
-        "documentation",
-        "linux",
-        "macos",
-        "unix"
-      ],
-      "chinese_source": "B",
-      "owner": "jlevy",
-      "created_at": "2015-05-20T15:11:03Z",
-      "readme_lang": "zh",
-      "rank": 26,
-      "is_new": false
-    },
-    {
-      "name": "farion1231/cc-switch",
-      "url": "https://github.com/farion1231/cc-switch",
-      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-      "stars": 161483,
-      "forks": 10499,
-      "language": "Rust",
-      "topics": [
-        "ai-tools",
-        "claude-code",
-        "codex",
-        "deepseek-harness",
-        "desktop-app"
-      ],
-      "chinese_source": "B",
-      "owner": "farion1231",
-      "created_at": "2025-08-04T14:16:16Z",
-      "readme_lang": "zh",
-      "rank": 27,
-      "is_new": false
-    },
-    {
       "name": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 161187,
-      "forks": 15563,
+      "stars": 163161,
+      "forks": 15776,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -551,6 +509,48 @@
       "owner": "Graphify-Labs",
       "created_at": "2026-04-03T15:49:07Z",
       "readme_lang": "zh",
+      "rank": 26,
+      "is_new": false
+    },
+    {
+      "name": "jlevy/the-art-of-command-line",
+      "url": "https://github.com/jlevy/the-art-of-command-line",
+      "description": "Master the command line, in one page",
+      "stars": 162960,
+      "forks": 14844,
+      "language": "",
+      "topics": [
+        "bash",
+        "documentation",
+        "linux",
+        "macos",
+        "unix"
+      ],
+      "chinese_source": "B",
+      "owner": "jlevy",
+      "created_at": "2015-05-20T15:11:03Z",
+      "readme_lang": "zh",
+      "rank": 27,
+      "is_new": false
+    },
+    {
+      "name": "farion1231/cc-switch",
+      "url": "https://github.com/farion1231/cc-switch",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "stars": 162760,
+      "forks": 10568,
+      "language": "Rust",
+      "topics": [
+        "ai-tools",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "desktop-app"
+      ],
+      "chinese_source": "B",
+      "owner": "farion1231",
+      "created_at": "2025-08-04T14:16:16Z",
+      "readme_lang": "zh",
       "rank": 28,
       "is_new": false
     },
@@ -558,8 +558,8 @@
       "name": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 161122,
-      "forks": 23351,
+      "stars": 161590,
+      "forks": 23432,
       "language": "Svelte",
       "topics": [
         "ai",
@@ -578,9 +578,9 @@
     {
       "name": "Snailclimb/JavaGuide",
       "url": "https://github.com/Snailclimb/JavaGuide",
-      "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-      "stars": 159887,
-      "forks": 46057,
+      "description": "后端+AI 全栈面试指南，覆盖Java、Go、计算机基础、数据库、分布式、高并发、系统设计、 AI 应用开发和 AI 编程。",
+      "stars": 159924,
+      "forks": 46053,
       "language": "JavaScript",
       "topics": [
         "agent",
@@ -600,8 +600,8 @@
       "name": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "stars": 155619,
-      "forks": 13961,
+      "stars": 156378,
+      "forks": 14028,
       "language": "Python",
       "topics": [
         "ai",
@@ -615,14 +615,14 @@
       "created_at": "2025-08-21T22:54:31Z",
       "readme_lang": "zh",
       "rank": 31,
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "harry0703/MoneyPrinterTurbo",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stars": 149252,
-      "forks": 24095,
+      "stars": 149988,
+      "forks": 24250,
       "language": "Python",
       "topics": [
         "ai-video-generator",
@@ -639,32 +639,11 @@
       "is_new": false
     },
     {
-      "name": "labuladong/fucking-algorithm",
-      "url": "https://github.com/labuladong/fucking-algorithm",
-      "description": "Crack LeetCode, not only how, but also why. ",
-      "stars": 136146,
-      "forks": 23462,
-      "language": "Markdown",
-      "topics": [
-        "algorithms",
-        "computer-science",
-        "data-structures",
-        "dynamic-programming",
-        "dynamic-programming-algorithm"
-      ],
-      "chinese_source": "B",
-      "owner": "labuladong",
-      "created_at": "2020-02-19T09:01:23Z",
-      "readme_lang": "zh",
-      "rank": 33,
-      "is_new": false
-    },
-    {
       "name": "rustdesk/rustdesk",
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-      "stars": 135518,
-      "forks": 22297,
+      "stars": 136572,
+      "forks": 22552,
       "language": "Rust",
       "topics": [
         "android",
@@ -677,15 +656,36 @@
       "owner": "rustdesk",
       "created_at": "2020-09-28T15:36:08Z",
       "readme_lang": "zh",
+      "rank": 33,
+      "is_new": false
+    },
+    {
+      "name": "labuladong/fucking-algorithm",
+      "url": "https://github.com/labuladong/fucking-algorithm",
+      "description": "Crack LeetCode, not only how, but also why. ",
+      "stars": 136157,
+      "forks": 23457,
+      "language": "Markdown",
+      "topics": [
+        "algorithms",
+        "computer-science",
+        "data-structures",
+        "dynamic-programming",
+        "dynamic-programming-algorithm"
+      ],
+      "chinese_source": "B",
+      "owner": "labuladong",
+      "created_at": "2020-02-19T09:01:23Z",
+      "readme_lang": "zh",
       "rank": 34,
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "krahets/hello-algo",
       "url": "https://github.com/krahets/hello-algo",
       "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
-      "stars": 133264,
-      "forks": 15599,
+      "stars": 133426,
+      "forks": 15593,
       "language": "Python",
       "topics": [
         "algo",
@@ -705,8 +705,8 @@
       "name": "debpalash/VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "stars": 128252,
-      "forks": 14433,
+      "stars": 131225,
+      "forks": 14797,
       "language": "Python",
       "topics": [
         "ai",
@@ -726,8 +726,8 @@
       "name": "microsoft/generative-ai-for-beginners",
       "url": "https://github.com/microsoft/generative-ai-for-beginners",
       "description": "21 Lessons, Get Started Building with Generative AI ",
-      "stars": 125440,
-      "forks": 67812,
+      "stars": 125722,
+      "forks": 67934,
       "language": "Jupyter Notebook",
       "topics": [
         "ai",
@@ -739,16 +739,16 @@
       "chinese_source": "S",
       "owner": "microsoft",
       "created_at": "2023-06-19T16:28:59Z",
-      "rank": 37,
       "readme_lang": "zh",
-      "is_new": true
+      "rank": 37,
+      "is_new": false
     },
     {
       "name": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "stars": 122981,
-      "forks": 10772,
+      "stars": 123582,
+      "forks": 10881,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -768,8 +768,8 @@
       "name": "2dust/v2rayN",
       "url": "https://github.com/2dust/v2rayN",
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
-      "stars": 122866,
-      "forks": 16510,
+      "stars": 123307,
+      "forks": 16546,
       "language": "C#",
       "topics": [
         "proxy",
@@ -789,8 +789,8 @@
       "name": "immich-app/immich",
       "url": "https://github.com/immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
-      "stars": 121521,
-      "forks": 7879,
+      "stars": 122858,
+      "forks": 7976,
       "language": "TypeScript",
       "topics": [
         "backup-tool",
@@ -807,32 +807,11 @@
       "is_new": false
     },
     {
-      "name": "jaywcjlove/awesome-mac",
-      "url": "https://github.com/jaywcjlove/awesome-mac",
-      "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
-      "stars": 121009,
-      "forks": 11342,
-      "language": "Swift",
-      "topics": [
-        "app",
-        "apple",
-        "application",
-        "apps",
-        "awesome"
-      ],
-      "chinese_source": "S",
-      "owner": "jaywcjlove",
-      "created_at": "2016-07-17T15:33:47Z",
-      "rank": 41,
-      "readme_lang": "zh",
-      "is_new": true
-    },
-    {
       "name": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "stars": 120487,
-      "forks": 10933,
+      "stars": 122457,
+      "forks": 11124,
       "language": "Python",
       "topics": [
         "agent-infrastructure",
@@ -845,6 +824,27 @@
       "owner": "Panniantong",
       "created_at": "2026-02-24T02:10:24Z",
       "readme_lang": "zh",
+      "rank": 41,
+      "is_new": false
+    },
+    {
+      "name": "jaywcjlove/awesome-mac",
+      "url": "https://github.com/jaywcjlove/awesome-mac",
+      "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+      "stars": 121377,
+      "forks": 11553,
+      "language": "Swift",
+      "topics": [
+        "app",
+        "apple",
+        "application",
+        "apps",
+        "awesome"
+      ],
+      "chinese_source": "S",
+      "owner": "jaywcjlove",
+      "created_at": "2016-07-17T15:33:47Z",
+      "readme_lang": "zh",
       "rank": 42,
       "is_new": false
     },
@@ -852,8 +852,8 @@
       "name": "justjavac/free-programming-books-zh_CN",
       "url": "https://github.com/justjavac/free-programming-books-zh_CN",
       "description": ":books: 免费的计算机编程类中文书籍，欢迎投稿",
-      "stars": 119828,
-      "forks": 28208,
+      "stars": 119855,
+      "forks": 28190,
       "language": "",
       "topics": [
         "android",
@@ -873,8 +873,8 @@
       "name": "supabase/supabase",
       "url": "https://github.com/supabase/supabase",
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-      "stars": 115986,
-      "forks": 15073,
+      "stars": 116238,
+      "forks": 14777,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -886,16 +886,16 @@
       "chinese_source": "S",
       "owner": "supabase",
       "created_at": "2019-10-12T05:56:49Z",
-      "rank": 44,
       "readme_lang": "zh",
-      "is_new": true
+      "rank": 44,
+      "is_new": false
     },
     {
       "name": "nexu-io/open-design",
       "url": "https://github.com/nexu-io/open-design",
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-      "stars": 112317,
-      "forks": 12611,
+      "stars": 112902,
+      "forks": 12645,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -912,32 +912,11 @@
       "is_new": false
     },
     {
-      "name": "fatedier/frp",
-      "url": "https://github.com/fatedier/frp",
-      "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
-      "stars": 111160,
-      "forks": 15372,
-      "language": "Go",
-      "topics": [
-        "expose",
-        "firewall",
-        "frp",
-        "go",
-        "http-proxy"
-      ],
-      "chinese_source": "S",
-      "owner": "fatedier",
-      "created_at": "2015-12-21T15:24:59Z",
-      "rank": 46,
-      "readme_lang": "zh",
-      "is_new": true
-    },
-    {
       "name": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "stars": 110680,
-      "forks": 7598,
+      "stars": 112695,
+      "forks": 7750,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -950,15 +929,36 @@
       "owner": "tt-a1i",
       "created_at": "2026-04-15T05:27:37Z",
       "readme_lang": "zh",
+      "rank": 46,
+      "is_new": false
+    },
+    {
+      "name": "fatedier/frp",
+      "url": "https://github.com/fatedier/frp",
+      "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
+      "stars": 111211,
+      "forks": 15382,
+      "language": "Go",
+      "topics": [
+        "expose",
+        "firewall",
+        "frp",
+        "go",
+        "http-proxy"
+      ],
+      "chinese_source": "S",
+      "owner": "fatedier",
+      "created_at": "2015-12-21T15:24:59Z",
+      "readme_lang": "zh",
       "rank": 47,
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "ruanyf/weekly",
       "url": "https://github.com/ruanyf/weekly",
       "description": "科技爱好者周刊，每周五发布",
-      "stars": 110095,
-      "forks": 4619,
+      "stars": 110702,
+      "forks": 4627,
       "language": "",
       "topics": [],
       "chinese_source": "A",
@@ -972,8 +972,8 @@
       "name": "D4Vinci/Scrapling",
       "url": "https://github.com/D4Vinci/Scrapling",
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-      "stars": 109487,
-      "forks": 11541,
+      "stars": 110061,
+      "forks": 11621,
       "language": "Python",
       "topics": [
         "ai",
@@ -993,8 +993,8 @@
       "name": "axios/axios",
       "url": "https://github.com/axios/axios",
       "description": "Promise based HTTP client for the browser and node.js",
-      "stars": 109399,
-      "forks": 12638,
+      "stars": 109529,
+      "forks": 12198,
       "language": "JavaScript",
       "topics": [
         "hacktoberfest",
@@ -1006,7 +1006,69 @@
       "chinese_source": "S",
       "owner": "axios",
       "created_at": "2014-08-18T22:30:27Z",
+      "readme_lang": "zh",
       "rank": 50,
+      "is_new": false
+    },
+    {
+      "name": "goldbergyoni/nodebestpractices",
+      "url": "https://github.com/goldbergyoni/nodebestpractices",
+      "description": "✅ The Node.js best practices list (July 2026)",
+      "stars": 105820,
+      "forks": 10694,
+      "language": "Dockerfile",
+      "topics": [
+        "best-practices",
+        "es6",
+        "eslint",
+        "express",
+        "expressjs"
+      ],
+      "chinese_source": "S",
+      "owner": "goldbergyoni",
+      "created_at": "2017-09-15T08:33:19Z",
+      "rank": 51,
+      "readme_lang": "zh",
+      "is_new": true
+    },
+    {
+      "name": "fastapi/fastapi",
+      "url": "https://github.com/fastapi/fastapi",
+      "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+      "stars": 105591,
+      "forks": 10409,
+      "language": "Python",
+      "topics": [
+        "api",
+        "async",
+        "fastapi",
+        "framework",
+        "json"
+      ],
+      "chinese_source": "S",
+      "owner": "fastapi",
+      "created_at": "2018-12-08T08:21:47Z",
+      "rank": 52,
+      "readme_lang": "zh",
+      "is_new": true
+    },
+    {
+      "name": "localsend/localsend",
+      "url": "https://github.com/localsend/localsend",
+      "description": "An open-source cross-platform alternative to AirDrop",
+      "stars": 105125,
+      "forks": 6141,
+      "language": "Dart",
+      "topics": [
+        "dart",
+        "file-sharing",
+        "flutter",
+        "flutter-apps"
+      ],
+      "chinese_source": "S",
+      "owner": "localsend",
+      "created_at": "2022-12-16T00:46:07Z",
+      "rank": 53,
       "readme_lang": "zh",
       "is_new": true
     },
@@ -1014,8 +1076,8 @@
       "name": "Anduin2017/HowToCook",
       "url": "https://github.com/Anduin2017/HowToCook",
       "description": "Programmer's guide about how to cook at home.",
-      "stars": 104830,
-      "forks": 11248,
+      "stars": 104953,
+      "forks": 11243,
       "language": "",
       "topics": [
         "chinese",
@@ -1028,15 +1090,57 @@
       "owner": "Anduin2017",
       "created_at": "2020-02-29T10:43:49Z",
       "readme_lang": "zh",
-      "rank": 51,
+      "rank": 54,
+      "is_new": false
+    },
+    {
+      "name": "ant-design/ant-design",
+      "url": "https://github.com/ant-design/ant-design",
+      "description": "An enterprise-class UI design language and React UI library",
+      "stars": 100675,
+      "forks": 54594,
+      "language": "TypeScript",
+      "topics": [
+        "ant-design",
+        "antd",
+        "design-systems",
+        "react",
+        "typescript"
+      ],
+      "chinese_source": "S",
+      "owner": "ant-design",
+      "created_at": "2015-04-24T15:37:24Z",
+      "rank": 55,
+      "readme_lang": "zh",
+      "is_new": true
+    },
+    {
+      "name": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+      "stars": 100251,
+      "forks": 2917,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "ai-gateway",
+        "deepseek",
+        "deepseek-harness",
+        "desktop-app"
+      ],
+      "chinese_source": "A",
+      "owner": "Ebony-Vinyl",
+      "created_at": "2026-09-24T16:17:19Z",
+      "readme_lang": "zh",
+      "rank": 56,
       "is_new": false
     },
     {
       "name": "punkpeye/awesome-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
       "description": "A collection of MCP servers.",
-      "stars": 99195,
-      "forks": 22723,
+      "stars": 99406,
+      "forks": 23312,
       "language": "",
       "topics": [
         "ai",
@@ -1046,57 +1150,57 @@
       "owner": "punkpeye",
       "created_at": "2024-11-30T04:49:10Z",
       "readme_lang": "en",
-      "rank": 52,
+      "rank": 57,
       "is_new": false
     },
     {
-      "name": "Ebony-Vinyl/dsh-our-free-model",
-      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "stars": 98597,
-      "forks": 2854,
+      "name": "microsoft/Web-Dev-For-Beginners",
+      "url": "https://github.com/microsoft/Web-Dev-For-Beginners",
+      "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
+      "stars": 97346,
+      "forks": 16270,
       "language": "JavaScript",
       "topics": [
-        "ai-agents",
-        "deepseek",
-        "deepseek-harness",
-        "developer-tools",
-        "dsh"
+        "css",
+        "curriculum",
+        "education",
+        "html",
+        "javascript"
       ],
-      "chinese_source": "A",
-      "owner": "Ebony-Vinyl",
-      "created_at": "2026-09-24T16:17:19Z",
+      "chinese_source": "S",
+      "owner": "microsoft",
+      "created_at": "2020-11-10T02:44:00Z",
+      "rank": 58,
       "readme_lang": "zh",
-      "rank": 53,
-      "is_new": false
+      "is_new": true
     },
     {
-      "name": "infiniflow/ragflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "stars": 95555,
-      "forks": 11614,
-      "language": "Go",
+      "name": "KnowifyLab/Understand-Anything",
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
+      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+      "stars": 97158,
+      "forks": 8256,
+      "language": "TypeScript",
       "topics": [
-        "agent-harness",
-        "agent-native-database",
-        "agentic-ai",
-        "agentic-retrieval",
-        "agentic-search"
+        "antigravity-skills",
+        "business-knowledge",
+        "claude-code",
+        "claude-skills",
+        "codebase-analysis"
       ],
-      "chinese_source": "B",
-      "owner": "infiniflow",
-      "created_at": "2023-12-12T06:13:13Z",
-      "readme_lang": "en",
-      "rank": 54,
-      "is_new": false
+      "chinese_source": "S",
+      "owner": "KnowifyLab",
+      "created_at": "2026-03-15T02:30:51Z",
+      "readme_lang": "zh",
+      "rank": 59,
+      "is_new": true
     },
     {
       "name": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "stars": 94896,
-      "forks": 14762,
+      "stars": 95856,
+      "forks": 14667,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -1109,36 +1213,36 @@
       "owner": "koala73",
       "created_at": "2026-01-08T17:26:06Z",
       "readme_lang": "zh",
-      "rank": 55,
-      "is_new": true
+      "rank": 60,
+      "is_new": false
     },
     {
-      "name": "PaddlePaddle/PaddleOCR",
-      "url": "https://github.com/PaddlePaddle/PaddleOCR",
-      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
-      "stars": 94483,
-      "forks": 11818,
-      "language": "Python",
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "stars": 95729,
+      "forks": 11658,
+      "language": "Go",
       "topics": [
-        "ai4science",
-        "chineseocr",
-        "document-parsing",
-        "document-translation",
-        "kie"
+        "agent-harness",
+        "agent-native-database",
+        "agentic-ai",
+        "agentic-retrieval",
+        "agentic-search"
       ],
       "chinese_source": "B",
-      "owner": "PaddlePaddle",
-      "created_at": "2020-05-08T10:38:16Z",
-      "readme_lang": "zh",
-      "rank": 56,
+      "owner": "infiniflow",
+      "created_at": "2023-12-12T06:13:13Z",
+      "readme_lang": "en",
+      "rank": 61,
       "is_new": false
     },
     {
       "name": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-      "stars": 94192,
-      "forks": 14950,
+      "description": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "stars": 95257,
+      "forks": 15210,
       "language": "TypeScript",
       "topics": [
         "a2a",
@@ -1151,56 +1255,99 @@
       "owner": "cheaper-inference",
       "created_at": "2026-02-13T12:38:31Z",
       "readme_lang": "en",
-      "rank": 57,
+      "rank": 62,
       "is_new": false
     },
     {
-      "name": "PanJiaChen/vue-element-admin",
-      "url": "https://github.com/PanJiaChen/vue-element-admin",
-      "description": ":tada: A magical vue admin                                                                https://panjiachen.github.io/vue-element-admin",
-      "stars": 90047,
-      "forks": 30106,
-      "language": "Vue",
+      "name": "iluwatar/java-design-patterns",
+      "url": "https://github.com/iluwatar/java-design-patterns",
+      "description": "Design patterns implemented in Java",
+      "stars": 94989,
+      "forks": 27275,
+      "language": "Java",
       "topics": [
-        "admin",
-        "admin-dashboard",
-        "admin-template",
-        "axios",
-        "dashboard"
+        "awesome-list",
+        "design-patterns",
+        "hacktoberfest",
+        "java",
+        "principles"
       ],
-      "chinese_source": "B",
-      "owner": "PanJiaChen",
-      "created_at": "2017-04-17T03:35:49Z",
+      "chinese_source": "S",
+      "owner": "iluwatar",
+      "created_at": "2014-08-09T16:45:18Z",
+      "rank": 63,
       "readme_lang": "zh",
-      "rank": 58,
-      "is_new": false
+      "is_new": true
     },
     {
-      "name": "datawhalechina/hello-agents",
-      "url": "https://github.com/datawhalechina/hello-agents",
-      "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
-      "stars": 89986,
-      "forks": 11241,
+      "name": "PaddlePaddle/PaddleOCR",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "stars": 94737,
+      "forks": 11839,
       "language": "Python",
       "topics": [
-        "agent",
-        "llm",
-        "rag",
-        "tutorial"
+        "ai4science",
+        "chineseocr",
+        "document-parsing",
+        "document-translation",
+        "kie"
       ],
-      "chinese_source": "A",
-      "owner": "datawhalechina",
-      "created_at": "2025-09-07T09:50:24Z",
+      "chinese_source": "B",
+      "owner": "PaddlePaddle",
+      "created_at": "2020-05-08T10:38:16Z",
       "readme_lang": "zh",
-      "rank": 59,
+      "rank": 64,
       "is_new": false
+    },
+    {
+      "name": "microsoft/ML-For-Beginners",
+      "url": "https://github.com/microsoft/ML-For-Beginners",
+      "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
+      "stars": 92928,
+      "forks": 23117,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "data-science",
+        "education",
+        "machine-learning",
+        "machine-learning-algorithms",
+        "machinelearning"
+      ],
+      "chinese_source": "S",
+      "owner": "microsoft",
+      "created_at": "2021-03-03T01:34:05Z",
+      "rank": 65,
+      "readme_lang": "zh",
+      "is_new": true
+    },
+    {
+      "name": "mermaid-js/mermaid",
+      "url": "https://github.com/mermaid-js/mermaid",
+      "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
+      "stars": 91598,
+      "forks": 9648,
+      "language": "TypeScript",
+      "topics": [
+        "diagrams",
+        "diagrams-as-code",
+        "documentation",
+        "flowchart",
+        "javascript"
+      ],
+      "chinese_source": "S",
+      "owner": "mermaid-js",
+      "created_at": "2014-11-01T23:52:32Z",
+      "rank": 66,
+      "readme_lang": "zh",
+      "is_new": true
     },
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 89945,
-      "forks": 5830,
+      "stars": 90492,
+      "forks": 5893,
       "language": "Rust",
       "topics": [
         "agentic-coding",
@@ -1213,78 +1360,56 @@
       "owner": "rtk-ai",
       "created_at": "2026-01-22T16:54:16Z",
       "readme_lang": "zh",
-      "rank": 60,
-      "is_new": true
-    },
-    {
-      "name": "gin-gonic/gin",
-      "url": "https://github.com/gin-gonic/gin",
-      "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
-      "stars": 89707,
-      "forks": 8861,
-      "language": "Go",
-      "topics": [
-        "framework",
-        "gin",
-        "go",
-        "middleware",
-        "performance"
-      ],
-      "chinese_source": "B",
-      "owner": "gin-gonic",
-      "created_at": "2014-06-16T23:57:25Z",
-      "readme_lang": "en",
-      "rank": 61,
+      "rank": 67,
       "is_new": false
     },
     {
-      "name": "ChatGPTNextWeb/NextChat",
-      "url": "https://github.com/ChatGPTNextWeb/NextChat",
-      "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
-      "stars": 88976,
-      "forks": 58236,
-      "language": "TypeScript",
+      "name": "datawhalechina/hello-agents",
+      "url": "https://github.com/datawhalechina/hello-agents",
+      "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "stars": 90265,
+      "forks": 11269,
+      "language": "Python",
       "topics": [
-        "calclaude",
-        "claude",
-        "cross-platform",
-        "desktop",
-        "fe"
+        "agent",
+        "llm",
+        "rag",
+        "tutorial"
       ],
-      "chinese_source": "B",
-      "owner": "ChatGPTNextWeb",
-      "created_at": "2023-03-10T18:27:54Z",
+      "chinese_source": "A",
+      "owner": "datawhalechina",
+      "created_at": "2025-09-07T09:50:24Z",
       "readme_lang": "zh",
-      "rank": 62,
+      "rank": 68,
       "is_new": false
     },
     {
-      "name": "career-ops-hq/career-ops",
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
-      "stars": 88667,
-      "forks": 16099,
-      "language": "JavaScript",
+      "name": "PanJiaChen/vue-element-admin",
+      "url": "https://github.com/PanJiaChen/vue-element-admin",
+      "description": ":tada: A magical vue admin                                                                https://panjiachen.github.io/vue-element-admin",
+      "stars": 90036,
+      "forks": 30088,
+      "language": "Vue",
       "topics": [
-        "agent-skills",
-        "ai-agent",
-        "ai-job-search",
-        "ats",
-        "career"
+        "admin",
+        "admin-dashboard",
+        "admin-template",
+        "axios",
+        "dashboard"
       ],
       "chinese_source": "B",
-      "owner": "career-ops-hq",
-      "created_at": "2026-04-04T18:21:18Z",
+      "owner": "PanJiaChen",
+      "created_at": "2017-04-17T03:35:49Z",
       "readme_lang": "zh",
-      "rank": 63,
+      "rank": 69,
       "is_new": false
     },
     {
       "name": "OpenMontageInc/OpenMontage",
       "url": "https://github.com/OpenMontageInc/OpenMontage",
       "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
-      "stars": 88304,
-      "forks": 12080,
+      "stars": 89980,
+      "forks": 12327,
       "language": "Python",
       "topics": [
         "agent",
@@ -1297,15 +1422,78 @@
       "owner": "OpenMontageInc",
       "created_at": "2026-03-29T15:23:22Z",
       "readme_lang": "zh",
-      "rank": 64,
-      "is_new": true
+      "rank": 70,
+      "is_new": false
+    },
+    {
+      "name": "gin-gonic/gin",
+      "url": "https://github.com/gin-gonic/gin",
+      "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
+      "stars": 89764,
+      "forks": 8863,
+      "language": "Go",
+      "topics": [
+        "framework",
+        "gin",
+        "go",
+        "middleware",
+        "performance"
+      ],
+      "chinese_source": "B",
+      "owner": "gin-gonic",
+      "created_at": "2014-06-16T23:57:25Z",
+      "readme_lang": "en",
+      "rank": 71,
+      "is_new": false
+    },
+    {
+      "name": "career-ops-hq/career-ops",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+      "stars": 89677,
+      "forks": 16265,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "ai-job-search",
+        "ats",
+        "career-ops"
+      ],
+      "chinese_source": "B",
+      "owner": "career-ops-hq",
+      "created_at": "2026-04-04T18:21:18Z",
+      "readme_lang": "zh",
+      "rank": 72,
+      "is_new": false
+    },
+    {
+      "name": "ChatGPTNextWeb/NextChat",
+      "url": "https://github.com/ChatGPTNextWeb/NextChat",
+      "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
+      "stars": 88980,
+      "forks": 58178,
+      "language": "TypeScript",
+      "topics": [
+        "calclaude",
+        "claude",
+        "cross-platform",
+        "desktop",
+        "fe"
+      ],
+      "chinese_source": "B",
+      "owner": "ChatGPTNextWeb",
+      "created_at": "2023-03-10T18:27:54Z",
+      "readme_lang": "zh",
+      "rank": 73,
+      "is_new": false
     },
     {
       "name": "666ghj/MiroFish",
       "url": "https://github.com/666ghj/MiroFish",
       "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
-      "stars": 88236,
-      "forks": 13359,
+      "stars": 88509,
+      "forks": 13403,
       "language": "Python",
       "topics": [
         "agent-memory",
@@ -1318,15 +1506,57 @@
       "owner": "666ghj",
       "created_at": "2025-11-26T04:23:02Z",
       "readme_lang": "zh",
-      "rank": 65,
+      "rank": 74,
       "is_new": false
+    },
+    {
+      "name": "bregman-arie/devops-exercises",
+      "url": "https://github.com/bregman-arie/devops-exercises",
+      "description": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions",
+      "stars": 87197,
+      "forks": 20735,
+      "language": "Python",
+      "topics": [
+        "ansible",
+        "aws",
+        "azure",
+        "coding",
+        "containers"
+      ],
+      "chinese_source": "S",
+      "owner": "bregman-arie",
+      "created_at": "2019-10-03T17:31:21Z",
+      "rank": 75,
+      "readme_lang": "zh",
+      "is_new": true
+    },
+    {
+      "name": "lobehub/lobehub",
+      "url": "https://github.com/lobehub/lobehub",
+      "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+      "stars": 86796,
+      "forks": 16460,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agent-collaboration",
+        "agent-harness",
+        "loop-engineering",
+        "mcp"
+      ],
+      "chinese_source": "S",
+      "owner": "lobehub",
+      "created_at": "2023-05-21T07:19:12Z",
+      "rank": 76,
+      "readme_lang": "zh",
+      "is_new": true
     },
     {
       "name": "bytedance/deer-flow",
       "url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "stars": 86485,
-      "forks": 12255,
+      "stars": 86649,
+      "forks": 12318,
       "language": "Python",
       "topics": [
         "agent",
@@ -1339,66 +1569,51 @@
       "owner": "bytedance",
       "created_at": "2025-05-07T02:50:19Z",
       "readme_lang": "zh",
-      "rank": 66,
+      "rank": 77,
+      "is_new": false
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "stars": 86137,
+      "forks": 7815,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "artificial-intelligence",
+        "automation",
+        "claude-code"
+      ],
+      "chinese_source": "S",
+      "owner": "mvanhorn",
+      "created_at": "2026-01-23T20:37:37Z",
+      "readme_lang": "zh",
+      "rank": 78,
       "is_new": false
     },
     {
       "name": "TapXWorld/ChinaTextbook",
       "url": "https://github.com/TapXWorld/ChinaTextbook",
       "description": "所有小初高、大学PDF教材。",
-      "stars": 85862,
-      "forks": 19517,
+      "stars": 86032,
+      "forks": 19553,
       "language": "",
       "topics": [],
       "chinese_source": "A",
       "owner": "TapXWorld",
       "created_at": "2020-01-05T04:11:06Z",
       "readme_lang": "zh",
-      "rank": 67,
-      "is_new": false
-    },
-    {
-      "name": "macrozheng/mall",
-      "url": "https://github.com/macrozheng/mall",
-      "description": "mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内容管理、统计报表、财务管理、权限管理、设置等模块。",
-      "stars": 85113,
-      "forks": 29791,
-      "language": "Java",
-      "topics": [
-        "docker",
-        "elasticsearch",
-        "elk",
-        "java",
-        "mongodb"
-      ],
-      "chinese_source": "A",
-      "owner": "macrozheng",
-      "created_at": "2018-04-04T01:11:44Z",
-      "readme_lang": "zh",
-      "rank": 68,
-      "is_new": false
-    },
-    {
-      "name": "fighting41love/funNLP",
-      "url": "https://github.com/fighting41love/funNLP",
-      "description": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中文词向量、公司名字大全、古诗词库、IT词库、财经词库、成语词库、地名词库、历史名人词库、诗词词库、医学词库、饮食词库、法律词库、汽车词库、动物词库、中文聊天语料、中文谣言数据、百度中文问答数据集、句子相似度匹配算法集合、bert资源、文本生成&摘要相关工具、cocoNLP信息抽取工具、国内电话号码正则匹配、清华大学XLORE:中英文跨语言百科知识图谱、清华大学人工智能技术系列报告、自然语言生成、NLU太难了系列、自动对联数据及机器人、用户名黑名单列表、罪名法务名词及分类模型、微信公众号语料、cs224n深度学习自然语言处理课程、中文手写汉字识别、中文自然语言处理 语料/数据集、变量命名神器、分词语料库+代码、任务型对话英文数据集、ASR 语音数据集 + 基于深度学习的中文语音识别系统、笑声检测器、Microsoft多语言数字/单位/如日期时间识别包、中华新华字典数据库及api(包括常用歇后语、成语、词语和汉字)、文档图谱自动生成、SpaCy 中文模型、Common Voice语音识别数据集新版、神经网络关系抽取、基于bert的命名实体识别、关键词(Keyphrase)抽取包pke、基于医疗领域知识图谱的问答系统、基于依存句法与语义角色标注的事件三元组抽取、依存句法分析4万句高质量标注数据、cnocr：用来做中文OCR的Python3包、中文人物关系知识图谱项目、中文nlp竞赛项目及代码汇总、中文字符数据、speech-aligner: 从“人声语音”及其“语言文本”产生音素级别时间对齐标注的工具、AmpliGraph: 知识图谱表示学习(Python)库：知识图谱概念链接预测、Scattertext 文本可视化(python)、语言/知识表示工具：BERT & ERNIE、中文对比英文自然语言处理NLP的区别综述、Synonyms中文近义词工具包、HarvestText领域自适应文本挖掘工具（新词发现-情感分析-实体链接等）、word2word：(Python)方便易用的多语言词-词对集：62种语言/3,564个多语言对、语音识别语料生成工具：从具有音频/字幕的在线视频创建自动语音识别(ASR)语料库、构建医疗实体识别的模型（包含词典和语料标注）、单文档非监督的关键词抽取、Kashgari中使用gpt-2语言模型、开源的金融投资数据提取工具、文本自动摘要库TextTeaser: 仅支持英文、人民日报语料处理工具集、一些关于自然语言的基本模型、基于14W歌曲知识库的问答尝试--功能包括歌词接龙and已知歌词找歌曲以及歌曲歌手歌词三角关系的问答、基于Siamese bilstm模型的相似句子判定模型并提供训练数据集和测试数据集、用Transformer编解码模型实现的根据Hacker News文章标题自动生成评论、用BERT进行序列标记和文本分类的模板代码、LitBank：NLP数据集——支持自然语言处理和计算人文学科任务的100部带标记英文小说语料、百度开源的基准信息抽取系统、虚假新闻数据集、Facebook: LAMA语言模型分析，提供Transformer-XL/BERT/ELMo/GPT预训练语言模型的统一访问接口、CommonsenseQA：面向常识的英文QA挑战、中文知识图谱资料、数据及工具、各大公司内部里大牛分享的技术文档 PDF 或者 PPT、自然语言生成SQL语句（英文）、中文NLP数据增强（EDA）工具、英文NLP数据增强工具 、基于医药知识图谱的智能问答系统、京东商品知识图谱、基于mongodb存储的军事领域知识图谱问答项目、基于远监督的中文关系抽取、语音情感分析、中文ULMFiT-情感分析-文本分类-语料及模型、一个拍照做题程序、世界各国大规模人名库、一个利用有趣中文语料库 qingyun 训练出来的中文聊天机器人、中文聊天机器人seqGAN、省市区镇行政区划数据带拼音标注、教育行业新闻语料库包含自动文摘功能、开放了对话机器人-知识图谱-语义理解-自然语言处理工具及数据、中文知识图谱：基于百度百科中文页面-抽取三元组信息-构建中文知识图谱、masr: 中文语音识别-提供预训练模型-高识别率、Python音频数据增广库、中文全词覆盖BERT及两份阅读理解数据、ConvLab：开源多域端到端对话系统平台、中文自然语言处理数据集、基于最新版本rasa搭建的对话系统、基于TensorFlow和BERT的管道式实体及关系抽取、一个小型的证券知识图谱/知识库、复盘所有NLP比赛的TOP方案、OpenCLaP：多领域开源中文预训练语言模型仓库、UER：基于不同语料+编码器+目标任务的中文预训练模型仓库、中文自然语言处理向量合集、基于金融-司法领域(兼有闲聊性质)的聊天机器人、g2pC：基于上下文的汉语读音自动标记模块、Zincbase 知识图谱构建工具包、诗歌质量评价/细粒度情感诗歌语料库、快速转化「中文数字」和「阿拉伯数字」、百度知道问答语料库、基于知识图谱的问答系统、jieba_fast 加速版的jieba、正则表达式教程、中文阅读理解数据集、基于BERT等最新语言模型的抽取式摘要提取、Python利用深度学习进行文本摘要的综合指南、知识图谱深度学习相关资料整理、维基大规模平行文本语料、StanfordNLP 0.2.0：纯Python版自然语言处理包、NeuralNLP-NeuralClassifier：腾讯开源深度学习文本分类工具、端到端的封闭域对话系统、中文命名实体识别：NeuroNER vs. BertNER、新闻事件线索抽取、2019年百度的三元组抽取比赛：“科学空间队”源码、基于依存句法的开放域文本知识三元组抽取和知识库构建、中文的GPT2训练代码、ML-NLP - 机器学习(Machine Learning)NLP面试中常考到的知识点和代码实现、nlp4han:中文自然语言处理工具集(断句/分词/词性标注/组块/句法分析/语义分析/NER/N元语法/HMM/代词消解/情感分析/拼写检查、XLM：Facebook的跨语言预训练语言模型、用基于BERT的微调和特征提取方法来进行知识图谱百度百科人物词条属性抽取、中文自然语言处理相关的开放任务-数据集-当前最佳结果、CoupletAI - 基于CNN+Bi-LSTM+Attention 的自动对对联系统、抽象知识图谱、MiningZhiDaoQACorpus - 580万百度知道问答数据挖掘项目、brat rapid annotation tool: 序列标注工具、大规模中文知识图谱数据：1.4亿实体、数据增强在机器翻译及其他nlp任务中的应用及效果、allennlp阅读理解:支持多种数据和模型、PDF表格数据提取工具 、 Graphbrain：AI开源软件库和科研工具，目的是促进自动意义提取和文本理解以及知识的探索和推断、简历自动筛选系统、基于命名实体识别的简历自动摘要、中文语言理解测评基准，包括代表性的数据集&基准模型&语料库&排行榜、树洞 OCR 文字识别 、从包含表格的扫描图片中识别表格和文字、语声迁移、Python口语自然语言处理工具集(英文)、 similarity：相似度计算工具包，java编写、海量中文预训练ALBERT模型 、Transformers 2.0 、基于大规模音频数据集Audioset的音频增强 、Poplar：网页版自然语言标注工具、图片文字去除，可用于漫画翻译 、186种语言的数字叫法库、Amazon发布基于知识的人-人开放领域对话数据集 、中文文本纠错模块代码、繁简体转换 、 Python实现的多种文本可读性评价指标、类似于人名/地名/组织机构名的命名体识别数据集 、东南大学《知识图谱》研究生课程(资料)、. 英文拼写检查库 、 wwsearch是企业微信后台自研的全文检索引擎、CHAMELEON：深度学习新闻推荐系统元架构 、 8篇论文梳理BERT相关模型进展与反思、DocSearch：免费文档搜索引擎、 LIDA：轻量交互式对话标注工具 、aili - the fastest in-memory index in the East 东半球最快并发索引 、知识图谱车音工作项目、自然语言生成资源大全 、中日韩分词库mecab的Python接口库、中文文本摘要/关键词提取、汉字字符特征提取器 (featurizer)，提取汉字的特征（发音特征、字形特征）用做深度学习的特征、中文生成任务基准测评 、中文缩写数据集、中文任务基准测评 - 代表性的数据集-基准(预训练)模型-语料库-baseline-工具包-排行榜、PySS3：面向可解释AI的SS3文本分类器机器可视化工具 、中文NLP数据集列表、COPE - 格律诗编辑程序、doccano：基于网页的开源协同多语言文本标注工具 、PreNLP：自然语言预处理库、简单的简历解析器，用来从简历中提取关键信息、用于中文闲聊的GPT2模型：GPT2-chitchat、基于检索聊天机器人多轮响应选择相关资源列表(Leaderboards、Datasets、Papers)、(Colab)抽象文本摘要实现集锦(教程 、词语拼音数据、高效模糊搜索工具、NLP数据增广资源集、微软对话机器人框架 、 GitHub Typo Corpus：大规模GitHub多语言拼写错误/语法错误数据集、TextCluster：短文本聚类预处理模块 Short text cluster、面向语音识别的中文文本规范化、BLINK：最先进的实体链接库、BertPunc：基于BERT的最先进标点修复模型、Tokenizer：快速、可定制的文本词条化库、中文语言理解测评基准，包括代表性的数据集、基准(预训练)模型、语料库、排行榜、spaCy 医学文本挖掘与信息提取 、 NLP任务示例项目代码集、 python拼写检查库、chatbot-list - 行业内关于智能客服、聊天机器人的应用和架构、算法分享和介绍、语音质量评价指标(MOSNet, BSSEval, STOI, PESQ, SRMR)、 用138GB语料训练的法文RoBERTa预训练语言模型 、BERT-NER-Pytorch：三种不同模式的BERT中文NER实验、无道词典 - 有道词典的命令行版本，支持英汉互查和在线查询、2019年NLP亮点回顾、 Chinese medical dialogue data 中文医疗对话数据集 、最好的汉字数字(中文数字)-阿拉伯数字转换工具、 基于百科知识库的中文词语多词义/义项获取与特定句子词语语义消歧、awesome-nlp-sentiment-analysis - 情感分析、情绪原因识别、评价对象和评价词抽取、LineFlow：面向所有深度学习框架的NLP数据高效加载器、中文医学NLP公开资源整理 、MedQuAD：(英文)医学问答数据集、将自然语言数字串解析转换为整数和浮点数、Transfer Learning in Natural Language Processing (NLP) 、面向语音识别的中文/英文发音辞典、Tokenizers：注重性能与多功能性的最先进分词器、CLUENER 细粒度命名实体识别 Fine Grained Named Entity Recognition、 基于BERT的中文命名实体识别、中文谣言数据库、NLP数据集/基准任务大列表、nlp相关的一些论文及代码, 包括主题模型、词向量(Word Embedding)、命名实体识别(NER)、文本分类(Text Classificatin)、文本生成(Text Generation)、文本相似性(Text Similarity)计算等，涉及到各种与nlp相关的算法，基于keras和tensorflow 、Python文本挖掘/NLP实战示例、 Blackstone：面向非结构化法律文本的spaCy pipeline和NLP模型通过同义词替换实现文本“变脸” 、中文 预训练 ELECTREA 模型: 基于对抗学习 pretrain Chinese Model 、albert-chinese-ner - 用预训练语言模型ALBERT做中文NER 、基于GPT2的特定主题文本生成/文本增广、开源预训练语言模型合集、多语言句向量包、编码、标记和实现：一种可控高效的文本生成方法、 英文脏话大列表 、attnvis：GPT2、BERT等transformer语言模型注意力交互可视化、CoVoST：Facebook发布的多语种语音-文本翻译语料库，包括11种语言(法语、德语、荷兰语、俄语、西班牙语、意大利语、土耳其语、波斯语、瑞典语、蒙古语和中文)的语音、文字转录及英文译文、Jiagu自然语言处理工具 - 以BiLSTM等模型为基础，提供知识图谱关系抽取 中文分词 词性标注 命名实体识别 情感分析 新词发现 关键词 文本摘要 文本聚类等功能、用unet实现对文档表格的自动检测，表格重建、NLP事件提取文献资源列表 、 金融领域自然语言处理研究资源大列表、CLUEDatasetSearch - 中英文NLP数据集：搜索所有中文NLP数据集，附常用英文NLP数据集 、medical_NER - 中文医学知识图谱命名实体识别 、(哈佛)讲因果推理的免费书、知识图谱相关学习资料/数据集/工具资源大列表、Forte：灵活强大的自然语言处理pipeline工具集 、Python字符串相似性算法库、PyLaia：面向手写文档分析的深度学习工具包、TextFooler：针对文本分类/推理的对抗文本生成模块、Haystack：灵活、强大的可扩展问答(QA)框架、中文关键短语抽取工具",
-      "stars": 85058,
-      "forks": 15285,
-      "language": "Python",
-      "topics": [],
-      "chinese_source": "A",
-      "owner": "fighting41love",
-      "created_at": "2018-08-21T11:20:39Z",
-      "readme_lang": "zh",
-      "rank": 69,
+      "rank": 79,
       "is_new": false
     },
     {
       "name": "hugohe3/ppt-master",
       "url": "https://github.com/hugohe3/ppt-master",
       "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-      "stars": 84796,
-      "forks": 6557,
+      "stars": 85810,
+      "forks": 6607,
       "language": "Python",
       "topics": [
         "ai-agent",
@@ -1411,36 +1626,112 @@
       "owner": "hugohe3",
       "created_at": "2025-12-10T06:54:33Z",
       "readme_lang": "zh",
-      "rank": 70,
+      "rank": 80,
       "is_new": false
     },
     {
-      "name": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "stars": 84637,
-      "forks": 7671,
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": 85468,
+      "forks": 7019,
       "language": "Python",
       "topics": [
-        "agent-skills",
-        "artificial-intelligence",
-        "automation",
-        "bot",
-        "codex"
+        "ai4science",
+        "document-analysis",
+        "docx",
+        "extract-data",
+        "layout-analysis"
       ],
       "chinese_source": "S",
-      "owner": "mvanhorn",
-      "created_at": "2026-01-23T20:37:37Z",
+      "owner": "opendatalab",
+      "created_at": "2024-02-29T08:52:34Z",
+      "rank": 81,
       "readme_lang": "zh",
-      "rank": 71,
+      "is_new": true
+    },
+    {
+      "name": "fighting41love/funNLP",
+      "url": "https://github.com/fighting41love/funNLP",
+      "description": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中文词向量、公司名字大全、古诗词库、IT词库、财经词库、成语词库、地名词库、历史名人词库、诗词词库、医学词库、饮食词库、法律词库、汽车词库、动物词库、中文聊天语料、中文谣言数据、百度中文问答数据集、句子相似度匹配算法集合、bert资源、文本生成&摘要相关工具、cocoNLP信息抽取工具、国内电话号码正则匹配、清华大学XLORE:中英文跨语言百科知识图谱、清华大学人工智能技术系列报告、自然语言生成、NLU太难了系列、自动对联数据及机器人、用户名黑名单列表、罪名法务名词及分类模型、微信公众号语料、cs224n深度学习自然语言处理课程、中文手写汉字识别、中文自然语言处理 语料/数据集、变量命名神器、分词语料库+代码、任务型对话英文数据集、ASR 语音数据集 + 基于深度学习的中文语音识别系统、笑声检测器、Microsoft多语言数字/单位/如日期时间识别包、中华新华字典数据库及api(包括常用歇后语、成语、词语和汉字)、文档图谱自动生成、SpaCy 中文模型、Common Voice语音识别数据集新版、神经网络关系抽取、基于bert的命名实体识别、关键词(Keyphrase)抽取包pke、基于医疗领域知识图谱的问答系统、基于依存句法与语义角色标注的事件三元组抽取、依存句法分析4万句高质量标注数据、cnocr：用来做中文OCR的Python3包、中文人物关系知识图谱项目、中文nlp竞赛项目及代码汇总、中文字符数据、speech-aligner: 从“人声语音”及其“语言文本”产生音素级别时间对齐标注的工具、AmpliGraph: 知识图谱表示学习(Python)库：知识图谱概念链接预测、Scattertext 文本可视化(python)、语言/知识表示工具：BERT & ERNIE、中文对比英文自然语言处理NLP的区别综述、Synonyms中文近义词工具包、HarvestText领域自适应文本挖掘工具（新词发现-情感分析-实体链接等）、word2word：(Python)方便易用的多语言词-词对集：62种语言/3,564个多语言对、语音识别语料生成工具：从具有音频/字幕的在线视频创建自动语音识别(ASR)语料库、构建医疗实体识别的模型（包含词典和语料标注）、单文档非监督的关键词抽取、Kashgari中使用gpt-2语言模型、开源的金融投资数据提取工具、文本自动摘要库TextTeaser: 仅支持英文、人民日报语料处理工具集、一些关于自然语言的基本模型、基于14W歌曲知识库的问答尝试--功能包括歌词接龙and已知歌词找歌曲以及歌曲歌手歌词三角关系的问答、基于Siamese bilstm模型的相似句子判定模型并提供训练数据集和测试数据集、用Transformer编解码模型实现的根据Hacker News文章标题自动生成评论、用BERT进行序列标记和文本分类的模板代码、LitBank：NLP数据集——支持自然语言处理和计算人文学科任务的100部带标记英文小说语料、百度开源的基准信息抽取系统、虚假新闻数据集、Facebook: LAMA语言模型分析，提供Transformer-XL/BERT/ELMo/GPT预训练语言模型的统一访问接口、CommonsenseQA：面向常识的英文QA挑战、中文知识图谱资料、数据及工具、各大公司内部里大牛分享的技术文档 PDF 或者 PPT、自然语言生成SQL语句（英文）、中文NLP数据增强（EDA）工具、英文NLP数据增强工具 、基于医药知识图谱的智能问答系统、京东商品知识图谱、基于mongodb存储的军事领域知识图谱问答项目、基于远监督的中文关系抽取、语音情感分析、中文ULMFiT-情感分析-文本分类-语料及模型、一个拍照做题程序、世界各国大规模人名库、一个利用有趣中文语料库 qingyun 训练出来的中文聊天机器人、中文聊天机器人seqGAN、省市区镇行政区划数据带拼音标注、教育行业新闻语料库包含自动文摘功能、开放了对话机器人-知识图谱-语义理解-自然语言处理工具及数据、中文知识图谱：基于百度百科中文页面-抽取三元组信息-构建中文知识图谱、masr: 中文语音识别-提供预训练模型-高识别率、Python音频数据增广库、中文全词覆盖BERT及两份阅读理解数据、ConvLab：开源多域端到端对话系统平台、中文自然语言处理数据集、基于最新版本rasa搭建的对话系统、基于TensorFlow和BERT的管道式实体及关系抽取、一个小型的证券知识图谱/知识库、复盘所有NLP比赛的TOP方案、OpenCLaP：多领域开源中文预训练语言模型仓库、UER：基于不同语料+编码器+目标任务的中文预训练模型仓库、中文自然语言处理向量合集、基于金融-司法领域(兼有闲聊性质)的聊天机器人、g2pC：基于上下文的汉语读音自动标记模块、Zincbase 知识图谱构建工具包、诗歌质量评价/细粒度情感诗歌语料库、快速转化「中文数字」和「阿拉伯数字」、百度知道问答语料库、基于知识图谱的问答系统、jieba_fast 加速版的jieba、正则表达式教程、中文阅读理解数据集、基于BERT等最新语言模型的抽取式摘要提取、Python利用深度学习进行文本摘要的综合指南、知识图谱深度学习相关资料整理、维基大规模平行文本语料、StanfordNLP 0.2.0：纯Python版自然语言处理包、NeuralNLP-NeuralClassifier：腾讯开源深度学习文本分类工具、端到端的封闭域对话系统、中文命名实体识别：NeuroNER vs. BertNER、新闻事件线索抽取、2019年百度的三元组抽取比赛：“科学空间队”源码、基于依存句法的开放域文本知识三元组抽取和知识库构建、中文的GPT2训练代码、ML-NLP - 机器学习(Machine Learning)NLP面试中常考到的知识点和代码实现、nlp4han:中文自然语言处理工具集(断句/分词/词性标注/组块/句法分析/语义分析/NER/N元语法/HMM/代词消解/情感分析/拼写检查、XLM：Facebook的跨语言预训练语言模型、用基于BERT的微调和特征提取方法来进行知识图谱百度百科人物词条属性抽取、中文自然语言处理相关的开放任务-数据集-当前最佳结果、CoupletAI - 基于CNN+Bi-LSTM+Attention 的自动对对联系统、抽象知识图谱、MiningZhiDaoQACorpus - 580万百度知道问答数据挖掘项目、brat rapid annotation tool: 序列标注工具、大规模中文知识图谱数据：1.4亿实体、数据增强在机器翻译及其他nlp任务中的应用及效果、allennlp阅读理解:支持多种数据和模型、PDF表格数据提取工具 、 Graphbrain：AI开源软件库和科研工具，目的是促进自动意义提取和文本理解以及知识的探索和推断、简历自动筛选系统、基于命名实体识别的简历自动摘要、中文语言理解测评基准，包括代表性的数据集&基准模型&语料库&排行榜、树洞 OCR 文字识别 、从包含表格的扫描图片中识别表格和文字、语声迁移、Python口语自然语言处理工具集(英文)、 similarity：相似度计算工具包，java编写、海量中文预训练ALBERT模型 、Transformers 2.0 、基于大规模音频数据集Audioset的音频增强 、Poplar：网页版自然语言标注工具、图片文字去除，可用于漫画翻译 、186种语言的数字叫法库、Amazon发布基于知识的人-人开放领域对话数据集 、中文文本纠错模块代码、繁简体转换 、 Python实现的多种文本可读性评价指标、类似于人名/地名/组织机构名的命名体识别数据集 、东南大学《知识图谱》研究生课程(资料)、. 英文拼写检查库 、 wwsearch是企业微信后台自研的全文检索引擎、CHAMELEON：深度学习新闻推荐系统元架构 、 8篇论文梳理BERT相关模型进展与反思、DocSearch：免费文档搜索引擎、 LIDA：轻量交互式对话标注工具 、aili - the fastest in-memory index in the East 东半球最快并发索引 、知识图谱车音工作项目、自然语言生成资源大全 、中日韩分词库mecab的Python接口库、中文文本摘要/关键词提取、汉字字符特征提取器 (featurizer)，提取汉字的特征（发音特征、字形特征）用做深度学习的特征、中文生成任务基准测评 、中文缩写数据集、中文任务基准测评 - 代表性的数据集-基准(预训练)模型-语料库-baseline-工具包-排行榜、PySS3：面向可解释AI的SS3文本分类器机器可视化工具 、中文NLP数据集列表、COPE - 格律诗编辑程序、doccano：基于网页的开源协同多语言文本标注工具 、PreNLP：自然语言预处理库、简单的简历解析器，用来从简历中提取关键信息、用于中文闲聊的GPT2模型：GPT2-chitchat、基于检索聊天机器人多轮响应选择相关资源列表(Leaderboards、Datasets、Papers)、(Colab)抽象文本摘要实现集锦(教程 、词语拼音数据、高效模糊搜索工具、NLP数据增广资源集、微软对话机器人框架 、 GitHub Typo Corpus：大规模GitHub多语言拼写错误/语法错误数据集、TextCluster：短文本聚类预处理模块 Short text cluster、面向语音识别的中文文本规范化、BLINK：最先进的实体链接库、BertPunc：基于BERT的最先进标点修复模型、Tokenizer：快速、可定制的文本词条化库、中文语言理解测评基准，包括代表性的数据集、基准(预训练)模型、语料库、排行榜、spaCy 医学文本挖掘与信息提取 、 NLP任务示例项目代码集、 python拼写检查库、chatbot-list - 行业内关于智能客服、聊天机器人的应用和架构、算法分享和介绍、语音质量评价指标(MOSNet, BSSEval, STOI, PESQ, SRMR)、 用138GB语料训练的法文RoBERTa预训练语言模型 、BERT-NER-Pytorch：三种不同模式的BERT中文NER实验、无道词典 - 有道词典的命令行版本，支持英汉互查和在线查询、2019年NLP亮点回顾、 Chinese medical dialogue data 中文医疗对话数据集 、最好的汉字数字(中文数字)-阿拉伯数字转换工具、 基于百科知识库的中文词语多词义/义项获取与特定句子词语语义消歧、awesome-nlp-sentiment-analysis - 情感分析、情绪原因识别、评价对象和评价词抽取、LineFlow：面向所有深度学习框架的NLP数据高效加载器、中文医学NLP公开资源整理 、MedQuAD：(英文)医学问答数据集、将自然语言数字串解析转换为整数和浮点数、Transfer Learning in Natural Language Processing (NLP) 、面向语音识别的中文/英文发音辞典、Tokenizers：注重性能与多功能性的最先进分词器、CLUENER 细粒度命名实体识别 Fine Grained Named Entity Recognition、 基于BERT的中文命名实体识别、中文谣言数据库、NLP数据集/基准任务大列表、nlp相关的一些论文及代码, 包括主题模型、词向量(Word Embedding)、命名实体识别(NER)、文本分类(Text Classificatin)、文本生成(Text Generation)、文本相似性(Text Similarity)计算等，涉及到各种与nlp相关的算法，基于keras和tensorflow 、Python文本挖掘/NLP实战示例、 Blackstone：面向非结构化法律文本的spaCy pipeline和NLP模型通过同义词替换实现文本“变脸” 、中文 预训练 ELECTREA 模型: 基于对抗学习 pretrain Chinese Model 、albert-chinese-ner - 用预训练语言模型ALBERT做中文NER 、基于GPT2的特定主题文本生成/文本增广、开源预训练语言模型合集、多语言句向量包、编码、标记和实现：一种可控高效的文本生成方法、 英文脏话大列表 、attnvis：GPT2、BERT等transformer语言模型注意力交互可视化、CoVoST：Facebook发布的多语种语音-文本翻译语料库，包括11种语言(法语、德语、荷兰语、俄语、西班牙语、意大利语、土耳其语、波斯语、瑞典语、蒙古语和中文)的语音、文字转录及英文译文、Jiagu自然语言处理工具 - 以BiLSTM等模型为基础，提供知识图谱关系抽取 中文分词 词性标注 命名实体识别 情感分析 新词发现 关键词 文本摘要 文本聚类等功能、用unet实现对文档表格的自动检测，表格重建、NLP事件提取文献资源列表 、 金融领域自然语言处理研究资源大列表、CLUEDatasetSearch - 中英文NLP数据集：搜索所有中文NLP数据集，附常用英文NLP数据集 、medical_NER - 中文医学知识图谱命名实体识别 、(哈佛)讲因果推理的免费书、知识图谱相关学习资料/数据集/工具资源大列表、Forte：灵活强大的自然语言处理pipeline工具集 、Python字符串相似性算法库、PyLaia：面向手写文档分析的深度学习工具包、TextFooler：针对文本分类/推理的对抗文本生成模块、Haystack：灵活、强大的可扩展问答(QA)框架、中文关键短语抽取工具",
+      "stars": 85144,
+      "forks": 15292,
+      "language": "Python",
+      "topics": [],
+      "chinese_source": "A",
+      "owner": "fighting41love",
+      "created_at": "2018-08-21T11:20:39Z",
+      "readme_lang": "zh",
+      "rank": 82,
+      "is_new": false
+    },
+    {
+      "name": "macrozheng/mall",
+      "url": "https://github.com/macrozheng/mall",
+      "description": "mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内容管理、统计报表、财务管理、权限管理、设置等模块。",
+      "stars": 85118,
+      "forks": 29786,
+      "language": "Java",
+      "topics": [
+        "docker",
+        "elasticsearch",
+        "elk",
+        "java",
+        "mongodb"
+      ],
+      "chinese_source": "A",
+      "owner": "macrozheng",
+      "created_at": "2018-04-04T01:11:44Z",
+      "readme_lang": "zh",
+      "rank": 83,
+      "is_new": false
+    },
+    {
+      "name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "stars": 84816,
+      "forks": 9977,
+      "language": "TypeScript",
+      "topics": [
+        "agent-memory",
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-agents"
+      ],
+      "chinese_source": "S",
+      "owner": "ruvnet",
+      "created_at": "2025-06-02T21:24:20Z",
+      "rank": 84,
+      "readme_lang": "zh",
+      "is_new": true
+    },
+    {
+      "name": "jesseduffield/lazygit",
+      "url": "https://github.com/jesseduffield/lazygit",
+      "description": "simple terminal UI for git commands",
+      "stars": 84571,
+      "forks": 3262,
+      "language": "Go",
+      "topics": [
+        "cli",
+        "git",
+        "terminal"
+      ],
+      "chinese_source": "S",
+      "owner": "jesseduffield",
+      "created_at": "2018-05-19T00:53:06Z",
+      "rank": 85,
+      "readme_lang": "zh",
       "is_new": true
     },
     {
       "name": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-      "stars": 83282,
-      "forks": 15008,
+      "stars": 83747,
+      "forks": 15132,
       "language": "Python",
       "topics": [
         "agents",
@@ -1452,16 +1743,16 @@
       "chinese_source": "B",
       "owner": "rohitg00",
       "created_at": "2026-03-18T18:38:02Z",
-      "rank": 72,
       "readme_lang": "zh",
+      "rank": 86,
       "is_new": false
     },
     {
       "name": "d2l-ai/d2l-zh",
       "url": "https://github.com/d2l-ai/d2l-zh",
       "description": "《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。",
-      "stars": 82996,
-      "forks": 12486,
+      "stars": 83067,
+      "forks": 12485,
       "language": "Python",
       "topics": [
         "book",
@@ -1473,31 +1764,31 @@
       "chinese_source": "A",
       "owner": "d2l-ai",
       "created_at": "2017-08-23T04:40:24Z",
-      "rank": 73,
       "readme_lang": "zh",
+      "rank": 87,
       "is_new": false
     },
     {
       "name": "eternity4719/HowToLiveBetter",
       "url": "https://github.com/eternity4719/HowToLiveBetter",
       "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
-      "stars": 79293,
-      "forks": 7032,
+      "stars": 79733,
+      "forks": 7071,
       "language": "HTML",
       "topics": [],
       "chinese_source": "A",
       "owner": "eternity4719",
       "created_at": "2026-09-07T01:53:36Z",
-      "rank": 74,
       "readme_lang": "zh",
+      "rank": 88,
       "is_new": false
     },
     {
       "name": "doocs/advanced-java",
       "url": "https://github.com/doocs/advanced-java",
       "description": "😮 Core Interview Questions & Answers For Experienced Java(Backend) Developers | 互联网 Java 工程师进阶知识完全扫盲：涵盖高并发、分布式、高可用、微服务、海量数据处理等领域知识",
-      "stars": 79201,
-      "forks": 19062,
+      "stars": 79196,
+      "forks": 19050,
       "language": "Java",
       "topics": [
         "advanced-java",
@@ -1509,16 +1800,37 @@
       "chinese_source": "A",
       "owner": "doocs",
       "created_at": "2018-10-06T11:38:30Z",
-      "rank": 75,
       "readme_lang": "zh",
+      "rank": 89,
+      "is_new": false
+    },
+    {
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "stars": 77733,
+      "forks": 60203,
+      "language": "Python",
+      "topics": [
+        "a-stock",
+        "ai-agent",
+        "aigc",
+        "desktop-app",
+        "electron"
+      ],
+      "chinese_source": "A",
+      "owner": "ZhuLinsen",
+      "created_at": "2026-01-10T06:43:20Z",
+      "readme_lang": "zh",
+      "rank": 90,
       "is_new": false
     },
     {
       "name": "chrislgarry/Apollo-11",
       "url": "https://github.com/chrislgarry/Apollo-11",
       "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
-      "stars": 77479,
-      "forks": 8344,
+      "stars": 77616,
+      "forks": 8360,
       "language": "Assembly",
       "topics": [
         "agc",
@@ -1529,37 +1841,34 @@
       "chinese_source": "B",
       "owner": "chrislgarry",
       "created_at": "2014-04-03T15:45:02Z",
-      "rank": 76,
       "readme_lang": "en",
+      "rank": 91,
       "is_new": false
     },
     {
-      "name": "ZhuLinsen/daily_stock_analysis",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "stars": 77363,
-      "forks": 60037,
+      "name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "stars": 77597,
+      "forks": 10086,
       "language": "Python",
       "topics": [
-        "a-stock",
-        "ai-agent",
-        "aigc",
-        "llm",
-        "quant"
+        "artificial-intelligence",
+        "large-language-model"
       ],
       "chinese_source": "A",
-      "owner": "ZhuLinsen",
-      "created_at": "2026-01-10T06:43:20Z",
-      "rank": 77,
+      "owner": "jingyaogong",
+      "created_at": "2024-07-27T04:34:12Z",
       "readme_lang": "zh",
+      "rank": 92,
       "is_new": false
     },
     {
       "name": "nestjs/nest",
       "url": "https://github.com/nestjs/nest",
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
-      "stars": 77194,
-      "forks": 8598,
+      "stars": 77298,
+      "forks": 8599,
       "language": "TypeScript",
       "topics": [
         "framework",
@@ -1571,49 +1880,31 @@
       "chinese_source": "B",
       "owner": "nestjs",
       "created_at": "2017-02-04T20:12:52Z",
-      "rank": 78,
       "readme_lang": "zh",
+      "rank": 93,
       "is_new": false
     },
     {
       "name": "PKUFlyingPig/cs-self-learning",
       "url": "https://github.com/PKUFlyingPig/cs-self-learning",
       "description": "计算机自学指南",
-      "stars": 77067,
-      "forks": 8037,
+      "stars": 77113,
+      "forks": 8031,
       "language": "HTML",
       "topics": [],
       "chinese_source": "A",
       "owner": "PKUFlyingPig",
       "created_at": "2021-10-20T13:43:42Z",
-      "rank": 79,
       "readme_lang": "zh",
-      "is_new": false
-    },
-    {
-      "name": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "stars": 77047,
-      "forks": 10049,
-      "language": "Python",
-      "topics": [
-        "artificial-intelligence",
-        "large-language-model"
-      ],
-      "chinese_source": "A",
-      "owner": "jingyaogong",
-      "created_at": "2024-07-27T04:34:12Z",
-      "readme_lang": "zh",
-      "rank": 80,
+      "rank": 94,
       "is_new": false
     },
     {
       "name": "MisterBooo/LeetCodeAnimation",
       "url": "https://github.com/MisterBooo/LeetCodeAnimation",
       "description": "Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路,完整单步/回看/变速/语音讲解在 algomooc.com）",
-      "stars": 76709,
-      "forks": 13824,
+      "stars": 76718,
+      "forks": 13818,
       "language": "Java",
       "topics": [
         "animation",
@@ -1625,46 +1916,46 @@
       "chinese_source": "A",
       "owner": "MisterBooo",
       "created_at": "2018-12-06T08:01:22Z",
-      "rank": 81,
       "readme_lang": "zh",
+      "rank": 95,
       "is_new": false
     },
     {
       "name": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "stars": 73744,
-      "forks": 6791,
+      "stars": 74959,
+      "forks": 6880,
       "language": "Python",
       "topics": [],
       "chinese_source": "S",
       "owner": "HKUDS",
       "created_at": "2026-03-08T13:52:57Z",
       "readme_lang": "zh",
-      "rank": 82,
-      "is_new": true
+      "rank": 96,
+      "is_new": false
     },
     {
       "name": "NanmiCoder/MediaCrawler",
       "url": "https://github.com/NanmiCoder/MediaCrawler",
       "description": "该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted.",
-      "stars": 71950,
+      "stars": 71853,
       "forks": 13583,
       "language": "",
       "topics": [],
       "chinese_source": "A",
       "owner": "NanmiCoder",
       "created_at": "2023-06-09T12:14:34Z",
-      "rank": 83,
       "readme_lang": "zh",
+      "rank": 97,
       "is_new": false
     },
     {
       "name": "binary-husky/gpt_academic",
       "url": "https://github.com/binary-husky/gpt_academic",
       "description": "为GPT/GLM等LLM大语言模型提供实用化交互接口，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支持并行问询多种LLM模型，支持chatglm3等本地模型。接入通义千问, deepseekcoder, 讯飞星火, 文心一言, llama2, rwkv, claude2, moss等。",
-      "stars": 71789,
-      "forks": 8265,
+      "stars": 71791,
+      "forks": 8259,
       "language": "Python",
       "topics": [
         "academic",
@@ -1676,16 +1967,16 @@
       "chinese_source": "A",
       "owner": "binary-husky",
       "created_at": "2023-03-20T09:05:13Z",
-      "rank": 84,
       "readme_lang": "zh",
+      "rank": 98,
       "is_new": false
     },
     {
       "name": "byoungd/up",
       "url": "https://github.com/byoungd/up",
-      "description": "中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。",
-      "stars": 71487,
-      "forks": 7079,
+      "description": "人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。",
+      "stars": 71590,
+      "forks": 7083,
       "language": "JavaScript",
       "topics": [
         "ai-literacy",
@@ -1697,16 +1988,16 @@
       "chinese_source": "A",
       "owner": "byoungd",
       "created_at": "2017-05-30T07:18:52Z",
-      "rank": 85,
       "readme_lang": "zh",
+      "rank": 99,
       "is_new": false
     },
     {
       "name": "bilawalsidhu/gods-eye-view",
       "url": "https://github.com/bilawalsidhu/gods-eye-view",
       "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
-      "stars": 69379,
-      "forks": 13828,
+      "stars": 69824,
+      "forks": 13927,
       "language": "JavaScript",
       "topics": [
         "3d-globe",
@@ -1719,274 +2010,7 @@
       "owner": "bilawalsidhu",
       "created_at": "2026-06-22T23:37:22Z",
       "readme_lang": "en",
-      "rank": 86,
-      "is_new": true
-    },
-    {
-      "name": "apache/echarts",
-      "url": "https://github.com/apache/echarts",
-      "description": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
-      "stars": 67955,
-      "forks": 19886,
-      "language": "TypeScript",
-      "topics": [
-        "apache",
-        "canvas",
-        "charting-library",
-        "charts",
-        "data-visualization"
-      ],
-      "chinese_source": "B",
-      "owner": "apache",
-      "created_at": "2013-04-03T03:18:59Z",
-      "rank": 87,
-      "readme_lang": "en",
-      "is_new": false
-    },
-    {
-      "name": "2dust/v2rayNG",
-      "url": "https://github.com/2dust/v2rayNG",
-      "description": "A V2Ray client for Android, support Xray core and v2fly core",
-      "stars": 67779,
-      "forks": 8909,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "proxy",
-        "shadowsocks",
-        "socks5",
-        "trojan"
-      ],
-      "chinese_source": "B",
-      "owner": "2dust",
-      "created_at": "2019-05-15T02:15:31Z",
-      "rank": 88,
-      "readme_lang": "zh",
-      "is_new": false
-    },
-    {
-      "name": "HKUDS/DeepTutor",
-      "url": "https://github.com/HKUDS/DeepTutor",
-      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
-      "stars": 67584,
-      "forks": 8152,
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "ai-tutor",
-        "clawbot",
-        "cli-tool",
-        "deepresearch"
-      ],
-      "chinese_source": "B",
-      "owner": "HKUDS",
-      "created_at": "2025-12-28T15:35:54Z",
-      "readme_lang": "en",
-      "rank": 89,
-      "is_new": false
-    },
-    {
-      "name": "ayghri/i-have-adhd",
-      "url": "https://github.com/ayghri/i-have-adhd",
-      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-      "stars": 66548,
-      "forks": 3932,
-      "language": "Python",
-      "topics": [
-        "adhd",
-        "claude-",
-        "claude-code-plugin",
-        "claude-skills",
-        "developer-tools"
-      ],
-      "chinese_source": "B",
-      "owner": "ayghri",
-      "created_at": "2026-05-13T20:42:06Z",
-      "readme_lang": "en",
-      "rank": 90,
-      "is_new": false
-    },
-    {
-      "name": "upstash/context7",
-      "url": "https://github.com/upstash/context7",
-      "description": "Context7 Platform -- Up-to-date docs for AI agents",
-      "stars": 66443,
-      "forks": 3380,
-      "language": "TypeScript",
-      "topics": [
-        "llm",
-        "mcp",
-        "mcp-server",
-        "vibe-coding"
-      ],
-      "chinese_source": "B",
-      "owner": "upstash",
-      "created_at": "2025-03-26T23:40:39Z",
-      "rank": 91,
-      "readme_lang": "en",
-      "is_new": false
-    },
-    {
-      "name": "tashfeenahmed/freellmapi",
-      "url": "https://github.com/tashfeenahmed/freellmapi",
-      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-      "stars": 65725,
-      "forks": 9866,
-      "language": "TypeScript",
-      "topics": [],
-      "chinese_source": "B",
-      "owner": "tashfeenahmed",
-      "created_at": "2026-04-21T13:38:59Z",
-      "readme_lang": "zh",
-      "rank": 92,
-      "is_new": false
-    },
-    {
-      "name": "lydiahallie/javascript-questions",
-      "url": "https://github.com/lydiahallie/javascript-questions",
-      "description": "A long list of (advanced) JavaScript questions, and their explanations :sparkles:  ",
-      "stars": 65227,
-      "forks": 9155,
-      "language": "",
-      "topics": [],
-      "chinese_source": "B",
-      "owner": "lydiahallie",
-      "created_at": "2019-06-12T08:26:27Z",
-      "rank": 93,
-      "readme_lang": "zh",
-      "is_new": false
-    },
-    {
-      "name": "Gathin23/cleanyourtv",
-      "url": "https://github.com/Gathin23/cleanyourtv",
-      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-      "stars": 64908,
-      "forks": 8618,
-      "language": "Python",
-      "topics": [
-        "adb",
-        "adblock",
-        "android-tv",
-        "android-tv-launcher",
-        "apple-tv"
-      ],
-      "chinese_source": "B",
-      "owner": "Gathin23",
-      "created_at": "2026-10-17T08:12:35Z",
-      "readme_lang": "zh",
-      "rank": 94,
-      "is_new": false
-    },
-    {
-      "name": "bilibili/GPT-SoVITS",
-      "url": "https://github.com/bilibili/GPT-SoVITS",
-      "description": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
-      "stars": 64623,
-      "forks": 6846,
-      "language": "Python",
-      "topics": [
-        "text-to-speech",
-        "tts",
-        "vits",
-        "voice-clone",
-        "voice-cloneai"
-      ],
-      "chinese_source": "B",
-      "owner": "bilibili",
-      "created_at": "2024-01-14T18:05:21Z",
-      "rank": 95,
-      "readme_lang": "en",
-      "is_new": false
-    },
-    {
-      "name": "sansan0/TrendRadar",
-      "url": "https://github.com/sansan0/TrendRadar",
-      "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
-      "stars": 64401,
-      "forks": 24992,
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "bark",
-        "data-analysis",
-        "dingding",
-        "docker"
-      ],
-      "chinese_source": "A",
-      "owner": "sansan0",
-      "created_at": "2025-04-28T11:42:16Z",
-      "rank": 96,
-      "readme_lang": "zh",
-      "is_new": false
-    },
-    {
-      "name": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "stars": 63938,
-      "forks": 7150,
-      "language": "C++",
-      "topics": [],
-      "chinese_source": "S",
-      "owner": "Niko1221",
-      "created_at": "2026-09-24T16:40:20Z",
-      "readme_lang": "zh",
-      "rank": 97,
-      "is_new": true
-    },
-    {
-      "name": "youngyangyang04/leetcode-master",
-      "url": "https://github.com/youngyangyang04/leetcode-master",
-      "description": "《代码随想录》LeetCode 刷题攻略：200道经典题目刷题顺序，共60w字的详细图解，视频难点剖析，50余张思维导图，支持C++，Java，Python，Go，JavaScript等多语言版本，从此算法学习不再迷茫！🔥🔥 来看看，你会发现相见恨晚！🚀 ",
-      "stars": 62881,
-      "forks": 12243,
-      "language": "Shell",
-      "topics": [
-        "algorithm",
-        "cpp",
-        "go",
-        "interview",
-        "java"
-      ],
-      "chinese_source": "A",
-      "owner": "youngyangyang04",
-      "created_at": "2019-12-14T12:05:42Z",
-      "rank": 98,
-      "readme_lang": "zh",
-      "is_new": false
-    },
-    {
-      "name": "1c7/chinese-independent-developer",
-      "url": "https://github.com/1c7/chinese-independent-developer",
-      "description": "👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么",
-      "stars": 62729,
-      "forks": 5719,
-      "language": "",
-      "topics": [
-        "china",
-        "indie",
-        "indie-developer"
-      ],
-      "chinese_source": "A",
-      "owner": "1c7",
-      "created_at": "2017-09-21T11:08:23Z",
-      "rank": 99,
-      "readme_lang": "zh",
-      "is_new": false
-    },
-    {
-      "name": "Lordog/dive-into-llms",
-      "url": "https://github.com/Lordog/dive-into-llms",
-      "description": "《动手学大模型Dive into LLMs》系列编程实践教程",
-      "stars": 62380,
-      "forks": 7509,
-      "language": "Jupyter Notebook",
-      "topics": [],
-      "chinese_source": "A",
-      "owner": "Lordog",
-      "created_at": "2024-04-08T13:11:40Z",
       "rank": 100,
-      "readme_lang": "zh",
       "is_new": false
     }
   ],
@@ -2003,12 +2027,20 @@
       {
         "date": "2026-12-15",
         "stars": 500040
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 505545
       }
     ],
     "freeCodeCamp/freeCodeCamp": [
       {
         "date": "2026-12-15",
         "stars": 460262
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 460426
       }
     ],
     "EbookFoundation/free-programming-books": [
@@ -2023,6 +2055,10 @@
       {
         "date": "2026-12-15",
         "stars": 403812
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 404034
       }
     ],
     "donnemartin/system-design-primer": [
@@ -2037,12 +2073,20 @@
       {
         "date": "2026-12-15",
         "stars": 380417
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 380888
       }
     ],
     "nilbuild/developer-roadmap": [
       {
         "date": "2026-12-15",
         "stars": 373855
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 374190
       }
     ],
     "jwasham/coding-interview-university": [
@@ -2057,6 +2101,10 @@
       {
         "date": "2026-12-15",
         "stars": 365750
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 365900
       }
     ],
     "affaan-m/ECC": [
@@ -2071,30 +2119,50 @@
       {
         "date": "2026-12-15",
         "stars": 323130
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 325666
       }
     ],
     "deepseek-ai/deepseek-harness": [
       {
         "date": "2026-12-15",
         "stars": 295428
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 297930
       }
     ],
     "996icu/996.ICU": [
       {
         "date": "2026-12-15",
         "stars": 277220
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 277199
       }
     ],
     "NousResearch/hermes-agent": [
       {
         "date": "2026-12-15",
         "stars": 272632
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 274821
       }
     ],
     "multica-ai/andrej-karpathy-skills": [
       {
         "date": "2026-12-15",
         "stars": 241348
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 242204
       }
     ],
     "anomalyco/opencode": [
@@ -2109,12 +2177,30 @@
       {
         "date": "2026-12-15",
         "stars": 233204
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 234761
       }
     ],
     "DietrichGebert/ponytail": [
       {
         "date": "2026-12-15",
         "stars": 213550
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 217126
+      }
+    ],
+    "stablyai/orca": [
+      {
+        "date": "2026-12-15",
+        "stars": 184869
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 198630
       }
     ],
     "trekhleb/javascript-algorithms": [
@@ -2129,6 +2215,10 @@
       {
         "date": "2026-12-15",
         "stars": 196760
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 196762
       }
     ],
     "521xueweihan/HelloGitHub": [
@@ -2143,18 +2233,30 @@
       {
         "date": "2026-12-15",
         "stars": 195342
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 196674
       }
     ],
     "ultraworkers/claw-code": [
       {
         "date": "2026-12-15",
         "stars": 194470
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 194259
       }
     ],
     "Significant-Gravitas/AutoGPT": [
       {
         "date": "2026-12-15",
         "stars": 188519
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 188648
       }
     ],
     "jackfrued/Python-100-Days": [
@@ -2169,6 +2271,10 @@
       {
         "date": "2026-12-15",
         "stars": 188211
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 188229
       }
     ],
     "CyC2018/CS-Notes": [
@@ -2183,18 +2289,20 @@
       {
         "date": "2026-12-15",
         "stars": 186699
-      }
-    ],
-    "stablyai/orca": [
+      },
       {
-        "date": "2026-12-15",
-        "stars": 184869
+        "date": "2026-12-21",
+        "stars": 186721
       }
     ],
     "msitarzewski/agency-agents": [
       {
         "date": "2026-12-15",
         "stars": 175650
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 177048
       }
     ],
     "huggingface/transformers": [
@@ -2209,6 +2317,10 @@
       {
         "date": "2026-12-15",
         "stars": 169845
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 170057
       }
     ],
     "clash-verge-rev/clash-verge-rev": [
@@ -2223,6 +2335,10 @@
       {
         "date": "2026-12-15",
         "stars": 164669
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 166195
       }
     ],
     "nextlevelbuilder/ui-ux-pro-max-skill": [
@@ -2237,6 +2353,10 @@
       {
         "date": "2026-12-15",
         "stars": 163952
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 166019
       }
     ],
     "langgenius/dify": [
@@ -2251,34 +2371,10 @@
       {
         "date": "2026-12-15",
         "stars": 163097
-      }
-    ],
-    "jlevy/the-art-of-command-line": [
-      {
-        "date": "2026-12-10",
-        "stars": 162935
       },
       {
-        "date": "2026-12-14",
-        "stars": 162962
-      },
-      {
-        "date": "2026-12-15",
-        "stars": 162956
-      }
-    ],
-    "farion1231/cc-switch": [
-      {
-        "date": "2026-12-10",
-        "stars": 160325
-      },
-      {
-        "date": "2026-12-14",
-        "stars": 161048
-      },
-      {
-        "date": "2026-12-15",
-        "stars": 161470
+        "date": "2026-12-21",
+        "stars": 163404
       }
     ],
     "Graphify-Labs/graphify": [
@@ -2293,6 +2389,46 @@
       {
         "date": "2026-12-15",
         "stars": 161168
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 163161
+      }
+    ],
+    "jlevy/the-art-of-command-line": [
+      {
+        "date": "2026-12-10",
+        "stars": 162935
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 162962
+      },
+      {
+        "date": "2026-12-15",
+        "stars": 162956
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 162960
+      }
+    ],
+    "farion1231/cc-switch": [
+      {
+        "date": "2026-12-10",
+        "stars": 160325
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 161048
+      },
+      {
+        "date": "2026-12-15",
+        "stars": 161470
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 162760
       }
     ],
     "open-webui/open-webui": [
@@ -2307,6 +2443,10 @@
       {
         "date": "2026-12-15",
         "stars": 161115
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 161590
       }
     ],
     "Snailclimb/JavaGuide": [
@@ -2321,12 +2461,20 @@
       {
         "date": "2026-12-15",
         "stars": 159884
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 159924
       }
     ],
     "github/spec-kit": [
       {
         "date": "2026-12-15",
         "stars": 155619
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 156378
       }
     ],
     "harry0703/MoneyPrinterTurbo": [
@@ -2341,6 +2489,20 @@
       {
         "date": "2026-12-15",
         "stars": 149247
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 149988
+      }
+    ],
+    "rustdesk/rustdesk": [
+      {
+        "date": "2026-12-15",
+        "stars": 135518
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 136572
       }
     ],
     "labuladong/fucking-algorithm": [
@@ -2355,12 +2517,10 @@
       {
         "date": "2026-12-15",
         "stars": 136146
-      }
-    ],
-    "rustdesk/rustdesk": [
+      },
       {
-        "date": "2026-12-15",
-        "stars": 135518
+        "date": "2026-12-21",
+        "stars": 136157
       }
     ],
     "krahets/hello-algo": [
@@ -2375,6 +2535,10 @@
       {
         "date": "2026-12-15",
         "stars": 133264
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 133426
       }
     ],
     "debpalash/VoiceStudio": [
@@ -2389,12 +2553,20 @@
       {
         "date": "2026-12-15",
         "stars": 128222
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 131225
       }
     ],
     "microsoft/generative-ai-for-beginners": [
       {
         "date": "2026-12-15",
         "stars": 125440
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 125722
       }
     ],
     "thedotmack/claude-mem": [
@@ -2409,6 +2581,10 @@
       {
         "date": "2026-12-15",
         "stars": 122973
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 123582
       }
     ],
     "2dust/v2rayN": [
@@ -2423,6 +2599,10 @@
       {
         "date": "2026-12-15",
         "stars": 122862
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 123307
       }
     ],
     "immich-app/immich": [
@@ -2437,12 +2617,10 @@
       {
         "date": "2026-12-15",
         "stars": 121516
-      }
-    ],
-    "jaywcjlove/awesome-mac": [
+      },
       {
-        "date": "2026-12-15",
-        "stars": 121009
+        "date": "2026-12-21",
+        "stars": 122858
       }
     ],
     "Panniantong/Agent-Reach": [
@@ -2457,6 +2635,20 @@
       {
         "date": "2026-12-15",
         "stars": 120474
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 122457
+      }
+    ],
+    "jaywcjlove/awesome-mac": [
+      {
+        "date": "2026-12-15",
+        "stars": 121009
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 121377
       }
     ],
     "justjavac/free-programming-books-zh_CN": [
@@ -2471,12 +2663,20 @@
       {
         "date": "2026-12-15",
         "stars": 119827
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 119855
       }
     ],
     "supabase/supabase": [
       {
         "date": "2026-12-15",
         "stars": 115986
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 116238
       }
     ],
     "nexu-io/open-design": [
@@ -2491,18 +2691,30 @@
       {
         "date": "2026-12-15",
         "stars": 112310
-      }
-    ],
-    "fatedier/frp": [
+      },
       {
-        "date": "2026-12-15",
-        "stars": 111160
+        "date": "2026-12-21",
+        "stars": 112902
       }
     ],
     "tt-a1i/archify": [
       {
         "date": "2026-12-15",
         "stars": 110680
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 112695
+      }
+    ],
+    "fatedier/frp": [
+      {
+        "date": "2026-12-15",
+        "stars": 111160
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 111211
       }
     ],
     "ruanyf/weekly": [
@@ -2517,6 +2729,10 @@
       {
         "date": "2026-12-15",
         "stars": 110088
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 110702
       }
     ],
     "D4Vinci/Scrapling": [
@@ -2527,12 +2743,38 @@
       {
         "date": "2026-12-15",
         "stars": 109480
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 110061
       }
     ],
     "axios/axios": [
       {
         "date": "2026-12-15",
         "stars": 109399
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 109529
+      }
+    ],
+    "goldbergyoni/nodebestpractices": [
+      {
+        "date": "2026-12-21",
+        "stars": 105820
+      }
+    ],
+    "fastapi/fastapi": [
+      {
+        "date": "2026-12-21",
+        "stars": 105591
+      }
+    ],
+    "localsend/localsend": [
+      {
+        "date": "2026-12-21",
+        "stars": 105125
       }
     ],
     "Anduin2017/HowToCook": [
@@ -2543,16 +2785,16 @@
       {
         "date": "2026-12-15",
         "stars": 104826
-      }
-    ],
-    "punkpeye/awesome-mcp-servers": [
-      {
-        "date": "2026-12-14",
-        "stars": 99155
       },
       {
-        "date": "2026-12-15",
-        "stars": 99195
+        "date": "2026-12-21",
+        "stars": 104953
+      }
+    ],
+    "ant-design/ant-design": [
+      {
+        "date": "2026-12-21",
+        "stars": 100675
       }
     ],
     "Ebony-Vinyl/dsh-our-free-model": [
@@ -2567,6 +2809,46 @@
       {
         "date": "2026-12-15",
         "stars": 98570
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 100251
+      }
+    ],
+    "punkpeye/awesome-mcp-servers": [
+      {
+        "date": "2026-12-14",
+        "stars": 99155
+      },
+      {
+        "date": "2026-12-15",
+        "stars": 99195
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 99406
+      }
+    ],
+    "microsoft/Web-Dev-For-Beginners": [
+      {
+        "date": "2026-12-21",
+        "stars": 97346
+      }
+    ],
+    "KnowifyLab/Understand-Anything": [
+      {
+        "date": "2026-12-21",
+        "stars": 97158
+      }
+    ],
+    "koala73/worldmonitor": [
+      {
+        "date": "2026-12-15",
+        "stars": 94896
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 95856
       }
     ],
     "infiniflow/ragflow": [
@@ -2577,22 +2859,10 @@
       {
         "date": "2026-12-15",
         "stars": 95552
-      }
-    ],
-    "koala73/worldmonitor": [
-      {
-        "date": "2026-12-15",
-        "stars": 94896
-      }
-    ],
-    "PaddlePaddle/PaddleOCR": [
-      {
-        "date": "2026-12-14",
-        "stars": 94388
       },
       {
-        "date": "2026-12-15",
-        "stars": 94480
+        "date": "2026-12-21",
+        "stars": 95729
       }
     ],
     "cheaper-inference/OmniRoute": [
@@ -2603,16 +2873,52 @@
       {
         "date": "2026-12-15",
         "stars": 94179
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 95257
       }
     ],
-    "PanJiaChen/vue-element-admin": [
+    "iluwatar/java-design-patterns": [
+      {
+        "date": "2026-12-21",
+        "stars": 94989
+      }
+    ],
+    "PaddlePaddle/PaddleOCR": [
       {
         "date": "2026-12-14",
-        "stars": 90055
+        "stars": 94388
       },
       {
         "date": "2026-12-15",
-        "stars": 90048
+        "stars": 94480
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 94737
+      }
+    ],
+    "microsoft/ML-For-Beginners": [
+      {
+        "date": "2026-12-21",
+        "stars": 92928
+      }
+    ],
+    "mermaid-js/mermaid": [
+      {
+        "date": "2026-12-21",
+        "stars": 91598
+      }
+    ],
+    "rtk-ai/rtk": [
+      {
+        "date": "2026-12-15",
+        "stars": 89945
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 90492
       }
     ],
     "datawhalechina/hello-agents": [
@@ -2627,12 +2933,34 @@
       {
         "date": "2026-12-15",
         "stars": 89984
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 90265
       }
     ],
-    "rtk-ai/rtk": [
+    "PanJiaChen/vue-element-admin": [
+      {
+        "date": "2026-12-14",
+        "stars": 90055
+      },
       {
         "date": "2026-12-15",
-        "stars": 89945
+        "stars": 90048
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 90036
+      }
+    ],
+    "OpenMontageInc/OpenMontage": [
+      {
+        "date": "2026-12-15",
+        "stars": 88304
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 89980
       }
     ],
     "gin-gonic/gin": [
@@ -2643,16 +2971,10 @@
       {
         "date": "2026-12-15",
         "stars": 89707
-      }
-    ],
-    "ChatGPTNextWeb/NextChat": [
-      {
-        "date": "2026-12-14",
-        "stars": 88973
       },
       {
-        "date": "2026-12-15",
-        "stars": 88977
+        "date": "2026-12-21",
+        "stars": 89764
       }
     ],
     "career-ops-hq/career-ops": [
@@ -2663,12 +2985,24 @@
       {
         "date": "2026-12-15",
         "stars": 88657
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 89677
       }
     ],
-    "OpenMontageInc/OpenMontage": [
+    "ChatGPTNextWeb/NextChat": [
+      {
+        "date": "2026-12-14",
+        "stars": 88973
+      },
       {
         "date": "2026-12-15",
-        "stars": 88304
+        "stars": 88977
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 88980
       }
     ],
     "666ghj/MiroFish": [
@@ -2683,6 +3017,22 @@
       {
         "date": "2026-12-15",
         "stars": 88235
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 88509
+      }
+    ],
+    "bregman-arie/devops-exercises": [
+      {
+        "date": "2026-12-21",
+        "stars": 87197
+      }
+    ],
+    "lobehub/lobehub": [
+      {
+        "date": "2026-12-21",
+        "stars": 86796
       }
     ],
     "bytedance/deer-flow": [
@@ -2693,6 +3043,20 @@
       {
         "date": "2026-12-15",
         "stars": 86485
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 86649
+      }
+    ],
+    "mvanhorn/last30days-skill": [
+      {
+        "date": "2026-12-15",
+        "stars": 84637
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 86137
       }
     ],
     "TapXWorld/ChinaTextbook": [
@@ -2707,20 +3071,30 @@
       {
         "date": "2026-12-15",
         "stars": 85860
-      }
-    ],
-    "macrozheng/mall": [
-      {
-        "date": "2026-12-10",
-        "stars": 85104
       },
       {
+        "date": "2026-12-21",
+        "stars": 86032
+      }
+    ],
+    "hugohe3/ppt-master": [
+      {
         "date": "2026-12-14",
-        "stars": 85109
+        "stars": 84479
       },
       {
         "date": "2026-12-15",
-        "stars": 85113
+        "stars": 84789
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 85810
+      }
+    ],
+    "opendatalab/MinerU": [
+      {
+        "date": "2026-12-21",
+        "stars": 85468
       }
     ],
     "fighting41love/funNLP": [
@@ -2735,22 +3109,40 @@
       {
         "date": "2026-12-15",
         "stars": 85056
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 85144
       }
     ],
-    "hugohe3/ppt-master": [
+    "macrozheng/mall": [
+      {
+        "date": "2026-12-10",
+        "stars": 85104
+      },
       {
         "date": "2026-12-14",
-        "stars": 84479
+        "stars": 85109
       },
       {
         "date": "2026-12-15",
-        "stars": 84789
+        "stars": 85113
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 85118
       }
     ],
-    "mvanhorn/last30days-skill": [
+    "ruvnet/ruflo": [
       {
-        "date": "2026-12-15",
-        "stars": 84637
+        "date": "2026-12-21",
+        "stars": 84816
+      }
+    ],
+    "jesseduffield/lazygit": [
+      {
+        "date": "2026-12-21",
+        "stars": 84571
       }
     ],
     "rohitg00/ai-engineering-from-scratch": [
@@ -2761,6 +3153,10 @@
       {
         "date": "2026-12-15",
         "stars": 83277
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 83747
       }
     ],
     "d2l-ai/d2l-zh": [
@@ -2775,6 +3171,10 @@
       {
         "date": "2026-12-15",
         "stars": 82997
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 83067
       }
     ],
     "eternity4719/HowToLiveBetter": [
@@ -2789,6 +3189,10 @@
       {
         "date": "2026-12-15",
         "stars": 79288
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 79733
       }
     ],
     "doocs/advanced-java": [
@@ -2803,12 +3207,10 @@
       {
         "date": "2026-12-15",
         "stars": 79201
-      }
-    ],
-    "chrislgarry/Apollo-11": [
+      },
       {
-        "date": "2026-12-15",
-        "stars": 77479
+        "date": "2026-12-21",
+        "stars": 79196
       }
     ],
     "ZhuLinsen/daily_stock_analysis": [
@@ -2823,26 +3225,20 @@
       {
         "date": "2026-12-15",
         "stars": 77362
-      }
-    ],
-    "nestjs/nest": [
-      {
-        "date": "2026-12-15",
-        "stars": 77194
-      }
-    ],
-    "PKUFlyingPig/cs-self-learning": [
-      {
-        "date": "2026-12-10",
-        "stars": 77031
       },
       {
-        "date": "2026-12-14",
-        "stars": 77050
-      },
+        "date": "2026-12-21",
+        "stars": 77733
+      }
+    ],
+    "chrislgarry/Apollo-11": [
       {
         "date": "2026-12-15",
-        "stars": 77067
+        "stars": 77479
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 77616
       }
     ],
     "jingyaogong/minimind": [
@@ -2857,6 +3253,38 @@
       {
         "date": "2026-12-15",
         "stars": 77036
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 77597
+      }
+    ],
+    "nestjs/nest": [
+      {
+        "date": "2026-12-15",
+        "stars": 77194
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 77298
+      }
+    ],
+    "PKUFlyingPig/cs-self-learning": [
+      {
+        "date": "2026-12-10",
+        "stars": 77031
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 77050
+      },
+      {
+        "date": "2026-12-15",
+        "stars": 77067
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 77113
       }
     ],
     "MisterBooo/LeetCodeAnimation": [
@@ -2871,12 +3299,20 @@
       {
         "date": "2026-12-15",
         "stars": 76709
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 76718
       }
     ],
     "HKUDS/CLI-Anything": [
       {
         "date": "2026-12-15",
         "stars": 73744
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 74959
       }
     ],
     "NanmiCoder/MediaCrawler": [
@@ -2891,6 +3327,10 @@
       {
         "date": "2026-12-15",
         "stars": 71951
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 71853
       }
     ],
     "binary-husky/gpt_academic": [
@@ -2905,6 +3345,10 @@
       {
         "date": "2026-12-15",
         "stars": 71789
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 71791
       }
     ],
     "byoungd/up": [
@@ -2919,148 +3363,20 @@
       {
         "date": "2026-12-15",
         "stars": 71486
+      },
+      {
+        "date": "2026-12-21",
+        "stars": 71590
       }
     ],
     "bilawalsidhu/gods-eye-view": [
       {
         "date": "2026-12-15",
         "stars": 69379
-      }
-    ],
-    "apache/echarts": [
-      {
-        "date": "2026-12-15",
-        "stars": 67956
-      }
-    ],
-    "2dust/v2rayNG": [
-      {
-        "date": "2026-12-14",
-        "stars": 67687
       },
       {
-        "date": "2026-12-15",
-        "stars": 67775
-      }
-    ],
-    "HKUDS/DeepTutor": [
-      {
-        "date": "2026-12-14",
-        "stars": 67298
-      },
-      {
-        "date": "2026-12-15",
-        "stars": 67569
-      }
-    ],
-    "ayghri/i-have-adhd": [
-      {
-        "date": "2026-12-14",
-        "stars": 66391
-      },
-      {
-        "date": "2026-12-15",
-        "stars": 66545
-      }
-    ],
-    "upstash/context7": [
-      {
-        "date": "2026-12-15",
-        "stars": 66444
-      }
-    ],
-    "tashfeenahmed/freellmapi": [
-      {
-        "date": "2026-12-14",
-        "stars": 65326
-      },
-      {
-        "date": "2026-12-15",
-        "stars": 65710
-      }
-    ],
-    "lydiahallie/javascript-questions": [
-      {
-        "date": "2026-12-15",
-        "stars": 65227
-      }
-    ],
-    "Gathin23/cleanyourtv": [
-      {
-        "date": "2026-12-14",
-        "stars": 64684
-      },
-      {
-        "date": "2026-12-15",
-        "stars": 64897
-      }
-    ],
-    "bilibili/GPT-SoVITS": [
-      {
-        "date": "2026-12-15",
-        "stars": 64621
-      }
-    ],
-    "sansan0/TrendRadar": [
-      {
-        "date": "2026-12-10",
-        "stars": 64277
-      },
-      {
-        "date": "2026-12-14",
-        "stars": 64372
-      },
-      {
-        "date": "2026-12-15",
-        "stars": 64400
-      }
-    ],
-    "Niko1221/Strata": [
-      {
-        "date": "2026-12-15",
-        "stars": 63938
-      }
-    ],
-    "youngyangyang04/leetcode-master": [
-      {
-        "date": "2026-12-10",
-        "stars": 62875
-      },
-      {
-        "date": "2026-12-14",
-        "stars": 62883
-      },
-      {
-        "date": "2026-12-15",
-        "stars": 62881
-      }
-    ],
-    "1c7/chinese-independent-developer": [
-      {
-        "date": "2026-12-10",
-        "stars": 62656
-      },
-      {
-        "date": "2026-12-14",
-        "stars": 62702
-      },
-      {
-        "date": "2026-12-15",
-        "stars": 62729
-      }
-    ],
-    "Lordog/dive-into-llms": [
-      {
-        "date": "2026-12-10",
-        "stars": 62235
-      },
-      {
-        "date": "2026-12-14",
-        "stars": 62314
-      },
-      {
-        "date": "2026-12-15",
-        "stars": 62377
+        "date": "2026-12-21",
+        "stars": 69824
       }
     ]
   }

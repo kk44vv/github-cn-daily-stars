@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 20:47:22",
+  "updated_at": "2026-12-21 04:14:36",
   "repos": {
     "hzlzh/Best-App": {
       "name": "hzlzh/Best-App",
@@ -4613,7 +4613,7 @@
       "readme_check_status": "positive",
       "checked_at": "2026-12-15T20:50:35+08:00",
       "retry_after": null,
-      "readme_lang": "zh"
+      "readme_lang": "en"
     },
     "Hack-with-Github/Awesome-Hacking": {
       "name": "Hack-with-Github/Awesome-Hacking",
@@ -4698,7 +4698,7 @@
     "Shubhamsaboo/awesome-llm-apps": {
       "name": "Shubhamsaboo/awesome-llm-apps",
       "readme_check_status": "retry_pending",
-      "checked_at": "2026-12-15T20:50:35+08:00",
+      "checked_at": "2026-12-21T04:17:46+08:00",
       "retry_after": null
     },
     "trimstray/the-book-of-secret-knowledge": {
@@ -4744,7 +4744,7 @@
     "TauricResearch/TradingAgents": {
       "name": "TauricResearch/TradingAgents",
       "readme_check_status": "retry_pending",
-      "checked_at": "2026-12-15T20:50:35+08:00",
+      "checked_at": "2026-12-21T04:17:46+08:00",
       "retry_after": null
     },
     "ultraworkers/claw-code": {
@@ -5158,6 +5158,426 @@
       "readme_check_status": "negative",
       "checked_at": "2026-12-15T20:50:35+08:00",
       "retry_after": "2027-01-14T20:50:35+08:00"
+    },
+    "neovim/neovim": {
+      "name": "neovim/neovim",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "louislam/uptime-kuma": {
+      "name": "louislam/uptime-kuma",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "sveltejs/svelte": {
+      "name": "sveltejs/svelte",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "react/create-react-app": {
+      "name": "react/create-react-app",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "ByteByteGoHq/system-design-101": {
+      "name": "ByteByteGoHq/system-design-101",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "mtdvio/every-programmer-should-know": {
+      "name": "mtdvio/every-programmer-should-know",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "modelcontextprotocol/servers": {
+      "name": "modelcontextprotocol/servers",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "opendatalab/MinerU": {
+      "name": "opendatalab/MinerU",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "microsoft/terminal": {
+      "name": "microsoft/terminal",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "LewisOrton/tailremote": {
+      "name": "LewisOrton/tailremote",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-16T15:45:17+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "nvbn/thefuck": {
+      "name": "nvbn/thefuck",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "storybookjs/storybook": {
+      "name": "storybookjs/storybook",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "3b1b/manim": {
+      "name": "3b1b/manim",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "oven-sh/bun": {
+      "name": "oven-sh/bun",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "microsoft/playwright": {
+      "name": "microsoft/playwright",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "odysseus-dev/odysseus": {
+      "name": "odysseus-dev/odysseus",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "OpenCut-app/OpenCut": {
+      "name": "OpenCut-app/OpenCut",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "iluwatar/java-design-patterns": {
+      "name": "iluwatar/java-design-patterns",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "gohugoio/hugo": {
+      "name": "gohugoio/hugo",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "hacksider/Deep-Live-Cam": {
+      "name": "hacksider/Deep-Live-Cam",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "localsend/localsend": {
+      "name": "localsend/localsend",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "goldbergyoni/nodebestpractices": {
+      "name": "goldbergyoni/nodebestpractices",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "home-assistant/core": {
+      "name": "home-assistant/core",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "deepseek-ai/DeepSeek-V3": {
+      "name": "deepseek-ai/DeepSeek-V3",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "ruvnet/ruflo": {
+      "name": "ruvnet/ruflo",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "DopplerHQ/awesome-interview-questions": {
+      "name": "DopplerHQ/awesome-interview-questions",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "ant-design/ant-design": {
+      "name": "ant-design/ant-design",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "microsoft/ML-For-Beginners": {
+      "name": "microsoft/ML-For-Beginners",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "bitcoin/bitcoin": {
+      "name": "bitcoin/bitcoin",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "fastapi/fastapi": {
+      "name": "fastapi/fastapi",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "OpenHands/OpenHands": {
+      "name": "OpenHands/OpenHands",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "microsoft/Web-Dev-For-Beginners": {
+      "name": "microsoft/Web-Dev-For-Beginners",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "KnowifyLab/Understand-Anything": {
+      "name": "KnowifyLab/Understand-Anything",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-16T15:45:17+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "deepseek-ai/DeepSeek-R1": {
+      "name": "deepseek-ai/DeepSeek-R1",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "vitejs/vite": {
+      "name": "vitejs/vite",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "unclecode/crawl4ai": {
+      "name": "unclecode/crawl4ai",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "syncthing/syncthing": {
+      "name": "syncthing/syncthing",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "MunGell/awesome-for-beginners": {
+      "name": "MunGell/awesome-for-beginners",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "Developer-Y/cs-video-courses": {
+      "name": "Developer-Y/cs-video-courses",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "puppeteer/puppeteer": {
+      "name": "puppeteer/puppeteer",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "junegunn/fzf": {
+      "name": "junegunn/fzf",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "angular/angular": {
+      "name": "angular/angular",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "laravel/laravel": {
+      "name": "laravel/laravel",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "nvm-sh/nvm": {
+      "name": "nvm-sh/nvm",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "mui/material-ui": {
+      "name": "mui/material-ui",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "mermaid-js/mermaid": {
+      "name": "mermaid-js/mermaid",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "jesseduffield/lazygit": {
+      "name": "jesseduffield/lazygit",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "bregman-arie/devops-exercises": {
+      "name": "bregman-arie/devops-exercises",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "vllm-project/vllm": {
+      "name": "vllm-project/vllm",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "THU-MAIC/OpenMAIC": {
+      "name": "THU-MAIC/OpenMAIC",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-19T04:44:05+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "lobehub/lobehub": {
+      "name": "lobehub/lobehub",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "elysia395/dsh-wallpaper-engine": {
+      "name": "elysia395/dsh-wallpaper-engine",
+      "chinese_source": "A",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null
+    },
+    "itsfatduck/optimizerDuck": {
+      "name": "itsfatduck/optimizerDuck",
+      "chinese_source": "S",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-20T03:55:52+08:00",
+      "retry_after": null,
+      "readme_lang": "zh"
+    },
+    "tailwindlabs/tailwindcss": {
+      "name": "tailwindlabs/tailwindcss",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "django/django": {
+      "name": "django/django",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "astral-sh/uv": {
+      "name": "astral-sh/uv",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "denoland/deno": {
+      "name": "denoland/deno",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "mlabonne/llm-course": {
+      "name": "mlabonne/llm-course",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "ScottSloan/Bili23-Downloader": {
+      "name": "ScottSloan/Bili23-Downloader",
+      "chinese_source": "A",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": null
+    },
+    "opencv/opencv": {
+      "name": "opencv/opencv",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "NationalSecurityAgency/ghidra": {
+      "name": "NationalSecurityAgency/ghidra",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "pytorch/pytorch": {
+      "name": "pytorch/pytorch",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "ryanmcdermott/clean-code-javascript": {
+      "name": "ryanmcdermott/clean-code-javascript",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
+    },
+    "florinpop17/app-ideas": {
+      "name": "florinpop17/app-ideas",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:17:46+08:00",
+      "retry_after": "2027-01-20T04:17:46+08:00"
     }
   },
   "readme_cache_version": 3
