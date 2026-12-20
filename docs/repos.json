@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 03:55:55",
+  "updated_at": "2026-12-21 04:19:01",
   "repos": {
     "h4ckf0r0day/obscura": {
       "name": "h4ckf0r0day/obscura",
@@ -11,14 +11,14 @@
       "name": "Eynnzerr/TelemetryCleaner",
       "url": "https://github.com/Eynnzerr/TelemetryCleaner",
       "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-      "stars": 10659,
-      "daily_stars": 224,
-      "forks": 636,
+      "stars": 10842,
+      "daily_stars": 183,
+      "forks": 646,
       "language": "Kotlin",
       "topics": [],
       "chinese_source": "A",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-03",
@@ -94,6 +94,11 @@
           "date": "2026-12-20",
           "daily_stars": 224,
           "stars": 10659
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 183,
+          "stars": 10842
         }
       ],
       "created_at": "2026-11-11T06:25:10Z",
@@ -167,9 +172,9 @@
       "name": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "stars": 4849,
-      "daily_stars": 131,
-      "forks": 401,
+      "stars": 4965,
+      "daily_stars": 116,
+      "forks": 407,
       "language": "Go",
       "topics": [
         "golang",
@@ -180,7 +185,7 @@
       ],
       "chinese_source": "A",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-03",
@@ -246,6 +251,11 @@
           "date": "2026-12-20",
           "daily_stars": 131,
           "stars": 4849
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 116,
+          "stars": 4965
         }
       ],
       "created_at": "2026-11-28T10:38:22Z",
@@ -258,9 +268,9 @@
       "name": "maboloshi/github-chinese",
       "url": "https://github.com/maboloshi/github-chinese",
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
-      "stars": 41547,
-      "daily_stars": 157,
-      "forks": 2268,
+      "stars": 41674,
+      "daily_stars": 127,
+      "forks": 2273,
       "language": "JavaScript",
       "topics": [
         "github",
@@ -271,7 +281,7 @@
       ],
       "chinese_source": "A",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-03",
@@ -302,6 +312,11 @@
           "date": "2026-12-20",
           "daily_stars": 157,
           "stars": 41547
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 127,
+          "stars": 41674
         }
       ],
       "owner": "maboloshi",
@@ -510,8 +525,8 @@
       "name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 504700,
-      "forks": 120658,
+      "stars": 505546,
+      "forks": 120768,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -523,10 +538,10 @@
       "chinese_source": "B",
       "owner": "morluto",
       "created_at": "2026-04-14T00:51:32Z",
-      "daily_stars": 825,
+      "daily_stars": 846,
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -577,6 +592,11 @@
           "date": "2026-12-20",
           "daily_stars": 825,
           "stars": 504700
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 846,
+          "stars": 505546
         }
       ],
       "readme_check_status": "positive",
@@ -714,8 +734,8 @@
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 325060,
-      "forks": 47532,
+      "stars": 325667,
+      "forks": 47609,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -727,10 +747,10 @@
       "chinese_source": "B",
       "owner": "affaan-m",
       "created_at": "2026-01-18T00:51:51Z",
-      "daily_stars": 375,
+      "daily_stars": 607,
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -781,6 +801,11 @@
           "date": "2026-12-20",
           "daily_stars": 375,
           "stars": 325060
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 607,
+          "stars": 325667
         }
       ],
       "readme_check_status": "positive",
@@ -798,9 +823,9 @@
       "retry_after": null,
       "url": "https://github.com/deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
-      "stars": 297566,
-      "daily_stars": 374,
-      "forks": 37465,
+      "stars": 297930,
+      "daily_stars": 364,
+      "forks": 37532,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -811,7 +836,7 @@
       "created_at": "2026-08-13T11:56:32Z",
       "default_branch": "master",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -842,6 +867,11 @@
           "date": "2026-12-20",
           "daily_stars": 374,
           "stars": 297566
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 364,
+          "stars": 297930
         }
       ],
       "readme_lang": "zh"
@@ -857,9 +887,9 @@
       "retry_after": null,
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 274527,
-      "daily_stars": 306,
-      "forks": 62720,
+      "stars": 274821,
+      "daily_stars": 294,
+      "forks": 62817,
       "language": "Python",
       "topics": [
         "ai",
@@ -871,7 +901,7 @@
       "created_at": "2025-07-22T22:22:28Z",
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -902,6 +932,11 @@
           "date": "2026-12-20",
           "daily_stars": 306,
           "stars": 274527
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 294,
+          "stars": 274821
         }
       ],
       "readme_lang": "zh"
@@ -925,17 +960,17 @@
       "name": "anomalyco/opencode",
       "url": "https://github.com/anomalyco/opencode",
       "description": "The open source coding agent.",
-      "stars": 234486,
-      "forks": 32246,
+      "stars": 234761,
+      "forks": 32304,
       "language": "Rust",
       "topics": [],
       "chinese_source": "B",
       "owner": "anomalyco",
       "created_at": "2025-04-30T20:08:00Z",
-      "daily_stars": 288,
+      "daily_stars": 275,
       "default_branch": "dev",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -986,6 +1021,11 @@
           "date": "2026-12-20",
           "daily_stars": 288,
           "stars": 234486
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 275,
+          "stars": 234761
         }
       ],
       "readme_check_status": "positive",
@@ -1033,9 +1073,9 @@
       "retry_after": null,
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 216535,
-      "daily_stars": 565,
-      "forks": 12741,
+      "stars": 217128,
+      "daily_stars": 593,
+      "forks": 12793,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1047,7 +1087,7 @@
       "created_at": "2026-06-12T00:52:37Z",
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -1078,6 +1118,11 @@
           "date": "2026-12-20",
           "daily_stars": 565,
           "stars": 216535
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 593,
+          "stars": 217128
         }
       ],
       "readme_lang": "zh"
@@ -1168,15 +1213,15 @@
       "retry_after": null,
       "url": "https://github.com/msitarzewski/agency-agents",
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-      "stars": 176926,
-      "daily_stars": 113,
-      "forks": 28932,
+      "stars": 177048,
+      "daily_stars": 122,
+      "forks": 28952,
       "language": "Shell",
       "topics": [],
       "created_at": "2025-10-13T12:12:29Z",
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -1207,6 +1252,11 @@
           "date": "2026-12-20",
           "daily_stars": 113,
           "stars": 176926
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 122,
+          "stars": 177048
         }
       ],
       "readme_lang": "zh"
@@ -1281,8 +1331,8 @@
       "name": "clash-verge-rev/clash-verge-rev",
       "url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "stars": 165968,
-      "forks": 11879,
+      "stars": 166195,
+      "forks": 11887,
       "language": "Rust",
       "topics": [
         "clash",
@@ -1294,10 +1344,10 @@
       "chinese_source": "B",
       "owner": "clash-verge-rev",
       "created_at": "2023-11-21T18:24:03Z",
-      "daily_stars": 258,
+      "daily_stars": 227,
       "default_branch": "dev",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -1348,6 +1398,11 @@
           "date": "2026-12-20",
           "daily_stars": 258,
           "stars": 165968
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 227,
+          "stars": 166195
         }
       ],
       "readme_check_status": "positive",
@@ -1390,8 +1445,8 @@
       "name": "farion1231/cc-switch",
       "url": "https://github.com/farion1231/cc-switch",
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-      "stars": 162584,
-      "forks": 10550,
+      "stars": 162760,
+      "forks": 10568,
       "language": "Rust",
       "topics": [
         "ai-tools",
@@ -1403,10 +1458,10 @@
       "chinese_source": "B",
       "owner": "farion1231",
       "created_at": "2025-08-04T14:16:16Z",
-      "daily_stars": 204,
+      "daily_stars": 176,
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -1457,6 +1512,11 @@
           "date": "2026-12-20",
           "daily_stars": 204,
           "stars": 162584
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 176,
+          "stars": 162760
         }
       ],
       "readme_check_status": "positive",
@@ -1467,8 +1527,8 @@
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 165665,
-      "forks": 17358,
+      "stars": 166019,
+      "forks": 17397,
       "language": "Python",
       "topics": [
         "ai-skills",
@@ -1480,10 +1540,10 @@
       "chinese_source": "B",
       "owner": "nextlevelbuilder",
       "created_at": "2025-11-30T11:36:31Z",
-      "daily_stars": 328,
+      "daily_stars": 354,
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -1534,6 +1594,11 @@
           "date": "2026-12-20",
           "daily_stars": 328,
           "stars": 165665
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 354,
+          "stars": 166019
         }
       ],
       "readme_check_status": "positive",
@@ -1553,8 +1618,8 @@
       "name": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 162756,
-      "forks": 15737,
+      "stars": 163163,
+      "forks": 15776,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -1566,10 +1631,10 @@
       "chinese_source": "B",
       "owner": "Graphify-Labs",
       "created_at": "2026-04-03T15:49:07Z",
-      "daily_stars": 327,
+      "daily_stars": 407,
       "default_branch": "v8",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -1620,6 +1685,11 @@
           "date": "2026-12-20",
           "daily_stars": 327,
           "stars": 162756
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 407,
+          "stars": 163163
         }
       ],
       "readme_check_status": "positive",
@@ -1672,8 +1742,8 @@
       "name": "Ebony-Vinyl/dsh-our-free-model",
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-      "stars": 99936,
-      "forks": 2904,
+      "stars": 100251,
+      "forks": 2917,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -1685,9 +1755,9 @@
       "chinese_source": "A",
       "owner": "Ebony-Vinyl",
       "created_at": "2026-09-24T16:17:19Z",
-      "daily_stars": 258,
+      "daily_stars": 315,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-04",
@@ -1768,6 +1838,11 @@
           "date": "2026-12-20",
           "daily_stars": 258,
           "stars": 99936
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 315,
+          "stars": 100251
         }
       ],
       "default_branch": "main",
@@ -2579,8 +2654,8 @@
       "name": "521xueweihan/HelloGitHub",
       "url": "https://github.com/521xueweihan/HelloGitHub",
       "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-      "stars": 196443,
-      "forks": 13561,
+      "stars": 196674,
+      "forks": 13570,
       "language": "Python",
       "topics": [
         "awesome",
@@ -2591,9 +2666,9 @@
       "chinese_source": "A",
       "owner": "521xueweihan",
       "created_at": "2016-05-04T06:24:11Z",
-      "daily_stars": 226,
+      "daily_stars": 231,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-04",
@@ -2669,6 +2744,11 @@
           "date": "2026-12-20",
           "daily_stars": 226,
           "stars": 196443
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 231,
+          "stars": 196674
         }
       ],
       "default_branch": "master",
@@ -2680,8 +2760,8 @@
       "name": "harry0703/MoneyPrinterTurbo",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stars": 149826,
-      "forks": 24207,
+      "stars": 149988,
+      "forks": 24250,
       "language": "Python",
       "topics": [
         "ai-video-generator",
@@ -2693,9 +2773,9 @@
       "chinese_source": "A",
       "owner": "harry0703",
       "created_at": "2024-03-11T02:57:34Z",
-      "daily_stars": 135,
+      "daily_stars": 162,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-04",
@@ -2761,6 +2841,11 @@
           "date": "2026-12-20",
           "daily_stars": 135,
           "stars": 149826
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 162,
+          "stars": 149988
         }
       ],
       "default_branch": "main",
@@ -2906,22 +2991,22 @@
       "name": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "stars": 77310,
-      "forks": 60014,
+      "stars": 77733,
+      "forks": 60203,
       "language": "Python",
       "topics": [
         "a-stock",
         "ai-agent",
         "aigc",
-        "llm",
-        "quant"
+        "desktop-app",
+        "electron"
       ],
       "chinese_source": "A",
       "owner": "ZhuLinsen",
       "created_at": "2026-01-10T06:43:20Z",
-      "daily_stars": 191,
+      "daily_stars": 105,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-06",
@@ -2947,11 +3032,17 @@
           "date": "2026-12-10",
           "daily_stars": 163,
           "stars": 77066
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 105,
+          "stars": 77733
         }
       ],
       "default_branch": "main",
       "readme_check_status": "positive",
-      "checked_at": "2026-12-15T20:38:36+08:00"
+      "checked_at": "2026-12-15T20:38:36+08:00",
+      "readme_lang": "zh"
     },
     "jingyaogong/minimind": {
       "name": "jingyaogong/minimind",
@@ -4383,9 +4474,9 @@
       "retry_after": null,
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 196438,
-      "daily_stars": 2148,
-      "forks": 12720,
+      "stars": 198632,
+      "daily_stars": 2194,
+      "forks": 12856,
       "language": "TypeScript",
       "topics": [
         "ade",
@@ -4397,7 +4488,7 @@
       "created_at": "2026-03-17T03:28:57Z",
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -4428,6 +4519,11 @@
           "date": "2026-12-20",
           "daily_stars": 2148,
           "stars": 196438
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 2194,
+          "stars": 198632
         }
       ],
       "readme_lang": "zh"
@@ -4440,9 +4536,9 @@
       "retry_after": null,
       "url": "https://github.com/github/spec-kit",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "stars": 156185,
-      "daily_stars": 137,
-      "forks": 14007,
+      "stars": 156378,
+      "daily_stars": 102,
+      "forks": 14028,
       "language": "Python",
       "topics": [
         "ai",
@@ -4454,7 +4550,7 @@
       "created_at": "2025-08-21T22:54:31Z",
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -4480,6 +4576,11 @@
           "date": "2026-12-19",
           "daily_stars": 137,
           "stars": 156185
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 102,
+          "stars": 156378
         }
       ],
       "readme_lang": "zh"
@@ -4499,7 +4600,7 @@
     "Shubhamsaboo/awesome-llm-apps": {
       "name": "Shubhamsaboo/awesome-llm-apps",
       "readme_check_status": "retry_pending",
-      "checked_at": "2026-12-19T04:44:05+08:00",
+      "checked_at": "2026-12-21T04:18:56+08:00",
       "retry_after": null
     },
     "iptv-org/iptv": {
@@ -4582,9 +4683,9 @@
       "retry_after": null,
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-      "stars": 136396,
-      "daily_stars": 177,
-      "forks": 22521,
+      "stars": 136572,
+      "daily_stars": 176,
+      "forks": 22552,
       "language": "Rust",
       "topics": [
         "android",
@@ -4596,7 +4697,7 @@
       "created_at": "2020-09-28T15:36:08Z",
       "default_branch": "master",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -4627,6 +4728,11 @@
           "date": "2026-12-20",
           "daily_stars": 177,
           "stars": 136396
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 176,
+          "stars": 136572
         }
       ],
       "readme_lang": "zh"
@@ -4707,8 +4813,8 @@
       "name": "debpalash/VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "stars": 130325,
-      "forks": 14685,
+      "stars": 131229,
+      "forks": 14797,
       "language": "Python",
       "topics": [
         "ai",
@@ -4720,10 +4826,10 @@
       "chinese_source": "B",
       "owner": "debpalash",
       "created_at": "2026-04-09T21:40:26Z",
-      "daily_stars": 543,
+      "daily_stars": 904,
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -4774,6 +4880,11 @@
           "date": "2026-12-20",
           "daily_stars": 543,
           "stars": 130325
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 904,
+          "stars": 131229
         }
       ],
       "readme_check_status": "positive",
@@ -4816,8 +4927,8 @@
       "name": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "stars": 123450,
-      "forks": 10860,
+      "stars": 123582,
+      "forks": 10881,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -4829,10 +4940,10 @@
       "chinese_source": "B",
       "owner": "thedotmack",
       "created_at": "2025-08-31T20:50:03Z",
-      "daily_stars": 112,
+      "daily_stars": 132,
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -4858,6 +4969,11 @@
           "date": "2026-12-20",
           "daily_stars": 112,
           "stars": 123450
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 132,
+          "stars": 123582
         }
       ],
       "readme_check_status": "positive",
@@ -4877,8 +4993,8 @@
       "name": "immich-app/immich",
       "url": "https://github.com/immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
-      "stars": 122205,
-      "forks": 7951,
+      "stars": 122861,
+      "forks": 7975,
       "language": "TypeScript",
       "topics": [
         "backup-tool",
@@ -4890,10 +5006,10 @@
       "chinese_source": "B",
       "owner": "immich-app",
       "created_at": "2022-02-03T15:56:27Z",
-      "daily_stars": 365,
+      "daily_stars": 656,
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -4909,6 +5025,11 @@
           "date": "2026-12-20",
           "daily_stars": 365,
           "stars": 122205
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 656,
+          "stars": 122861
         }
       ],
       "readme_check_status": "positive",
@@ -4940,8 +5061,8 @@
       "name": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "stars": 122187,
-      "forks": 11101,
+      "stars": 122457,
+      "forks": 11124,
       "language": "Python",
       "topics": [
         "agent-infrastructure",
@@ -4953,10 +5074,10 @@
       "chinese_source": "B",
       "owner": "Panniantong",
       "created_at": "2026-02-24T02:10:24Z",
-      "daily_stars": 263,
+      "daily_stars": 270,
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -5007,6 +5128,11 @@
           "date": "2026-12-20",
           "daily_stars": 263,
           "stars": 122187
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 270,
+          "stars": 122457
         }
       ],
       "readme_check_status": "positive",
@@ -5128,17 +5254,17 @@
       "name": "ruanyf/weekly",
       "url": "https://github.com/ruanyf/weekly",
       "description": "科技爱好者周刊，每周五发布",
-      "stars": 110581,
-      "forks": 4621,
+      "stars": 110702,
+      "forks": 4627,
       "language": "",
       "topics": [],
       "chinese_source": "A",
       "owner": "ruanyf",
       "created_at": "2018-10-13T12:36:07Z",
-      "daily_stars": 101,
+      "daily_stars": 121,
       "default_branch": "master",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -5159,6 +5285,11 @@
           "date": "2026-12-20",
           "daily_stars": 101,
           "stars": 110581
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 121,
+          "stars": 110702
         }
       ],
       "readme_check_status": "positive",
@@ -14396,9 +14527,9 @@
       "name": "D4Vinci/Scrapling",
       "url": "https://github.com/D4Vinci/Scrapling",
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-      "stars": 109953,
-      "daily_stars": 102,
-      "forks": 11611,
+      "stars": 110061,
+      "daily_stars": 108,
+      "forks": 11621,
       "language": "Python",
       "topics": [
         "ai",
@@ -14411,7 +14542,7 @@
       "created_at": "2024-10-13T20:29:53Z",
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -14447,6 +14578,11 @@
           "date": "2026-12-20",
           "daily_stars": 102,
           "stars": 109953
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 108,
+          "stars": 110061
         }
       ],
       "owner": "D4Vinci",
@@ -14462,9 +14598,9 @@
       "retry_after": null,
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "stars": 112356,
-      "daily_stars": 227,
-      "forks": 7707,
+      "stars": 112695,
+      "daily_stars": 339,
+      "forks": 7750,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -14476,7 +14612,7 @@
       "created_at": "2026-04-15T05:27:37Z",
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -14507,6 +14643,11 @@
           "date": "2026-12-20",
           "daily_stars": 227,
           "stars": 112356
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 339,
+          "stars": 112695
         }
       ],
       "readme_lang": "zh"
@@ -14552,10 +14693,10 @@
     "cheaper-inference/OmniRoute": {
       "name": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 308 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-      "stars": 95036,
-      "daily_stars": 187,
-      "forks": 15172,
+      "description": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "stars": 95258,
+      "daily_stars": 222,
+      "forks": 15211,
       "language": "TypeScript",
       "topics": [
         "a2a",
@@ -14568,7 +14709,7 @@
       "created_at": "2026-02-13T12:38:31Z",
       "default_branch": "release/v3.8.56",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -14619,6 +14760,11 @@
           "date": "2026-12-20",
           "daily_stars": 187,
           "stars": 95036
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 222,
+          "stars": 95258
         }
       ],
       "owner": "cheaper-inference",
@@ -14636,9 +14782,9 @@
       "name": "career-ops-hq/career-ops",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 89504,
-      "daily_stars": 147,
-      "forks": 16241,
+      "stars": 89679,
+      "daily_stars": 175,
+      "forks": 16265,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -14651,7 +14797,7 @@
       "created_at": "2026-04-04T18:21:18Z",
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -14702,6 +14848,11 @@
           "date": "2026-12-20",
           "daily_stars": 147,
           "stars": 89504
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 175,
+          "stars": 89679
         }
       ],
       "owner": "career-ops-hq",
@@ -14717,9 +14868,9 @@
       "retry_after": null,
       "url": "https://github.com/OpenMontageInc/OpenMontage",
       "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
-      "stars": 89717,
-      "daily_stars": 225,
-      "forks": 12297,
+      "stars": 89981,
+      "daily_stars": 264,
+      "forks": 12327,
       "language": "Python",
       "topics": [
         "agent",
@@ -14731,7 +14882,7 @@
       "created_at": "2026-03-29T15:23:22Z",
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -14762,6 +14913,11 @@
           "date": "2026-12-20",
           "daily_stars": 225,
           "stars": 89717
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 264,
+          "stars": 89981
         }
       ],
       "readme_lang": "zh"
@@ -14776,9 +14932,9 @@
       "name": "hugohe3/ppt-master",
       "url": "https://github.com/hugohe3/ppt-master",
       "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-      "stars": 85653,
-      "daily_stars": 152,
-      "forks": 6589,
+      "stars": 85810,
+      "daily_stars": 157,
+      "forks": 6607,
       "language": "Python",
       "topics": [
         "ai-agent",
@@ -14791,7 +14947,7 @@
       "created_at": "2025-12-10T06:54:33Z",
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -14842,6 +14998,11 @@
           "date": "2026-12-20",
           "daily_stars": 152,
           "stars": 85653
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 157,
+          "stars": 85810
         }
       ],
       "owner": "hugohe3",
@@ -14866,9 +15027,9 @@
       "retry_after": null,
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "stars": 85865,
-      "daily_stars": 237,
-      "forks": 7778,
+      "stars": 86138,
+      "daily_stars": 273,
+      "forks": 7815,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -14880,7 +15041,7 @@
       "created_at": "2026-01-23T20:37:37Z",
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -14911,6 +15072,11 @@
           "date": "2026-12-20",
           "daily_stars": 237,
           "stars": 85865
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 273,
+          "stars": 86138
         }
       ],
       "readme_lang": "zh"
@@ -14947,15 +15113,15 @@
       "retry_after": null,
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "stars": 74752,
-      "daily_stars": 169,
-      "forks": 6865,
+      "stars": 74959,
+      "daily_stars": 207,
+      "forks": 6880,
       "language": "Python",
       "topics": [],
       "created_at": "2026-03-08T13:52:57Z",
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -14986,6 +15152,11 @@
           "date": "2026-12-20",
           "daily_stars": 169,
           "stars": 74752
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 207,
+          "stars": 74959
         }
       ],
       "readme_lang": "zh"
@@ -14994,9 +15165,9 @@
       "name": "HKUDS/DeepTutor",
       "url": "https://github.com/HKUDS/DeepTutor",
       "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
-      "stars": 68265,
-      "daily_stars": 111,
-      "forks": 8273,
+      "stars": 68407,
+      "daily_stars": 142,
+      "forks": 8289,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -15009,7 +15180,7 @@
       "created_at": "2025-12-28T15:35:54Z",
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -15060,6 +15231,11 @@
           "date": "2026-12-20",
           "daily_stars": 111,
           "stars": 68265
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 142,
+          "stars": 68407
         }
       ],
       "owner": "HKUDS",
@@ -15083,9 +15259,9 @@
       "name": "ayghri/i-have-adhd",
       "url": "https://github.com/ayghri/i-have-adhd",
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-      "stars": 67030,
-      "daily_stars": 132,
-      "forks": 3965,
+      "stars": 67232,
+      "daily_stars": 113,
+      "forks": 3974,
       "language": "Python",
       "topics": [
         "adhd",
@@ -15098,7 +15274,7 @@
       "created_at": "2026-05-13T20:42:06Z",
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -15139,6 +15315,11 @@
           "date": "2026-12-19",
           "daily_stars": 132,
           "stars": 67030
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 113,
+          "stars": 67232
         }
       ],
       "owner": "ayghri",
@@ -15150,9 +15331,9 @@
       "name": "Gathin23/cleanyourtv",
       "url": "https://github.com/Gathin23/cleanyourtv",
       "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-      "stars": 65493,
-      "daily_stars": 133,
-      "forks": 8727,
+      "stars": 65661,
+      "daily_stars": 168,
+      "forks": 8748,
       "language": "Python",
       "topics": [
         "adb",
@@ -15165,7 +15346,7 @@
       "created_at": "2026-10-17T08:12:35Z",
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -15206,6 +15387,11 @@
           "date": "2026-12-20",
           "daily_stars": 133,
           "stars": 65493
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 168,
+          "stars": 65661
         }
       ],
       "owner": "Gathin23",
@@ -15217,16 +15403,16 @@
       "name": "tashfeenahmed/freellmapi",
       "url": "https://github.com/tashfeenahmed/freellmapi",
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-      "stars": 67158,
-      "daily_stars": 343,
-      "forks": 10183,
+      "stars": 67481,
+      "daily_stars": 323,
+      "forks": 10253,
       "language": "TypeScript",
       "topics": [],
       "chinese_source": "B",
       "created_at": "2026-04-21T13:38:59Z",
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -15277,6 +15463,11 @@
           "date": "2026-12-20",
           "daily_stars": 343,
           "stars": 67158
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 323,
+          "stars": 67481
         }
       ],
       "owner": "tashfeenahmed",
@@ -15380,15 +15571,15 @@
       "retry_after": null,
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "stars": 66314,
-      "daily_stars": 438,
-      "forks": 7385,
+      "stars": 66808,
+      "daily_stars": 494,
+      "forks": 7458,
       "language": "C++",
       "topics": [],
       "created_at": "2026-09-24T16:40:20Z",
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -15419,6 +15610,11 @@
           "date": "2026-12-20",
           "daily_stars": 438,
           "stars": 66314
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 494,
+          "stars": 66808
         }
       ],
       "readme_lang": "zh"
@@ -15427,16 +15623,16 @@
       "name": "storytold/craft-anything",
       "url": "https://github.com/storytold/craft-anything",
       "description": "Craft Anything: understand how any software works, and craft your own.",
-      "stars": 54130,
-      "daily_stars": 235,
-      "forks": 10645,
+      "stars": 54389,
+      "daily_stars": 259,
+      "forks": 10688,
       "language": "Rust",
       "topics": [],
       "chinese_source": "B",
       "created_at": "2026-10-31T14:50:00Z",
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -15487,6 +15683,11 @@
           "date": "2026-12-20",
           "daily_stars": 235,
           "stars": 54130
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 259,
+          "stars": 54389
         }
       ],
       "owner": "storytold",
@@ -15502,9 +15703,9 @@
       "retry_after": null,
       "url": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "stars": 50474,
-      "daily_stars": 253,
-      "forks": 4777,
+      "stars": 50706,
+      "daily_stars": 232,
+      "forks": 4811,
       "language": "Go",
       "topics": [
         "ai-agents",
@@ -15516,7 +15717,7 @@
       "created_at": "2026-09-23T16:22:35Z",
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -15547,6 +15748,11 @@
           "date": "2026-12-20",
           "daily_stars": 253,
           "stars": 50474
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 232,
+          "stars": 50706
         }
       ],
       "readme_lang": "zh"
@@ -15561,9 +15767,9 @@
       "name": "KnifeLemon/Filee",
       "url": "https://github.com/KnifeLemon/Filee",
       "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
-      "stars": 37645,
-      "daily_stars": 168,
-      "forks": 2125,
+      "stars": 37938,
+      "daily_stars": 293,
+      "forks": 2144,
       "language": "C#",
       "topics": [
         "audio-converter",
@@ -15576,7 +15782,7 @@
       "created_at": "2026-09-29T20:05:15Z",
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -15627,6 +15833,11 @@
           "date": "2026-12-20",
           "daily_stars": 168,
           "stars": 37645
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 293,
+          "stars": 37938
         }
       ],
       "owner": "KnifeLemon",
@@ -15759,9 +15970,9 @@
       "retry_after": null,
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "stars": 8035,
-      "daily_stars": 175,
-      "forks": 553,
+      "stars": 8317,
+      "daily_stars": 282,
+      "forks": 564,
       "language": "JavaScript",
       "topics": [
         "agent-skill",
@@ -15773,7 +15984,7 @@
       "created_at": "2026-11-23T11:06:07Z",
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -15804,6 +16015,11 @@
           "date": "2026-12-20",
           "daily_stars": 175,
           "stars": 8035
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 282,
+          "stars": 8317
         }
       ],
       "readme_lang": "zh"
@@ -16847,7 +17063,10 @@
       "name": "prometheus/prometheus"
     },
     "jamiepine/voicebox": {
-      "name": "jamiepine/voicebox"
+      "name": "jamiepine/voicebox",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:18:56+08:00",
+      "retry_after": "2027-01-20T04:18:56+08:00"
     },
     "prettier/prettier": {
       "name": "prettier/prettier"
@@ -16894,9 +17113,9 @@
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 8519,
-      "daily_stars": 148,
-      "forks": 820,
+      "stars": 8674,
+      "daily_stars": 155,
+      "forks": 834,
       "language": "JavaScript",
       "topics": [
         "agentic-ai",
@@ -16909,7 +17128,7 @@
       "created_at": "2026-12-06T05:12:35Z",
       "default_branch": "main",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-10",
@@ -16960,6 +17179,11 @@
           "date": "2026-12-20",
           "daily_stars": 148,
           "stars": 8519
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 155,
+          "stars": 8674
         }
       ],
       "readme_check_status": "positive",
@@ -17021,9 +17245,9 @@
       "retry_after": null,
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "stars": 95712,
-      "daily_stars": 138,
-      "forks": 14646,
+      "stars": 95857,
+      "daily_stars": 145,
+      "forks": 14667,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -17035,7 +17259,7 @@
       "created_at": "2026-01-08T17:26:06Z",
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
@@ -17066,6 +17290,11 @@
           "date": "2026-12-20",
           "daily_stars": 138,
           "stars": 95712
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 145,
+          "stars": 95857
         }
       ],
       "readme_lang": "zh"
@@ -17509,20 +17738,25 @@
       "retry_after": null,
       "url": "https://github.com/QwenLM/Qwen-SVG",
       "description": "",
-      "stars": 3309,
-      "daily_stars": 164,
-      "forks": 139,
+      "stars": 3662,
+      "daily_stars": 147,
+      "forks": 165,
       "language": "",
       "topics": [],
       "created_at": "2026-12-08T14:10:15Z",
       "default_branch": "main",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-15",
           "daily_stars": 164,
           "stars": 3309
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 147,
+          "stars": 3662
         }
       ],
       "readme_lang": "zh"
@@ -17698,16 +17932,16 @@
       "name": "rokartur/rscode",
       "url": "https://github.com/rokartur/rscode",
       "description": "Visual Studio Code, rebuilt in Rust",
-      "stars": 13758,
-      "daily_stars": 362,
-      "forks": 818,
+      "stars": 14126,
+      "daily_stars": 368,
+      "forks": 849,
       "language": "Rust",
       "topics": [],
       "chinese_source": "B",
       "created_at": "2026-11-25T10:08:13Z",
       "default_branch": "main",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-13",
@@ -17743,6 +17977,11 @@
           "date": "2026-12-20",
           "daily_stars": 362,
           "stars": 13758
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 368,
+          "stars": 14126
         }
       ],
       "readme_check_status": "positive",
@@ -17784,9 +18023,9 @@
       "name": "mrnote-ai/MRNote",
       "url": "https://github.com/mrnote-ai/MRNote",
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-      "stars": 3718,
-      "daily_stars": 180,
-      "forks": 268,
+      "stars": 3841,
+      "daily_stars": 123,
+      "forks": 269,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -17799,7 +18038,7 @@
       "created_at": "2026-12-02T12:46:30Z",
       "default_branch": "main",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-13",
@@ -17830,6 +18069,11 @@
           "date": "2026-12-20",
           "daily_stars": 180,
           "stars": 3718
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 123,
+          "stars": 3841
         }
       ],
       "readme_check_status": "positive",
@@ -18326,9 +18570,9 @@
       "retry_after": null,
       "url": "https://github.com/LewisOrton/tailremote",
       "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-      "stars": 11684,
-      "daily_stars": 633,
-      "forks": 1001,
+      "stars": 12305,
+      "daily_stars": 621,
+      "forks": 1041,
       "language": "C",
       "topics": [
         "hevc",
@@ -18340,7 +18584,7 @@
       "created_at": "2026-12-02T11:33:28Z",
       "default_branch": "main",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-16",
@@ -18366,6 +18610,11 @@
           "date": "2026-12-20",
           "daily_stars": 633,
           "stars": 11684
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 621,
+          "stars": 12305
         }
       ],
       "readme_lang": "zh"
@@ -18378,9 +18627,9 @@
       "retry_after": null,
       "url": "https://github.com/KnowifyLab/Understand-Anything",
       "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-      "stars": 97050,
-      "daily_stars": 106,
-      "forks": 8248,
+      "stars": 97158,
+      "daily_stars": 108,
+      "forks": 8256,
       "language": "TypeScript",
       "topics": [
         "antigravity-skills",
@@ -18392,7 +18641,7 @@
       "created_at": "2026-03-15T02:30:51Z",
       "default_branch": "main",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-16",
@@ -18413,6 +18662,11 @@
           "date": "2026-12-20",
           "daily_stars": 106,
           "stars": 97050
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 108,
+          "stars": 97158
         }
       ],
       "readme_lang": "zh"
@@ -18425,9 +18679,9 @@
       "retry_after": null,
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "stars": 5401,
-      "daily_stars": 781,
-      "forks": 306,
+      "stars": 6225,
+      "daily_stars": 824,
+      "forks": 323,
       "language": "Python",
       "topics": [
         "llama-cpp",
@@ -18439,7 +18693,7 @@
       "created_at": "2026-12-11T04:21:45Z",
       "default_branch": "main",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-16",
@@ -18465,6 +18719,11 @@
           "date": "2026-12-20",
           "daily_stars": 781,
           "stars": 5401
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 824,
+          "stars": 6225
         }
       ],
       "readme_lang": "zh"
@@ -18560,9 +18819,9 @@
       "retry_after": null,
       "url": "https://github.com/doorlessai/explainer-video",
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "stars": 3900,
-      "daily_stars": 315,
-      "forks": 594,
+      "stars": 4340,
+      "daily_stars": 440,
+      "forks": 662,
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -18574,7 +18833,7 @@
       "created_at": "2026-12-06T11:32:02Z",
       "default_branch": "main",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-17",
@@ -18595,6 +18854,11 @@
           "date": "2026-12-20",
           "daily_stars": 315,
           "stars": 3900
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 440,
+          "stars": 4340
         }
       ],
       "readme_lang": "zh"
@@ -18620,7 +18884,7 @@
     "saadkamal/opensky": {
       "name": "saadkamal/opensky",
       "readme_check_status": "retry_pending",
-      "checked_at": "2026-12-20T03:55:52+08:00",
+      "checked_at": "2026-12-21T04:18:56+08:00",
       "retry_after": null
     },
     "warpdotdev/open-factory-spec": {
@@ -18636,10 +18900,10 @@
       "chinese_source": "S",
       "retry_after": null,
       "url": "https://github.com/lymvista/DeskDive",
-      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "stars": 3918,
-      "daily_stars": 745,
-      "forks": 425,
+      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "stars": 4441,
+      "daily_stars": 523,
+      "forks": 479,
       "language": "Rust",
       "topics": [
         "codex",
@@ -18651,7 +18915,7 @@
       "created_at": "2026-12-15T09:45:49Z",
       "default_branch": "main",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-19",
@@ -18662,6 +18926,11 @@
           "date": "2026-12-20",
           "daily_stars": 745,
           "stars": 3918
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 523,
+          "stars": 4441
         }
       ],
       "readme_lang": "zh"
@@ -18674,15 +18943,15 @@
       "retry_after": null,
       "url": "https://github.com/THU-MAIC/OpenMAIC",
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
-      "stars": 48020,
-      "daily_stars": 146,
-      "forks": 7374,
+      "stars": 48161,
+      "daily_stars": 141,
+      "forks": 7389,
       "language": "TypeScript",
       "topics": [],
       "created_at": "2026-03-11T10:13:16Z",
       "default_branch": "main",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-19",
@@ -18693,6 +18962,11 @@
           "date": "2026-12-20",
           "daily_stars": 146,
           "stars": 48020
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 141,
+          "stars": 48161
         }
       ],
       "readme_lang": "zh"
@@ -18725,9 +18999,9 @@
       "name": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm",
       "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "stars": 2234,
-      "daily_stars": 218,
-      "forks": 269,
+      "stars": 2382,
+      "daily_stars": 148,
+      "forks": 287,
       "language": "JavaScript",
       "topics": [],
       "chinese_source": "A",
@@ -18737,7 +19011,7 @@
       "checked_at": "2026-12-19T04:44:05+08:00",
       "retry_after": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-19",
@@ -18748,6 +19022,11 @@
           "date": "2026-12-20",
           "daily_stars": 218,
           "stars": 2234
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 148,
+          "stars": 2382
         }
       ],
       "readme_lang": "zh"
@@ -18760,9 +19039,9 @@
       "retry_after": null,
       "url": "https://github.com/itsfatduck/optimizerDuck",
       "description": "Free, open-source Windows optimization tool for performance, privacy, and simplicity.",
-      "stars": 14620,
-      "daily_stars": 170,
-      "forks": 645,
+      "stars": 14757,
+      "daily_stars": 137,
+      "forks": 650,
       "language": "C#",
       "topics": [
         "csharp",
@@ -18774,12 +19053,17 @@
       "created_at": "2025-10-31T10:44:47Z",
       "default_branch": "master",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "daily_history": [
         {
           "date": "2026-12-20",
           "daily_stars": 170,
           "stars": 14620
+        },
+        {
+          "date": "2026-12-21",
+          "daily_stars": 137,
+          "stars": 14757
         }
       ],
       "readme_lang": "zh"
@@ -18807,6 +19091,128 @@
       "readme_check_status": "negative",
       "checked_at": "2026-12-20T03:55:52+08:00",
       "retry_after": "2027-01-19T03:55:52+08:00"
+    },
+    "nexu-io/opentv": {
+      "name": "nexu-io/opentv",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:18:56+08:00",
+      "chinese_source": "S",
+      "retry_after": null,
+      "url": "https://github.com/nexu-io/opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "stars": 1748,
+      "daily_stars": 140,
+      "forks": 365,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "codex"
+      ],
+      "created_at": "2026-12-14T16:35:31Z",
+      "default_branch": "main",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "daily_history": [
+        {
+          "date": "2026-12-21",
+          "daily_stars": 140,
+          "stars": 1748
+        }
+      ],
+      "readme_lang": "zh"
+    },
+    "Zer0TheObserver/MDL3-preview": {
+      "name": "Zer0TheObserver/MDL3-preview",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:18:56+08:00",
+      "chinese_source": "B",
+      "retry_after": null,
+      "url": "https://github.com/Zer0TheObserver/MDL3-preview",
+      "description": "A common mod loader for Helldivers2",
+      "stars": 499,
+      "daily_stars": 164,
+      "forks": 3,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-10T03:28:52Z",
+      "default_branch": "main",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "daily_history": [
+        {
+          "date": "2026-12-21",
+          "daily_stars": 164,
+          "stars": 499
+        }
+      ],
+      "readme_lang": "zh"
+    },
+    "codeWithNitish01/OpenUltron": {
+      "name": "codeWithNitish01/OpenUltron",
+      "readme_check_status": "negative",
+      "checked_at": "2026-12-21T04:18:56+08:00",
+      "retry_after": "2027-01-20T04:18:56+08:00"
+    },
+    "datawhalechina/how-agentic": {
+      "name": "datawhalechina/how-agentic",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "description": "📚 《从零开始设计智能体》",
+      "stars": 2038,
+      "daily_stars": 114,
+      "forks": 212,
+      "language": "Python",
+      "topics": [],
+      "chinese_source": "A",
+      "created_at": "2026-12-04T11:00:47Z",
+      "default_branch": "main",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:18:56+08:00",
+      "retry_after": null,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "daily_history": [
+        {
+          "date": "2026-12-21",
+          "daily_stars": 114,
+          "stars": 2038
+        }
+      ],
+      "readme_lang": "zh"
+    },
+    "bilibili/GPT-SoVITS": {
+      "name": "bilibili/GPT-SoVITS",
+      "url": "https://github.com/bilibili/GPT-SoVITS",
+      "description": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
+      "stars": 64804,
+      "daily_stars": 119,
+      "forks": 6876,
+      "language": "Python",
+      "topics": [
+        "text-to-speech",
+        "tts",
+        "vits",
+        "voice-clone",
+        "voice-cloneai"
+      ],
+      "chinese_source": "B",
+      "created_at": "2024-01-14T18:05:21Z",
+      "default_branch": "main",
+      "readme_check_status": "positive",
+      "checked_at": "2026-12-21T04:18:56+08:00",
+      "retry_after": null,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "daily_history": [
+        {
+          "date": "2026-12-21",
+          "daily_stars": 119,
+          "stars": 64804
+        }
+      ],
+      "readme_lang": "en"
     }
   },
   "threshold": 100,
