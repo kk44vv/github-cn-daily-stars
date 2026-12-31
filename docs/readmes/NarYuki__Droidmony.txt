@@ -1,0 +1,41 @@
+# 参与方式
+
+[English](CONTRIBUTING.md) · [日本語](CONTRIBUTING.ja.md)
+
+所有地方都可以使用中文、英文或日文。
+
+| 内容 | 提交位置 |
+|---|---|
+| 问题 | [issue“问题”](https://github.com/NarYuki/Droidmony/issues/new?template=1-bug.yml)，请附上日志 |
+| 建议 | [issue“建议”](https://github.com/NarYuki/Droidmony/issues/new?template=2-request.yml) |
+| 手机上的测试结果 | [issue“机型报告”](https://github.com/NarYuki/Droidmony/issues/new?template=3-phone.yml) |
+| 翻译 | [翻译方法](docs/translating.zh.md) |
+| 疑问 | [Discussions](https://github.com/NarYuki/Droidmony/discussions) |
+| 安全漏洞 | [私下报告](SECURITY.md#安全) |
+
+## issue的处理流程
+
+1. **`needs triage`**：还没有人查看。
+2. **`needs info`**：信息不足，问题写在评论中。您回复后，标签会自动移除。三周内没有回复，会在一周后关闭；关闭后仍可重新打开。
+3. **`confirmed`**：问题已经重现，或者建议已被接受。`area:`标签表示所属的部分。
+4. 相应的修改合并后关闭。也可能以**`duplicate`**（重复）、**`wontfix`**（不处理，会说明理由）或**`HarmonyOS`**（在HUAWEI真机上也一样，或者需要HUAWEI真机）关闭。
+
+本项目利用业余时间开发，无法承诺处理时间。
+
+## Pull Request
+
+- **较大的修改**请先在issue中讨论，以免白费工夫。小的修正可以直接提交。
+- **构建方法**见[docs/building.zh.md](docs/building.zh.md)，工作原理见[docs/how-it-works.md](docs/how-it-works.md)（英文）。
+- **每个Pull Request只处理一个主题。** 请写明修改的理由和测试过的机型。如果没有在真机上测试，如实说明即可。
+- **测试**：不依赖Android的逻辑放在`shared/`中，并附上测试。
+- **应用中的文字**不要写在代码里，请写入`app/src/main/res/values/strings.xml`（英文）和`values-*/strings.xml`（其他语言）。新的文字必须有英文，其他语言只写会的即可。写法见[翻译方法](docs/translating.zh.md)。
+- **不要破坏已有的容器。** 如果修改改变了容器的结构，请在`Upgrade.kt`中添加转换步骤。已经发布的步骤不能修改。
+- GitHub会自动构建并测试每个Pull Request。通过后，由维护者审阅，并合并为一个提交。
+
+## 无法接受的内容
+
+- HUAWEI固件或其他专有来源的文件、密钥和反编译代码。欢迎用文字描述其行为。
+- 许可证与AGPL-3.0不兼容的代码。兼容的请写入[THIRD_PARTY.md](THIRD_PARTY.md)；库还需要加入应用内的许可证列表（可用`sh tools/licenses.sh`检查）。
+- 从HUAWEI真机中取出的密钥或证书，或伪造的密钥和证书。
+
+您提交的内容与项目其他部分一样，以[AGPL-3.0](LICENSE)发布。也请阅读[行为准则](CODE_OF_CONDUCT.md)。
